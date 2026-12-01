@@ -1134,6 +1134,46 @@
   "notes": null
  },
  {
+  "title": "Teardrop",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Something New",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Something_New_(Girls_Aloud_song)",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
   "title": "Glory Box",
   "title_native": null,
   "lang": "English",
@@ -1172,6 +1212,46 @@
   "src2": null,
   "check": "verified",
   "notes": null
+ },
+ {
+  "title": "Roads",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Road",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing"
+  ],
+  "energy": 1,
+  "scenes": [
+   "drinks-late",
+   "focus"
+  ],
+  "sing": 2,
+  "familiar": 3,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Road_(TVXQ_song)",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
  },
  {
   "title": "Riders on the Storm",
@@ -1254,6 +1334,46 @@
   "src2": null,
   "check": "verified",
   "notes": null
+ },
+ {
+  "title": "White Rabbit",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Somebody to Love",
+  "year": 1966,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Somebody_to_Love_(Jefferson_Airplane_song)",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
  },
  {
   "title": "Lucy in the Sky with Diamonds",
@@ -1375,6 +1495,46 @@
   "src2": null,
   "check": "verified",
   "notes": null
+ },
+ {
+  "title": "Redemption Song",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 1,
+  "scenes": [
+   "bonfire",
+   "beach"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "reggae"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
  },
  {
   "title": "Is This Love",
@@ -1699,6 +1859,46 @@
   "notes": null
  },
  {
+  "title": "Buffalo Soldier",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Buffalo Soldier",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass"
+  ],
+  "energy": 3,
+  "scenes": [
+   "beach",
+   "bonfire"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "reggae"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Buffalo_Soldier",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
   "title": "Take Five",
   "title_native": null,
   "lang": "English",
@@ -1779,6 +1979,46 @@
   "notes": null
  },
  {
+  "title": "So What",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "rain"
+  ],
+  "sing": 1,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "jazz"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
   "title": "Blue in Green",
   "title_native": null,
   "lang": "English",
@@ -1857,6 +2097,46 @@
   "src2": null,
   "check": "verified",
   "notes": null
+ },
+ {
+  "title": "What a Wonderful World",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 1,
+  "scenes": [
+   "gf-intimate",
+   "drinks-early"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "jazz"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
  },
  {
   "title": "Don't Know Why",
@@ -2139,6 +2419,46 @@
   "notes": null
  },
  {
+  "title": "Weightless",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Marconi Union",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 1,
+  "scenes": [
+   "focus",
+   "sleep"
+  ],
+  "sing": 1,
+  "familiar": 3,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "lofi"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Marconi_Union",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
   "title": "Intro",
   "title_native": null,
   "lang": "English",
@@ -2338,6 +2658,46 @@
   "src2": null,
   "check": "verified",
   "notes": null
+ },
+ {
+  "title": "Ye",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "afro"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
  },
  {
   "title": "On the Low",
@@ -3064,6 +3424,46 @@
   "notes": null
  },
  {
+  "title": "Bella ciao",
+  "title_native": null,
+  "lang": "World",
+  "group": null,
+  "film": "Bella ciao",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": "lyricist =",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drive-group"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "indie-world"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bella_ciao",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
   "title": "Mas que nada",
   "title_native": null,
   "lang": "World",
@@ -3143,6 +3543,46 @@
   "src2": null,
   "check": "verified",
   "notes": null
+ },
+ {
+  "title": "Rasputin",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Dschinghis Khan",
+  "year": 1979,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": "Ralph Siegel",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "indie-world"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Dschinghis_Khan_(song)",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
  },
  {
   "title": "Sandstorm",

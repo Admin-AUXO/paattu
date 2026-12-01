@@ -1,0 +1,30 @@
+Hindi|Shubhaarambh|-|friends,mass|4|bonfire,drive-solo|4|5|duet|Sushant Singh Rajput||film=Kai Po Che!;artist=Amit Trivedi, Mohan Kannan;year=2013
+Hindi|Manjha|-|reflective,nostalgia|2|train,drive-solo|3|5|male|Sushant Singh Rajput||film=Kai Po Che!;artist=Amit Trivedi;year=2013
+Hindi|Meethi Boliyaan|-|friends,nostalgia|3|bonfire,train|3|4|male|Sushant Singh Rajput||film=Kai Po Che!;artist=Amit Trivedi;year=2013
+Hindi|Gulabi|-|romance,friends|3|drive-solo|3|4|duet|Sushant Singh Rajput|Parineeti Chopra|film=Shuddh Desi Romance;artist=Jigar Saraiya, Priya Saraiya;year=2013
+Hindi|Tere Mere Beech Mein|-|romance|2|train,drive-solo|3|4|duet|Sushant Singh Rajput|Parineeti Chopra|film=Shuddh Desi Romance;artist=Sachin-Jigar;year=2013
+Hindi|Preet|-|romance,reflective|2|train|3|3|male|Sushant Singh Rajput|Parineeti Chopra|film=Shuddh Desi Romance;artist=Sachin-Jigar;year=2013
+Hindi|Chokra Jawaan|-|friends,mass|4|bonfire|3|3|male|Sushant Singh Rajput|Parineeti Chopra|film=Shuddh Desi Romance;artist=Sachin-Jigar;year=2013
+Hindi|Punjabi Wedding Song|-|friends,mass|4|bonfire|3|3|duet|Sushant Singh Rajput|Parineeti Chopra|film=Shuddh Desi Romance;artist=Sachin-Jigar;year=2013
+Hindi|Love Is a Waste of Time|-|romance,friends|3|drive-solo|3|4|male|Sushant Singh Rajput|Anushka Sharma|film=PK;artist=Shaan;year=2014
+Hindi|Chaar Kadam|-|romance,calm|2|train,drive-solo|4|5|duet|Sushant Singh Rajput|Anushka Sharma|film=PK;artist=Shaan, Shreya Ghoshal;year=2014
+Hindi|Dil Darbadar|-|reflective,romance|2|train|3|4|male|Sushant Singh Rajput|Anushka Sharma|film=PK;artist=Ankit Tiwari;year=2014
+Hindi|Ishq Bulava|-|romance|3|drive-solo|3|3|duet|Sushant Singh Rajput|Anushka Sharma|film=PK;artist=Sanam Puri, Shreya Ghoshal;year=2014
+Hindi|Calcutta Kiss|-|romance,reflective|2|train|2|3|male|Sushant Singh Rajput||film=Detective Byomkesh Bakshy!;artist=Papon;year=2015
+Hindi|Besabriyaan|-|romance,reflective|2|train,drive-solo|4|5|male|Sushant Singh Rajput|Disha Patani|film=M.S. Dhoni: The Untold Story;artist=Armaan Malik;year=2016
+Hindi|Jab Tak|-|romance,nostalgia|2|train,drive-solo|4|5|male|Sushant Singh Rajput|Disha Patani|film=M.S. Dhoni: The Untold Story;artist=Armaan Malik;year=2016
+Hindi|Mein Hoon Dhoni|-|mass,friends|4|drive-solo,bonfire|3|4|male|Sushant Singh Rajput||film=M.S. Dhoni: The Untold Story;artist=Amaal Mallik;year=2016
+Hindi|Basanti|-|friends,mass|4|bonfire|3|3|male|Sushant Singh Rajput||film=M.S. Dhoni: The Untold Story;artist=Amaal Mallik;year=2016
+Hindi|Main Tera Boyfriend|-|romance,friends|4|drive-solo,bonfire|4|5|duet|Sushant Singh Rajput|Kriti Sanon|film=Raabta;artist=Arijit Singh, Neha Kakkar;year=2017
+Hindi|Sweetheart|-|romance,friends|4|drive-solo,bonfire|4|5|male|Sushant Singh Rajput|Sara Ali Khan|film=Kedarnath;artist=Dev Negi;year=2018
+Hindi|Jaan Nisaar|-|romance,reflective|2|train|3|4|male|Sushant Singh Rajput|Sara Ali Khan|film=Kedarnath;artist=Arijit Singh;year=2018
+Hindi|Naina Banjare|-|romance,calm|2|train|2|3|male|Sushant Singh Rajput|Sara Ali Khan|film=Kedarnath;artist=Arijit Singh;year=2018
+Hindi|Kholo Kholo|-|friends,mass|4|bonfire,drive-solo|3|4|male|Sushant Singh Rajput||film=Chhichhore;artist=Pritam;year=2019
+Hindi|Fikar Not|-|friends,mass|4|bonfire,drive-solo|3|4|male|Sushant Singh Rajput||film=Chhichhore;artist=Nakash Aziz;year=2019
+Hindi|Control|-|friends,reflective|3|bonfire|2|3|male|Sushant Singh Rajput||film=Chhichhore;artist=Anupam Amod;year=2019
+Hindi|Makhna|-|friends,mass|5|bonfire,drive-solo|4|5|duet|Sushant Singh Rajput|Jacqueline Fernandez|film=Drive;artist=Tanishk Bagchi, Yo Yo Honey Singh, Neha Kakkar;year=2019
+Hindi|Mera Naam Kizie|-|romance,friends|3|drive-solo|3|4|female|Sushant Singh Rajput|Sanjana Sanghi|film=Dil Bechara;artist=Hriday Gattani;year=2020
+Hindi|Main Tumhara|-|romance,reflective|2|train|4|5|male|Sushant Singh Rajput|Sanjana Sanghi|film=Dil Bechara;artist=Arijit Singh;year=2020
+Hindi|Dil Bechara|-|friends,reflective|3|drive-solo,bonfire|4|5|male|Sushant Singh Rajput|Sanjana Sanghi|film=Dil Bechara;artist=A. R. Rahman;year=2020
+Hindi|Friendzone|-|romance,friends|3|drive-solo|2|3|male|Sushant Singh Rajput|Sanjana Sanghi|film=Dil Bechara;artist=Jonita Gandhi;year=2020
+Hindi|Pavitra Rishta|-|nostalgia,reflective|2|train,parents|3|5|male|Sushant Singh Rajput|Ankita Lokhande|film=Pavitra Rishta;artist=Shaan;year=2009

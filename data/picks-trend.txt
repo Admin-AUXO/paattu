@@ -1,0 +1,65 @@
+Tamil|Chikitu|-|party,mass|5|drive-group,gym|4|5|male|Rajinikanth||film=Coolie;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2025;tags=viral,reels
+Tamil|Powerhouse|-|mass,party|5|gym,drive-group|3|4|male|Rajinikanth||film=Coolie;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2025;tags=viral
+Tamil|Jinguchaa|-|party,friends|4|drive-group,house-party|4|4|male|Kamal Haasan||film=Thug Life;artist=Kamal Haasan;md=A. R. Rahman;year=2025;tags=viral
+Tamil|Muththa Mazhai|-|romance,calm|2|rain,gf-drive|4|4|female|||film=Thug Life;artist=Chinmayi;md=A. R. Rahman;year=2025;tags=viral,reels
+Tamil|Sugar Baby|-|party,friends|4|house-party,drive-group|3|3|female|||film=Thug Life;artist=Dhee;md=A. R. Rahman;year=2025
+Tamil|Hey Minnale|-|romance,calm|2|gf-drive,drive-solo|4|5|male|Sivakarthikeyan|Sai Pallavi|film=Amaran;artist=Haricharan;md=G. V. Prakash Kumar;year=2024;tags=viral,reels
+Tamil|Vennilavu Saaral|-|romance,reflective|2|drive-solo,rain|4|4|female|Sivakarthikeyan|Sai Pallavi|film=Amaran;artist=Sid Sriram;md=G. V. Prakash Kumar;year=2024
+Tamil|Uyire|-|romance,calm|2|gf-drive,gf-intimate|4|4|male|||film=Amaran;artist=Sid Sriram;md=G. V. Prakash Kumar;year=2024
+Tamil|Ordinary Person|-|mass,friends|5|gym,drive-group|4|4|male|Vijay||film=Leo;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2023;tags=viral
+Tamil|Badass|-|mass,party|5|gym,drive-group|3|4|male|Vijay||film=Leo;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2023
+Tamil|Nan Ready|-|mass,party|5|gym,drive-group|4|5|male|Vijay||film=Leo;artist=Vijay;md=Anirudh Ravichander;year=2023;tags=viral
+Tamil|Matta|-|party,friends|5|house-party,drive-group|4|4|male|Vijay||film=The Greatest of All Time;artist=Venkat Prabhu;md=Yuvan Shankar Raja;year=2024
+Tamil|Spark|-|party,friends|4|drive-group,gym|3|4|male|Vijay||film=The Greatest of All Time;artist=Vijay;md=Yuvan Shankar Raja;year=2024
+Tamil|Whistle Podu|-|party,mass|5|gym,drive-group|4|4|male|Vijay||film=The Greatest of All Time;artist=Vijay;md=Yuvan Shankar Raja;year=2024;tags=viral
+Tamil|Ottagathai Kattiko|-|reflective,friends|3|drive-solo,bonfire|3|4|male|||film=Aaranya Kaandam;artist=Mano;md=Yuvan Shankar Raja;year=2011
+Telugu|Kissik|-|party,mass|5|gym,house-party|4|5|female|Allu Arjun|Sreeleela|film=Pushpa 2: The Rule;artist=Sublahshini;md=Devi Sri Prasad;year=2024;tags=viral,reels
+Telugu|Peelings|-|party,friends|5|house-party,drive-group|4|5|duet|Allu Arjun|Rashmika Mandanna|film=Pushpa 2: The Rule;artist=Javed Ali;md=Devi Sri Prasad;year=2024;tags=viral,reels
+Telugu|Sooseki|-|romance,calm|3|gf-drive,drive-solo|4|5|female|Allu Arjun|Rashmika Mandanna|film=Pushpa 2: The Rule;artist=Shreya Ghoshal;md=Devi Sri Prasad;year=2024;tags=viral,reels
+Telugu|Angaaron|-|romance,calm|2|gf-drive,drive-solo|4|4|female|Allu Arjun|Rashmika Mandanna|film=Pushpa 2: The Rule;artist=Shreya Ghoshal;md=Devi Sri Prasad;year=2024
+Telugu|Chuttamalle|-|romance,calm|3|gf-drive,drive-solo|4|5|female|Jr NTR|Janhvi Kapoor|film=Devara: Part 1;artist=Shilpa Rao;md=Anirudh Ravichander;year=2024;tags=viral,reels
+Telugu|Fear Song|-|mass,reflective|5|gym,drive-solo|3|4|male|Jr NTR||film=Devara: Part 1;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2024;tags=viral
+Telugu|Daavudi|-|party,friends|5|house-party,drive-group|4|4|duet|Jr NTR|Janhvi Kapoor|film=Devara: Part 1;artist=Nakash Aziz;md=Anirudh Ravichander;year=2024
+Telugu|Oo Antava|-|party,mass|5|house-party,drinks-peak|4|5|female|Allu Arjun|Samantha|film=Pushpa: The Rise;artist=Indravathi Chauhan;md=Devi Sri Prasad;year=2021;tags=viral
+Telugu|Srivalli|-|romance,calm|2|gf-drive,drive-solo|5|5|male|Allu Arjun|Rashmika Mandanna|film=Pushpa: The Rise;artist=Sid Sriram;md=Devi Sri Prasad;year=2021;tags=viral
+Telugu|Butta Bomma|-|romance,happy|4|gf-drive,drive-group|5|5|male|Allu Arjun|Pooja Hegde|film=Ala Vaikunthapurramuloo;artist=Armaan Malik;md=Thaman S;year=2020;tags=viral,reels
+Telugu|Samajavaragamana|-|romance,calm|2|gf-drive,drive-solo|5|5|male|Allu Arjun|Pooja Hegde|film=Ala Vaikunthapurramuloo;artist=Sid Sriram;md=Thaman S;year=2020;tags=viral
+Telugu|Ramuloo Ramulaa|-|party,mass|5|house-party,drive-group|4|5|duet|Allu Arjun|Pooja Hegde|film=Ala Vaikunthapurramuloo;artist=Anurag Kulkarni;md=Thaman S;year=2020;tags=viral
+Telugu|Kurchi Madathapetti|-|party,mass|5|house-party,gym|3|4|male|Mahesh Babu|Sreeleela|film=Guntur Kaaram;artist=Sahithi Chaganti;md=Thaman S;year=2024;tags=viral
+Telugu|Naatu Naatu|-|party,mass|5|house-party,gym|5|5|duet|Jr NTR;Ram Charan||film=RRR;artist=Rahul Sipligunj;md=M. M. Keeravani;year=2022;tags=viral,award
+Malayalam|Kanmani Anbodu|-|romance,nostalgia|2|drive-solo,gf-drive|4|5|male|||film=Manjummel Boys;artist=Sushin Shyam;md=Ilaiyaraaja;year=2024;tags=viral
+Hindi|Aaj Ki Raat|-|party,mass|5|house-party,drinks-peak|4|5|female|Rajkummar Rao|Tamannaah Bhatia|film=Stree 2;artist=Madhubanti Bagchi;md=Sachin-Jigar;year=2024;tags=viral,reels
+Hindi|Khoobsurat|-|party,friends|4|house-party,drive-group|4|4|duet|||film=Stree 2;artist=Vishal Mishra;md=Sachin-Jigar;year=2024
+Hindi|Tauba Tauba|-|party,mass|5|house-party,drinks-peak|4|5|male|Vicky Kaushal|Triptii Dimri|film=Bad Newz;artist=Karan Aujla;md=Karan Aujla;year=2024;tags=viral,reels
+Hindi|Satrangaa|-|romance,reflective|2|drive-solo,rain|4|4|male|Ranbir Kapoor|Rashmika Mandanna|film=Animal;artist=Arijit Singh;md=Shreyas Puranik;year=2023
+Hindi|Jamal Kudu|-|party,mass|5|house-party,gym|4|5|male|Bobby Deol||film=Animal;artist=Bobby Deol;md=Harshavardhan Rameshwar;year=2023;tags=viral,reels
+Hindi|Sajni|-|romance,calm|2|gf-drive,drive-solo|4|5|male|||film=Laapataa Ladies;artist=Arijit Singh;md=Ram Sampath;year=2024;tags=viral
+Hindi|Heeriye|-|romance,calm|3|gf-drive,drive-solo|5|5|duet|||artist=Jasleen Royal;md=Jasleen Royal;year=2023;tags=viral,reels
+Hindi|Kahani Suno 2.0|-|heartbreak,reflective|2|drive-solo,rain|4|5|male|||artist=Kaifi Khalil;md=Kaifi Khalil;year=2022;tags=viral,reels
+Hindi|Husn|-|romance,heartbreak|2|drive-solo,gf-intimate|4|5|male|||artist=Anuv Jain;md=Anuv Jain;year=2023;tags=viral,reels
+Hindi|Maan Meri Jaan|-|romance,calm|2|gf-drive,gf-intimate|5|5|male|||artist=King;md=King;year=2022;tags=viral,reels
+Hindi|Pasoori|-|romance,party|4|gf-drive,drive-group|4|5|duet|||artist=Ali Sethi;md=Ali Sethi;year=2022;tags=viral,reels
+Hindi|Chaleya|-|romance,calm|3|gf-drive,drive-solo|5|5|duet|Shah Rukh Khan|Nayanthara|film=Jawan;artist=Arijit Singh;md=Anirudh Ravichander;year=2023;tags=viral
+Hindi|Zinda Banda|-|party,mass|5|gym,house-party|4|5|male|Shah Rukh Khan||film=Jawan;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2023;tags=viral
+Urdu/Punjabi|Softly|-|party,friends|4|drive-group,house-party|4|4|male|||artist=Karan Aujla;md=Karan Aujla;year=2023;tags=viral,reels
+Urdu/Punjabi|Chaar Din|-|romance,party|4|drive-group,gf-drive|4|4|male|||artist=Karan Aujla;md=Karan Aujla;year=2024
+Urdu/Punjabi|Excuses|-|romance,friends|3|drive-solo,gf-drive|5|5|male|||artist=AP Dhillon;md=AP Dhillon;year=2020;tags=viral,reels
+Urdu/Punjabi|Brown Munde|-|party,mass|5|house-party,gym|5|5|male|||artist=AP Dhillon;md=AP Dhillon;year=2020;tags=viral
+English|Espresso|-|party,happy|4|drive-group,house-party|5|5|female|||artist=Sabrina Carpenter;year=2024;tags=viral,reels
+English|Please Please Please|-|romance,happy|3|drive-group,gf-drive|5|5|female|||artist=Sabrina Carpenter;year=2024;tags=viral
+English|Birds of a Feather|-|romance,calm|3|gf-drive,drive-solo|5|5|female|||artist=Billie Eilish;year=2024;tags=viral,reels
+English|Lunch|-|party,romance|4|drive-group,house-party|4|4|female|||artist=Billie Eilish;year=2024
+English|Beautiful Things|-|reflective,romance|3|drive-solo,gf-drive|5|5|male|||artist=Benson Boone;year=2024;tags=viral
+English|Too Sweet|-|party,friends|4|drive-group,drinks-peak|5|5|male|||artist=Hozier;year=2024;tags=viral,reels
+English|A Bar Song (Tipsy)|-|party,friends|5|drinks-peak,house-party|5|5|male|||artist=Shaboozey;year=2024;tags=viral
+English|Lose Control|-|heartbreak,reflective|3|drive-solo,rain|5|5|male|||artist=Teddy Swims;year=2023;tags=viral
+English|Good Luck, Babe!|-|party,friends|4|house-party,drive-group|5|5|female|||artist=Chappell Roan;year=2024;tags=viral,reels
+English|Sailor Song|-|romance,calm|2|gf-drive,drive-solo|4|4|female|||artist=Gigi Perez;year=2024;tags=viral,reels
+English|Luther|-|romance,reflective|2|drive-solo,gf-intimate|4|4|duet|||artist=Kendrick Lamar;year=2025;tags=viral
+English|Manchild|-|party,happy|4|drive-group,house-party|4|4|female|||artist=Sabrina Carpenter;year=2025;tags=viral
+English|Golden|-|party,mass|5|gym,drive-group|4|5|female|||artist=HUNTR/X;year=2025;tags=viral,reels
+English|Ordinary|-|romance,calm|2|gf-drive,drive-solo|4|4|male|||artist=Alex Warren;year=2025;tags=viral
+English|Abracadabra|-|party,mass|5|house-party,gym|4|4|female|||artist=Lady Gaga;year=2025;tags=viral
+English|Messy|-|heartbreak,reflective|3|drive-solo,rain|4|4|female|||artist=Lola Young;year=2024;tags=viral
+World|DtMF|-|reflective,nostalgia|3|drive-solo,train|4|4|male|||artist=Bad Bunny;year=2025;tags=viral
+World|Titi Me Pregunto|-|party,friends|4|house-party,drive-group|4|5|male|||artist=Bad Bunny;year=2022;tags=viral,reels

@@ -1,0 +1,72 @@
+Malayalam|Go To Sleep|-|reflective,mass|3|drive-solo,house-party|3|4|male|||artist=Hanumankind;year=2024
+Malayalam|Monsoon Season|-|reflective,mass|3|drive-solo,rain|3|4|male|||artist=Hanumankind;year=2024
+Malayalam|Rush Hour|-|mass,dance|4|drive-group,house-party|3|4|male|||artist=Hanumankind;year=2024
+Malayalam|Goated|-|mass,dance|4|house-party,drive-group|3|3|male|||artist=Hanumankind;year=2024
+Malayalam|Kalari Kid|-|mass,dance|4|house-party,drive-group|3|3|male|||artist=Hanumankind;year=2024
+Malayalam|Born Alone Die Alone|-|reflective,mass|3|drive-solo|3|4|male|||artist=Vedan;year=2021
+Malayalam|Mukkabla|-|mass,dance|4|house-party,drive-group|3|3|male|||artist=Vedan;year=2022
+Malayalam|Bhoomi Njan Vaazhunna|-|reflective,mass|3|drive-solo|3|3|male|||artist=Vedan;year=2021
+Malayalam|Thallumaala|-|dance,mass|5|house-party,drive-group|4|4|male|Tovino Thomas|Kalyani Priyadarshan|film=Thallumaala;artist=Vishnu Vijay;year=2022
+Malayalam|Ole Melody|-|dance,happy|4|house-party,drive-group|3|4|male|Tovino Thomas||film=Thallumaala;artist=Vishnu Vijay;year=2022
+Malayalam|Uyirin Nadhi|-|romance,calm|2|gf-intimate,rain|3|4|male|Tovino Thomas|Aishwarya Lekshmi|film=Mayaanadhi;artist=Rex Vijayan;year=2017
+Malayalam|Perilla Praanan|-|reflective,calm|2|drive-solo,train|3|3|male|Prithviraj||film=Aadujeevitham;artist=A. R. Rahman;year=2024
+Malayalam|Periyone|-|reflective,calm|2|drive-solo,train|4|3|male|Prithviraj||film=Aadujeevitham;artist=A. R. Rahman;year=2024
+Malayalam|Kiliye|-|romance,calm|2|gf-drive,rain|3|4|female|Tovino Thomas|Krithi Shetty|film=ARM;artist=Sithara Krishnakumar;year=2024
+Malayalam|Blood|-|mass,dance|4|drive-group,house-party|3|3|male|Unni Mukundan||film=Marco;artist=Ravi Basrur;year=2024
+Malayalam|Chillane|-|happy,friends|3|drive-group,bonfire|3|3|male|Soubin Shahir||film=Kumbalangi Nights;artist=Sushin Shyam;year=2019
+Malayalam|Pyaar|-|romance,happy|3|gf-drive,drive-solo|3|4|male|Pranav Mohanlal|Kalyani Priyadarshan|film=Varshangalkku Shesham;artist=Amrit Ramnath;year=2024
+Malayalam|Navarasam|-|dance,mass|4|house-party,bonfire|3|3|male|||artist=Thaikkudam Bridge;year=2017
+Malayalam|Fish Rock|-|dance,happy|4|bonfire,house-party|3|3|male|||artist=Thaikkudam Bridge;year=2017
+Malayalam|Oorakam|-|calm,reflective|2|rain,drive-solo|3|3|male|||artist=Thaikkudam Bridge;year=2018
+Malayalam|Mazhaneer Thullikal|-|romance,calm|2|rain,gf-drive|3|4|male|Fahadh Faasil||film=Maheshinte Prathikaaram;artist=Bijibal;year=2016
+Malayalam|Ennum Ennum|-|romance,calm|2|gf-drive,rain|3|3|male|||film=Maheshinte Prathikaaram;artist=Bijibal;year=2016
+Malayalam|Kaattu Moolee|-|romance,calm|2|gf-drive,rain|3|3|female|||artist=Sithara Krishnakumar;year=2018
+Malayalam|Pularikalo|-|calm,reflective|2|morning,drive-solo|3|3|male|||film=Ee Ma Yau;artist=Prashant Pillai;year=2018
+Malayalam|Pallivaal|-|mass,dance|4|drive-group,house-party|3|3|male|Antony Varghese||film=Angamaly Diaries;artist=Prashant Pillai;year=2017
+Malayalam|Poomaram|-|dance,happy|4|house-party,drive-group|4|4|male|||film=Poomaram;artist=Shaan Rahman;year=2018
+Malayalam|Kalyaanam Kalyaanam|-|happy,dance|4|house-party|3|3|male|||artist=Shaan Rahman;year=2017
+Malayalam|Aaro Nee Raavil|-|romance,calm|2|gf-intimate,rain|3|3|male|||artist=Job Kurian;year=2019
+Malayalam|Pookalam Vannu|-|nostalgia,happy|3|drive-group,morning|3|4|male|||artist=Gopi Sundar;year=2017
+Malayalam|Etho Mazhayil|-|romance,calm|2|rain,gf-drive|3|3|female|||artist=Sithara Krishnakumar;year=2019
+Malayalam|Thaara|-|romance,calm|2|gf-drive,rain|3|3|male|||artist=Nikhil Mathew;year=2022
+Malayalam|Hridayam Title|-|romance,calm|2|gf-drive,drive-solo|3|4|male|Pranav Mohanlal|Kalyani Priyadarshan|film=Hridayam;artist=Hesham Abdul Wahab;year=2022
+Malayalam|Ariro|-|calm,reflective|1|gf-intimate,meditation|3|3|female|||film=Hridayam;artist=Hesham Abdul Wahab;year=2022
+Malayalam|Premalu Title|-|happy,dance|4|drive-group,house-party|3|4|male|Naslen|Mamitha Baiju|film=Premalu;artist=Vishnu Vijay;year=2024
+Malayalam|Kanavil|-|romance,happy|3|gf-drive,drive-solo|3|3|male|Naslen|Mamitha Baiju|film=Premalu;artist=Vishnu Vijay;year=2024
+Malayalam|Guna Cave|-|mass,dance|4|drive-group,house-party|3|3|male|||film=Manjummel Boys;artist=Sushin Shyam;year=2024
+Malayalam|Kaanum Kannil|-|reflective,calm|2|drive-solo,rain|3|3|male|||film=Manjummel Boys;artist=Sushin Shyam;year=2024
+Malayalam|Aavesham Theme|-|mass,dance|5|drive-group,house-party|3|3|male|Fahadh Faasil||film=Aavesham;artist=Sushin Shyam;year=2024
+Malayalam|Mayakkam Ekum|-|romance,calm|2|gf-intimate,rain|3|3|female|||film=Rorschach;artist=Mujeeb Majeed;year=2022
+Malayalam|Ponman Title|-|happy,friends|3|drive-group|2|3|male|Basil Joseph||film=Ponman;artist=Justin Varghese;year=2025
+Malayalam|Aaro Nee Pennale|-|romance,calm|2|gf-drive|3|3|male|||film=Kishkindha Kaandam;artist=Mujeeb Majeed;year=2024
+Malayalam|Kinavu|-|romance,calm|2|gf-drive,rain|3|3|female|||film=Lokah;artist=Jakes Bejoy;year=2025
+Malayalam|Lokah Theme|-|mass,dance|4|drive-group|3|3|male|||film=Lokah;artist=Jakes Bejoy;year=2025
+Malayalam|Mayilpeeli|-|romance,calm|2|gf-drive,rain|3|3|female|||artist=K. S. Harisankar;year=2018
+Malayalam|Kaanathaay|-|calm,reflective|2|rain,drive-solo|3|3|male|||artist=K. S. Harisankar;year=2019
+Malayalam|Ee Raavil|-|romance,calm|2|gf-intimate,rain|3|3|female|||artist=Neha S Nair;year=2019
+Malayalam|Neelakasham|-|calm,romance|2|drive-solo,gf-drive|3|3|female|||artist=Neha S Nair;year=2020
+Malayalam|Thoomanjil|-|calm,reflective|2|rain,drive-solo|3|3|male|||artist=Dabzee;year=2022
+Malayalam|Kaadoram|-|reflective,calm|2|rain,drive-solo|3|3|male|||artist=Dabzee;year=2021
+Malayalam|Manushyan|-|reflective,mass|3|drive-solo|3|3|male|||artist=Street Academics;year=2019
+Malayalam|Thilakkam|-|mass,dance|4|house-party,drive-group|3|3|male|||artist=Street Academics;year=2020
+Malayalam|Kaattil Aadum|-|calm,nostalgia|2|drive-solo,morning|3|3|male|||artist=Thirumali;year=2020
+Malayalam|Chiriyude|-|happy,calm|2|drive-solo,morning|3|3|male|||artist=Thirumali;year=2021
+Malayalam|Ponnoli|-|calm,reflective|2|rain,drive-solo|3|3|female|||artist=Baby Jean;year=2021
+Malayalam|Pazhamthamizh|-|nostalgia,calm|2|drive-solo|3|3|female|||artist=Baby Jean;year=2022
+Malayalam|Poovin Ithalil|-|romance,calm|2|gf-drive,rain|3|3|male|||artist=Sooraj Santhosh;year=2019
+Malayalam|Kanne Kanne|-|romance,calm|2|gf-drive|3|3|male|||artist=Sooraj Santhosh;year=2020
+Malayalam|Pavizhamalli|-|romance,calm|2|gf-intimate,rain|3|3|female|||artist=Anne Amie;year=2018
+Malayalam|Mazhapaattu|-|calm,romance|2|rain|3|3|female|||artist=Anne Amie;year=2019
+Malayalam|Kaanaan|-|calm,reflective|2|rain,drive-solo|3|3|male|||artist=Zia Ul Haq;year=2019
+Malayalam|Kaiyethum Doorathu|-|romance,calm|2|gf-drive|3|3|male|||artist=Pradeep Kumar;year=2019
+Malayalam|Neelakuyile|-|romance,calm|2|gf-drive,morning|3|3|female|||artist=Mridul Rajeev;year=2020
+Malayalam|Kaalam Maayam|-|reflective,calm|2|drive-solo|3|3|male|||artist=Anivar;year=2021
+Malayalam|Pranayam Paadaam|-|romance,calm|2|gf-drive|3|3|male|||artist=Job Kurian;year=2018
+Malayalam|Aalolam|-|calm,romance|2|rain,gf-intimate|3|3|male|||artist=Ajmal;year=2020
+Malayalam|Thaarame|-|romance,calm|2|gf-drive,rain|3|4|male|||artist=Vineeth Sreenivasan;year=2018
+Malayalam|Nalla Chilla|-|happy,friends|3|drive-group|3|3|male|||artist=Vineeth Sreenivasan;year=2019
+Malayalam|Pennalle|-|romance,calm|2|gf-drive|3|4|male|||artist=Gopi Sundar;year=2019
+Malayalam|Chempoove|-|calm,romance|2|morning,rain|3|3|female|||artist=Justin Varghese;year=2023
+Malayalam|Kaathirikkum|-|romance,calm|2|gf-intimate,rain|3|3|male|||artist=Bijibal;year=2018
+Malayalam|Nilavu Pole|-|calm,nostalgia|2|drive-solo|3|3|male|||artist=Fejo;year=2021
+Malayalam|Ee Kaattu|-|calm,nostalgia|2|drive-solo,morning|3|3|male|||artist=Masala Coffee;year=2018

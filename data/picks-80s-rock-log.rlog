@@ -1,8 +1,0 @@
-file:///A:/Trip%20Plan/Song-Chooser/data/picks.mjs:57
-    moods: it.moods.split(','), energy: +it.energy, scenes: it.scenes.split(','), sing: +it.sing, familiar: +it.fam, vocal: it.vocal,
-                    ^
-
-TypeError: Cannot read properties of undefined (reading 'split')
-    at file:///A:/Trip%20Plan/Song-Chooser/data/picks.mjs:57:21
-
-Node.js v24.15.0

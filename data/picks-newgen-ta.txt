@@ -1,0 +1,84 @@
+Tamil|Enjoy Enjaami|-|friends,reflective|4|bonfire,drive-solo|5|5|female|||artist=Dhee, Arivu;year=2021
+Tamil|Neeye Oli|-|romance,reflective|3|drive-solo,train|4|5|male|||artist=Sid Sriram;year=2021
+Tamil|Kuthu Fire|-|mass,friends|5|bonfire,drive-solo|4|4|male|||artist=Arivu;year=2020
+Tamil|Vaadi Pulla Vaadi|-|friends,mass|4|bonfire,drive-solo|4|4|male|||artist=Arivu;year=2020
+Tamil|Sandakkari|-|mass,friends|4|bonfire,drive-solo|4|4|male|||artist=Arivu;year=2019
+Tamil|Kannadi Poove|-|romance,calm|2|train,drive-solo|4|5|male|||film=Dikkiloona;artist=Yuvan Shankar Raja;year=2021
+Tamil|Hukum|-|mass,friends|5|drive-solo,bonfire|4|4|male|||film=Jailer;artist=Anirudh Ravichander;year=2023
+Tamil|Kaavaalaa|-|mass,friends|5|drive-solo,bonfire|5|5|female|||film=Jailer;artist=Shilpa Rao;year=2023
+Tamil|Jailer Theme|-|mass|5|drive-solo|3|4|male|||film=Jailer;artist=Anirudh Ravichander;year=2023
+Tamil|Ratthamaare|-|mass,reflective|4|drive-solo,train|4|4|female|||film=Jailer;artist=Vishal Mishra;year=2023
+Tamil|Badass|-|mass,friends|5|drive-solo,bonfire|4|4|male|||film=Leo;artist=Anirudh Ravichander;year=2023
+Tamil|Naa Ready|-|mass,friends|5|bonfire,drive-solo|5|4|male|||film=Leo;artist=Vijay;year=2023
+Tamil|Ordinary Person|-|mass,reflective|4|drive-solo|4|4|male|||film=Leo;artist=Anirudh Ravichander;year=2023
+Tamil|Cheddi|-|friends,mass|4|bonfire|3|4|male|||film=Master;artist=Anirudh Ravichander;year=2021
+Tamil|Vaathi Coming|-|mass,friends|5|bonfire,drive-solo|5|5|male|||film=Master;artist=Gana Balachandar;year=2021
+Tamil|Kutti Story|-|friends,reflective|3|bonfire,train|5|5|male|||film=Master;artist=Vijay;year=2021
+Tamil|Andha Kanna Paathaakaa Remix|-|romance,friends|4|bonfire|3|3|male|||film=Master;artist=Anirudh Ravichander;year=2021
+Tamil|Pathala Pathala|-|mass,friends|5|drive-solo,bonfire|4|4|male|||film=Vikram;artist=Kamal Haasan;year=2022
+Tamil|Once Upon a Time|-|mass,reflective|4|drive-solo|3|4|male|||film=Vikram;artist=Anirudh Ravichander;year=2022
+Tamil|Porkanda Singam|-|mass|5|drive-solo|4|4|male|||film=Vikram;artist=Anirudh Ravichander;year=2022
+Tamil|Naan Kaalai|-|mass,friends|4|drive-solo|3|4|male|||film=Maamannan;artist=Anirudh Ravichander;year=2023
+Tamil|Raasa Kannu|-|reflective,nostalgia|3|train,drive-solo|4|5|male|||film=Maamannan;artist=Vadivelu;year=2023
+Tamil|Jigarthanda Title Track|-|mass,reflective|4|drive-solo|3|4|male|||film=Jigarthanda Double X;artist=Santhosh Narayanan;year=2023
+Tamil|Maamadura|-|friends,mass|4|bonfire|4|4|male|||film=Jigarthanda Double X;artist=Santhosh Narayanan;year=2023
+Tamil|Kaattu Mallika|-|romance,calm|3|train,drive-solo|4|4|female|||film=Jigarthanda Double X;artist=Santhosh Narayanan;year=2023
+Tamil|Veyyon Silli|-|mass,reflective|4|drive-solo,train|5|5|male|||film=Soorarai Pottru;artist=GV Prakash Kumar;year=2020
+Tamil|Kaattu Payale|-|romance,calm|3|train,drive-solo|5|5|female|||film=Soorarai Pottru;artist=Dhee, Sudha Kongara;year=2020
+Tamil|Maara Theme|-|mass,reflective|4|drive-solo|3|4|male|||film=Soorarai Pottru;artist=GV Prakash Kumar;year=2020
+Tamil|Engeyum Kadhal Naan|-|reflective,calm|2|train|4|4|male|||film=Vada Chennai;artist=Santhosh Narayanan;year=2018
+Tamil|Yaaradi Nee Mohini Remix|-|romance,friends|4|bonfire|3|3|male|||film=Vada Chennai;artist=Santhosh Narayanan;year=2018
+Tamil|Kannamma Kannamma|-|romance,calm|3|train,drive-solo|4|5|male|||film=Vada Chennai;artist=Sid Sriram;year=2018
+Tamil|Enna Solla|-|romance,reflective|3|train|4|5|male|||film=Vada Chennai;artist=Sid Sriram;year=2018
+Tamil|Thaai Thindra Mannae Remix|-|reflective,mass|3|drive-solo|3|4|male|||film=Maanagaram;artist=Javed Riaz;year=2017
+Tamil|Nenjukkul Maanagaram|-|reflective|3|train,drive-solo|3|3|male|||film=Maanagaram;artist=Javed Riaz;year=2017
+Tamil|Kalakalakkum|-|mass,friends|4|bonfire|3|3|male|||film=Maanagaram;artist=Javed Riaz;year=2017
+Tamil|Vaa Rayil Vida Pogalaam|-|reflective,calm|2|train|4|4|male|||film=Pariyerum Perumal;artist=Santhosh Narayanan;year=2018
+Tamil|Karuppi Karuppi|-|reflective,mass|3|train|4|4|male|||film=Pariyerum Perumal;artist=Santhosh Narayanan;year=2018
+Tamil|Vanakkam Vanakkam|-|mass,friends|4|bonfire|3|4|male|||film=Pariyerum Perumal;artist=Santhosh Narayanan;year=2018
+Tamil|Nan Yaar|-|reflective,mass|3|drive-solo|3|4|male|||film=Pariyerum Perumal;artist=Santhosh Narayanan;year=2018
+Tamil|Kannamma Kannamma Kaala|-|romance,calm|2|train|3|4|male|||film=Kaala;artist=Santhosh Narayanan;year=2018
+Tamil|Semma Weight|-|mass,friends|5|bonfire,drive-solo|4|4|male|||film=Kaala;artist=Santhosh Narayanan;year=2018
+Tamil|Katravai Patravai|-|mass,reflective|4|drive-solo|3|4|male|||film=Kaala;artist=Santhosh Narayanan;year=2018
+Tamil|Kandaa Vara Sollunga|-|mass,friends|4|bonfire|3|3|male|||film=Karnan;artist=Dhanush;year=2021
+Tamil|Manjanathi Puranam|-|reflective,nostalgia|3|train|4|4|female|||film=Karnan;artist=Santhosh Narayanan;year=2021
+Tamil|Thattaan Thattaan|-|mass,friends|4|bonfire|4|4|male|||film=Karnan;artist=Santhosh Narayanan;year=2021
+Tamil|Pandarathi Puranam|-|reflective,calm|3|train|4|4|female|||film=Karnan;artist=Santhosh Narayanan;year=2021
+Tamil|Kathari Poove|-|romance,calm|3|train,drive-solo|4|4|female|||film=Asuran;artist=GV Prakash Kumar;year=2019
+Tamil|Yekka Sakka|-|mass,friends|4|bonfire|3|3|male|||film=Asuran;artist=GV Prakash Kumar;year=2019
+Tamil|Vaa Vaa Kalaivaa|-|romance,friends|3|drive-solo|3|3|male|||film=Super Deluxe;artist=Yuvan Shankar Raja;year=2019
+Tamil|Thaarame Thaarame|-|romance,calm|2|train|4|5|male|||film=Kadaisi Vivasayi;artist=Santhosh Narayanan;year=2022
+Tamil|Pallikoodam Pogamale|-|reflective,nostalgia|3|train|4|5|male|||film=Love Today;artist=Yuvan Shankar Raja;year=2022
+Tamil|Sigarettae|-|mass,friends|4|bonfire|3|3|male|||film=Love Today;artist=Yuvan Shankar Raja;year=2022
+Tamil|Ennai Vittu Poga|-|reflective,romance|3|train|3|4|male|||film=Love Today;artist=Yuvan Shankar Raja;year=2022
+Tamil|Ellam Maarum|-|reflective,calm|2|train|3|4|male|||film=Love Today;artist=Yuvan Shankar Raja;year=2022
+Tamil|Rise of Dragon|-|mass,reflective|4|drive-solo|4|4|male|||film=Dragon;artist=Leon James;year=2025
+Tamil|Ji Ji|-|friends,mass|4|bonfire,drive-solo|4|4|male|||film=Dragon;artist=Leon James;year=2025
+Tamil|Yenda Vittu Ponae|-|romance,reflective|3|train|4|4|male|||film=Dragon;artist=Leon James;year=2025
+Tamil|Kadhal Fail|-|friends,nostalgia|4|bonfire|3|3|male|||film=Dragon;artist=Leon James;year=2025
+Tamil|Ullaallaa|-|mass,friends|5|drive-solo,bonfire|4|4|male|||film=Good Bad Ugly;artist=Devi Sri Prasad;year=2025
+Tamil|Kaadhal Kaanguthu|-|romance,calm|3|train|4|4|male|||film=Amaran;artist=GV Prakash Kumar;year=2024
+Tamil|Hey Minnale|-|romance,calm|3|train,drive-solo|5|5|female|||film=Amaran;artist=GV Prakash Kumar;year=2024
+Tamil|Vennilavu Saaral|-|romance,calm|2|train|4|4|female|||film=Amaran;artist=GV Prakash Kumar;year=2024
+Tamil|Uyirey|-|reflective,romance|2|train|4|5|male|||film=Amaran;artist=GV Prakash Kumar;year=2024
+Tamil|Poongodi|-|nostalgia,friends|3|bonfire,train|4|4|male|||film=Lubber Pandhu;artist=Sean Roldan;year=2024
+Tamil|Chilla Chillaa|-|romance,calm|2|train,drive-solo|4|4|female|||film=Lubber Pandhu;artist=Sean Roldan;year=2024
+Tamil|Yaaro Yaaro|-|reflective,calm|2|train|4|4|male|||film=Meiyazhagan;artist=Govind Vasantha;year=2024
+Tamil|Yaedho Maayam|-|reflective,nostalgia|2|train|4|4|male|||film=Meiyazhagan;artist=Govind Vasantha;year=2024
+Tamil|Oru Vaanavil|-|romance,calm|2|train|4|4|female|||film=Vaazhai;artist=Santhosh Narayanan;year=2024
+Tamil|Kaadhale Kaadhale|-|romance,nostalgia|2|train,drive-solo|5|5|male|||film=96;artist=Govind Vasantha;year=2018
+Tamil|Anthaathi|-|romance,reflective|2|train|4|5|female|||film=96;artist=Govind Vasantha;year=2018
+Tamil|The Life of Ram|-|nostalgia,reflective|2|train,drive-solo|5|5|male|||film=96;artist=Pradeep Kumar;year=2018
+Tamil|Tu Tu Tu Tu Tara|-|romance,friends|4|drive-solo|4|4|male|||film=Kaathuvaakula Rendu Kaadhal;artist=Anirudh Ravichander;year=2022
+Tamil|Naan Pizhaippeno|-|romance,calm|3|train|4|4|male|||film=Kaathuvaakula Rendu Kaadhal;artist=Anirudh Ravichander;year=2022
+Tamil|Two Two Two|-|friends,romance|4|bonfire|3|3|male|||film=Kaathuvaakula Rendu Kaadhal;artist=Anirudh Ravichander;year=2022
+Tamil|Naan Vazhvene|-|reflective,mass|3|drive-solo|4|4|male|||artist=Hiphop Tamizha;year=2019
+Tamil|Clubuley Pubuley|-|friends,mass|5|bonfire,drive-solo|4|4|male|||artist=Hiphop Tamizha;year=2018
+Tamil|Takkaru Takkaru Remix|-|mass,friends|5|bonfire|3|3|male|||artist=Hiphop Tamizha;year=2018
+Tamil|Sakkarakatti|-|friends,mass|4|bonfire|3|3|male|||film=Sakkarakatti;artist=Hiphop Tamizha;year=2016
+Tamil|Naanga Vera Maari|-|mass,friends|5|drive-solo,bonfire|4|4|male|||film=Valimai;artist=Yuvan Shankar Raja;year=2022
+Tamil|Naan Kudikka Poren|-|friends,mass|4|bonfire|3|3|male|||artist=Asal Kolaar;year=2022
+Tamil|Gethu Dhaan|-|mass,friends|5|bonfire,drive-solo|4|4|male|||artist=Asal Kolaar;year=2021
+Tamil|Kaadhal Sudoku|-|romance,friends|3|bonfire|3|3|male|||artist=Mc Sai;year=2020
+Tamil|Kuthu Kuthu|-|mass,friends|5|bonfire|3|3|male|||artist=Mugen Rao;year=2020
+Tamil|Vaa Vaa Kadhal|-|romance,calm|3|train|4|4|male|||artist=Pradeep Kumar;year=2019

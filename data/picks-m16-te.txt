@@ -1,0 +1,47 @@
+Telugu|Madhurame|-|romance,calm|2|drive-solo,night|4|4|male|||film=Arjun Reddy;artist=Sid Sriram;year=2017
+Telugu|Yenti Yenti|-|romance,friends|3|drive-solo,friends|4|4|male|||film=Geetha Govindam;artist=Sid Sriram;year=2018
+Telugu|Ee Pilla|-|romance,calm|2|drive-solo,night|4|4|female|||film=Fidaa;artist=Shakthisree Gopalan;year=2017
+Telugu|Ranga Ranga Rangasthalaana|-|mass,dance|4|party,drive-group|4|4|male|||film=Rangasthalam;artist=Rahul Sipligunj;year=2018
+Telugu|Aa Gattununtava|-|romance,folk|3|drive-solo,friends|4|4|male|||film=Rangasthalam;artist=Rahul Sipligunj;year=2018
+Telugu|Peelings|-|dance,mass|5|party,drive-group|4|4|mixed|||film=Pushpa 2: The Rule;artist=Shankar Babu Kandukuri;year=2024
+Telugu|Angaaron|-|romance,calm|3|night,drive-solo|4|4|mixed|||film=Pushpa 2: The Rule;artist=Shreya Ghoshal;year=2024
+Telugu|Komuram Bheemudo|-|reflective,mass|4|drive-solo,night|4|5|male|||film=RRR;artist=Kaala Bhairava;year=2022
+Telugu|Janani|-|reflective,devotion|2|night,parents|4|5|female|||film=RRR;artist=M. M. Keeravani;year=2022
+Telugu|Etthara Jenda|-|mass,devotion|5|drive-group,morning|4|4|male|||film=RRR;artist=Rahul Sipligunj;year=2022
+Telugu|Komma Uyyala|-|folk,calm|2|night,parents|3|4|female|||film=RRR;artist=Sunitha Upadrashta;year=2022
+Telugu|Raamam Raaghavam|-|devotion,mass|4|morning,drive-solo|3|4|male|||film=RRR;artist=Kaala Bhairava;year=2022
+Telugu|Oka Praanam|-|romance,calm|2|night,drive-solo|4|4|mixed|||film=Baahubali 2: The Conclusion;artist=Kaala Bhairava;year=2017
+Telugu|Dandaalayyaa|-|mass,devotion|4|drive-group,morning|3|4|male|||film=Baahubali 2: The Conclusion;artist=Kaala Bhairava;year=2017
+Telugu|Jiyo Re Baahubali|-|mass,dance|4|party,drive-group|4|4|male|||film=Baahubali 2: The Conclusion;artist=Daler Mehndi;year=2017
+Telugu|Penny|-|dance,romance|4|party,friends|4|4|mixed|||film=Sarkaru Vaari Paata;artist=Nakash Aziz;year=2022
+Telugu|Whattey Beauty|-|romance,dance|4|friends,drive-solo|4|4|mixed|||film=Bheeshma;artist=Armaan Malik;year=2020
+Telugu|Singles Anthem|-|dance,friends|4|party,friends|4|4|male|||film=Bheeshma;artist=Sri Krishna;year=2020
+Telugu|Jala Jala Jalapaatham|-|romance,calm|3|drive-solo,night|4|4|male|||film=Uppena;artist=Javed Ali;year=2021
+Telugu|Dhak Dhak|-|romance,dance|3|friends,drive-solo|3|4|mixed|||film=Uppena;artist=Haricharan;year=2021
+Telugu|Ay Pilla|-|romance,folk|3|drive-solo,friends|4|4|mixed|||film=Love Story;artist=Mangli;year=2021
+Telugu|Ori Vaari|-|reflective,mass|4|night,drive-solo|3|4|male|||film=Dasara;artist=Santhosh Narayanan;year=2023
+Telugu|Ta Takkara|-|dance,mass|5|party,drive-group|4|4|male|||film=Kalki 2898 AD;artist=Diljit Dosanjh;year=2024
+Telugu|Dum Masala|-|dance,mass|5|party,drive-group|4|4|male|||film=Guntur Kaaram;artist=Sri Krishna;year=2024
+Telugu|Oh My Baby|-|romance,calm|3|night,drive-solo|4|4|female|||film=Guntur Kaaram;artist=Shilpa Rao;year=2024
+Telugu|Radhika|-|romance,dance|4|friends,drive-solo|4|4|mixed|||film=Tillu Square;artist=Ram Miriyala;year=2024
+Telugu|Oh My Lilly|-|romance,dance|4|friends,party|4|4|mixed|||film=Tillu Square;artist=Ram Miriyala;year=2024
+Telugu|Nuvve Samastham|-|romance,calm|2|night,drive-solo|4|4|male|||film=Maharshi;artist=Sid Sriram;year=2019
+Telugu|Padara Padara|-|mass,reflective|4|drive-solo,morning|4|4|male|||film=Maharshi;artist=Devi Sri Prasad;year=2019
+Telugu|Choti Choti Baatein|-|nostalgia,calm|2|night,friends|3|4|male|||film=Maharshi;artist=Devi Sri Prasad;year=2019
+Telugu|Sathyameva Jayathe|-|mass,reflective|4|drive-solo,morning|3|4|male|||film=Vakeel Saab;artist=Thaman S;year=2021
+Telugu|Poonakaalu Loadingu|-|dance,mass|5|party,drive-group|4|4|mixed|||film=Waltair Veerayya;artist=Rahul Sipligunj;year=2023
+Telugu|Maa Bava Manobhavalu|-|dance,mass|5|party,drive-group|4|4|mixed|||film=Veera Simha Reddy;artist=Thaman S;year=2023
+Telugu|Suguna Sundari|-|dance,romance|4|party,friends|4|4|mixed|||film=Veera Simha Reddy;artist=Thaman S;year=2023
+Telugu|Bhoom Bhaddhal|-|dance,mass|5|party,drive-group|4|4|mixed|||film=Krack;artist=Thaman S;year=2021
+Telugu|Sooryudivo Chandrudivo|-|romance,calm|3|night,drive-solo|4|4|male|||film=Sarileru Neekevvaru;artist=Armaan Malik;year=2020
+Telugu|Nee Selavadigi|-|reflective,calm|2|night,drive-solo|4|4|male|||film=Janatha Garage;artist=Armaan Malik;year=2016
+Telugu|Pranaamam|-|mass,reflective|4|drive-solo,morning|4|4|male|||film=Janatha Garage;artist=Devi Sri Prasad;year=2016
+Telugu|Telusa Telusa|-|romance,calm|3|drive-solo,night|4|4|male|||film=Sarrainodu;artist=Armaan Malik;year=2016
+Telugu|Follow Follow|-|dance,romance|4|party,friends|4|4|male|||film=Nannaku Prematho;artist=Devi Sri Prasad;year=2016
+Telugu|Dimaak Kharaab|-|dance,mass|5|party,drive-group|4|4|male|||film=iSmart Shankar;artist=Mohit Chauhan;year=2019
+Telugu|Unnattundi Gundey|-|romance,calm|2|night,drive-solo|4|4|male|||film=Ninnu Kori;artist=Armaan Malik;year=2017
+Telugu|Life of Ram|-|nostalgia,reflective|2|night,drive-solo|5|5|male|||film=Jaanu;artist=Pradeep Kumar;year=2020
+Telugu|Mastaaru Mastaaru|-|nostalgia,reflective|3|friends,drive-solo|4|4|male|||film=Sir;artist=Dhanush;year=2023
+Telugu|Kushi|-|romance,calm|3|drive-solo,night|4|4|male|||film=Kushi;artist=Armaan Malik;year=2023
+Telugu|Gudilo Badilo Madilo Odilo|-|mass,dance|4|party,drive-group|4|4|male|||film=Duvvada Jagannadham;artist=Devi Sri Prasad;year=2017
+Telugu|Ayudha Pooja|-|mass,devotion|5|drive-group,morning|3|4|male|||film=Devara: Part 1;artist=Anirudh Ravichander;year=2024

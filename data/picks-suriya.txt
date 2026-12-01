@@ -1,0 +1,28 @@
+Tamil|Mannil Indha Kadhalinri|-|romance,nostalgia|3|drive-solo,train|4|4|male|Suriya|Simran|film=Nerukku Ner;artist=Hariharan;year=1997
+Tamil|Irava Pagala|-|romance,nostalgia|3|drive-solo,train|4|4|male|Suriya|Jyothika|film=Poovellam Kettupar;artist=Unni Menon;year=1999
+Tamil|Sollamale|-|romance,nostalgia|3|drive-solo,train|4|4|male|Suriya|Jyothika|film=Poovellam Kettupar;artist=Hariharan;year=1999
+Tamil|Poovellam Kettupar|-|romance,calm|3|drive-solo,morning|4|4|male|Suriya|Jyothika|film=Poovellam Kettupar;artist=Unni Menon;year=1999
+Tamil|Mounam Pesiyadhe|-|romance,reflective|3|drive-solo,train|4|4|male|Suriya|Trisha|film=Mounam Pesiyadhe;artist=Yuvan Shankar Raja;year=2002
+Tamil|Ilamai Ennum Poongaatru|-|reflective,nostalgia|3|drive-solo,train|4|4|male|Suriya|Laila|film=Pithamagan;artist=Ilaiyaraaja;year=2003
+Tamil|Oru Ooril Azhagae|-|romance,nostalgia|3|drive-solo,train|4|4|male|Suriya|Jyothika|film=Kaakha Kaakha;artist=Harish Raghavendra;year=2003
+Tamil|Honey Honey|-|romance,friends|3|drive-solo,bonfire|4|4|female|Suriya|Tamannaah|film=Ayan;artist=Anuradha Sriram;year=2009
+Tamil|Oh Ringa Ringa|-|mass,friends|3|bonfire,drive-solo|4|4|male|Suriya|Shruti Haasan|film=7 Aum Arivu;artist=Benny Dayal;year=2011
+Tamil|Ek Do Teen|-|mass,friends|3|bonfire,drive-solo|4|4|male|Suriya|Samantha|film=Anjaan;artist=Yuvan Shankar Raja;year=2014
+Tamil|Kaadhal Aasai|-|romance,reflective|3|drive-solo,train|4|4|male|Suriya|Samantha|film=Anjaan;artist=Yuvan Shankar Raja;year=2014
+Tamil|Oru Kan Jaadai|-|romance,nostalgia|3|drive-solo,train|4|4|male|Suriya|Samantha|film=Anjaan;artist=Yuvan Shankar Raja;year=2014
+Tamil|Mei Nigara|-|romance,calm|3|drive-solo,train|4|4|male|Suriya|Samantha|film=24;artist=Arijit Singh;year=2016
+Tamil|Pullinangal|-|romance,friends|3|drive-solo,bonfire|4|4|female|Suriya|Samantha|film=24;artist=Sunidhi Chauhan;year=2016
+Tamil|Kaalam En Kadhali|-|romance,reflective|3|drive-solo,train|4|4|male|Suriya|Samantha|film=24;artist=A. R. Rahman;year=2016
+Tamil|Anbae Peranbae|-|romance,reflective|3|drive-solo,train|4|4|male|Suriya|Sai Pallavi|film=NGK;artist=Sid Sriram;year=2019
+Tamil|Thandalkaaran|-|mass,friends|3|bonfire,drive-solo|4|4|male|Suriya|Rakul Preet Singh|film=NGK;artist=Yuvan Shankar Raja;year=2019
+Tamil|Hey Amigo|-|friends,mass|3|bonfire,drive-solo|4|4|male|Suriya|Sayyeshaa|film=Kaappaan;artist=Harris Jayaraj;year=2019
+Tamil|Kaiyilae Aagasam|-|reflective,mass|3|drive-solo,morning|4|4|male|Suriya|Aparna Balamurali|film=Soorarai Pottru;artist=G. V. Prakash Kumar;year=2020
+Tamil|Mannurunda Mele|-|nostalgia,reflective|3|drive-solo,train|4|4|male|Suriya|Aparna Balamurali|film=Soorarai Pottru;artist=G. V. Prakash Kumar;year=2020
+Tamil|Thalaikodhum Ilamai|-|reflective,calm|3|drive-solo,train|4|4|male|Suriya||film=Jai Bhim;artist=Pradeep Kumar;year=2021
+Tamil|Vada Thambi|-|mass,friends|3|bonfire,drive-solo|4|4|male|Suriya|Priyanka Mohan|film=Etharkkum Thunindhavan;artist=Sid Sriram;year=2022
+Tamil|Summa Surunu|-|romance,friends|3|drive-solo,bonfire|4|4|male|Suriya|Priyanka Mohan|film=Etharkkum Thunindhavan;artist=Sid Sriram;year=2022
+Tamil|Ullam Uruguthaiya|-|romance,reflective|3|drive-solo,train|4|4|male|Suriya|Priyanka Mohan|film=Etharkkum Thunindhavan;artist=Sid Sriram;year=2022
+Tamil|Fire Song|-|mass,friends|3|bonfire,drive-solo|4|4|male|Suriya|Disha Patani|film=Kanguva;artist=Devi Sri Prasad;year=2024
+Tamil|Yolo|-|friends,mass|3|bonfire,drive-solo|4|4|male|Suriya|Disha Patani|film=Kanguva;artist=Devi Sri Prasad;year=2024
+Tamil|Kannadi Poove|-|romance,nostalgia|3|drive-solo,train|4|4|male|Suriya|Pooja Hegde|film=Retro;artist=Santhosh Narayanan;year=2025
+Tamil|The One|-|mass,friends|3|bonfire,drive-solo|4|4|male|Suriya|Pooja Hegde|film=Retro;artist=Santhosh Narayanan;year=2025

@@ -1,0 +1,82 @@
+Hindi|Namastute|-|pumped,mass|5|gym,drive-group|3|4|male|||artist=Seedhe Maut;year=2018
+Hindi|Nanchaku|-|pumped,mass|5|gym,drive-group|3|4|male|||artist=Seedhe Maut;year=2022
+Hindi|Class-Sikh|-|pumped,mass|4|gym,drive-group|3|4|male|||artist=Seedhe Maut;year=2022
+Hindi|Khatta Flow|-|pumped,happy|4|drive-group,gym|3|4|male|||artist=Seedhe Maut;year=2022
+Hindi|Teri Kami|-|reflective,romantic|3|drive-solo,gf-drive|3|4|male|||artist=Seedhe Maut;year=2022
+Hindi|Raat Ki Rani|-|pumped,party|4|drive-group,drinks-early|3|3|male|||artist=Seedhe Maut;year=2022
+Hindi|Bhaukaal|-|pumped,mass|5|gym,drive-group|3|3|male|||artist=Seedhe Maut;year=2023
+Hindi|Rukega Nahi Saala|-|pumped,mass|5|gym,drive-group|3|4|male|||artist=Seedhe Maut;year=2023
+Hindi|Shaktimaan|-|pumped,mass|5|gym,drive-group|3|3|male|||artist=Seedhe Maut;year=2022
+Hindi|Kadam|-|pumped,reflective|4|gym,drive-solo|3|3|male|||artist=KR$NA;year=2023
+Hindi|Machayenge|-|pumped,mass|5|gym,drive-group|3|4|male|||artist=Emiway Bantai;year=2019
+Hindi|Samajh Mein Aaya Kya|-|pumped,happy|4|drive-group,gym|4|4|male|||artist=Emiway Bantai;year=2019
+Hindi|Khatam Hai Tu|-|pumped,mass|4|gym,drive-group|3|3|male|||artist=Emiway Bantai;year=2018
+Hindi|Bohot Hard|-|pumped,mass|5|gym,drive-group|3|3|male|||artist=Raftaar;year=2018
+Hindi|Mantoiyat|-|pumped,happy|4|drive-group,gym|3|4|male|||artist=Raftaar;year=2017
+Hindi|Swag Mera Desi|-|pumped,party|4|drive-group,drinks-early|3|4|male|||artist=Raftaar;year=2016
+Hindi|Basti Ka Hasti|-|pumped,mass|5|gym,drive-group|4|5|male|||artist=MC Stan;year=2022
+Hindi|Insaan|-|pumped,reflective|4|gym,drive-solo|3|4|male|||artist=MC Stan;year=2022
+Hindi|Tadipaar|-|pumped,mass|5|gym,drive-group|3|4|male|||artist=MC Stan;year=2022
+Hindi|Wata|-|pumped,party|4|drive-group,gym|3|3|male|||artist=MC Stan;year=2022
+Hindi|Jungli Sher|-|pumped,mass|5|gym,drive-group|3|3|male|||artist=Divine;year=2019
+Hindi|Satya|-|pumped,reflective|4|gym,drive-solo|3|3|male|||artist=Divine;year=2019
+Hindi|Yeh Mera Bombay|-|pumped,nostalgia|4|drive-group,gym|3|3|male|||artist=Divine;year=2019
+Hindi|Kohinoor|-|pumped,mass|5|gym,drive-group|3|4|male|||artist=Divine;year=2023
+Hindi|Kaun Hai Tu|-|reflective,pumped|4|drive-solo,gym|3|3|male|||artist=Prabh Deep;year=2018
+Hindi|Toota Tara|-|reflective,calm|3|drive-solo|3|3|male|||artist=Prabh Deep;year=2018
+Hindi|Aafat Naezy|-|pumped,mass|5|gym,drive-group|3|3|male|||artist=Naezy;year=2019
+Hindi|Udd Gaye|-|romantic,calm|3|drive-solo,gf-drive,train|4|5|male|||artist=Ritviz;year=2020
+Hindi|Jaan Ban Gaye|-|romantic,calm|3|gf-drive,drive-solo|4|4|male|||artist=Ritviz;year=2022
+Hindi|Meri Baaton Mein Tu|-|romantic,calm|2|gf-drive,drive-solo|4|4|male|||artist=Anuv Jain;year=2023
+Hindi|Cold Mess|-|romantic,reflective|2|drive-solo,gf-drive|4|4|male|||artist=Prateek Kuhad;year=2018
+Hindi|Kahin Aur Chal|-|romantic,calm|2|drive-solo,train|3|3|male|||artist=Prateek Kuhad;year=2020
+Hindi|Dhokha|-|reflective,pumped|3|drive-solo|4|4|male|||artist=King;year=2023
+Hindi|Yaad|-|romantic,nostalgia|3|drive-solo,gf-drive|4|4|male|||artist=King;year=2023
+Hindi|Tu Mile Dobara|-|romantic,calm|3|gf-drive,drive-solo|4|4|male|||artist=Yashraj;year=2023
+Hindi|Mood Banta|-|happy,party|3|drive-group,drinks-early|4|4|male|||artist=Yashraj;year=2022
+Hindi|Kaun Ho Tum|-|romantic,reflective|3|drive-solo|3|3|male|||artist=Talwiinder;year=2023
+Hindi|Raabta Title Track|-|romantic,calm|3|gf-drive,drive-solo|4|4|male|||artist=Arijit Singh;film=Raabta;year=2017
+Hindi|Ranjha|-|romantic,calm|3|gf-drive,drive-solo|5|5|duet|||artist=B Praak;film=Shershaah;year=2021
+Hindi|Wafa Na Raas Aayee|-|romantic,reflective|3|drive-solo,gf-drive|4|5|male|||artist=Jubin Nautiyal;year=2017
+Hindi|Kabhii Tumhhe|-|romantic,calm|3|gf-drive,drive-solo|5|5|male|||artist=Darshan Raval;film=Shaadi Mein Zaroor Aana;year=2017
+Hindi|Kaise Hua|-|romantic,reflective|3|gf-drive,drive-solo|5|5|male|||artist=Vishal Mishra;film=Kabir Singh;year=2019
+Hindi|Tere Hawaale|-|romantic,calm|3|gf-drive,drive-solo|5|5|duet|||artist=Arijit Singh;film=Laal Singh Chaddha;year=2022
+Urdu/Punjabi|Chitta Kurta|-|party,pumped|4|drive-group,drinks-early|4|4|male|||artist=Karan Aujla;year=2022
+Urdu/Punjabi|Jee Ni Lagda|-|romantic,reflective|3|drive-solo,gf-drive|4|4|male|||artist=Karan Aujla;year=2021
+Urdu/Punjabi|Majhe Aale|-|pumped,mass|4|drive-group,gym|4|4|male|||artist=AP Dhillon;year=2020
+Urdu/Punjabi|Dil Nu|-|romantic,calm|3|gf-drive,drive-solo|4|4|male|||artist=AP Dhillon;year=2020
+Urdu/Punjabi|Thodi Si Daaru|-|party,romantic|3|drinks-early,gf-drive|4|4|male|||artist=AP Dhillon;year=2022
+Urdu/Punjabi|Hum Dono|-|romantic,calm|3|gf-drive,drive-solo|4|4|male|||artist=AP Dhillon;year=2023
+Urdu/Punjabi|Clash|-|pumped,happy|4|drive-group,gym|4|5|male|||artist=Diljit Dosanjh;year=2020
+Urdu/Punjabi|Peg Peg|-|party,happy|4|drinks-early,drive-group|5|5|male|||artist=Diljit Dosanjh;year=2016
+Urdu/Punjabi|We Rollin|-|pumped,party|4|drive-group,gym|4|5|male|||artist=Shubh;year=2021
+Urdu/Punjabi|Baller|-|pumped,mass|4|drive-group,gym|3|4|male|||artist=Shubh;year=2021
+Urdu/Punjabi|One Love|-|romantic,calm|3|gf-drive,drive-solo|5|5|male|||artist=Shubh;year=2023
+Urdu/Punjabi|Leaves|-|reflective,calm|3|drive-solo|4|4|male|||artist=Shubh;year=2023
+Urdu/Punjabi|Just Listen|-|romantic,calm|3|gf-drive,drive-solo|4|4|male|||artist=Sidhu Moose Wala;year=2019
+Urdu/Punjabi|So High|-|romantic,pumped|3|drive-solo,gf-drive|4|5|male|||artist=Sidhu Moose Wala;year=2018
+Urdu/Punjabi|Legend|-|pumped,mass|4|gym,drive-group|4|4|male|||artist=Sidhu Moose Wala;year=2018
+Urdu/Punjabi|Dollar|-|pumped,mass|4|drive-group,gym|4|4|male|||artist=Sidhu Moose Wala;year=2019
+Urdu/Punjabi|Bambiha Bole|-|pumped,mass|5|drive-group,gym|4|5|male|||artist=Sidhu Moose Wala;year=2022
+Telugu|Mehabooba|-|romantic,happy|3|gf-drive,drive-solo|4|4|male|||artist=Anurag Kulkarni;film=Hi Nanna;year=2023
+Telugu|Odiyamma|-|romantic,calm|3|gf-drive,drive-solo|4|5|female|||artist=Sid Sriram;film=Hi Nanna;year=2023
+Telugu|Gaajubomma|-|romantic,calm|3|gf-drive,drive-solo|4|4|duet|||artist=Shruti Haasan;film=Hi Nanna;year=2023
+Telugu|Chinni|-|romantic,calm|2|gf-drive,drive-solo|4|5|female|||artist=Sid Sriram;film=Hi Nanna;year=2023
+Telugu|Chamkeela Angeelesi|-|party,happy|5|house-party,drive-group|4|5|female|||artist=Dhee;film=Dasara;year=2023
+Telugu|Oorantha Cheekatlo|-|reflective,pumped|3|drive-solo|3|3|male|||artist=Santhosh Narayanan;film=Dasara;year=2023
+Telugu|Inthandham|-|romantic,calm|2|gf-drive,drive-solo|4|5|female|||artist=Sid Sriram;film=Sita Ramam;year=2022
+Telugu|Kaanunna Kalyanam|-|romantic,calm|2|gf-drive,drive-solo|4|4|female|||artist=Sid Sriram;film=Sita Ramam;year=2022
+Telugu|Peelings|-|party,happy|5|house-party,drive-group|4|5|duet|||artist=Devi Sri Prasad;film=Pushpa 2;year=2024
+Telugu|Prathi Gaadhalo|-|romantic,reflective|3|drive-solo|3|3|male|||artist=Ravi Basrur;film=Salaar;year=2023
+Telugu|Pilla Padaledu|-|romantic,calm|3|gf-drive,drive-solo|4|4|male|||artist=Ramya Behara;film=Lucky Baskhar;year=2024
+Telugu|Hanuman Chalisa|-|devotion,mass|4|temple,morning,drive-group|4|5|male|||artist=Sai Charan;film=Hanuman;year=2024
+Telugu|Anjanadri Thanaya|-|devotion,mass|4|temple,drive-group|3|4|male|||artist=Hari Gowra;film=Hanuman;year=2024
+Telugu|O Rendu Prema Meghaalila|-|romantic,calm|3|gf-drive,drive-solo|4|4|female|||artist=Sid Sriram;film=Baby;year=2023
+Telugu|Prema Ane|-|romantic,reflective|3|drive-solo,gf-drive|4|4|male|||artist=Sid Sriram;film=Baby;year=2023
+Telugu|Deviyaa|-|romantic,calm|3|gf-drive,drive-solo|4|4|male|||artist=Anurag Kulkarni;film=Baby;year=2023
+Telugu|Tella Tella Chiraloo|-|reflective,calm|2|drive-solo,parents|3|4|female|||artist=Mangli;film=Balagam;year=2023
+Telugu|Nuvvunte Naa Jathagaa|-|romantic,calm|3|gf-drive,drive-solo|4|4|male|||artist=Sid Sriram;film=Bimbisara;year=2022
+Telugu|Kushi Title Track|-|romantic,happy|3|gf-drive,drive-solo|5|5|male|||artist=Hesham Abdul Wahab;film=Kushi;year=2023
+Telugu|Aradhya|-|romantic,calm|3|gf-drive,drive-solo|5|5|male|||artist=Sid Sriram;film=Kushi;year=2023
+Telugu|Panchakattu|-|happy,romantic|3|gf-drive,drive-group|4|3|female|||artist=Vivek Sagar;film=Ante Sundaraniki;year=2022
+Telugu|Ra Ra Reddy|-|party,happy|5|house-party,drive-group|4|4|male|||artist=Yazin Nizar;film=Ante Sundaraniki;year=2022

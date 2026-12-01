@@ -1,0 +1,106 @@
+Hindi|The Breakup Song|-|party,friends|5|party,drive-solo|4|4|male|||film=Ae Dil Hai Mushkil;artist=Arijit Singh;year=2016
+Hindi|Alizeh|-|heartbreak,romance|3|drive-solo,train|4|4|male|||film=Ae Dil Hai Mushkil;artist=Arijit Singh;year=2016
+Hindi|Dhaakad|-|mass,motivation|5|drive-solo,friends|4|4|female|||film=Dangal;artist=Raftaar;year=2016
+Hindi|Haanikaarak Bapu|-|mass,friends|4|friends,drive-solo|3|4|male|||film=Dangal;artist=Sarwar Khan;year=2016
+Hindi|Gilehriyaan|-|romance,nostalgia|3|drive-solo,train|3|4|male|||film=Dangal;artist=Jonita Gandhi;year=2016
+Hindi|Mere Sohneya|-|romance,sufi|3|drive-solo,train|4|4|male|||film=Kabir Singh;artist=Sachet Tandon;year=2019
+Hindi|Pehla Pyaar|-|romance,nostalgia|3|train,drive-solo|4|4|male|||film=Kabir Singh;artist=Armaan Malik;year=2019
+Hindi|Hua Main|-|romance,reflective|3|drive-solo,train|4|4|male|||film=Animal;artist=Raghav Chaitanya;year=2023
+Hindi|Saari Duniya Jalaa Denge|-|mass,heartbreak|5|drive-solo,friends|3|4|male|||film=Animal;artist=B Praak;year=2023
+Hindi|Jamal Kudu|-|mass,party|5|party,friends|3|4|male|||film=Animal;artist=Bobby Deol;year=2023
+Hindi|Not Ramaiya Vastavaiya|-|party,romance|4|party,friends|4|4|male|||film=Jawan;artist=Anirudh Ravichander;year=2023
+Hindi|Faraatta|-|mass,party|5|party,friends|3|4|female|||film=Jawan;artist=Arijit Singh;year=2023
+Hindi|Besharam Rang|-|party,romance|5|party,friends|4|4|female|||film=Pathaan;artist=Shilpa Rao;year=2022
+Hindi|Nikle The Kabhi Hum Ghar Se|-|nostalgia,reflective|3|train,drive-solo|4|5|male|||film=Dunki;artist=Sonu Nigam;year=2023
+Hindi|Banda|-|reflective,calm|2|train,drive-solo|3|4|male|||film=Dunki;artist=Diljit Dosanjh;year=2023
+Hindi|Dilbaro|-|nostalgia,reflective|2|parents,train|4|5|female|||film=Raazi;artist=Harshdeep Kaur;year=2018
+Hindi|Ghoomar|-|mass,party|4|friends,party|3|4|female|||film=Padmaavat;artist=Shreya Ghoshal;year=2018
+Hindi|Binte Dil|-|romance,sufi|3|drive-solo,train|4|4|male|||film=Padmaavat;artist=Arijit Singh;year=2018
+Hindi|Ek Dil Ek Jaan|-|romance,reflective|3|train,drive-solo|4|4|male|||film=Padmaavat;artist=Shivam Pathak;year=2018
+Hindi|Doori|-|heartbreak,reflective|2|drive-solo,train|4|4|male|||film=Gully Boy;artist=Javed Akhtar;year=2019
+Hindi|Kab Se Kab Tak|-|reflective,heartbreak|2|drive-solo,train|3|4|male|||film=Gully Boy;artist=Ranveer Singh;year=2019
+Hindi|Sher Aaya Sher|-|mass,motivation|5|friends,drive-solo|3|4|male|||film=Gully Boy;artist=DIVINE;year=2019
+Hindi|Rasiya|-|romance,calm|2|drive-solo,train|4|4|male|||film=Brahmastra;artist=Tushar Joshi;year=2022
+Hindi|Dance Ka Bhoot|-|party,mass|5|party,friends|3|4|male|||film=Brahmastra;artist=Pritam;year=2022
+Hindi|What Jhumka?|-|party,romance|4|party,friends|4|4|female|||film=Rocky Aur Rani Kii Prem Kahaani;artist=Arijit Singh;year=2023
+Hindi|Dhindhora Baje Re|-|mass,party|5|party,friends|3|4|male|||film=Rocky Aur Rani Kii Prem Kahaani;artist=Ranveer Singh;year=2023
+Hindi|Kudmayi|-|romance,reflective|3|train,drive-solo|4|4|male|||film=Rocky Aur Rani Kii Prem Kahaani;artist=Arijit Singh;year=2023
+Hindi|Tere Pyaar Mein|-|romance,reflective|3|drive-solo,train|4|4|male|||film=Tu Jhoothi Main Makkaar;artist=Arijit Singh;year=2023
+Hindi|Show Me The Thumka|-|party,friends|5|party,friends|3|4|female|||film=Tu Jhoothi Main Makkaar;artist=Pritam;year=2023
+Hindi|Naseeb Se|-|romance,reflective|3|drive-solo,train|4|4|male|||film=Satyaprem Ki Katha;artist=Vishal Mishra;year=2023
+Hindi|Aaj Ke Baad|-|heartbreak,romance|3|drive-solo,train|4|4|male|||film=Satyaprem Ki Katha;artist=Manan Bhardwaj;year=2023
+Hindi|Sun Sajni|-|romance,calm|2|drive-solo,train|3|4|male|||film=Satyaprem Ki Katha;artist=Payal Dev;year=2023
+Hindi|Odh Li Chunariya|-|romance,nostalgia|2|train,parents|3|4|female|||film=Laapataa Ladies;artist=Arijit Singh;year=2024
+Hindi|Woh Din|-|nostalgia,friends|3|friends,train|4|5|male|||film=Chhichhore;artist=Arijit Singh;year=2019
+Hindi|Kholo Kholo Darwaaze|-|friends,nostalgia|4|friends,bonfire|3|4|male|||film=Chhichhore;artist=Pritam;year=2019
+Hindi|Mann Bharryaa 2.0|-|heartbreak,reflective|2|drive-solo,train|4|5|male|||film=Shershaah;artist=B Praak;year=2021
+Hindi|Kabhi Tumhein|-|romance,calm|2|drive-solo,train|4|5|male|||film=Shershaah;artist=Darshan Raval;year=2021
+Hindi|Kalank Title Track|-|heartbreak,romance|3|drive-solo,train|4|4|male|||film=Kalank;artist=Arijit Singh;year=2019
+Hindi|First Class|-|party,friends|5|party,friends|3|4|male|||film=Kalank;artist=Arijit Singh;year=2019
+Hindi|Ghar More Pardesiya|-|romance,reflective|3|train,parents|3|4|female|||film=Kalank;artist=Shreya Ghoshal;year=2019
+Hindi|Tabaah Ho Gaye|-|heartbreak,mass|3|drive-solo,train|3|4|female|||film=Kalank;artist=Shreya Ghoshal;year=2019
+Hindi|Fakira|-|party,friends|5|party,friends|3|4|male|||film=Student Of The Year 2;artist=Sanam Puri;year=2019
+Hindi|The Hook Up Song|-|party,friends|5|party,friends|3|4|female|||film=Student Of The Year 2;artist=Neha Kakkar;year=2019
+Hindi|Shayad|-|romance,reflective|3|drive-solo,train|4|4|male|||film=Love Aaj Kal;artist=Arijit Singh;year=2020
+Hindi|Haan Main Galat|-|romance,party|4|drive-solo,friends|4|4|male|||film=Love Aaj Kal;artist=Arijit Singh;year=2020
+Hindi|Coca Cola Tu|-|party,friends|5|party,friends|3|4|male|||film=Luka Chuppi;artist=Tony Kakkar;year=2019
+Hindi|Poster Lagwa Do|-|party,friends|5|party,friends|3|4|male|||film=Luka Chuppi;artist=Tulsi Kumar;year=2019
+Hindi|Dil Bechara Title Track|-|romance,reflective|3|drive-solo,train|4|5|male|||film=Dil Bechara;artist=A. R. Rahman;year=2020
+Hindi|Taare Ginn|-|romance,calm|2|drive-solo,train|4|4|male|||film=Dil Bechara;artist=Shashaa Tirupati;year=2020
+Hindi|Khulke Jeene Ka|-|mass,friends|4|friends,drive-solo|4|4|male|||film=Dil Bechara;artist=Sunidhi Chauhan;year=2020
+Hindi|Tumhe Kitna Pyaar Karte|-|romance,calm|2|drive-solo,train|4|4|male|||film=Bawaal;artist=Raghav Chaitanya;year=2023
+Hindi|Dil Se Dil Tak|-|romance,reflective|3|drive-solo,train|3|4|male|||film=Bawaal;artist=Mithoon;year=2023
+Hindi|Sher Khul Gaye|-|mass,motivation|5|friends,drive-solo|3|4|male|||film=Fighter;artist=Vishal-Shekhar;year=2024
+Hindi|Ishq Jaisa Kuch|-|romance,party|4|party,friends|4|4|female|||film=Fighter;artist=Vishal-Shekhar;year=2024
+Hindi|Heer Aasmani|-|romance,calm|2|drive-solo,train|4|4|male|||film=Fighter;artist=Arijit Singh;year=2024
+Hindi|Sakal Ban|-|reflective,sufi|2|train,parents|3|4|female|||film=Heeramandi;artist=Sanjay Leela Bhansali;year=2024
+Hindi|Tilasmi Bahein|-|romance,reflective|3|train,drive-solo|3|4|male|||film=Heeramandi;artist=Arijit Singh;year=2024
+Hindi|Kar Har Maidan Fateh|-|motivation,mass|4|drive-solo,morning|4|4|male|||film=Sanju;artist=Sukhwinder Singh;year=2018
+Hindi|Main Badhiya Tu Bhi Badhiya|-|friends,party|4|friends,party|3|4|male|||film=Sanju;artist=Sukhwinder Singh;year=2018
+Hindi|Ruby Ruby|-|party,friends|4|party,friends|3|3|male|||film=Sanju;artist=Rahul Ram;year=2018
+Hindi|Ik Kudi|-|romance,sufi|2|drive-solo,train|4|4|male|||film=Udta Punjab;artist=Diljit Dosanjh;year=2016
+Hindi|Da Da Dasse|-|party,friends|4|party,friends|3|3|male|||film=Udta Punjab;artist=Vishal Dadlani;year=2016
+Hindi|Mere Naam Tu|-|romance,calm|3|drive-solo,train|4|4|male|||film=Zero;artist=Abhay Jodhpurkar;year=2018
+Hindi|Issaqbaazi|-|romance,party|4|party,friends|3|4|male|||film=Zero;artist=Sukhwinder Singh;year=2018
+Hindi|Husn Parcham|-|party,friends|4|party,friends|3|3|female|||film=Zero;artist=Nakash Aziz;year=2018
+Hindi|Lehra Do|-|mass,motivation|4|friends,drive-solo|3|4|male|||film=83;artist=Arijit Singh;year=2021
+Hindi|Rihaayi De|-|reflective,calm|2|train,drive-solo|3|4|male|||film=Mimi;artist=Mohit Chauhan;year=2021
+Hindi|Chaka Chak|-|party,friends|5|party,friends|4|4|female|||film=Atrangi Re;artist=Shreya Ghoshal;year=2021
+Hindi|Tere Rang|-|romance,reflective|3|drive-solo,train|4|4|male|||film=Atrangi Re;artist=Arijit Singh;year=2021
+Hindi|Little Little|-|romance,calm|3|drive-solo,train|3|4|male|||film=Atrangi Re;artist=Dhanush;year=2021
+Hindi|Bolo Na|-|romance,calm|2|drive-solo,train|3|4|male|||film=12th Fail;artist=Shaan;year=2023
+Hindi|Restart|-|motivation,reflective|3|morning,drive-solo|4|4|male|||film=12th Fail;artist=Shantanu Moitra;year=2023
+Hindi|Tere Ishk Mein|-|heartbreak,romance|4|drive-solo,train|4|4|male|||film=Tere Ishk Mein;artist=Arijit Singh;year=2025
+Hindi|Tum Jab Paas|-|romance,calm|2|drive-solo,train|4|5|male|||artist=Prateek Kuhad;year=2017
+Hindi|Khone Do|-|reflective,calm|2|train,drive-solo|3|4|male|||artist=Prateek Kuhad;year=2019
+Hindi|Liggi|-|party,friends|4|party,drive-solo|4|4|male|||artist=Ritviz;year=2019
+Hindi|Sage|-|party,reflective|4|drive-solo,friends|3|4|male|||artist=Ritviz;year=2020
+Hindi|Jeet|-|motivation,mass|4|drive-solo,morning|3|4|male|||artist=Ritviz;year=2019
+Hindi|Pachtaoge|-|heartbreak,reflective|3|drive-solo,train|4|4|male|||artist=Arijit Singh;year=2019
+Hindi|Duniya|-|heartbreak,romance|3|drive-solo,train|4|4|male|||film=Luka Chuppi;artist=Abhijeet Srivastava;year=2019
+Hindi|Dhadak Title Track|-|romance,calm|3|drive-solo,train|4|4|male|||film=Dhadak;artist=Ajay Gogavale;year=2018
+Hindi|Zingaat|-|party,mass|5|party,friends|3|4|male|||film=Dhadak;artist=Ajay-Atul;year=2018
+Hindi|Pehli Baar|-|romance,nostalgia|3|drive-solo,train|4|4|male|||film=Dhadak;artist=Ajay Gogavale;year=2018
+Hindi|O Saki Saki|-|party,friends|5|party,friends|3|3|female|||film=Batla House;artist=Neha Kakkar;year=2019
+Hindi|Kamariya|-|party,friends|5|party,friends|3|3|female|||film=Stree;artist=Aastha Gill;year=2018
+Hindi|Milegi Milegi|-|party,mass|4|party,friends|3|4|male|||film=Stree;artist=Mika Singh;year=2018
+Hindi|Tu Hai|-|romance,reflective|2|drive-solo,train|4|5|male|||film=Mohenjo Daro;artist=A. R. Rahman;year=2016
+Hindi|Sarsariya|-|romance,sufi|3|train,drive-solo|4|4|male|||film=Mohenjo Daro;artist=Arijit Singh;year=2016
+Hindi|Love You Zindagi|-|motivation,calm|3|morning,drive-solo|4|5|female|||film=Dear Zindagi;artist=Jasleen Royal;year=2016
+Hindi|Aaj Se Teri|-|romance,calm|2|drive-solo,train|4|4|male|||film=Padman;artist=Arijit Singh;year=2018
+Hindi|Qaafirana|-|romance,reflective|2|train,drive-solo|4|4|male|||film=Kedarnath;artist=Arijit Singh;year=2018
+Hindi|Jai Jai Shivshankar|-|party,mass|5|party,friends|3|4|male|||film=War;artist=Vishal Dadlani;year=2019
+Hindi|Galti Se Mistake|-|party,friends|4|party,friends|3|4|male|||film=Jagga Jasoos;artist=Arijit Singh;year=2017
+Hindi|Aabaad Barbaad|-|reflective,heartbreak|3|drive-solo,train|4|4|male|||film=Ludo;artist=Arijit Singh;year=2020
+Hindi|Oh Humsafar|-|romance,calm|3|drive-solo,train|4|4|male|||artist=Neha Kakkar;year=2018
+Hindi|Tera Zikr|-|heartbreak,romance|2|drive-solo,train|4|4|male|||artist=Darshan Raval;year=2016
+Hindi|Baarish Ban Jaana|-|romance,calm|3|drive-solo,train|4|4|male|||artist=Payal Dev;year=2019
+Hindi|Dil Ko Karaar Aaya|-|romance,calm|3|drive-solo,train|4|4|male|||artist=Neha Kakkar;year=2021
+Hindi|Lagdi Lahore Di|-|party,friends|5|party,friends|3|3|female|||film=Street Dancer 3D;artist=Guru Randhawa;year=2020
+Hindi|Muqabla|-|party,friends|5|party,friends|3|4|male|||film=Street Dancer 3D;artist=Prabhudeva;year=2020
+Hindi|Naina Da Kya Kasoor|-|reflective,calm|3|drive-solo,train|4|4|male|||film=Andhadhun;artist=Ayushmann Khurrana;year=2018
+Hindi|Cheez Badi|-|party,friends|5|party,friends|3|4|female|||film=Machine;artist=Neha Kakkar;year=2017
+Hindi|Tareefan|-|party,friends|5|party,friends|3|3|female|||film=Veere Di Wedding;artist=Qaran;year=2018
+Hindi|Badri Ki Dulhania|-|party,friends|5|party,friends|3|3|male|||film=Badrinath Ki Dulhania;artist=Neha Kakkar;year=2017
+Hindi|Sau Aasmaan|-|romance,calm|3|drive-solo,train|4|4|male|||film=Baar Baar Dekho;artist=Armaan Malik;year=2016
+Hindi|Bhula Dunga|-|heartbreak,reflective|3|drive-solo,train|4|4|male|||artist=Darshan Raval;year=2020

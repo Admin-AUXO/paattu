@@ -80,6 +80,46 @@
   "notes": null
  },
  {
+  "title": "The Way We Were",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 1974,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-missing",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "chart"
+  ],
+  "why": "Billboard Year-End Hot 100 number one 1974 (Wikipedia year-end number-one singles)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
   "title": "Every Breath You Take",
   "title_native": null,
   "lang": "English",
@@ -401,6 +441,46 @@
   "notes": null
  },
  {
+  "title": "Candle in the Wind 1997",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Closer",
+  "year": 1997,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 1,
+  "scenes": [
+   "rain",
+   "parents"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "chart"
+  ],
+  "why": "Billboard Year-End Hot 100 number one 1997 and UK best seller ever (Wikipedia)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Closer_(The_Chainsmokers_song)",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
   "title": "Believe",
   "title_native": null,
   "lang": "English",
@@ -481,6 +561,47 @@
   "notes": null
  },
  {
+  "title": "In da Club",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Good Life",
+  "year": 2003,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "drinks-peak",
+   "gym"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "chart",
+   "rap"
+  ],
+  "why": "Billboard Year-End Hot 100 number one 2003 (Wikipedia year-end number-one singles)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Good_Life_(Kanye_West_song)",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
   "title": "Yeah!",
   "title_native": null,
   "lang": "English",
@@ -519,6 +640,46 @@
   "src2": null,
   "check": "verified",
   "notes": null
+ },
+ {
+  "title": "We Belong Together",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 2005,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "heartbreak"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-missing",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "chart"
+  ],
+  "why": "Billboard Year-End Hot 100 number one 2005 (Wikipedia year-end number-one singles)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
  },
  {
   "title": "Irreplaceable",
@@ -602,6 +763,46 @@
   "src2": null,
   "check": "verified",
   "notes": null
+ },
+ {
+  "title": "Tik Tok",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Poker Face",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "chart"
+  ],
+  "why": "Billboard Year-End Hot 100 number one 2010 (Wikipedia year-end number-one singles)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Poker_Face_(song)",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
  },
  {
   "title": "Rolling in the Deep",
@@ -1293,6 +1494,46 @@
   "notes": null
  },
  {
+  "title": "Thriller",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "1999",
+  "year": 1983,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "Michael Jackson Thriller best-selling album, song Hot 100 top 10 (Wikipedia)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/1999_(Prince_song)",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
   "title": "Beat It",
   "title_native": null,
   "lang": "English",
@@ -1614,6 +1855,46 @@
   "src2": null,
   "check": "verified",
   "notes": null
+ },
+ {
+  "title": "Redemption Song",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 1980,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 1,
+  "scenes": [
+   "meditation",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "Bob Marley, Rolling Stone 500 list (Wikipedia)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
  },
  {
   "title": "Three Little Birds",
@@ -2763,6 +3044,47 @@
   "notes": null
  },
  {
+  "title": "The Next Episode",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Where I Wanna Be",
+  "year": 2000,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-solo",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "rap"
+  ],
+  "why": "Dr. Dre and Snoop Dogg, chorus about smoking weed everyday (Wikipedia)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Where_I_Wanna_Be_(Shade_Sheist_song)",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
   "title": "Gin and Juice",
   "title_native": null,
   "lang": "English",
@@ -3249,6 +3571,47 @@
   "notes": null
  },
  {
+  "title": "Humble",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Bad Blood",
+  "year": 2017,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gym",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "rap",
+   "chart"
+  ],
+  "why": "Kendrick Lamar Billboard number one and Grammy Record of the Year nominee 2017 (Wikipedia)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bad_Blood_(Taylor_Swift_song)",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
   "title": "Alright",
   "title_native": null,
   "lang": "English",
@@ -3577,6 +3940,47 @@
   "notes": null
  },
  {
+  "title": "Empire State of Mind",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Fireflies",
+  "year": 2009,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "morning"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "rap",
+   "chart"
+  ],
+  "why": "Jay-Z and Alicia Keys, Billboard number one 2009 (Wikipedia)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Fireflies_(Owl_City_song)",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
   "title": "99 Problems",
   "title_native": null,
   "lang": "English",
@@ -3697,6 +4101,46 @@
   "notes": null
  },
  {
+  "title": "Africa",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 1982,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "nostalgia"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "rain"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "cult"
+  ],
+  "why": "Toto US number one 1983 revived by meme culture (Wikipedia)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
   "title": "Mr. Brightside",
   "title_native": null,
   "lang": "English",
@@ -3775,6 +4219,46 @@
   "src2": null,
   "check": "verified",
   "notes": null
+ },
+ {
+  "title": "Never Gonna Give You Up",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Panama",
+  "year": 1987,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "cult"
+  ],
+  "why": "Rick Astley UK number one 1987 and Rickroll meme (Wikipedia)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Panama_(song)",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
  },
  {
   "title": "Sweet Dreams",
@@ -4058,6 +4542,47 @@
   "src2": null,
   "check": "verified",
   "notes": null
+ },
+ {
+  "title": "Anti-Hero",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Rain on Me",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "house-party"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "viral",
+   "chart"
+  ],
+  "why": "Taylor Swift Billboard number one 2022 (Wikipedia)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Rain_on_Me_(Lady_Gaga_and_Ariana_Grande_song)",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
  },
  {
   "title": "Espresso",
@@ -4466,5 +4991,46 @@
   "src2": null,
   "check": "verified",
   "notes": null
+ },
+ {
+  "title": "Bella Ciao",
+  "title_native": null,
+  "lang": "World",
+  "group": null,
+  "film": "Bella ciao",
+  "year": 1940,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": "lyricist =",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "bonfire"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "cult",
+   "viral"
+  ],
+  "why": "Italian folk song revived by Money Heist 2017 (Wikipedia)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bella_ciao",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
  }
 ]

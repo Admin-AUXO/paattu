@@ -1,0 +1,73 @@
+Tamil|Singari|-|dance,happy|4|house-party,drinks-peak|4|4|male|||film=Dude;artist=Sai Abhyankar;md=Sai Abhyankar;year=2025
+Tamil|Nallaru Po|-|romance,calm|3|gf-drive,drive-solo|3|4|male|||film=Dude;artist=Sai Abhyankar;md=Sai Abhyankar;year=2025
+Tamil|Bagundhi|-|happy,friends|3|drive-group,bike|3|4|male|||film=Dude;artist=Sai Abhyankar;md=Sai Abhyankar;year=2025
+Tamil|Maruthani|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Maruthani;artist=Sai Abhyankar;md=Sai Abhyankar;year=2025
+Tamil|Iraiva|-|calm,reflective|2|rain,focus|3|3|male|||film=Velaikkaran;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2017
+Tamil|Veliche Poove|-|romance,calm|3|gf-drive,drive-solo|3|4|duet|||film=Velaikkaran;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2017
+Tamil|Don't You Mess With Me|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Vedalam;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2015
+Tamil|Remo Nee Kadhalan|-|romance,calm|3|gf-drive,drive-solo|3|4|male|||film=Remo;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2016
+Tamil|Petta Paraak|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Petta;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2019
+Tamil|Polakattum Para Para|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Master;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2021
+Tamil|Master the Blaster|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Master;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2021
+Tamil|Beast Mode|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Beast;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2022
+Tamil|Thalaivar Alappara|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Jailer;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2023
+Tamil|Muthuvel Pandian|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Jailer;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2023
+Tamil|Anbenum|-|calm,reflective|2|rain,focus|3|3|male|||film=Leo;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2023
+Tamil|Cool Down|-|happy,friends|3|drive-group,bike|3|4|male|||film=Leo;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2023
+Tamil|Soul of Doctor|-|calm,reflective|2|rain,focus|3|3|male|||film=Doctor;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2021
+Tamil|Vandha Edam|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Jawan;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2023
+Tamil|Paalam|-|happy,friends|3|drive-group,bike|3|4|male|||film=Kaththi;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2014
+Tamil|Come Back Indian|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Indian 2;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2024
+Tamil|Neelorpam|-|romance,calm|3|gf-drive,drive-solo|3|4|duet|||film=Indian 2;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2024
+Tamil|Disco|-|dance,happy|4|house-party,drinks-peak|4|4|male|||film=Coolie;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2025
+Tamil|Joru Joru|-|dance,happy|4|house-party,drinks-peak|4|4|male|||film=Thangamagan;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2015
+Tamil|Naan Aanaiyittal|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Pudhupettai;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2006
+Tamil|Poga Poga|-|romance,calm|3|gf-drive,drive-solo|3|4|male|||film=Paiyaa;artist=Karthik;md=Yuvan Shankar Raja;year=2010
+Tamil|Nee Yaaro|-|romance,calm|3|gf-drive,drive-solo|3|4|male|||film=Mankatha;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2011
+Tamil|Gambler|-|dance,happy|4|house-party,drinks-peak|4|4|male|||film=Mankatha;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2011
+Tamil|Who Am I|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Vaanam;artist=Silambarasan;md=Yuvan Shankar Raja;year=2011
+Tamil|No Money No Honey|-|dance,happy|4|house-party,drinks-peak|4|4|male|||film=Vaanam;artist=Silambarasan;md=Yuvan Shankar Raja;year=2011
+Tamil|Nee Illai Nee Illai|-|heartbreak,longing|2|drinks-late,drive-solo|3|3|male|||film=Dheena;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2001
+Tamil|Sonnaa Puriyadhu|-|romance,calm|3|gf-drive,drive-solo|3|4|male|||film=Dheena;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2001
+Tamil|Aaradi Moongil Kaadu|-|calm,reflective|2|rain,focus|3|3|male|||film=Raam;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2009
+Tamil|Kannai Nambathey|-|longing,heartbreak|2|gf-missing,drive-solo|3|4|male|||film=7G Rainbow Colony;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2004
+Tamil|Maari's Aanandhi|-|romance,calm|3|gf-drive,drive-solo|3|4|female|||film=Maari 2;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2018
+Tamil|Manasu Rendum|-|romance,calm|3|gf-drive,drive-solo|3|4|duet|||film=Kadhal Konden;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2003
+Tamil|Naan Thedum Pothu|-|longing,heartbreak|2|gf-missing,drive-solo|3|4|male|||film=Kadhal Konden;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2003
+Tamil|Thulluvadho Ilamai|-|dance,happy|4|house-party,drinks-peak|4|4|male|||film=Thulluvadho Ilamai;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2002
+Tamil|Ooru Sanam|-|friends,happy|4|drive-group,bonfire|4|4|group|||film=Paruthiveeran;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2007
+Tamil|Pattikattu|-|friends,happy|4|drive-group,bonfire|4|4|group|||film=Paruthiveeran;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2007
+Tamil|Mounam Pesiyadhe|-|romance,calm|3|gf-drive,drive-solo|3|4|male|||film=Mounam Pesiyadhe;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2002
+Tamil|Kattabomman|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Thaamirabharani;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2007
+Tamil|Thee Pidikka|-|dance,happy|4|house-party,drinks-peak|4|4|male|||film=Arinthum Ariyamalum;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2005
+Tamil|Ivan Yaaro|-|romance,calm|3|gf-drive,drive-solo|3|4|male|||film=Minnale;artist=Harris Jayaraj;md=Harris Jayaraj;year=2001
+Tamil|Oru Ooril|-|romance,calm|3|gf-drive,drive-solo|3|4|male|||film=Kaakha Kaakha;artist=Harris Jayaraj;md=Harris Jayaraj;year=2003
+Tamil|Thanimaye Thanimaye|-|longing,heartbreak|2|gf-missing,drive-solo|3|4|male|||film=Kaakha Kaakha;artist=Harris Jayaraj;md=Harris Jayaraj;year=2003
+Tamil|Andangkaka|-|dance,happy|4|house-party,drinks-peak|4|4|male|||film=Anniyan;artist=Harris Jayaraj;md=Harris Jayaraj;year=2005
+Tamil|Honey Honey|-|dance,happy|4|house-party,drinks-peak|4|4|male|||film=Ayan;artist=Harris Jayaraj;md=Harris Jayaraj;year=2009
+Tamil|Anwar|-|calm,reflective|2|rain,focus|3|3|male|||film=Aadhavan;artist=Harris Jayaraj;md=Harris Jayaraj;year=2009
+Tamil|Karka Karka|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Vettaiyaadu Vilaiyaadu;artist=Harris Jayaraj;md=Harris Jayaraj;year=2006
+Tamil|Uyirile|-|romance,calm|3|gf-drive,drive-solo|3|4|male|||film=Vettaiyaadu Vilaiyaadu;artist=Harris Jayaraj;md=Harris Jayaraj;year=2006
+Tamil|Oh Ringa Ringa|-|dance,happy|4|house-party,drinks-peak|4|4|male|||film=7aum Arivu;artist=Harris Jayaraj;md=Harris Jayaraj;year=2011
+Tamil|Hey Amigo|-|dance,happy|4|house-party,drinks-peak|4|4|male|||film=Kaappaan;artist=Harris Jayaraj;md=Harris Jayaraj;year=2019
+Tamil|Alaikka Laika|-|dance,happy|4|house-party,drinks-peak|4|4|male|||film=Thuppakki;artist=Harris Jayaraj;md=Harris Jayaraj;year=2012
+Tamil|Poi Varavaa|-|romance,calm|3|gf-drive,drive-solo|3|4|male|||film=Thuppakki;artist=Harris Jayaraj;md=Harris Jayaraj;year=2012
+Tamil|Aathadi Aathadi|-|dance,happy|4|house-party,drinks-peak|4|4|male|||film=Anegan;artist=Harris Jayaraj;md=Harris Jayaraj;year=2015
+Tamil|Mudhal Mazhai|-|romance,calm|3|gf-drive,drive-solo|3|4|male|||film=Bheema;artist=Harris Jayaraj;md=Harris Jayaraj;year=2008
+Tamil|Ranga Ranga|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Bheema;artist=Harris Jayaraj;md=Harris Jayaraj;year=2008
+Tamil|Nanaa Thaanaa|-|dance,happy|4|house-party,drinks-peak|4|4|male|||film=Thaana Serndha Koottam;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2018
+Tamil|Vaa Vaa Thalaivaa|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Etharkkum Thunindhavan;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2022
+Tamil|Elay Elay|-|dance,happy|4|house-party,drinks-peak|4|4|male|||film=Velaikkaran;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2017
+Tamil|Kadhal Remo|-|romance,calm|3|gf-drive,drive-solo|3|4|male|||film=Remo;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2016
+Tamil|Ethuvarai|-|romance,calm|3|gf-drive,drive-solo|3|4|male|||film=Kolamaavu Kokila;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2018
+Tamil|Jailer Alappara|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Jailer;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2023
+Tamil|Leo Das Entry|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Leo;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2023
+Tamil|Vikram Hit List|-|mass,dance|5|gym,drinks-peak|4|4|male|||film=Vikram;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2022
+Tamil|Bae|-|dance,happy|4|house-party,drinks-peak|4|4|male|||film=Don;artist=Anirudh Ravichander;md=Anirudh Ravichander;year=2022
+Tamil|Pirivom|-|nostalgia,reflective|2|train,drive-solo|3|4|male|||film=Chennai 600028;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2007
+Tamil|Ennama Kannu|-|dance,happy|4|house-party,drinks-peak|4|4|male|||film=Yaaradi Nee Mohini;artist=Yuvan Shankar Raja;md=Yuvan Shankar Raja;year=2008
+Tamil|Kalyana Thaen Nilavu|-|romance,calm|3|gf-drive,drive-solo|3|4|male|||film=Saamy;artist=Harris Jayaraj;md=Harris Jayaraj;year=2003
+Tamil|Oru Poiyavadhu|-|romance,calm|3|gf-drive,drive-solo|3|4|male|||film=12B;artist=Harris Jayaraj;md=Harris Jayaraj;year=2001
+Tamil|Katchi Sera|-|mass,friends|4|drive-group,gym|5|5|male|||artist=Sai Abhyankar;md=Sai Abhyankar;year=2024
+Tamil|Aasa Kooda|-|romance,pumped|4|drive-group,gf-drive|5|5|duet|||artist=Sai Abhyankar;md=Sai Abhyankar;year=2024
+Tamil|Oorum Blood|-|mass,friends|5|gym,drive-group|4|4|male|||film=Dude;artist=Sai Abhyankar;md=Sai Abhyankar;year=2025

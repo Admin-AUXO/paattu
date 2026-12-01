@@ -143,3 +143,4 @@
 .pack span:not(.pcov){font:500 12px/1.2 var(--body);color:var(--ink3);align-self:start}
 .pack em{position:absolute;top:10px;right:12px;font:700 11px/1 var(--body);font-style:normal;color:var(--ink2)}
 .list .sw{content-visibility:auto;contain-intrinsic-size:auto 64px}
+.cv.yt img{object-fit:cover}.cv.yt::before{display:none}

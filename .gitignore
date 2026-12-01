@@ -14,3 +14,6 @@ data/add-all.log
 data/*.log
 data/*.done
 data/*-run.txt
+data/*.out
+data/*.head
+data/*.tail

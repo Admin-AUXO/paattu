@@ -1,0 +1,25 @@
+Malayalam|Thaane Poovittu|-|romance,calm|2|drive-solo,date-night|4|4|male|||film=Kumbalangi Nights;artist=Sushin Shyam;year=2019
+Malayalam|Aaradhike|-|romance,calm|2|drive-solo,date-night|4|4|female|||film=Ambili;artist=Vishnu Vijay;year=2019
+Malayalam|Freak Penne|-|party,friends|4|bonfire,road-trip|3|4|female|||film=Oru Adaar Love;artist=Shaan Rahman;year=2019
+Malayalam|Kondoram|-|romance,calm|3|drive-solo,date-night|4|4|female|||film=Odiyan;artist=Shreya Ghoshal;year=2018
+Malayalam|Vaathikkalu Vellaripravu|-|romance,nostalgia|2|drive-solo,date-night|4|4|male|||film=Sufiyum Sujatayum;artist=Shahabaz Aman;year=2020
+Malayalam|Paranne Paranne|-|friends,reflective|3|road-trip,drive-solo|4|4|male|||film=Koode;artist=Raghu Dixit;year=2018
+Malayalam|Kanmani Poove|-|romance,calm|2|drive-solo,date-night|4|4|male|||film=Thudarum;artist=Jakes Bejoy;year=2025
+Malayalam|Sthuthi|-|mass,reflective|4|gym,drive-solo|4|4|male|||film=Bougainvillea;artist=Sushin Shyam;year=2024
+Malayalam|Galatta|-|party,mass|5|gym,road-trip|3|4|male|||film=Aavesham;artist=Sushin Shyam;year=2024
+Malayalam|Darshana|-|romance,calm|3|drive-solo,gf-drive|4|5|male|||film=Hridayam;artist=Hesham Abdul Wahab;year=2022
+Malayalam|Onakka Munthiri|-|romance,nostalgia|3|gf-drive,drive-solo|4|4|female|||film=Hridayam;artist=Hesham Abdul Wahab;year=2022
+Malayalam|Nagumo|-|romance,calm|2|drive-solo,gf-intimate|3|4|male|||film=Hridayam;artist=Hesham Abdul Wahab;year=2022
+Malayalam|Uyiril Thodum|-|romance,calm|2|drive-solo,rain|4|4|male|||film=Kumbalangi Nights;artist=Sushin Shyam;year=2019
+Malayalam|Illuminati|-|mass,party|5|gym,drive-group|4|5|male|||film=Aavesham;artist=Sushin Shyam;year=2024
+Malayalam|Kuthanthram|-|mass,friends|5|gym,drive-group|3|4|male|||film=Manjummel Boys;artist=Vedan;year=2024
+Malayalam|Parudeesa|-|reflective,mass|3|drive-solo,train|3|4|male|||film=Bheeshma Parvam;artist=Sushin Shyam;year=2022
+Malayalam|Manavalan Thug|-|party,friends|5|gym,drive-group|3|4|male|||film=Thallumaala;artist=Vishnu Vijay;year=2022
+Malayalam|Omane|-|romance,calm|2|drive-solo,gf-drive|4|4|female|||film=Aadujeevitham;artist=A. R. Rahman;year=2024
+Malayalam|Mizhiyil Ninnum|-|romance,calm|2|gf-drive,drive-solo|4|5|male|||film=Mayaanadhi;artist=Rex Vijayan;year=2017
+Malayalam|Manikya Malaraya Poovi|-|romance,friends|3|gf-drive,drive-solo|5|5|male|||film=Oru Adaar Love;artist=Vineeth Sreenivasan;year=2019
+Malayalam|Jimikki Kammal|-|party,friends|4|drive-group,bonfire|5|5|male|||film=Velipadinte Pusthakam;artist=Vineeth Sreenivasan;year=2017
+Malayalam|Poomuthole|-|romance,nostalgia|2|train,drive-solo|4|5|male|||film=Joseph;artist=Vijay Yesudas;year=2018
+Malayalam|Jeevamshamayi|-|romance,calm|2|gf-drive,rain|4|5|female|||film=Theevandi;artist=Shreya Ghoshal;year=2018
+Malayalam|Kalakkatha|-|reflective,mass|3|drive-solo,train|3|4|female|||film=Ayyappanum Koshiyum;artist=Nanjiyamma;year=2020
+Malayalam|Uyire|-|romance,calm|2|drive-solo,gf-drive|3|4|male|||film=Minnal Murali;artist=Sushin Shyam;year=2021
