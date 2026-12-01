@@ -34,6 +34,9 @@ const key = s=>(s||'').normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase().re
 const DAY = new Date().toISOString().slice(0,10);
 const lev1=(a,b)=>{if(Math.abs(a.length-b.length)>1)return false;let i=0;while(i<a.length&&a[i]===b[i])i++;if(a.length===b.length)return a.slice(i+1)===b.slice(i+1)||(a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2));return a.length>b.length?a.slice(i+1)===b.slice(i):b.slice(i+1)===a.slice(i)};
 const nameHit=(n,k)=>key(n).includes(k)||(k.length>=4&&n.split(/[ .-]+/).some(w=>lev1(key(w),k)));
+const memoStore={};
+const memoKey=()=>visible().length+'|'+Object.keys(ART).length+'|'+JSON.stringify([S.langs,S.kinds,S.vibes,S.eras,S.yearMin,S.yearMax,S.songs,S.people,S.sacred,S.hideUnverified,S.keepUndated,S.oneoffTag]);
+const memo=(k,fn)=>{const mk=memoKey(),m=memoStore[k];if(m&&m.k===mk)return m.v;const v=fn();memoStore[k]={k:mk,v};return v};
 const hash = s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
 const jit = id=>hash(id+DAY)/4294967295;
 

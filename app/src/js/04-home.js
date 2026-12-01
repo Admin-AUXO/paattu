@@ -18,7 +18,7 @@ function homeView(){
   <div class="lbl">Start from a mood</div>
   <div class="chips wrap">${count(visible(),s=>s.mood).map(([m,n])=>`<button class="chip press" data-facet="mood" data-fv="${m}" style="--h:${MOODS[m][1]}"><span class="dot"></span>${MOODS[m][0]}<span class="n">${n}</span></button>`).join('')}</div>
   <div class="lbl">Collections</div>
-  <div class="shelf">${(()=>{const used=new Set();return count(visible(),s=>s.tags).filter(([t])=>TAGS[t]).map(([t,n])=>{const four=pick4(visible().filter(s=>s.tags.includes(t)),used);return `<button class="coll press" data-facet="tag" data-fv="${t}"><span class="mosaic sm" aria-hidden="true">${four.map(s=>cover(s)).join('')}</span><b>${TAGS[t]}</b><span class="muted num">${n} songs</span></button>`}).join('')})()}</div>`;
+  <div class="shelf">${memo('coll',()=>{const used=new Set();return count(visible(),s=>s.tags).filter(([t])=>TAGS[t]).map(([t,n])=>{const four=pick4(visible().filter(s=>s.tags.includes(t)),used);return `<button class="coll press" data-facet="tag" data-fv="${t}"><span class="mosaic sm" aria-hidden="true">${four.map(s=>cover(s)).join('')}</span><b>${TAGS[t]}</b><span class="muted num">${n} songs</span></button>`}).join('')})}</div>`;
 }
 function pick4(list,used){const rank=s=>(ART[s.id]?0:1e6)+jit(s.id);const fresh=list.filter(s=>!used.has(s.id)).sort((a,b)=>rank(a)-rank(b)).slice(0,4);if(fresh.length<4)for(const s of list.filter(s=>!fresh.includes(s)).sort((a,b)=>rank(a)-rank(b))){if(fresh.length>=4)break;fresh.push(s)}fresh.forEach(s=>used.add(s.id));return fresh}
 function suggest(){
@@ -97,4 +97,5 @@ function tuneSheet(){
 }
 
 
-function packsRow(){const vis=visible();return '<div class="packs">'+Object.entries(PACKS).map(([k,p])=>{const l=vis.filter(p.test);if(l.length<12)return '';const four=pick4(l,new Set());return `<button class="pack press" style="--h:${p.h}" data-facet="pack" data-fv="${k}"><span class="pcov" aria-hidden="true">${four.slice(0,3).map(s=>cover(s)).join('')}</span><b>${p.n}</b><span>${p.sub}</span><em class="num">${l.length}</em></button>`}).join('')+'</div>'}
+const packsRow=()=>memo('packs',packsRaw);
+function packsRaw(){const vis=visible();return '<div class="packs">'+Object.entries(PACKS).map(([k,p])=>{const l=vis.filter(p.test);if(l.length<12)return '';const four=pick4(l,new Set());return `<button class="pack press" style="--h:${p.h}" data-facet="pack" data-fv="${k}"><span class="pcov" aria-hidden="true">${four.slice(0,3).map(s=>cover(s)).join('')}</span><b>${p.n}</b><span>${p.sub}</span><em class="num">${l.length}</em></button>`}).join('')+'</div>'}
