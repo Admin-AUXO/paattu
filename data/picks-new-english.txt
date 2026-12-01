@@ -1,0 +1,76 @@
+English|So What|-|calm,reflective|2|focus,drinks-late|2|4|none|||artist=Miles Davis;film=Kind of Blue;tags=jazz
+English|All Blues|-|calm,nostalgia|2|focus,drinks-early|2|3|none|||artist=Miles Davis;film=Kind of Blue;tags=jazz
+English|Autumn Leaves|-|nostalgia,reflective|2|rain,drinks-late|3|4|none|||artist=Bill Evans;film=Portrait in Jazz;tags=jazz
+English|Waltz for Debby|-|calm,nostalgia|1|sleep,focus|2|3|none|||artist=Bill Evans;film=Waltz for Debby;tags=jazz
+English|Mood Indigo|-|calm,reflective|2|sleep,rain|3|3|male|||artist=Duke Ellington;film=Duke Ellington and His Orchestra;tags=jazz
+English|Summertime|-|calm,nostalgia|2|sleep,beach|4|4|duet|||artist=Ella Fitzgerald & Louis Armstrong;film=Porgy and Bess;tags=jazz
+English|What a Wonderful World|-|calm,nostalgia|2|morning,parents|5|5|male|||artist=Louis Armstrong;film=What a Wonderful World;tags=jazz
+English|Feeling Good|-|mass,reflective|3|drinks-late,drive-solo|4|5|female|||artist=Nina Simone;film=I Put a Spell on You;tags=jazz
+English|My Funny Valentine|-|romance,calm|1|gf-intimate,drinks-late|3|4|male|||artist=Chet Baker;film=Chet Baker Sings;tags=jazz
+English|Sing Sing Sing|-|happy,dance|4|house-party,drinks-peak|2|4|none|||artist=Benny Goodman;film=Live at Carnegie Hall;tags=jazz
+English|Stolen Moments|-|calm,reflective|2|focus,drinks-late|2|2|none|||artist=Oliver Nelson;film=The Blues and the Abstract Truth;tags=jazz
+English|Spain|-|happy,reflective|3|focus,drive-solo|2|3|none|||artist=Chick Corea;film=Light as a Feather;tags=jazz
+English|Time Moves Slow|-|calm,romance|2|beach,gf-intimate|3|2|male|||artist=BADBADNOTGOOD;film=IV;tags=jazz
+English|Redemption Song|-|reflective,calm|2|bonfire,morning|5|5|male|||artist=Bob Marley & The Wailers;film=Uprising;tags=reggae
+English|One Love / People Get Ready|-|happy,friends|3|beach,bonfire|5|5|male|||artist=Bob Marley & The Wailers;film=Exodus;tags=reggae
+English|Buffalo Soldier|-|happy,nostalgia|3|drive-group,beach|5|5|male|||artist=Bob Marley & The Wailers;film=Confrontation;tags=reggae
+English|Jammin'|-|happy,friends|3|beach,drinks-early|5|5|male|||artist=Bob Marley & The Wailers;film=Exodus;tags=reggae
+English|Sun Is Shining|-|calm,happy|2|beach,morning|4|3|male|||artist=Bob Marley & The Wailers;film=Kaya;tags=reggae
+English|Waiting in Vain|-|romance,longing|2|gf-missing,beach|4|4|male|||artist=Bob Marley & The Wailers;film=Exodus;tags=reggae
+English|Stir It Up|-|romance,calm|2|gf-intimate,beach|4|4|male|||artist=Bob Marley & The Wailers;film=Catch a Fire;tags=reggae
+English|Pass the Dutchie|-|happy,dance|4|house-party,drinks-peak|5|5|group|||artist=Musical Youth;film=The Youth of Today;tags=reggae
+English|Murder She Wrote|-|dance,mass|4|house-party,drinks-peak|3|3|male|||artist=Chaka Demus & Pliers;film=Tease Me;tags=reggae
+English|Rivers of Babylon|-|nostalgia,reflective|3|bonfire,drinks-early|5|5|group|||artist=Boney M.;film=Nightflight to Venus;tags=reggae
+English|Chan Chan|-|nostalgia,calm|2|beach,drinks-early|3|4|male|||artist=Buena Vista Social Club;film=Buena Vista Social Club;tags=latin
+English|Dos Gardenias|-|romance,nostalgia|2|gf-intimate,drinks-late|3|3|duet|||artist=Buena Vista Social Club;film=Buena Vista Social Club;tags=latin
+English|Corazon Espinado|-|romance,longing|3|drive-solo,drinks-late|3|3|male|||artist=Santana;film=Supernatural;tags=latin
+English|Smooth|-|romance,dance|3|drinks-peak,drive-group|5|5|duet|||artist=Santana;film=Supernatural;tags=latin
+English|Black Magic Woman|-|longing,nostalgia|3|drive-solo,drinks-late|3|4|male|||artist=Santana;film=Abraxas;tags=latin
+English|Hips Don't Lie|-|dance,happy|4|house-party,drinks-peak|5|5|duet|||artist=Shakira;film=Oral Fixation Vol. 2;tags=latin
+English|Mi Gente|-|dance,happy|5|house-party,gym|4|5|duet|||artist=J Balvin & Willy William;film=Mi Gente;tags=latin
+English|Con Calma|-|dance,happy|4|drive-group,beach|4|4|duet|||artist=Daddy Yankee & Snow;film=Con Calma;tags=latin
+English|Dákiti|-|dance,romance|3|drinks-peak,drive-group|3|4|duet|||artist=Bad Bunny & Jhay Cortez;film=El Último Tour del Mundo;tags=latin
+English|Me Porto Bonito|-|dance,happy|4|house-party,drinks-peak|3|4|duet|||artist=Bad Bunny & Chencho Corleone;film=Un Verano Sin Ti;tags=latin
+English|Telepatía|-|romance,calm|2|gf-intimate,sleep|3|3|male|||artist=Kali Uchis;film=Sin Miedo;tags=latin
+English|People Everywhere (Still Alive)|-|calm,reflective|2|focus,sleep|2|2|none|||artist=Khruangbin;film=The Universe Smiles Upon You;tags=trippy,indie
+English|Maria También|-|calm,nostalgia|2|beach,focus|2|3|none|||artist=Khruangbin;film=Con Todo El Mundo;tags=trippy,indie
+English|Time (You and I)|-|calm,romance|2|beach,gf-drive|3|3|male|||artist=Khruangbin;film=Mordechai;tags=trippy,indie
+English|White Gloves|-|calm,reflective|2|focus,sleep|2|2|none|||artist=Khruangbin;film=Con Todo El Mundo;tags=trippy,indie
+English|Pink Matter|-|reflective,calm|3|drinks-late,focus|3|3|male|||artist=Frank Ocean;film=Channel Orange;tags=trippy
+English|Thinkin Bout You|-|longing,romance|2|gf-missing,drinks-late|4|5|male|||artist=Frank Ocean;film=Channel Orange;tags=indie
+English|Nights|-|reflective,calm|3|drive-solo,drinks-late|3|4|male|||artist=Frank Ocean;film=Blonde;tags=trippy
+English|Pyramids|-|reflective,longing|3|drive-solo,drinks-late|2|3|male|||artist=Frank Ocean;film=Channel Orange;tags=trippy
+English|Apocalypse Dreams|-|calm,reflective|3|drive-solo,focus|2|3|male|||artist=Tame Impala;film=Lonerism;tags=trippy
+English|Eventually|-|heartbreak,reflective|3|rain,drive-solo|3|3|male|||artist=Tame Impala;film=Currents;tags=trippy
+English|New Person, Same Old Mistakes|-|reflective,longing|3|drive-solo,rain|3|4|male|||artist=Tame Impala;film=Currents;tags=trippy
+English|Borderline|-|romance,calm|3|drive-solo,beach|3|4|male|||artist=Tame Impala;film=The Slow Rush;tags=trippy
+English|Lost in Yesterday|-|nostalgia,reflective|3|drive-solo,train|3|4|male|||artist=Tame Impala;film=The Slow Rush;tags=trippy
+English|Crush|-|romance,longing|1|gf-missing,sleep|3|3|male|||artist=Cigarettes After Sex;film=Cry;tags=indie
+English|Dreaming of You|-|romance,calm|1|gf-intimate,rain|3|3|male|||artist=Cigarettes After Sex;film=X's;tags=indie
+English|Do I Wanna Know?|-|longing,reflective|3|drive-solo,drinks-late|4|5|male|||artist=Arctic Monkeys;film=AM;tags=indie
+English|505|-|longing,nostalgia|3|drive-solo,drinks-late|4|5|male|||artist=Arctic Monkeys;film=Favourite Worst Nightmare;tags=indie
+English|Fluorescent Adolescent|-|nostalgia,happy|4|drive-group,house-party|5|5|male|||artist=Arctic Monkeys;film=Favourite Worst Nightmare;tags=indie
+English|Arabella|-|mass,romance|3|drive-solo,gf-drive|3|4|male|||artist=Arctic Monkeys;film=AM;tags=indie
+English|Cornerstone|-|nostalgia,longing|2|drive-solo,drinks-late|4|4|male|||artist=Arctic Monkeys;film=Humbug;tags=indie
+English|Die for You|-|romance,longing|3|gf-drive,drinks-late|4|5|male|||artist=The Weeknd;film=Starboy;tags=viral
+English|Often|-|longing,dance|3|drinks-late,gf-intimate|3|4|male|||artist=The Weeknd;film=Beauty Behind the Madness;tags=trippy
+English|Out of Time|-|nostalgia,romance|3|drive-solo,gf-missing|3|3|male|||artist=The Weeknd;film=Dawn FM;tags=synthwave
+English|Take My Breath|-|dance,romance|4|drive-solo,drinks-peak|3|4|male|||artist=The Weeknd;film=Dawn FM;tags=synthwave
+English|Instant Crush|-|nostalgia,romance|3|drive-solo,train|4|5|duet|||artist=Daft Punk;film=Random Access Memories;tags=edm
+English|Something About Us|-|romance,calm|2|gf-intimate,drinks-late|3|4|male|||artist=Daft Punk;film=Discovery;tags=edm
+English|Digital Love|-|romance,nostalgia|3|drive-solo,gf-drive|4|5|male|||artist=Daft Punk;film=Discovery;tags=edm
+English|Veridis Quo|-|reflective,calm|2|focus,train|2|4|none|||artist=Daft Punk;film=Discovery;tags=edm
+English|Technologic|-|dance|5|gym,house-party|4|4|male|||artist=Daft Punk;film=Human After All;tags=edm
+English|Ocean Eyes|-|romance,calm|2|gf-intimate,sleep|3|4|female|||artist=Billie Eilish;film=Dont Smile at Me;tags=indie
+English|When the Party's Over|-|heartbreak,reflective|1|rain,sleep|3|4|female|||artist=Billie Eilish;film=When We All Fall Asleep, Where Do We Go?;tags=indie
+English|Lovely|-|heartbreak,calm|1|rain,sleep|3|5|duet|||artist=Billie Eilish & Khalid;film=Lovely;tags=indie
+English|Everything I Wanted|-|reflective,longing|2|rain,drive-solo|3|4|female|||artist=Billie Eilish;film=Everything I Wanted;tags=indie
+English|Young and Beautiful|-|nostalgia,romance|2|gf-missing,drinks-late|4|5|female|||artist=Lana Del Rey;film=Born to Die;tags=indie
+English|Born to Die|-|longing,reflective|2|drive-solo,drinks-late|4|5|female|||artist=Lana Del Rey;film=Born to Die;tags=indie
+English|West Coast|-|romance,longing|3|drive-solo,beach|3|4|female|||artist=Lana Del Rey;film=Ultraviolence;tags=indie
+English|Demons|-|reflective,longing|3|drive-solo,bonfire|5|5|male|||artist=Imagine Dragons;film=Night Visions;tags=indie
+English|Radioactive|-|mass,dance|4|gym,drive-solo|4|5|male|||artist=Imagine Dragons;film=Night Visions;tags=indie
+English|Believer|-|mass,dance|4|gym,drive-group|5|5|male|||artist=Imagine Dragons;film=Evolve;tags=indie
+English|Sparks|-|romance,calm|2|gf-intimate,sleep|3|4|male|||artist=Coldplay;film=Parachutes;tags=indie
+English|Magic|-|romance,calm|2|gf-drive,drive-solo|4|4|male|||artist=Coldplay;film=Ghost Stories;tags=indie
+English|Midnight|-|calm,reflective|2|sleep,focus|2|3|male|||artist=Coldplay;film=Ghost Stories;tags=trippy

@@ -441,69 +441,6 @@
   "vibe": "melody"
  },
  {
-  "id": "en-jeevan-theri",
-  "title": "En Jeevan",
-  "native": null,
-  "lang": "Tamil",
-  "langNote": null,
-  "kind": "film",
-  "film": "Theri",
-  "year": null,
-  "singers": [
-   "Hariharan",
-   "Saindhavi",
-   "Vaikom Vijayalakshmi"
-  ],
-  "md": [],
-  "lyricists": [
-   "Na. Muthukumar"
-  ],
-  "heroes": [
-   "Vijay"
-  ],
-  "heroines": [
-   "Samantha Ruth Prabhu",
-   "Amy Jackson"
-  ],
-  "director": null,
-  "moods": [
-   "romantic"
-  ],
-  "energy": 2,
-  "tempo": "slow",
-  "scenes": [
-   "parents",
-   "gf-intimate",
-   "river"
-  ],
-  "avoid": [],
-  "sing": 4,
-  "familiar": 4,
-  "vocal": "male",
-  "oneoff": null,
-  "apple": null,
-  "ms": null,
-  "work": null,
-  "tags": [
-   "artist-best"
-  ],
-  "why": "One of the best-known songs of G. V. Prakash Kumar (2016)",
-  "deity": null,
-  "genre": null,
-  "check": "verified",
-  "src": [
-   "https://en.wikipedia.org/wiki/Theri_(soundtrack)",
-   "https://en.wikipedia.org/wiki/Theri"
-  ],
-  "note": null,
-  "era": null,
-  "decade": null,
-  "theme": "family",
-  "mood": "romantic",
-  "mood2": null,
-  "vibe": "melody"
- },
- {
   "id": "onnum-puriyala-kumki",
   "title": "Onnum Puriyala",
   "native": null,
@@ -2120,6 +2057,61 @@
   "theme": null,
   "mood": "romantic",
   "mood2": "peaceful",
+  "vibe": "melody"
+ },
+ {
+  "id": "dhinam-dhinam-mugavari",
+  "title": "Dhinam Dhinam",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Mugavari",
+  "year": 1983,
+  "singers": [
+   "S.P. Balasubrahmanyam"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Ajith Kumar"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "happy",
+   "romantic"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/dhinam-dhinam/1338743814?i=1338743957",
+  "ms": 279640,
+  "work": null,
+  "tags": [
+   "throwback"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/dhinam-dhinam/1338743814?i=1338743957"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Thangaikkor Geetham).",
+  "era": "1980s",
+  "decade": "1980s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": "romantic",
   "vibe": "melody"
  },
  {
@@ -7964,6 +7956,68 @@
   "vibe": "melody"
  },
  {
+  "id": "kadhal-sadugudu-alaipayuthey",
+  "title": "Kadhal Sadugudu",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Alaipayuthey",
+  "year": 2000,
+  "singers": [
+   "S. P. B. Charan",
+   "Naveen"
+  ],
+  "md": [
+   "A. R. Rahman"
+  ],
+  "lyricists": [],
+  "heroes": [
+   "R. Madhavan"
+  ],
+  "heroines": [
+   "Shalini"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "romantic",
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drive-group"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/kadhal-sadugudu/1338740582?i=1338741014",
+  "ms": 275587,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Alaipayuthey_(soundtrack)",
+   "https://en.wikipedia.org/wiki/Alaipayuthey",
+   "https://music.apple.com/in/album/kadhal-sadugudu/1338740582?i=1338741014"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Alaipayuthey).",
+  "era": "2000s",
+  "decade": "2000s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "happy",
+  "vibe": "melody"
+ },
+ {
   "id": "kaatre-en-vaasal-rhythm",
   "title": "Kaatre En Vaasal",
   "native": null,
@@ -8271,67 +8325,6 @@
   "mood": "happy",
   "mood2": "nostalgic",
   "vibe": "folk"
- },
- {
-  "id": "kadhal-sadugudu-alaipayuthey",
-  "title": "Kadhal Sadugudu",
-  "native": null,
-  "lang": "Tamil",
-  "langNote": null,
-  "kind": "film",
-  "film": "Alaipayuthey",
-  "year": 2000,
-  "singers": [
-   "S. P. B. Charan",
-   "Naveen"
-  ],
-  "md": [
-   "A. R. Rahman"
-  ],
-  "lyricists": [],
-  "heroes": [
-   "R. Madhavan"
-  ],
-  "heroines": [
-   "Shalini"
-  ],
-  "director": "Mani Ratnam",
-  "moods": [
-   "romantic",
-   "happy"
-  ],
-  "energy": 3,
-  "tempo": "mid",
-  "scenes": [
-   "gf-drive",
-   "drive-group"
-  ],
-  "avoid": [],
-  "sing": 5,
-  "familiar": 5,
-  "vocal": "male",
-  "oneoff": null,
-  "apple": null,
-  "ms": null,
-  "work": null,
-  "tags": [
-   "singalong"
-  ],
-  "why": null,
-  "deity": null,
-  "genre": null,
-  "check": "verified",
-  "src": [
-   "https://en.wikipedia.org/wiki/Alaipayuthey_(soundtrack)",
-   "https://en.wikipedia.org/wiki/Alaipayuthey"
-  ],
-  "note": null,
-  "era": "2000s",
-  "decade": "2000s",
-  "theme": null,
-  "mood": "romantic",
-  "mood2": "happy",
-  "vibe": "melody"
  },
  {
   "id": "evano-oruvan-alaipayuthey",
@@ -10101,6 +10094,59 @@
   "vibe": "dance"
  },
  {
+  "id": "annakili-kadhal-kottai",
+  "title": "Annakili",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Kadhal Kottai",
+  "year": 2004,
+  "singers": [
+   "Jassie Gift"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Ajith Kumar"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/annakili-from-4-students/840506433?i=840506513",
+  "ms": 255721,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/annakili-from-4-students/840506433?i=840506513"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: \"Enakke Enakkaa\" Love Songs).",
+  "era": "2000s",
+  "decade": "2000s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "happy",
+  "vibe": "melody"
+ },
+ {
   "id": "arjunaru-villu-ghilli",
   "title": "Arjunaru Villu",
   "native": null,
@@ -10561,6 +10607,73 @@
   }
  },
  {
+  "id": "devuda-devuda-chandramukhi",
+  "title": "Devuda Devuda",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Chandramukhi",
+  "year": 2005,
+  "singers": [
+   "S.P. Balasubrahmanyam",
+   "Bhuvanachandra"
+  ],
+  "md": [
+   "Vidyasagar"
+  ],
+  "lyricists": [],
+  "heroes": [
+   "Rajinikanth"
+  ],
+  "heroines": [
+   "Nayanthara"
+  ],
+  "director": "P. Vasu",
+  "moods": [
+   "happy",
+   "party"
+  ],
+  "energy": 4,
+  "tempo": "fast",
+  "scenes": [
+   "drive-group",
+   "house-party",
+   "gf-drive"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/devuda-devuda/1495008685?i=1495008694",
+  "ms": 316773,
+  "work": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "One of the best-known songs of Vidyasagar (2005)",
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/devuda-devuda/1495008685?i=1495008694",
+   "https://en.wikipedia.org/wiki/Chandramukhi"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Chandramukhi).",
+  "era": "2000s",
+  "decade": "2000s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": "party",
+  "vibe": "melody"
+ },
+ {
   "id": "kaatril-varum-geethame-oru-naal-oru-kanavu",
   "title": "Kaatril Varum Geethame",
   "native": null,
@@ -10754,72 +10867,6 @@
   "mood": "party",
   "mood2": "happy",
   "vibe": "dance"
- },
- {
-  "id": "devuda-devuda-chandramukhi",
-  "title": "Devuda Devuda",
-  "native": null,
-  "lang": "Tamil",
-  "langNote": null,
-  "kind": "film",
-  "film": "Chandramukhi",
-  "year": 2005,
-  "singers": [
-   "S.P. Balasubrahmanyam",
-   "Bhuvanachandra"
-  ],
-  "md": [
-   "Vidyasagar"
-  ],
-  "lyricists": [],
-  "heroes": [
-   "Rajinikanth"
-  ],
-  "heroines": [
-   "Nayanthara"
-  ],
-  "director": "P. Vasu",
-  "moods": [
-   "happy",
-   "party"
-  ],
-  "energy": 4,
-  "tempo": "fast",
-  "scenes": [
-   "drive-group",
-   "house-party"
-  ],
-  "avoid": [
-   "sleep",
-   "gf-intimate",
-   "meditation",
-   "focus"
-  ],
-  "sing": 3,
-  "familiar": 3,
-  "vocal": "male",
-  "oneoff": null,
-  "apple": "https://music.apple.com/in/album/devuda-devuda/1495008685?i=1495008694",
-  "ms": 316773,
-  "work": null,
-  "tags": [
-   "artist-best"
-  ],
-  "why": "One of the best-known songs of Vidyasagar (2005)",
-  "deity": null,
-  "genre": null,
-  "check": "catalogue",
-  "src": [
-   "https://music.apple.com/in/album/devuda-devuda/1495008685?i=1495008694",
-   "https://en.wikipedia.org/wiki/Chandramukhi"
-  ],
-  "note": "Singers and year from the Apple Music catalogue (album: Chandramukhi).",
-  "era": "2000s",
-  "decade": "2000s",
-  "theme": null,
-  "mood": "happy",
-  "mood2": "party",
-  "vibe": "melody"
  },
  {
   "id": "iyengaru-veetu-azhage-anniyan",
@@ -11458,6 +11505,66 @@
   "mood": "romantic",
   "mood2": "peaceful",
   "vibe": "melody"
+ },
+ {
+  "id": "dole-dole-pokkiri",
+  "title": "Dole Dole",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Pokkiri",
+  "year": 2006,
+  "singers": [
+   "Ranjith",
+   "Suchitra"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Vijay"
+  ],
+  "heroines": [
+   "Asin"
+  ],
+  "director": null,
+  "moods": [
+   "party"
+  ],
+  "energy": 4,
+  "tempo": "fast",
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/dole-dole/928959259?i=928959268",
+  "ms": 281457,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/dole-dole/928959259?i=928959268"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Pokiri).",
+  "era": "2000s",
+  "decade": "2000s",
+  "theme": null,
+  "mood": "party",
+  "mood2": null,
+  "vibe": "dance"
  },
  {
   "id": "manjal-veyil-vettaiyaadu-vilaiyaadu",
@@ -12546,6 +12653,63 @@
   "theme": null,
   "mood": "romantic",
   "mood2": null,
+  "vibe": "melody"
+ },
+ {
+  "id": "oh-shanthi-shanthi-vaaranam-aayiram",
+  "title": "Oh Shanthi Shanthi",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Vaaranam Aayiram",
+  "year": 2008,
+  "singers": [
+   "Clinton",
+   "Harris Jayaraj",
+   "S.P. Charan"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Suriya"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "longing"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/oh-shanthi-shanthi/293939954?i=293940105",
+  "ms": 183533,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/oh-shanthi-shanthi/293939954?i=293940105"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Vaaranam Aayiram).",
+  "era": "2000s",
+  "decade": "2000s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "longing",
   "vibe": "melody"
  },
  {
@@ -14148,6 +14312,63 @@
    "https://en.wikipedia.org/wiki/Hosanna_(A._R._Rahman_song)"
   ],
   "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "happy",
+  "vibe": "melody"
+ },
+ {
+  "id": "kaadhal-vandhaalae-singam",
+  "title": "Kaadhal Vandhaalae",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Singam",
+  "year": 2010,
+  "singers": [
+   "Baba Sehgal",
+   "Devi Sri Prasad",
+   "Priyadarshini"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Suriya"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/kadhal-vandhale/371901070?i=371901114",
+  "ms": 262040,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/kadhal-vandhale/371901070?i=371901114"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Singam).",
   "era": "2010s",
   "decade": "2010s",
   "theme": null,
@@ -17875,6 +18096,126 @@
   "vibe": "melody"
  },
  {
+  "id": "adadaa-arrambame-arrambam",
+  "title": "Adadaa Arrambame",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Arrambam",
+  "year": 2013,
+  "singers": [
+   "Yuvan Shankar Raja",
+   "Shankar Mahadevan"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Ajith Kumar"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "pumped",
+   "happy"
+  ],
+  "energy": 4,
+  "tempo": "fast",
+  "scenes": [
+   "drive-group",
+   "gym",
+   "bike"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/adadada-arrambame/700555907?i=700555948",
+  "ms": 227000,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/adadada-arrambame/700555907?i=700555948"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Arrambam).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "pumped",
+  "mood2": "happy",
+  "vibe": "anthem"
+ },
+ {
+  "id": "stylish-thamizhachi-arrambam",
+  "title": "Stylish Thamizhachi",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Arrambam",
+  "year": 2013,
+  "singers": [
+   "Yuvan Shankar Raja",
+   "M.M. Manasi",
+   "Rubba Bend.Psycho Unit"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Ajith Kumar"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "happy"
+  ],
+  "energy": 4,
+  "tempo": "fast",
+  "scenes": [
+   "gf-drive",
+   "drive-group"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/stylish-thamizhachi/700555907?i=700555957",
+  "ms": 264387,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/stylish-thamizhachi/700555907?i=700555957"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Arrambam).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "happy",
+  "vibe": "melody"
+ },
+ {
   "id": "oh-penne-vanakkam-chennai",
   "title": "Oh Penne",
   "native": null,
@@ -19588,6 +19929,117 @@
   "vibe": "indie"
  },
  {
+  "id": "mazhai-vara-pogudhae-yennai-arindhaal",
+  "title": "Mazhai Vara Pogudhae",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Yennai Arindhaal",
+  "year": 2015,
+  "singers": [
+   "Harris Jayaraj",
+   "Karthik",
+   "Emcee Jesz"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Ajith Kumar"
+  ],
+  "heroines": [
+   "Trisha"
+  ],
+  "director": null,
+  "moods": [
+   "romantic",
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "rain",
+   "gf-intimate",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/mazhai-vara-pogudhae/954197278?i=954197284",
+  "ms": 342548,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/mazhai-vara-pogudhae/954197278?i=954197284"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Yennai Arindhaal).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "peaceful",
+  "vibe": "melody"
+ },
+ {
+  "id": "veera-vinayaka-vedalam",
+  "title": "Veera Vinayaka",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Vedalam",
+  "year": 2015,
+  "singers": [
+   "Anirudh Ravichander",
+   "Vishal Dadlani"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Ajith Kumar"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "pumped"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/veera-vinayaka/1048167137?i=1048167143",
+  "ms": 262528,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/veera-vinayaka/1048167137?i=1048167143"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Vedalam).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "pumped",
+  "mood2": null,
+  "vibe": "anthem"
+ },
+ {
   "id": "ennai-maatrum-kadhale-naanum-rowdy-dhaan",
   "title": "Ennai Maatrum Kadhale",
   "native": null,
@@ -20944,6 +21396,182 @@
   "vibe": "indie"
  },
  {
+  "id": "en-jeevan-theri",
+  "title": "En Jeevan",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Theri",
+  "year": 2016,
+  "singers": [
+   "Hariharan",
+   "Saindhavi",
+   "Vaikom Vijayalakshmi"
+  ],
+  "md": [],
+  "lyricists": [
+   "Na. Muthukumar"
+  ],
+  "heroes": [
+   "Vijay"
+  ],
+  "heroines": [
+   "Samantha Ruth Prabhu",
+   "Amy Jackson"
+  ],
+  "director": null,
+  "moods": [
+   "romantic",
+   "longing"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "parents",
+   "gf-intimate",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/en-jeevan/1094178794?i=1094178854",
+  "ms": 320235,
+  "work": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "One of the best-known songs of G. V. Prakash Kumar (2016)",
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Theri_(soundtrack)",
+   "https://en.wikipedia.org/wiki/Theri",
+   "https://music.apple.com/in/album/en-jeevan/1094178794?i=1094178854"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Theri).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": "family",
+  "mood": "romantic",
+  "mood2": "longing",
+  "vibe": "melody"
+ },
+ {
+  "id": "chella-kutti-theri",
+  "title": "Chella Kutti",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Theri",
+  "year": 2016,
+  "singers": [
+   "Vijay",
+   "Neeti Mohan"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Vijay"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "parents",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/chella-kutti/1094178794?i=1094178947",
+  "ms": 290603,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/chella-kutti/1094178794?i=1094178947"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Theri).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": "family",
+  "mood": "happy",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
+  "id": "naan-un-24",
+  "title": "Naan Un",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "24",
+  "year": 2016,
+  "singers": [
+   "A. R. Rahman",
+   "Arijit Singh",
+   "Chinmayi Sripada",
+   "Madhan Karky"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Suriya"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/naan-un/1842073965?i=1842073968",
+  "ms": 288360,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/naan-un/1842073965?i=1842073968"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: 24).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "peaceful",
+  "vibe": "melody"
+ },
+ {
   "id": "jithu-jilladi-theri",
   "title": "Jithu Jilladi",
   "native": null,
@@ -21322,6 +21950,65 @@
    "https://en.wikipedia.org/wiki/Remo_%28film%29"
   ],
   "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "happy",
+  "vibe": "melody"
+ },
+ {
+  "id": "endhira-logathu-sundariye-2-0",
+  "title": "Endhira Logathu Sundariye",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "2.0",
+  "year": 2017,
+  "singers": [
+   "A. R. Rahman",
+   "Sid Sriram",
+   "Shashaa Tirupati"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Rajinikanth"
+  ],
+  "heroines": [
+   "Amy Jackson"
+  ],
+  "director": null,
+  "moods": [
+   "romantic",
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/endhira-logathu-sundariye-from-2-0/1702921733?i=1702921735",
+  "ms": 329504,
+  "work": null,
+  "tags": [
+   "duet"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/endhira-logathu-sundariye-from-2-0/1702921733?i=1702921735"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: 2.0).",
   "era": "2010s",
   "decade": "2010s",
   "theme": null,
@@ -22420,6 +23107,130 @@
   "mood": "party",
   "mood2": "happy",
   "vibe": "indie"
+ },
+ {
+  "id": "vaaney-vaaney-viswasam",
+  "title": "Vaaney Vaaney",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Viswasam",
+  "year": 2018,
+  "singers": [
+   "Hariharan"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Ajith Kumar"
+  ],
+  "heroines": [
+   "Nayanthara"
+  ],
+  "director": null,
+  "moods": [
+   "romantic",
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/vaaney-vaaney/1801138887?i=1801138896",
+  "ms": 284753,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/vaaney-vaaney/1801138887?i=1801138896"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Viswasam).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "peaceful",
+  "vibe": "melody"
+ },
+ {
+  "id": "semma-weight-kaala",
+  "title": "Semma Weight",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Kaala",
+  "year": 2018,
+  "singers": [
+   "Harihara Sudhan",
+   "Santhosh Narayanan",
+   "Arunraja Kamaraj",
+   "Dope Daddy"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Rajinikanth"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "pumped"
+  ],
+  "energy": 4,
+  "tempo": "fast",
+  "scenes": [
+   "drive-solo",
+   "gym"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/semma-weightu/1702949721?i=1702949722",
+  "ms": 298387,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/semma-weightu/1702949721?i=1702949722"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Kaala).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "pumped",
+  "mood2": null,
+  "vibe": "anthem",
+  "more": {
+   "singers": [
+    "Stony Psyko",
+    "MC Mawali"
+   ]
+  }
  },
  {
   "id": "mazhai-kuruvi-chekka-chivantha-vaanam",
@@ -23577,6 +24388,131 @@
   "vibe": "rap"
  },
  {
+  "id": "verithanam-bigil",
+  "title": "Verithanam",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Bigil",
+  "year": 2019,
+  "singers": [
+   "Vijay"
+  ],
+  "md": [
+   "A. R. Rahman"
+  ],
+  "lyricists": [
+   "Vivek"
+  ],
+  "heroes": [
+   "Vijay"
+  ],
+  "heroines": [
+   "Nayanthara"
+  ],
+  "director": "Atlee",
+  "moods": [
+   "pumped"
+  ],
+  "energy": 5,
+  "tempo": "fast",
+  "scenes": [
+   "gym",
+   "house-party",
+   "drive-group"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/verithanam/1480710136?i=1480710139",
+  "ms": 245840,
+  "work": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "One of the best-known songs of A. R. Rahman (2019)",
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Bigil_(soundtrack)",
+   "https://en.wikipedia.org/wiki/Bigil",
+   "https://music.apple.com/in/album/verithanam/1480710136?i=1480710139"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Bigil).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "pumped",
+  "mood2": null,
+  "vibe": "anthem"
+ },
+ {
+  "id": "dumm-dumm-darbar",
+  "title": "Dumm Dumm",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Darbar",
+  "year": 2019,
+  "singers": [
+   "Nakash Aziz"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Rajinikanth"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "party"
+  ],
+  "energy": 4,
+  "tempo": "fast",
+  "scenes": [
+   "drive-group",
+   "drinks-peak"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/dumm-dumm/1705392404?i=1705392578",
+  "ms": 272500,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/dumm-dumm/1705392404?i=1705392578"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Darbar).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "party",
+  "mood2": null,
+  "vibe": "dance"
+ },
+ {
   "id": "singappenney-bigil",
   "title": "Singappenney",
   "native": null,
@@ -23902,73 +24838,6 @@
   "src": [
    "https://en.wikipedia.org/wiki/Viswasam_(soundtrack)",
    "https://en.wikipedia.org/wiki/Viswasam"
-  ],
-  "note": null,
-  "era": "2010s",
-  "decade": "2010s",
-  "theme": null,
-  "mood": "pumped",
-  "mood2": null,
-  "vibe": "anthem"
- },
- {
-  "id": "verithanam-bigil",
-  "title": "Verithanam",
-  "native": null,
-  "lang": "Tamil",
-  "langNote": null,
-  "kind": "film",
-  "film": "Bigil",
-  "year": 2019,
-  "singers": [
-   "Vijay"
-  ],
-  "md": [
-   "A. R. Rahman"
-  ],
-  "lyricists": [
-   "Vivek"
-  ],
-  "heroes": [
-   "Vijay"
-  ],
-  "heroines": [
-   "Nayanthara"
-  ],
-  "director": "Atlee",
-  "moods": [
-   "pumped"
-  ],
-  "energy": 5,
-  "tempo": "fast",
-  "scenes": [
-   "gym",
-   "house-party",
-   "drive-group"
-  ],
-  "avoid": [
-   "sleep",
-   "gf-intimate",
-   "meditation",
-   "focus"
-  ],
-  "sing": 4,
-  "familiar": 4,
-  "vocal": "male",
-  "oneoff": null,
-  "apple": null,
-  "ms": null,
-  "work": null,
-  "tags": [
-   "artist-best"
-  ],
-  "why": "One of the best-known songs of A. R. Rahman (2019)",
-  "deity": null,
-  "genre": null,
-  "check": "verified",
-  "src": [
-   "https://en.wikipedia.org/wiki/Bigil_(soundtrack)",
-   "https://en.wikipedia.org/wiki/Bigil"
   ],
   "note": null,
   "era": "2010s",
@@ -25381,6 +26250,176 @@
   "vibe": "indie"
  },
  {
+  "id": "naanga-vera-maari-valimai",
+  "title": "Naanga Vera Maari",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Valimai",
+  "year": 2021,
+  "singers": [
+   "Yuvan Shankar Raja",
+   "Anurag Kulkarni"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Ajith Kumar"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "pumped"
+  ],
+  "energy": 5,
+  "tempo": "fast",
+  "scenes": [
+   "gym",
+   "bike",
+   "drive-group"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/naanga-vera-maari/1602946393?i=1602946395",
+  "ms": 254345,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/naanga-vera-maari/1602946393?i=1602946395"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Valimai).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "pumped",
+  "mood2": null,
+  "vibe": "anthem"
+ },
+ {
+  "id": "mother-song-valimai",
+  "title": "Mother Song",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Valimai",
+  "year": 2021,
+  "singers": [
+   "Yuvan Shankar Raja",
+   "Sid Sriram",
+   "Vignesh Shivan"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Ajith Kumar"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "parents",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/mother-song/1602946393?i=1602946398",
+  "ms": 241846,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/mother-song/1602946393?i=1602946398"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Valimai).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": "family",
+  "mood": "reflective",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
+  "id": "yaar-ivan-sulthan",
+  "title": "Yaar Ivan",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Sulthan",
+  "year": 2021,
+  "singers": [
+   "Sakthisree Gopalan",
+   "Siva."
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Karthi"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/yaar-ivan-from-oomai-sennaai/1592711878?i=1592711882",
+  "ms": 235304,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/yaar-ivan-from-oomai-sennaai/1592711878?i=1592711882"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Yaar Ivan).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "happy",
+  "vibe": "melody"
+ },
+ {
   "id": "vaathi-raid-master",
   "title": "Vaathi Raid",
   "native": null,
@@ -26517,6 +27556,120 @@
   "mood": "romantic",
   "mood2": "happy",
   "vibe": "indie"
+ },
+ {
+  "id": "gangsta-thunivu",
+  "title": "Gangsta",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Thunivu",
+  "year": 2022,
+  "singers": [
+   "Ghibran",
+   "Shabir Sulthan"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Ajith Kumar"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "pumped"
+  ],
+  "energy": 4,
+  "tempo": "fast",
+  "scenes": [
+   "drive-solo",
+   "gym"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/gangstaa/1661464367?i=1661464370",
+  "ms": 200938,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/gangstaa/1661464367?i=1661464370"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Thunivu).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "pumped",
+  "mood2": null,
+  "vibe": "anthem"
+ },
+ {
+  "id": "vaadi-vaadi-thirupaachi",
+  "title": "Vaadi Vaadi",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Thirupaachi",
+  "year": 2022,
+  "singers": [
+   "Sunitha Sarathy",
+   "Harris Jayaraj",
+   "Ravi G",
+   "Nicholas Samuel"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Vijay"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/vaadi-vaadi-from-think-originals/1632250435?i=1632250449",
+  "ms": 224992,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/vaadi-vaadi-from-think-originals/1632250435?i=1632250449"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Vaadi Vaadi).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "happy",
+  "vibe": "melody"
  },
  {
   "id": "ennai-vittu-love-today",
@@ -27797,6 +28950,255 @@
   "vibe": "chill"
  },
  {
+  "id": "kasethan-kadavulada-thunivu",
+  "title": "Kasethan Kadavulada",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Thunivu",
+  "year": 2023,
+  "singers": [
+   "Vaisagh",
+   "Manju Warrier",
+   "Ghibran"
+  ],
+  "md": [
+   "Ghibran"
+  ],
+  "lyricists": [
+   "Vaisagh"
+  ],
+  "heroes": [
+   "Ajith Kumar"
+  ],
+  "heroines": [],
+  "director": "H. Vinoth",
+  "moods": [
+   "pumped"
+  ],
+  "energy": 4,
+  "tempo": "fast",
+  "scenes": [
+   "drinks-peak",
+   "house-party"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/kasethan-kadavulada/1661464367?i=1661464369",
+  "ms": 188053,
+  "work": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "One of the best-known songs of Ghibran (2023)",
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Thunivu",
+   "https://music.apple.com/in/album/kasethan-kadavulada/1661464367?i=1661464369"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Thunivu).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "pumped",
+  "mood2": null,
+  "vibe": "anthem"
+ },
+ {
+  "id": "venmathi-venmathiye-minnale",
+  "title": "Venmathi Venmathiye",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Minnale",
+  "year": 2023,
+  "singers": [
+   "Tippu",
+   "Harris Jayaraj",
+   "Vaali"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Vijay"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/venmathi-venmathiye-from-minnalae-trap-mix/1694873425?i=1694873428",
+  "ms": 167205,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/venmathi-venmathiye-from-minnalae-trap-mix/1694873425?i=1694873428"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Venmathi Venmathiye).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "peaceful",
+  "vibe": "melody"
+ },
+ {
+  "id": "soul-of-varisu-varisu",
+  "title": "Soul of Varisu",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Varisu",
+  "year": 2023,
+  "singers": [
+   "K. S. Chithra"
+  ],
+  "md": [
+   "S. Thaman"
+  ],
+  "lyricists": [
+   "Vivek"
+  ],
+  "heroes": [
+   "Vijay"
+  ],
+  "heroines": [],
+  "director": "Vamshi Paidipally",
+  "moods": [
+   "reflective"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "parents",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/soul-of-varisu/1661423849?i=1661423854",
+  "ms": 127135,
+  "work": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "One of the best-known songs of Anirudh Ravichander (2023)",
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Varisu_(soundtrack)",
+   "https://en.wikipedia.org/wiki/Varisu",
+   "https://music.apple.com/in/album/soul-of-varisu/1661423849?i=1661423854"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Varisu).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": "family",
+  "mood": "reflective",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
+  "id": "badass-leo",
+  "title": "Badass",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Leo",
+  "year": 2023,
+  "singers": [
+   "Anirudh Ravichander"
+  ],
+  "md": [
+   "Anirudh Ravichander"
+  ],
+  "lyricists": [
+   "Vishnu Edavan"
+  ],
+  "heroes": [
+   "Vijay"
+  ],
+  "heroines": [],
+  "director": "Lokesh Kanagaraj",
+  "moods": [
+   "pumped"
+  ],
+  "energy": 5,
+  "tempo": "fast",
+  "scenes": [
+   "gym",
+   "drive-group",
+   "drinks-peak"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/badass/1712662870?i=1712663156",
+  "ms": 229677,
+  "work": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "One of the best-known songs of Anirudh Ravichander (2023)",
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Leo_(soundtrack)",
+   "https://en.wikipedia.org/wiki/Leo_(2023_Indian_film)",
+   "https://music.apple.com/in/album/badass/1712662870?i=1712663156"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Leo).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "pumped",
+  "mood2": null,
+  "vibe": "anthem"
+ },
+ {
   "id": "nee-singam-dhan-pathu-thala",
   "title": "Nee Singam Dhan",
   "native": null,
@@ -28183,70 +29585,6 @@
   "vibe": "anthem"
  },
  {
-  "id": "badass-leo",
-  "title": "Badass",
-  "native": null,
-  "lang": "Tamil",
-  "langNote": null,
-  "kind": "film",
-  "film": "Leo",
-  "year": 2023,
-  "singers": [
-   "Anirudh Ravichander"
-  ],
-  "md": [
-   "Anirudh Ravichander"
-  ],
-  "lyricists": [
-   "Vishnu Edavan"
-  ],
-  "heroes": [
-   "Vijay"
-  ],
-  "heroines": [],
-  "director": "Lokesh Kanagaraj",
-  "moods": [
-   "pumped"
-  ],
-  "energy": 5,
-  "tempo": "fast",
-  "scenes": [
-   "gym",
-   "drive-group"
-  ],
-  "avoid": [
-   "sleep",
-   "gf-intimate",
-   "meditation",
-   "focus"
-  ],
-  "sing": 3,
-  "familiar": 4,
-  "vocal": "male",
-  "oneoff": null,
-  "apple": null,
-  "ms": null,
-  "work": null,
-  "tags": [
-   "artist-best"
-  ],
-  "why": "One of the best-known songs of Anirudh Ravichander (2023)",
-  "deity": null,
-  "genre": null,
-  "check": "verified",
-  "src": [
-   "https://en.wikipedia.org/wiki/Leo_(soundtrack)",
-   "https://en.wikipedia.org/wiki/Leo_(2023_Indian_film)"
-  ],
-  "note": null,
-  "era": "2020s",
-  "decade": "2020s",
-  "theme": null,
-  "mood": "pumped",
-  "mood2": null,
-  "vibe": "anthem"
- },
- {
   "id": "hayyoda-jawan",
   "title": "Hayyoda",
   "native": null,
@@ -28309,65 +29647,6 @@
   "theme": null,
   "mood": "romantic",
   "mood2": "peaceful",
-  "vibe": "melody"
- },
- {
-  "id": "soul-of-varisu-varisu",
-  "title": "Soul of Varisu",
-  "native": null,
-  "lang": "Tamil",
-  "langNote": null,
-  "kind": "film",
-  "film": "Varisu",
-  "year": 2023,
-  "singers": [
-   "K. S. Chithra"
-  ],
-  "md": [
-   "S. Thaman"
-  ],
-  "lyricists": [
-   "Vivek"
-  ],
-  "heroes": [
-   "Vijay"
-  ],
-  "heroines": [],
-  "director": "Vamshi Paidipally",
-  "moods": [
-   "reflective"
-  ],
-  "energy": 2,
-  "tempo": "slow",
-  "scenes": [
-   "parents",
-   "river"
-  ],
-  "avoid": [],
-  "sing": 3,
-  "familiar": 4,
-  "vocal": "female",
-  "oneoff": null,
-  "apple": null,
-  "ms": null,
-  "work": null,
-  "tags": [
-   "artist-best"
-  ],
-  "why": "One of the best-known songs of Anirudh Ravichander (2023)",
-  "deity": null,
-  "genre": null,
-  "check": "verified",
-  "src": [
-   "https://en.wikipedia.org/wiki/Varisu_(soundtrack)",
-   "https://en.wikipedia.org/wiki/Varisu"
-  ],
-  "note": null,
-  "era": "2020s",
-  "decade": "2020s",
-  "theme": "family",
-  "mood": "reflective",
-  "mood2": null,
   "vibe": "melody"
  },
  {
@@ -28562,71 +29841,6 @@
   "mood": "romantic",
   "mood2": "peaceful",
   "vibe": "folk"
- },
- {
-  "id": "kasethan-kadavulada-thunivu",
-  "title": "Kasethan Kadavulada",
-  "native": null,
-  "lang": "Tamil",
-  "langNote": null,
-  "kind": "film",
-  "film": "Thunivu",
-  "year": 2023,
-  "singers": [
-   "Vaisagh",
-   "Manju Warrier",
-   "Ghibran"
-  ],
-  "md": [
-   "Ghibran"
-  ],
-  "lyricists": [
-   "Vaisagh"
-  ],
-  "heroes": [
-   "Ajith Kumar"
-  ],
-  "heroines": [],
-  "director": "H. Vinoth",
-  "moods": [
-   "pumped"
-  ],
-  "energy": 4,
-  "tempo": "fast",
-  "scenes": [
-   "drinks-peak",
-   "house-party"
-  ],
-  "avoid": [
-   "sleep",
-   "gf-intimate",
-   "meditation",
-   "focus"
-  ],
-  "sing": 4,
-  "familiar": 3,
-  "vocal": "male",
-  "oneoff": null,
-  "apple": null,
-  "ms": null,
-  "work": null,
-  "tags": [
-   "artist-best"
-  ],
-  "why": "One of the best-known songs of Ghibran (2023)",
-  "deity": null,
-  "genre": null,
-  "check": "verified",
-  "src": [
-   "https://en.wikipedia.org/wiki/Thunivu"
-  ],
-  "note": null,
-  "era": "2020s",
-  "decade": "2020s",
-  "theme": null,
-  "mood": "pumped",
-  "mood2": null,
-  "vibe": "anthem"
  },
  {
   "id": "jigu-jigu-rail-maamannan",
@@ -29632,6 +30846,325 @@
   "vibe": "dance"
  },
  {
+  "id": "idhayam-yennai-arindhaal",
+  "title": "Idhayam",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Yennai Arindhaal",
+  "year": 2024,
+  "singers": [
+   "Hesham Abdul Wahab",
+   "Vineeth Sreenivasan",
+   "Vignesh Srikanth"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Ajith Kumar"
+  ],
+  "heroines": [
+   "Trisha"
+  ],
+  "director": null,
+  "moods": [
+   "romantic",
+   "longing"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/idhayam-from-once-more/1780091346?i=1780091432",
+  "ms": 228000,
+  "work": null,
+  "tags": [
+   "fresh"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/idhayam-from-once-more/1780091346?i=1780091432"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Idhayam).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "longing",
+  "vibe": "melody"
+ },
+ {
+  "id": "chinna-chinna-kangal-the-greatest-of-all-time",
+  "title": "Chinna Chinna Kangal",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "The Greatest of All Time",
+  "year": 2024,
+  "singers": [
+   "Vijay",
+   "Bhavatharini"
+  ],
+  "md": [
+   "Yuvan Shankar Raja"
+  ],
+  "lyricists": [
+   "Kabilan Vairamuthu"
+  ],
+  "heroes": [
+   "Vijay"
+  ],
+  "heroines": [],
+  "director": "Venkat Prabhu",
+  "moods": [
+   "romantic",
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "parents",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/chinna-chinna-kangal/1766319820?i=1766319824",
+  "ms": 269110,
+  "work": null,
+  "tags": [
+   "artist-best",
+   "duet",
+   "fresh"
+  ],
+  "why": "One of the best-known songs of Yuvan Shankar Raja (2024)",
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/The_Greatest_of_All_Time_(soundtrack)",
+   "https://en.wikipedia.org/wiki/The_Greatest_of_All_Time",
+   "https://music.apple.com/in/album/chinna-chinna-kangal/1766319820?i=1766319824"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: The Greatest Of All Time - TAMIL).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": "family",
+  "mood": "romantic",
+  "mood2": "peaceful",
+  "vibe": "melody"
+ },
+ {
+  "id": "spark-the-greatest-of-all-time",
+  "title": "Spark",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "The Greatest of All Time",
+  "year": 2024,
+  "singers": [
+   "Yuvan Shankar Raja",
+   "Vrusha Balu"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Vijay"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "party"
+  ],
+  "energy": 4,
+  "tempo": "fast",
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/spark-tamil/1766319820?i=1766319825",
+  "ms": 250130,
+  "work": null,
+  "tags": [
+   "fresh"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/spark-tamil/1766319820?i=1766319825"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: The Greatest Of All Time - TAMIL).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "party",
+  "mood2": null,
+  "vibe": "dance"
+ },
+ {
+  "id": "adangaatha-asuran-raayan",
+  "title": "Adangaatha Asuran",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Raayan",
+  "year": 2024,
+  "singers": [
+   "A. R. Rahman",
+   "Dhanush"
+  ],
+  "md": [
+   "A. R. Rahman"
+  ],
+  "lyricists": [
+   "Dhanush"
+  ],
+  "heroes": [
+   "Dhanush"
+  ],
+  "heroines": [],
+  "director": "Dhanush",
+  "moods": [
+   "pumped"
+  ],
+  "energy": 5,
+  "tempo": "fast",
+  "scenes": [
+   "gym"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/adangaatha-asuran/1755895074?i=1755895075",
+  "ms": 249027,
+  "work": null,
+  "tags": [
+   "artist-best",
+   "fresh"
+  ],
+  "why": "One of the best-known songs of A. R. Rahman (2024)",
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Raayan_(soundtrack)",
+   "https://en.wikipedia.org/wiki/Raayan",
+   "https://music.apple.com/in/album/adangaatha-asuran/1755895074?i=1755895075"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Raayan).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "pumped",
+  "mood2": null,
+  "vibe": "anthem"
+ },
+ {
+  "id": "water-packet-raayan",
+  "title": "Water Packet",
+  "native": null,
+  "lang": "Tamil",
+  "langNote": null,
+  "kind": "film",
+  "film": "Raayan",
+  "year": 2024,
+  "singers": [
+   "Santhosh Narayanan",
+   "Shweta Mohan"
+  ],
+  "md": [
+   "A. R. Rahman"
+  ],
+  "lyricists": [
+   "Gana Kadhar"
+  ],
+  "heroes": [
+   "Sundeep Kishan"
+  ],
+  "heroines": [
+   "Dushara Vijayan"
+  ],
+  "director": "Dhanush",
+  "moods": [
+   "romantic",
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drive-group",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/water-packet/1755895074?i=1755895086",
+  "ms": 246003,
+  "work": null,
+  "tags": [
+   "artist-best",
+   "duet",
+   "fresh"
+  ],
+  "why": "One of the best-known songs of A. R. Rahman (2024)",
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Raayan_(soundtrack)",
+   "https://en.wikipedia.org/wiki/Raayan",
+   "https://music.apple.com/in/album/water-packet/1755895074?i=1755895086"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Raayan).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "happy",
+  "vibe": "melody"
+ },
+ {
   "id": "aasa-kooda-sai-abhyankkar",
   "title": "Aasa Kooda",
   "native": null,
@@ -29945,199 +31478,6 @@
   "mood": "party",
   "mood2": null,
   "vibe": "dance"
- },
- {
-  "id": "chinna-chinna-kangal-the-greatest-of-all-time",
-  "title": "Chinna Chinna Kangal",
-  "native": null,
-  "lang": "Tamil",
-  "langNote": null,
-  "kind": "film",
-  "film": "The Greatest of All Time",
-  "year": 2024,
-  "singers": [
-   "Vijay",
-   "Bhavatharini"
-  ],
-  "md": [
-   "Yuvan Shankar Raja"
-  ],
-  "lyricists": [
-   "Kabilan Vairamuthu"
-  ],
-  "heroes": [
-   "Vijay"
-  ],
-  "heroines": [],
-  "director": "Venkat Prabhu",
-  "moods": [
-   "romantic"
-  ],
-  "energy": 2,
-  "tempo": "slow",
-  "scenes": [
-   "gf-intimate",
-   "parents",
-   "river"
-  ],
-  "avoid": [],
-  "sing": 4,
-  "familiar": 4,
-  "vocal": "duet",
-  "oneoff": null,
-  "apple": null,
-  "ms": null,
-  "work": null,
-  "tags": [
-   "artist-best",
-   "duet",
-   "fresh"
-  ],
-  "why": "One of the best-known songs of Yuvan Shankar Raja (2024)",
-  "deity": null,
-  "genre": null,
-  "check": "verified",
-  "src": [
-   "https://en.wikipedia.org/wiki/The_Greatest_of_All_Time_(soundtrack)",
-   "https://en.wikipedia.org/wiki/The_Greatest_of_All_Time"
-  ],
-  "note": null,
-  "era": "2020s",
-  "decade": "2020s",
-  "theme": "family",
-  "mood": "romantic",
-  "mood2": null,
-  "vibe": "melody"
- },
- {
-  "id": "water-packet-raayan",
-  "title": "Water Packet",
-  "native": null,
-  "lang": "Tamil",
-  "langNote": null,
-  "kind": "film",
-  "film": "Raayan",
-  "year": 2024,
-  "singers": [
-   "Santhosh Narayanan",
-   "Shweta Mohan"
-  ],
-  "md": [
-   "A. R. Rahman"
-  ],
-  "lyricists": [
-   "Gana Kadhar"
-  ],
-  "heroes": [
-   "Sundeep Kishan"
-  ],
-  "heroines": [
-   "Dushara Vijayan"
-  ],
-  "director": "Dhanush",
-  "moods": [
-   "romantic",
-   "happy"
-  ],
-  "energy": 3,
-  "tempo": "mid",
-  "scenes": [
-   "gf-drive",
-   "drive-group"
-  ],
-  "avoid": [],
-  "sing": 4,
-  "familiar": 4,
-  "vocal": "duet",
-  "oneoff": null,
-  "apple": null,
-  "ms": null,
-  "work": null,
-  "tags": [
-   "artist-best",
-   "duet",
-   "fresh"
-  ],
-  "why": "One of the best-known songs of A. R. Rahman (2024)",
-  "deity": null,
-  "genre": null,
-  "check": "verified",
-  "src": [
-   "https://en.wikipedia.org/wiki/Raayan_(soundtrack)",
-   "https://en.wikipedia.org/wiki/Raayan"
-  ],
-  "note": null,
-  "era": "2020s",
-  "decade": "2020s",
-  "theme": null,
-  "mood": "romantic",
-  "mood2": "happy",
-  "vibe": "melody"
- },
- {
-  "id": "adangaatha-asuran-raayan",
-  "title": "Adangaatha Asuran",
-  "native": null,
-  "lang": "Tamil",
-  "langNote": null,
-  "kind": "film",
-  "film": "Raayan",
-  "year": 2024,
-  "singers": [
-   "A. R. Rahman",
-   "Dhanush"
-  ],
-  "md": [
-   "A. R. Rahman"
-  ],
-  "lyricists": [
-   "Dhanush"
-  ],
-  "heroes": [
-   "Dhanush"
-  ],
-  "heroines": [],
-  "director": "Dhanush",
-  "moods": [
-   "pumped"
-  ],
-  "energy": 5,
-  "tempo": "fast",
-  "scenes": [
-   "gym"
-  ],
-  "avoid": [
-   "sleep",
-   "gf-intimate",
-   "meditation",
-   "focus"
-  ],
-  "sing": 3,
-  "familiar": 3,
-  "vocal": "male",
-  "oneoff": null,
-  "apple": null,
-  "ms": null,
-  "work": null,
-  "tags": [
-   "artist-best",
-   "fresh"
-  ],
-  "why": "One of the best-known songs of A. R. Rahman (2024)",
-  "deity": null,
-  "genre": null,
-  "check": "verified",
-  "src": [
-   "https://en.wikipedia.org/wiki/Raayan_(soundtrack)",
-   "https://en.wikipedia.org/wiki/Raayan"
-  ],
-  "note": null,
-  "era": "2020s",
-  "decade": "2020s",
-  "theme": null,
-  "mood": "pumped",
-  "mood2": null,
-  "vibe": "anthem"
  },
  {
   "id": "hunter-vantaar-vettaiyan",
@@ -42616,6 +43956,122 @@
   "vibe": "melody"
  },
  {
+  "id": "pardesi-pardesi-raja-hindustani",
+  "title": "Pardesi Pardesi",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Raja Hindustani",
+  "year": 1996,
+  "singers": [
+   "Udit Narayan",
+   "Alka Yagnik",
+   "Sapna Awasthi"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Aamir Khan"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "nostalgic"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drive-solo",
+   "parents"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/pardesi-pardesi/1536509755?i=1536509762",
+  "ms": 448333,
+  "work": null,
+  "tags": [
+   "singalong",
+   "throwback"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/pardesi-pardesi/1536509755?i=1536509762"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Raja Hindustani).",
+  "era": "1990s",
+  "decade": "1990s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "nostalgic",
+  "vibe": "melody"
+ },
+ {
+  "id": "dil-to-pagal-hai-dil-to-pagal-hai",
+  "title": "Dil To Pagal Hai",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Dil To Pagal Hai",
+  "year": 1997,
+  "singers": [
+   "Lata Mangeshkar",
+   "Udit Narayan"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Shah Rukh Khan"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "parents"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/dil-to-pagal-hai/673575048?i=673575193",
+  "ms": 336118,
+  "work": null,
+  "tags": [
+   "singalong",
+   "throwback"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/dil-to-pagal-hai/673575048?i=673575193"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Dil To Pagal Hai).",
+  "era": "1990s",
+  "decade": "1990s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "happy",
+  "vibe": "melody"
+ },
+ {
   "id": "sandese-aate-hain-border",
   "title": "Sandese Aate Hain",
   "native": null,
@@ -43458,6 +44914,62 @@
   "vibe": "melody"
  },
  {
+  "id": "tere-naam-tere-naam",
+  "title": "Tere Naam",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Tere Naam",
+  "year": 2003,
+  "singers": [
+   "Udit Narayan",
+   "Alka Yagnik"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Salman Khan"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "longing"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-missing",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/tere-naam/1115786101?i=1115786629",
+  "ms": 393707,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/tere-naam/1115786101?i=1115786629"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Tere Naam).",
+  "era": "2000s",
+  "decade": "2000s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "longing",
+  "vibe": "melody"
+ },
+ {
   "id": "do-pal-veer-zaara",
   "title": "Do Pal",
   "native": null,
@@ -43519,6 +45031,61 @@
   "theme": null,
   "mood": "romantic",
   "mood2": "longing",
+  "vibe": "melody"
+ },
+ {
+  "id": "mere-khwabon-mein-dilwale-dulhania-le-jayenge",
+  "title": "Mere Khwabon Mein",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Dilwale Dulhania Le Jayenge",
+  "year": 2005,
+  "singers": [
+   "Lata Mangeshkar"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Kajol"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/mere-khwabon-mein/1352481624?i=1352485224",
+  "ms": 256440,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/mere-khwabon-mein/1352481624?i=1352485224"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Dilwale Dulhania Le Jayenge).",
+  "era": "2000s",
+  "decade": "2000s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "happy",
   "vibe": "melody"
  },
  {
@@ -44141,6 +45708,65 @@
   "vibe": "melody"
  },
  {
+  "id": "khuda-jaane-bachna-ae-haseeno",
+  "title": "Khuda Jaane",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Bachna Ae Haseeno",
+  "year": 2008,
+  "singers": [
+   "Vishal",
+   "Shekhar",
+   "KK",
+   "Shilpa Rao"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Ranbir Kapoor"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "longing"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/khuda-jaane/673521054?i=673521359",
+  "ms": 337040,
+  "work": null,
+  "tags": [
+   "singalong",
+   "duet"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/khuda-jaane/673521054?i=673521359"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Bachna Ae Haseeno).",
+  "era": "2000s",
+  "decade": "2000s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "longing",
+  "vibe": "melody"
+ },
+ {
   "id": "jashn-e-bahaara-jodhaa-akbar",
   "title": "Jashn-E-Bahaara",
   "native": null,
@@ -44584,6 +46210,61 @@
   "vibe": "melody"
  },
  {
+  "id": "dil-ibaadat-tum-mile",
+  "title": "Dil Ibaadat",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Tum Mile",
+  "year": 2009,
+  "singers": [
+   "KK",
+   "Pritam"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Emraan Hashmi"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "longing"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/dil-ibaadat-from-tum-mile/984349533?i=984349577",
+  "ms": 329387,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/dil-ibaadat-from-tum-mile/984349533?i=984349577"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: KK: Best of Me).",
+  "era": "2000s",
+  "decade": "2000s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "longing",
+  "vibe": "melody"
+ },
+ {
   "id": "tera-hone-laga-hoon-ajab-prem-ki-ghazab-kahani",
   "title": "Tera Hone Laga Hoon",
   "native": null,
@@ -44833,6 +46514,61 @@
   "theme": null,
   "mood": "romantic",
   "mood2": "peaceful",
+  "vibe": "melody"
+ },
+ {
+  "id": "sajda-my-name-is-khan",
+  "title": "Sajda",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "My Name Is Khan",
+  "year": 2010,
+  "singers": [
+   "Shankar Ehsaan Loy",
+   "Rahat Fateh Ali Khan",
+   "Shankar Mahadevan",
+   "Richa Sharma"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Shah Rukh Khan"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/sajdaa/1569776324?i=1569776326",
+  "ms": 365707,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/sajdaa/1569776324?i=1569776326"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: My Name Is Khan).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": null,
   "vibe": "melody"
  },
  {
@@ -45240,6 +46976,64 @@
   }
  },
  {
+  "id": "phir-mohabbat-murder-2",
+  "title": "Phir Mohabbat",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Murder 2",
+  "year": 2011,
+  "singers": [
+   "Mohammed Irfan",
+   "Arijit",
+   "Saim Bhat"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Emraan Hashmi"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "longing"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-missing",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/phir-mohabbat/1116333409?i=1116333469",
+  "ms": 329851,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/phir-mohabbat/1116333409?i=1116333469"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Murder 2).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "longing",
+  "vibe": "melody"
+ },
+ {
   "id": "nadaan-parindey-rockstar",
   "title": "Nadaan Parindey",
   "native": null,
@@ -45489,6 +47283,64 @@
   "theme": null,
   "mood": "romantic",
   "mood2": null,
+  "vibe": "melody"
+ },
+ {
+  "id": "piya-o-re-piya-tere-naal-love-ho-gaya",
+  "title": "Piya O Re Piya",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Tere Naal Love Ho Gaya",
+  "year": 2012,
+  "singers": [
+   "Atif Aslam",
+   "Shreya Ghoshal",
+   "Sachin-Jigar"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Shahid Kapoor"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "longing"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-drive",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/piya-o-re-piya/1537027555?i=1537027776",
+  "ms": 292747,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/piya-o-re-piya/1537027555?i=1537027776"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Tere Naal Love Ho Gaya).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "longing",
   "vibe": "melody"
  },
  {
@@ -45935,6 +47787,63 @@
   "theme": null,
   "mood": "romantic",
   "mood2": "happy",
+  "vibe": "melody"
+ },
+ {
+  "id": "kabhi-jo-baadal-barse-jackpot",
+  "title": "Kabhi Jo Baadal Barse",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Jackpot",
+  "year": 2013,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Sharman Joshi"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "longing"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "rain",
+   "gf-intimate",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/kabhi-jo-baadal-barse/1116089605?i=1116089686",
+  "ms": 254300,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/kabhi-jo-baadal-barse/1116089605?i=1116089686"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Jackpot).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "longing",
   "vibe": "melody"
  },
  {
@@ -46442,6 +48351,118 @@
   "vibe": "melody"
  },
  {
+  "id": "maahi-ve-highway",
+  "title": "Maahi Ve",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Highway",
+  "year": 2014,
+  "singers": [
+   "A. R. Rahman"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Shah Rukh Khan"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "longing"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/maahi-ve/1116181230?i=1116181297",
+  "ms": 240785,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/maahi-ve/1116181230?i=1116181297"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Highway).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "longing",
+  "vibe": "melody"
+ },
+ {
+  "id": "hamdard-ek-villain",
+  "title": "Hamdard",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Ek Villain",
+  "year": 2014,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Emraan Hashmi"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "longing",
+   "heartbreak"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "drinks-late",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [
+   "gf-drive",
+   "gf-intimate"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/humdard/1111741333?i=1111741446",
+  "ms": 260590,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/humdard/1111741333?i=1111741446"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Ek Villain).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "longing",
+  "mood2": "heartbreak",
+  "vibe": "melody"
+ },
+ {
   "id": "abhi-toh-party-shuru-hui-hai-khoobsurat",
   "title": "Abhi Toh Party Shuru Hui Hai",
   "native": null,
@@ -46747,6 +48768,62 @@
   "theme": null,
   "mood": "happy",
   "mood2": null,
+  "vibe": "melody"
+ },
+ {
+  "id": "tu-chahiye-bajrangi-bhaijaan",
+  "title": "Tu Chahiye",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Bajrangi Bhaijaan",
+  "year": 2015,
+  "singers": [
+   "Pritam",
+   "Atif Aslam"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Ranbir Kapoor"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "longing"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/tu-chahiye/1071855794?i=1071855801",
+  "ms": 272680,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/tu-chahiye/1071855794?i=1071855801"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Bajrangi Bhaijaan).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "longing",
   "vibe": "melody"
  },
  {
@@ -47117,28 +49194,32 @@
   "tempo": "slow",
   "scenes": [
    "gf-missing",
-   "drinks-late"
+   "drinks-late",
+   "drive-solo"
   ],
   "avoid": [
    "gf-drive",
    "gf-intimate"
   ],
-  "sing": null,
-  "familiar": null,
-  "vocal": null,
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
   "oneoff": null,
-  "apple": null,
-  "ms": null,
+  "apple": "https://music.apple.com/in/album/channa-mereya/1169015635?i=1169015785",
+  "ms": 289333,
   "work": null,
-  "tags": [],
+  "tags": [
+   "singalong"
+  ],
   "why": null,
   "deity": null,
   "genre": null,
   "check": "verified",
   "src": [
-   "https://en.wikipedia.org/wiki/Ae_Dil_Hai_Mushkil"
+   "https://en.wikipedia.org/wiki/Ae_Dil_Hai_Mushkil",
+   "https://music.apple.com/in/album/channa-mereya/1169015635?i=1169015785"
   ],
-  "note": null,
+  "note": "Singers and year from the Apple Music catalogue (album: Ae Dil Hai Mushkil).",
   "era": "2010s",
   "decade": "2010s",
   "theme": null,
@@ -47333,6 +49414,117 @@
   "theme": null,
   "mood": "peaceful",
   "mood2": "romantic",
+  "vibe": "melody"
+ },
+ {
+  "id": "bol-do-na-zara-azhar",
+  "title": "Bol Do Na Zara",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Azhar",
+  "year": 2016,
+  "singers": [
+   "Armaan Malik",
+   "Amaal Mallik"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Emraan Hashmi"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/bol-do-na-zara/1157913457?i=1157913729",
+  "ms": 292827,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/bol-do-na-zara/1157913457?i=1157913729"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Azhar).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
+  "id": "naina-dangal",
+  "title": "Naina",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Dangal",
+  "year": 2016,
+  "singers": [
+   "Pritam",
+   "Arijit Singh"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Aamir Khan"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "reflective",
+   "longing"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "drive-solo",
+   "drinks-late",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/naina/1531115973?i=1531116192",
+  "ms": 225750,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/naina/1531115973?i=1531116192"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Dangal).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "reflective",
+  "mood2": "longing",
   "vibe": "melody"
  },
  {
@@ -47999,6 +50191,176 @@
   "vibe": "melody"
  },
  {
+  "id": "tere-bina-taare-zameen-par",
+  "title": "Tere Bina",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Taare Zameen Par",
+  "year": 2017,
+  "singers": [
+   "Arijit Singh",
+   "Priya Saraiya",
+   "Sachin-Jigar"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Aamir Khan"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/tere-bina-from-haseena-parkar/1278840906?i=1278841306",
+  "ms": 311302,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/tere-bina-from-haseena-parkar/1278840906?i=1278841306"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Tere Bina).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "peaceful",
+  "vibe": "melody"
+ },
+ {
+  "id": "hum-safar-badrinath-ki-dulhania",
+  "title": "Hum Safar",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Badrinath Ki Dulhania",
+  "year": 2017,
+  "singers": [
+   "Akhil Sachdeva",
+   "Mansheel Gujral"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Varun Dhawan"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "longing"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-drive",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/humsafar/1205913413?i=1205913429",
+  "ms": 268463,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/humsafar/1205913413?i=1205913429"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Badrinath Ki Dulhania).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "longing",
+  "vibe": "melody"
+ },
+ {
+  "id": "zaalima-raees",
+  "title": "Zaalima",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Raees",
+  "year": 2017,
+  "singers": [
+   "Arijit Singh",
+   "Harshdeep Kaur"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Shah Rukh Khan"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "longing"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/zaalima/1529525310?i=1529525315",
+  "ms": 299333,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/zaalima/1529525310?i=1529525315"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Raees).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "longing",
+  "vibe": "melody"
+ },
+ {
   "id": "mercy-badshah",
   "title": "Mercy",
   "native": null,
@@ -48409,6 +50771,247 @@
   "vibe": "indie"
  },
  {
+  "id": "ae-watan-raazi",
+  "title": "Ae Watan",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Raazi",
+  "year": 2018,
+  "singers": [
+   "Kaler Kanth",
+   "Krishna Beura",
+   "Himanshu Sharma",
+   "Surtal Kular"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Alia Bhatt"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "reflective",
+   "pumped"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/ae-watan/1368435104?i=1368435117",
+  "ms": 368972,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/ae-watan/1368435104?i=1368435117"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Subedar Joginder Singh).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "reflective",
+  "mood2": "pumped",
+  "vibe": "melody",
+  "more": {
+   "singers": [
+    "Anil Sondhi",
+    "Sagar Sharma"
+   ]
+  }
+ },
+ {
+  "id": "humnava-mere-humnava-mere",
+  "title": "Humnava Mere",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Humnava Mere",
+  "year": 2018,
+  "singers": [
+   "Jubin Nautiyal",
+   "Rocky-Shiv"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic",
+   "longing"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/humnava-mere/1386751698?i=1386751699",
+  "ms": 328992,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/humnava-mere/1386751698?i=1386751699"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Humnava Mere).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": "longing",
+  "vibe": "melody"
+ },
+ {
+  "id": "dilbar-satyameva-jayate",
+  "title": "Dilbar",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Satyameva Jayate",
+  "year": 2018,
+  "singers": [
+   "Neha Kakkar",
+   "Dhvani Bhanusali",
+   "Ikka"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "John Abraham"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "party"
+  ],
+  "energy": 5,
+  "tempo": "fast",
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/dilbar/1420435167?i=1420435175",
+  "ms": 184433,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/dilbar/1420435167?i=1420435175"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Satyameva Jayate).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "party",
+  "mood2": null,
+  "vibe": "dance"
+ },
+ {
+  "id": "chogada-loveyatri",
+  "title": "Chogada",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Loveyatri",
+  "year": 2018,
+  "singers": [
+   "Darshan Raval",
+   "Asees Kaur",
+   "Lijo George-Dj Chetas"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Aayush Sharma"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "party",
+   "happy"
+  ],
+  "energy": 4,
+  "tempo": "fast",
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/chogada-from-loveyatri/1426251463?i=1426251482",
+  "ms": 249742,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/chogada-from-loveyatri/1426251463?i=1426251482"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Chogada).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "party",
+  "mood2": "happy",
+  "vibe": "dance"
+ },
+ {
   "id": "khalibali-padmaavat",
   "title": "Khalibali",
   "native": null,
@@ -48728,6 +51331,175 @@
   "theme": null,
   "mood": "longing",
   "mood2": "romantic",
+  "vibe": "melody"
+ },
+ {
+  "id": "bekhayali-kabir-singh",
+  "title": "Bekhayali",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Kabir Singh",
+  "year": 2019,
+  "singers": [
+   "Sachet Tandon"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Shahid Kapoor"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "longing"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "avoid": [
+   "gf-drive",
+   "gf-intimate"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/bekhayali/1468448737?i=1468448738",
+  "ms": 371791,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/bekhayali/1468448737?i=1468448738"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Kabir Singh).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "heartbreak",
+  "mood2": "longing",
+  "vibe": "melody"
+ },
+ {
+  "id": "teri-mitti-kesari",
+  "title": "Teri Mitti",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Kesari",
+  "year": 2019,
+  "singers": [
+   "Arko",
+   "B. Praak",
+   "Manoj Muntashir"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Akshay Kumar"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "reflective",
+   "pumped"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "drive-solo",
+   "drive-group"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/teri-mitti/1529541382?i=1529541385",
+  "ms": 313999,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/teri-mitti/1529541382?i=1529541385"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Kesari).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "reflective",
+  "mood2": "pumped",
+  "vibe": "melody"
+ },
+ {
+  "id": "pal-pal-dil-ke-paas-pal-pal-dil-ke-paas",
+  "title": "Pal Pal Dil Ke Paas",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Pal Pal Dil Ke Paas",
+  "year": 2019,
+  "singers": [
+   "Arijit Singh",
+   "Parampara Thakur"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Karan Deol"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/pal-pal-dil-ke-paas-title-track/1529528644?i=1529528888",
+  "ms": 254516,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/pal-pal-dil-ke-paas-title-track/1529528644?i=1529528888"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Pal Pal Dil Ke Paas).",
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": null,
   "vibe": "melody"
  },
  {
@@ -49167,6 +51939,66 @@
   "vibe": "indie"
  },
  {
+  "id": "garmi-street-dancer-3d",
+  "title": "Garmi",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Street Dancer 3D",
+  "year": 2020,
+  "singers": [
+   "Badshah",
+   "Neha Kakkar"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Varun Dhawan"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "party"
+  ],
+  "energy": 5,
+  "tempo": "fast",
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/garmi-feat-varun-dhawan/1498888984?i=1498889226",
+  "ms": 182739,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/garmi-feat-varun-dhawan/1498888984?i=1498889226"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Street Dancer 3D).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "party",
+  "mood2": null,
+  "vibe": "dance"
+ },
+ {
   "id": "genda-phool-badshah",
   "title": "Genda Phool",
   "native": null,
@@ -49456,6 +52288,63 @@
   "mood": "romantic",
   "mood2": "peaceful",
   "vibe": "chill"
+ },
+ {
+  "id": "bijlee-bijlee-bijlee-bijlee",
+  "title": "Bijlee Bijlee",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Bijlee Bijlee",
+  "year": 2021,
+  "singers": [
+   "Harrdy Sandhu"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "party"
+  ],
+  "energy": 4,
+  "tempo": "fast",
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/bijlee-bijlee/1591442357?i=1591442362",
+  "ms": 168450,
+  "work": null,
+  "tags": [
+   "singalong"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/bijlee-bijlee/1591442357?i=1591442362"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Bijlee Bijlee).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "party",
+  "mood2": null,
+  "vibe": "dance"
  },
  {
   "id": "raataan-lambiyan-shershaah",
@@ -51042,6 +53931,62 @@
   "mood": "party",
   "mood2": null,
   "vibe": "dance"
+ },
+ {
+  "id": "tum-ho-toh-rockstar",
+  "title": "Tum Ho Toh",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Rockstar",
+  "year": 2025,
+  "singers": [
+   "Vishal Mishra",
+   "Hansika Pareek",
+   "Raj Shekhar"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Ranbir Kapoor"
+  ],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "romantic"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/tum-ho-toh-from-saiyaara/1820715703?i=1820715704",
+  "ms": 318218,
+  "work": null,
+  "tags": [
+   "fresh"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/tum-ho-toh-from-saiyaara/1820715703?i=1820715704"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Tum Ho Toh).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "romantic",
+  "mood2": null,
+  "vibe": "melody"
  },
  {
   "id": "kahani-suno-2-0-kaiffi-khalil",

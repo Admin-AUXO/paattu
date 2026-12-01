@@ -1,0 +1,53 @@
+Malayalam|Chundari Penne|-|romance,happy|3|gf-drive,drive-solo|4|4|male|Dulquer Salmaan|Parvathy Thiruvothu|film=Charlie;tags=hero-best
+Malayalam|Aaromale|-|longing,romance|3|gf-missing,drive-solo|3|5|male|Silambarasan||film=Vinnaithaandi Varuvaayaa;artist=Alphons Joseph;tags=cult
+Malayalam|Poomuthole|-|reflective,family|2|parents,morning|4|5|male|Joju George||film=Joseph;artist=Vijay Yesudas
+Malayalam|Thumbi Vaa|-|nostalgia,romance|2|rain,gf-missing|4|4|duet|Mohanlal||film=Olangal;artist=S. Janaki;tags=cult
+Malayalam|Moovanthi Thaazhvarayil|-|romance,nostalgia|2|gf-drive,rain|3|4|male|Dulquer Salmaan|Parvathy Thiruvothu|film=Charlie
+Malayalam|Kannadi Koodum|-|romance,nostalgia|2|gf-drive,rain|3|3|duet|||film=Pattalam
+Telugu|Daakko Daakko Meka|-|mass,dance|5|gym,house-party|4|5|male|Allu Arjun|Rashmika Mandanna|film=Pushpa: The Rise;artist=Shivam;tags=hero-best
+Telugu|Eyy Bidda Idhi Naa Adda|-|mass,dance|5|gym,drive-group|4|5|male|Allu Arjun||film=Pushpa: The Rise;artist=Nakash Aziz;tags=hero-best
+Telugu|Peelings|-|dance,happy|5|house-party,drive-group|4|5|duet|Allu Arjun|Rashmika Mandanna|film=Pushpa 2: The Rule;tags=hero-best
+Telugu|Sittharala Sirapadu|-|reflective,mass|3|drive-solo,bonfire|3|4|male|Allu Arjun||film=Ala Vaikunthapurramuloo;artist=Sid Sriram;tags=hero-best
+Telugu|Ma Ma Mahesha|-|dance,happy|4|house-party,drive-group|4|5|female|Mahesh Babu|Keerthy Suresh|film=Sarkaru Vaari Paata;tags=hero-best
+Telugu|Adavi Thalli Maata|-|devotion,reflective|3|drive-solo,morning|3|4|male|Pawan Kalyan||film=Bheemla Nayak;tags=hero-best
+Telugu|Rangamma Mangamma|-|dance,happy|4|house-party,drive-group|4|5|female|Ram Charan|Samantha|film=Rangasthalam;artist=M. M. Manasi
+Telugu|Jigelu Rani|-|dance,happy|4|house-party,drive-group|4|4|female|Ram Charan|Pooja Hegde|film=Rangasthalam;artist=Rita
+Telugu|Ye Chota Nuvvunna|-|romance,longing|3|gf-drive,drive-solo|3|4|male|Prabhas|Shraddha Kapoor|film=Saaho;tags=hero-best
+Telugu|Kanna Nidurinchara|-|calm,family|1|sleep,parents|3|4|female|Prabhas||film=Baahubali: The Beginning;artist=M. M. Keeravani;tags=hero-best
+Telugu|Hamsa Naava|-|romance,calm|2|gf-intimate,gf-drive|3|4|duet|Prabhas|Anushka Shetty|film=Baahubali 2: The Conclusion;tags=hero-best
+Telugu|Inthandham|-|romance,calm|2|gf-intimate,morning|3|4|female|Dulquer Salmaan|Mrunal Thakur|film=Sita Ramam
+Telugu|Kaanunna Kalyanam|-|romance,happy|2|gf-intimate,parents|3|4|duet|Dulquer Salmaan|Mrunal Thakur|film=Sita Ramam
+Telugu|Gaaju Bomma|-|family,calm|1|sleep,parents|3|4|female|Nani||film=Hi Nanna
+Telugu|Odiyamma|-|family,romance|2|parents,gf-drive|3|4|male|Nani|Mrunal Thakur|film=Hi Nanna
+Telugu|Chamkeela Angeelesi|-|dance,mass|5|house-party,drive-group|4|5|duet|Nani|Keerthy Suresh|film=Dasara
+Telugu|Aradhya|-|romance,calm|2|gf-intimate,gf-drive|3|4|duet|Vijay Deverakonda|Samantha|film=Kushi;artist=Sid Sriram
+Telugu|Mooga Manasulu|-|romance,reflective|2|gf-missing,drive-solo|3|4|duet|Dulquer Salmaan|Keerthy Suresh|film=Mahanati
+Telugu|Nee Neeli Kannullo|-|romance,longing|2|gf-drive,rain|3|4|male|Vijay Deverakonda|Rashmika Mandanna|film=Dear Comrade
+Telugu|Gaali Vaaluga|-|romance,happy|3|gf-drive,drive-solo|3|4|male|Pawan Kalyan|Keerthy Suresh|film=Agnyaathavaasi;artist=Anirudh Ravichander;tags=hero-best
+Telugu|Bapu Gari Bomma|-|romance,happy|3|gf-drive,drive-group|4|4|male|Pawan Kalyan|Samantha|film=Attarintiki Daredi;tags=hero-best
+Telugu|Panchadara Bomma|-|romance,dance|4|house-party,gf-drive|4|5|duet|Ram Charan|Kajal Aggarwal|film=Magadheera
+Telugu|Kalavaramaye Madilo|-|romance,nostalgia|2|gf-missing,drive-solo|3|4|male|Pawan Kalyan|Shruti Haasan|film=Gudumba Shankar
+Telugu|Okey Oka Lokam|-|family,calm|2|parents,sleep|3|4|female|||film=Sashi;artist=Sid Sriram
+Telugu|Choosi Chudangane|-|romance,happy|3|gf-drive,drive-solo|4|4|duet|||film=Chalo
+English|Light of the Seven|-|reflective,mass|4|focus,drive-solo|1|5|none|||film=Game of Thrones;artist=Ramin Djawadi;tags=score,tv
+English|The Rains of Castamere|-|mass,reflective|3|focus,drive-solo|1|5|none|||film=Game of Thrones;artist=Ramin Djawadi;tags=score,tv
+English|Go Big or Go Extinct|-|mass,pumped|5|gym,drive-solo|1|4|none|||film=Pacific Rim;artist=Ramin Djawadi;tags=score
+English|Supermarine|-|reflective,mass|4|focus,drive-solo|1|4|none|||film=Dunkirk;artist=Hans Zimmer;tags=score
+English|Paul's Dream|-|reflective,calm|2|focus,drive-solo|1|4|none|||film=Dune;artist=Hans Zimmer;tags=score
+English|This Land|-|reflective,mass|3|drive-solo,morning|1|5|none|||film=The Lion King;artist=Hans Zimmer;tags=score
+English|Rise|-|mass,pumped|5|gym,drive-solo|1|4|none|||film=The Dark Knight Rises;artist=Hans Zimmer;tags=score
+English|Experience|-|reflective,calm|3|focus,drive-solo,train|1|5|none|||film=In a Time Lapse;artist=Ludovico Einaudi;tags=score
+English|Una Mattina|-|calm,nostalgia|2|focus,morning|1|5|none|||film=Intouchables;artist=Ludovico Einaudi;tags=score
+English|Primavera|-|calm,reflective|2|focus,morning|1|4|none|||film=Divenire;artist=Ludovico Einaudi;tags=score
+English|I Giorni|-|calm,nostalgia|2|focus,sleep|1|4|none|||film=Les Italiens;artist=Ludovico Einaudi;tags=score
+World|One Summer's Day|-|nostalgia,calm|2|focus,rain|1|5|none|||film=Spirited Away;artist=Joe Hisaishi;tags=score,ghibli
+World|Merry-Go-Round of Life|-|nostalgia,reflective|3|focus,train|1|5|none|||film=Howl's Moving Castle;artist=Joe Hisaishi;tags=score,ghibli
+World|Path of the Wind|-|calm,nostalgia|2|focus,morning|1|5|none|||film=My Neighbor Totoro;artist=Joe Hisaishi;tags=score,ghibli
+World|Princess Mononoke Theme|-|reflective,mass|3|focus,drive-solo|1|4|none|||film=Princess Mononoke;artist=Joe Hisaishi;tags=score,ghibli
+English|Super Mario Bros. Theme|-|happy,pumped|4|gym,drive-group|1|5|none|||film=Super Mario Bros.;artist=Koji Kondo;tags=score,game
+English|Gerudo Valley|-|pumped,reflective|4|focus,drive-solo|1|4|none|||film=The Legend of Zelda: Ocarina of Time;artist=Koji Kondo;tags=score,game
+English|Aerith's Theme|-|calm,reflective|2|focus,sleep|1|4|none|||film=Final Fantasy VII;artist=Nobuo Uematsu;tags=score,game
+English|Megalovania|-|pumped,mass|5|gym,drive-solo|1|5|none|||film=Undertale;artist=Toby Fox;tags=score,game
+English|Halo Theme|-|mass,reflective|4|gym,focus|1|4|none|||film=Halo: Combat Evolved;artist=Martin O'Donnell;tags=score,game
+English|The Mandalorian|-|mass,reflective|3|focus,drive-solo|1|5|none|||film=The Mandalorian;artist=Ludwig Goransson;tags=score,tv
+Tamil|Roja Theme|-|romance,nostalgia|2|focus,train|1|4|none|||film=Roja;artist=A. R. Rahman;genre=film score

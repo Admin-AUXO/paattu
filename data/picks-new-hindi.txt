@@ -1,0 +1,83 @@
+Hindi|Samjhawan|-|romance,longing|2|gf-drive,drive-solo|4|5|male|Varun Dhawan|Alia Bhatt|film=Humpty Sharma Ki Dulhania;artist=Arijit Singh
+Hindi|Muskurane|-|romance,calm|2|gf-drive,morning|4|4|male|Rajkummar Rao||film=CityLights;artist=Arijit Singh
+Hindi|Phir Bhi Tumko Chaahunga|-|heartbreak,longing|2|drive-solo,gf-missing|4|5|male|Arjun Kapoor|Shraddha Kapoor|film=Half Girlfriend;artist=Arijit Singh
+Hindi|Humdard|-|heartbreak,longing|2|drive-solo,rain|4|5|male|Sidharth Malhotra|Shraddha Kapoor|film=Ek Villain;artist=Arijit Singh
+Hindi|Sanam Re|-|romance,longing|2|gf-drive,rain|4|4|male|Pulkit Samrat|Yami Gautam|film=Sanam Re;artist=Arijit Singh
+Hindi|Ve Maahi|-|romance,longing|3|drive-solo,gf-missing|4|4|male|Akshay Kumar|Parineeti Chopra|film=Kesari;artist=Arijit Singh
+Hindi|Tera Fitoor|-|romance,longing|2|gf-intimate,drive-solo|4|4|male|Sharman Joshi||film=Genius;artist=Arijit Singh
+Hindi|Phir Mohabbat|-|romance,heartbreak|2|drive-solo,rain|4|4|male|Emraan Hashmi||film=Murder 2;artist=Arijit Singh
+Hindi|Laal Ishq|-|romance,pumped|3|gf-intimate,drive-solo|3|4|male|Ranveer Singh|Deepika Padukone|film=Goliyon Ki Raasleela Ram-Leela;artist=Arijit Singh
+Hindi|Enna Sona|-|romance,calm|2|gf-drive,morning|4|4|male|Aditya Roy Kapur|Shraddha Kapoor|film=OK Jaanu;artist=Arijit Singh
+Hindi|Bolna|-|romance,happy|3|gf-drive,drive-solo|4|4|duet|Sidharth Malhotra|Alia Bhatt|film=Kapoor & Sons;artist=Arijit Singh
+Hindi|Kaise Hua|-|romance,longing|2|gf-intimate,drive-solo|4|5|male|Shahid Kapoor|Kiara Advani|film=Kabir Singh;artist=Vishal Mishra
+Hindi|Tera Yaar Hoon Main|-|friends,reflective|2|drive-group,bonfire|4|5|male|Kartik Aaryan||film=Sonu Ke Titu Ki Sweety;artist=Arijit Singh
+Hindi|Manwa Laage|-|romance,calm|2|gf-drive,morning|4|4|duet|Shah Rukh Khan|Deepika Padukone|film=Happy New Year;artist=Arijit Singh
+Hindi|Naina|-|heartbreak,reflective|2|drive-solo,train|4|4|male|Aamir Khan||film=Dangal;artist=Arijit Singh
+Hindi|Phir Kabhi|-|nostalgia,reflective|2|train,drive-solo|4|4|male|Sushant Singh Rajput||film=M.S. Dhoni: The Untold Story;artist=Arijit Singh
+Hindi|Woh Lamhe|-|heartbreak,longing|2|drive-solo,gf-missing|4|4|male|||film=Zeher;artist=Atif Aslam
+Hindi|Tere Sang Yaara|-|romance,calm|2|gf-drive,morning|4|4|male|Akshay Kumar|Ileana D'Cruz|film=Rustom;artist=Atif Aslam
+Hindi|Aadat|-|longing,heartbreak|2|drive-solo,rain|4|5|male|||film=Kalyug;artist=Atif Aslam
+Hindi|Bakhuda Tumhi Ho|-|romance,longing|2|gf-intimate,drive-solo|4|4|male|Shahid Kapoor|Kareena Kapoor|film=Kismat Konnection;artist=Atif Aslam
+Hindi|Lut Gaye|-|heartbreak,longing|3|drive-solo,gf-missing|4|5|male|Emraan Hashmi|Yukti Thareja|artist=Jubin Nautiyal
+Hindi|Tum Hi Aana|-|heartbreak,longing|2|drive-solo,rain|4|4|male|Sidharth Malhotra|Tara Sutaria|film=Marjaavaan;artist=Jubin Nautiyal
+Hindi|Humnava Mere|-|longing,romance|2|drive-solo,gf-missing|4|4|male|||artist=Jubin Nautiyal
+Hindi|Wafa Na Raas Aayee|-|heartbreak,longing|2|drive-solo,rain|4|4|male|||artist=Jubin Nautiyal
+Hindi|Barsaat Ki Dhun|-|romance,calm|2|rain,gf-drive|4|4|male|||artist=Jubin Nautiyal
+Hindi|Teri Meri|-|romance,happy|3|gf-drive,drive-solo|4|4|duet|Salman Khan|Kareena Kapoor|film=Bodyguard;artist=Rahat Fateh Ali Khan
+Hindi|Barso Re|-|happy,romance|3|rain,morning|3|4|female|Aishwarya Rai||film=Guru;artist=Shreya Ghoshal
+Hindi|Nagada Sang Dhol|-|pumped,party|4|house-party,drive-group|3|4|duet|Ranveer Singh|Deepika Padukone|film=Goliyon Ki Raasleela Ram-Leela;artist=Shreya Ghoshal
+Hindi|Piyu Bole|-|romance,calm|2|gf-drive,morning|4|4|duet|Saif Ali Khan|Vidya Balan|film=Parineeta;artist=Sonu Nigam
+Hindi|Tadap Tadap|-|heartbreak,longing|3|drive-solo,gf-missing|4|5|male|Salman Khan|Aishwarya Rai|film=Hum Dil De Chuke Sanam;artist=KK
+Hindi|Alvida|-|reflective,nostalgia|2|train,drive-solo|4|4|male|||film=Life in a Metro;artist=KK
+Hindi|Tu Hi Meri Shab Hai|-|romance,longing|2|gf-intimate,drive-solo|4|4|male|Emraan Hashmi|Kangana Ranaut|film=Gangster;artist=KK
+Hindi|Awarapan Banjarapan|-|longing,reflective|2|drive-solo,train|4|4|male|Emraan Hashmi||film=Jism;artist=KK
+Hindi|Piya Aaye Na|-|heartbreak,longing|2|drive-solo,rain|4|4|duet|Aditya Roy Kapur|Shraddha Kapoor|film=Aashiqui 2;artist=KK
+Hindi|Aashayein|-|reflective,pumped|3|drive-solo,morning|4|4|male|John Abraham||film=Iqbal;artist=KK
+Hindi|Kya Mujhe Pyar Hai|-|romance,longing|2|gf-drive,drive-solo|4|4|male|Shiny Ahuja|Kangana Ranaut|film=Woh Lamhe;artist=KK
+Hindi|Main Agar Kahoon|-|romance,happy|2|gf-drive,morning|4|4|duet|Shah Rukh Khan|Deepika Padukone|film=Om Shanti Om;artist=Sonu Nigam
+Hindi|Tumse Milke Dil Ka|-|romance,happy|3|gf-drive,morning|4|4|male|Shah Rukh Khan|Sushmita Sen|film=Main Hoon Na;artist=Sonu Nigam
+Hindi|Give Me Some Sunshine|-|reflective,calm|2|bonfire,drive-group|4|4|male|Aamir Khan|Kareena Kapoor|film=3 Idiots;artist=Suraj Jagan
+Hindi|Zoobi Doobi|-|happy,friends|3|drive-group,house-party|4|4|male|Aamir Khan|Kareena Kapoor|film=3 Idiots;artist=Sonu Nigam
+Hindi|Jag Ghoomeya|-|romance,longing|2|gf-drive,drive-solo|4|5|male|Salman Khan|Anushka Sharma|film=Sultan;artist=Rahat Fateh Ali Khan
+Hindi|Afreen Afreen|-|romance,calm|2|gf-intimate,drinks-late|4|5|duet|||film=Coke Studio Pakistan Season 9;artist=Rahat Fateh Ali Khan;genre=sufi
+Hindi|Aaj Din Chadheya|-|romance,happy|3|gf-drive,morning|4|4|male|Saif Ali Khan|Deepika Padukone|film=Love Aaj Kal;artist=Rahat Fateh Ali Khan
+Hindi|Zaroori Tha|-|heartbreak,longing|2|drive-solo,gf-missing|4|4|male|||artist=Rahat Fateh Ali Khan
+Hindi|Ik Junoon|-|friends,pumped|3|drive-group,bike|3|4|male|Hrithik Roshan||film=Zindagi Na Milegi Dobara;artist=Farhan Akhtar
+Hindi|Khwabon Ke Parindey|-|happy,friends|3|drive-group,beach|3|4|male|Hrithik Roshan|Katrina Kaif|film=Zindagi Na Milegi Dobara;artist=Mohit Chauhan
+Hindi|Aaj Kal Zindagi|-|friends,happy|3|drive-group,morning|3|4|male|Ranbir Kapoor|Konkona Sen Sharma|film=Wake Up Sid;artist=Kavita Seth
+Hindi|Maahi Ve|-|romance,longing|2|drive-solo,gf-missing|4|4|female|Alia Bhatt|Randeep Hooda|film=Highway;artist=A. R. Rahman
+Hindi|Patakha Guddi|-|pumped,happy|4|drive-group,house-party|3|4|female|Alia Bhatt||film=Highway;artist=Jyoti Nooran
+Hindi|Dhoom Machale|-|pumped,party|5|gym,house-party|3|5|male|Hrithik Roshan|Katrina Kaif|film=Dhoom 2;artist=Sunidhi Chauhan
+Hindi|Nashe Si Chadh Gayi|-|party,pumped|4|drinks-peak,house-party|3|4|male|Ranveer Singh|Vaani Kapoor|film=Befikre;artist=Arijit Singh
+Hindi|Aankh Marey|-|party,pumped|5|house-party,drinks-peak|3|5|male|Ranveer Singh|Sara Ali Khan|film=Simmba;artist=Neha Kakkar
+Hindi|Bom Diggy Diggy|-|party,pumped|5|house-party,drinks-peak|3|5|male|Kartik Aaryan|Nushrat Bharucha|film=Sonu Ke Titu Ki Sweety;artist=Zack Knight
+Hindi|Dilliwaali Girlfriend|-|party,happy|4|house-party,drive-group|4|4|male|Ranbir Kapoor|Deepika Padukone|film=Yeh Jawaani Hai Deewani;artist=Arijit Singh
+Hindi|Swag Se Swagat|-|party,pumped|4|house-party,drinks-peak|3|4|female|Salman Khan|Katrina Kaif|film=Tiger Zinda Hai;artist=Vishal Dadlani
+Hindi|Tamma Tamma Again|-|party,pumped|5|house-party,drinks-peak|3|5|duet|Varun Dhawan|Alia Bhatt|film=Badrinath Ki Dulhania;artist=Bappi Lahiri
+Hindi|G.O.A.T.|-|pumped,party|4|drive-group,gym|3|5|male|||artist=Diljit Dosanjh
+Hindi|Case|-|pumped,party|4|drive-group,house-party|3|4|male|||artist=Diljit Dosanjh
+Hindi|Hass Hass|-|party,happy|3|house-party,drive-group|4|4|duet|||artist=Diljit Dosanjh
+Hindi|Majhail|-|party,pumped|4|drive-group,drinks-peak|3|4|male|||artist=AP Dhillon
+Hindi|Hills|-|romance,calm|3|gf-drive,drive-solo|4|4|male|||artist=AP Dhillon
+Hindi|Dil Nu|-|romance,longing|2|gf-drive,drive-solo|4|4|male|||artist=AP Dhillon
+Hindi|Fake|-|heartbreak,reflective|3|drive-solo,drinks-late|3|4|male|||artist=AP Dhillon
+Hindi|Softly|-|party,romance|3|drinks-early,gf-drive|3|5|male|||artist=Karan Aujla
+Hindi|Players|-|party,pumped|4|house-party,drinks-peak|3|4|male|||artist=Karan Aujla
+Hindi|Jee Ni Lagda|-|longing,heartbreak|3|drive-solo,drinks-late|3|4|male|||artist=Karan Aujla
+Hindi|So High|-|party,pumped|4|drive-group,drinks-peak|3|5|male|||artist=Sidhu Moose Wala
+Hindi|295|-|pumped,mass|4|drive-group,gym|3|5|male|||artist=Sidhu Moose Wala
+Hindi|The Last Ride|-|reflective,heartbreak|3|drive-solo,drinks-late|3|5|male|||artist=Sidhu Moose Wala
+Hindi|Legend|-|pumped,mass|4|drive-group,gym|3|4|male|||artist=Sidhu Moose Wala
+Hindi|Just Listen|-|pumped,reflective|3|drive-group,drive-solo|3|4|male|||artist=Sidhu Moose Wala
+Hindi|Old Skool|-|pumped,nostalgia|4|drive-group,house-party|3|4|male|||artist=Sidhu Moose Wala
+Hindi|Dollar|-|pumped,mass|4|drive-group,gym|3|4|male|||artist=Sidhu Moose Wala
+Hindi|Class-Sikh|-|pumped,reflective|3|drive-solo,gym|2|3|male|||artist=Prabh Deep;genre=hip-hop
+Hindi|Kal|-|reflective,calm|2|drive-solo,train|2|3|male|||artist=Prabh Deep;genre=hip-hop
+Hindi|Moh Moh Ke Dhaage|-|romance,calm|2|gf-drive,morning|4|4|duet|Ayushmann Khurrana|Bhumi Pednekar|film=Dum Laga Ke Haisha;artist=Papon
+Hindi|Chaudhary|-|party,pumped|4|house-party,bonfire|4|4|female|||film=Coke Studio at MTV Season 2;artist=Mame Khan;genre=folk
+Hindi|Madari|-|reflective,calm|3|bonfire,train|3|3|male|||film=Coke Studio at MTV Season 2;artist=Vijay Prakash
+Hindi|Bulleya|-|longing,heartbreak|3|drive-solo,drinks-late|4|5|male|Ranbir Kapoor|Aishwarya Rai|film=Ae Dil Hai Mushkil;artist=Amit Mishra
+Hindi|Ranjha|-|romance,longing|2|gf-drive,drive-solo|4|5|duet|Sidharth Malhotra|Kiara Advani|film=Shershaah;artist=B Praak
+Hindi|Sadda Haq|-|pumped,reflective|4|bike,gym|4|5|male|Ranbir Kapoor||film=Rockstar;artist=Mohit Chauhan
+Hindi|Pehli Pehli Baar Mohabbat Ki Hai|-|romance,nostalgia|2|gf-drive,train|4|4|male|||film=Sirf Tum;artist=Kumar Sanu
+Hindi|Tere Naam|-|heartbreak,nostalgia|3|drive-solo,drinks-late|4|5|male|Salman Khan|Bhumika Chawla|film=Tere Naam;artist=Udit Narayan

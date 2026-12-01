@@ -1,4 +1,4 @@
-in 1584 out 1257
+in 1646 out 1308
 
 ## merged duplicates
 Vaseegara (Minnale) ← tamil + seed
@@ -30,6 +30,7 @@ Chaiyya Chaiyya (Dil Se..) ← picks + seed
 Kun Faya Kun (Rockstar) ← special + seed
 Kabira (Yeh Jawaani Hai Deewani) ← scenes + seed
 Phir Le Aya Dil (Barfi!) ← picks + seed
+Channa Mereya (Ae Dil Hai Mushkil) ← seed + picks-heroes
 Ek Ladki Ko Dekha (1942: A Love Story) ← seed + picks
 Hotel California (Hotel California) ← scenes + seed
 Blinding Lights (Blinding Lights) ← picks-party + seed
@@ -76,6 +77,16 @@ Sicko Mode (Sicko Mode) ← picks-english-charts + picks-party
 Mr. Brightside (Mr. Brightside) ← picks-english-charts + picks-party
 Dreams (Dreams) ← picks-english-charts + picks-party
 Running Up That Hill (Running Up That Hill) ← picks-english-charts + picks-scores
+Kasethan Kadavulada (Thunivu) ← picks-tamil-discog + picks-heroes
+En Jeevan (Theri) ← picks-tamil-discog + picks-heroes
+Verithanam (Bigil) ← picks-tamil-discog + picks-heroes
+Soul of Varisu (Varisu) ← picks-tamil-discog + picks-heroes
+Badass (Leo) ← picks-tamil-discog + picks-heroes
+Chinna Chinna Kangal (The Greatest of All Time) ← picks-tamil-discog + picks-heroes
+Devuda Devuda (Chandramukhi) ← picks-tamil-discog + picks-heroes
+Adangaatha Asuran (Raayan) ← picks-tamil-discog + picks-heroes
+Water Packet (Raayan) ← picks-tamil-discog + picks-heroes
+Kadhal Sadugudu (Alaipayuthey) ← picks + picks-heroes
 Aasa Kooda (null) ← picks-hits-2026 + picks-tamil-sounds
 Rathamaarey (Jailer) ← picks-hits-2026 + picks-tamil-discog
 Vaathi Raid (Master) ← picks-tamil-discog + picks-tamil-sounds + picks-hits-2026
