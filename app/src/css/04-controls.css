@@ -4,10 +4,6 @@
 .btn.main{background:linear-gradient(160deg,var(--amber),var(--amber2));border:0;color:var(--on-amber);box-shadow:var(--glow);font-family:var(--display);font-size:15px}
 .btn.ghost{background:none;border-color:transparent;color:var(--ink2)}
 
-.card-hero{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center}
-.card-hero h2{font-size:22px;line-height:1.05}
-.card-hero .sub{font-size:12.5px;color:var(--ink3);margin-top:4px}
-.moodline{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
 .players{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:4px 0 12px}
 .pl{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:13px;text-decoration:none;font-weight:700;font-size:14.5px;font-family:var(--display);}
 .pl svg.i{fill:currentColor;stroke:none;width:15px;height:15px}
@@ -93,3 +89,10 @@ body.paused .hero .wave i,body.paused .mini-eq i{animation-play-state:paused}
 .ptbl td.t .pn{max-width:120px}
 .ptbl td:nth-child(3) .tl{max-width:92px}
 .ptbl .sbar{width:36px}
+.tl{min-height:32px;display:flex;align-items:center}
+.tbl td:has(.tl){padding-block:1px}
+.back{min-height:36px}
+.pgrp>span,.hstat span{font-size:10.5px}
+.hstat div:last-child b{font-size:10.5px}
+.ptbl th button{font-size:10.5px}
+.tag{min-height:30px}
