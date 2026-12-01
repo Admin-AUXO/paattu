@@ -1,4 +1,4 @@
-in 1467 out 1147
+in 1525 out 1203
 
 ## merged duplicates
 Vaseegara (Minnale) ← tamil + seed
@@ -35,6 +35,7 @@ Hotel California (Hotel California) ← scenes + seed
 Smells Like Teen Spirit (Smells Like Teen Spirit) ← picks-80s-rock + seed
 Hosanna (Vinnaithaandi Varuvaayaa) ← tamil + scenes
 Kannalane (Bombay) ← tamil + scenes
+Time (Inception (soundtrack)) ← special + picks-scores
 Mere Sapno Ki Rani (Aradhana) ← picks + hi-en
 Pehla Nasha (Jo Jeeta Wohi Sikandar) ← picks + hi-en
 Tujhe Dekha To (Dilwale Dulhania Le Jayenge) ← picks + hi-en
@@ -70,6 +71,7 @@ Three Little Birds (Three Little Birds) ← picks-english-charts + picks-genres
 Is This Love (Is This Love) ← picks-english-charts + picks-genres
 Legalize It (Legalize It) ← picks-english-charts + picks-genres
 Lucy in the Sky with Diamonds (Lucy in the Sky with Diamonds) ← picks-english-charts + picks-genres
+Running Up That Hill (Running Up That Hill) ← picks-english-charts + picks-scores
 Aasa Kooda (null) ← picks-hits-2026 + picks-tamil-sounds
 Rathamaarey (Jailer) ← picks-hits-2026 + picks-tamil-discog
 Vaathi Raid (Master) ← picks-tamil-discog + picks-tamil-sounds + picks-hits-2026
