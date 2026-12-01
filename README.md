@@ -186,3 +186,9 @@ Add a file by choosing the next number. Data files in `data/` are never read by 
 - **Unchecked songs** are kept. When `picks.mjs` cannot match a pick on Wikipedia or Apple Music it keeps the row with the pick list's own artist and marks it `unverified`. Setting `NOITUNES=1` skips the Apple lookup so a list converts in seconds. Settings can hide unchecked songs.
 - **Packs** on the home screen are defined in `app/src/js/01-data.js` (`PACKS`): each has a name, hue and a test over song fields. A pack shows only with 12 or more songs.
 - **Rate limits:** iTunes allows about one search per 3.5 seconds and blocks faster callers with HTTP 403. YouTube throttles more than three parallel searches.
+
+## Offline and install
+
+After one visit the hosted app runs without a connection. The service worker (`sw.js`, written by `app/build.mjs`) stores the page, script, song list, details, covers list, icons and manifest on first load. It opens the stored page first and refreshes it in the background, so a new version shows on the second open. Cover and photo images, and the web fonts, are stored as you scroll (up to about 900 images). Search, filters, packs, settings and the song card all work offline; an uncached cover shows a letter tile, and Spotify and YouTube Music links need a connection. Sync only runs when online.
+
+To install: on Android Chrome use Add to Home screen or Install app; on iPhone Safari use Share, Add to Home Screen. `app/make-icons.mjs` redraws the PNG icons in `app/src/icons/`.

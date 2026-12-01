@@ -51,21 +51,29 @@ const appF = put(`app.${h(main)}.js`, main);
 const sb = env.PUBLIC_SUPABASE_URL && env.PUBLIC_SUPABASE_ANON_KEY ? { url: env.PUBLIC_SUPABASE_URL, key: env.PUBLIC_SUPABASE_ANON_KEY } : {};
 const icon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#16183a"/><circle cx="256" cy="256" r="150" fill="none" stroke="#f2a93b" stroke-width="28"/><circle cx="256" cy="256" r="46" fill="#f2a93b"/><path d="M256 106v-40" stroke="#f2a93b" stroke-width="28" stroke-linecap="round"/></svg>`;
 put('icon.svg', icon);
-put('manifest.webmanifest', JSON.stringify({ name: 'Paattu', short_name: 'Paattu', start_url: './', scope: './', display: 'standalone', background_color: '#0d0f22', theme_color: '#0d0f22', icons: [{ src: 'icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any maskable' }] }));
+for (const n of [180, 192, 512]) fs.copyFileSync(new URL(`src/icons/icon-${n}.png`, here), new URL(`icon-${n}.png`, dist));
+put('manifest.webmanifest', JSON.stringify({ name: 'Paattu', short_name: 'Paattu', start_url: './', scope: './', display: 'standalone', background_color: '#0d0f22', theme_color: '#0d0f22', icons: [{ src: 'icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' }, { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' }, { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }, { src: 'icon.svg', sizes: 'any', type: 'image/svg+xml' }] }));
 const shell = head
-  .replace('<meta name="claude:viewport-fit-sides" content="cover">', '<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg"><meta name="theme-color" content="#0d0f22"><link rel="apple-touch-icon" href="icon.svg">')
+  .replace('<meta name="claude:viewport-fit-sides" content="cover">', '<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg"><meta name="theme-color" content="#0d0f22"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Paattu"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">')
   + `<link rel="preload" href="${coreF}" as="fetch" crossorigin><link rel="preload" href="${appF}" as="script">
 <script>${expand}window.__SB=${js(sb)};window.__DETAILS_URL=${js(detF)};window.__ART_URL=${js(artF)};
 fetch(${js(coreF)}).then(r=>r.json()).then(d=>{window.__SONGS=__ex(d);const s=document.createElement('script');s.src=${js(appF)};document.body.appendChild(s)}).catch(()=>{document.getElementById('app').textContent='Could not load the song list. Check your connection and reload.'});
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js'));</script>\n`;
 put('index.html', shell);
-const ver = h(coreF + appF + detF + shell);
-put('sw.js', `const C='paattu-${ver}';const PRE=['./','index.html',${js(appF)},${js(coreF)},'manifest.webmanifest','icon.svg'];
+const ver = h(coreF + appF + detF + artF + shell);
+put('sw.js', `const C='paattu-${ver}',IMG='paattu-img',PRE=['./','index.html',${js(appF)},${js(coreF)},${js(detF)},${js(artF)},'manifest.webmanifest','icon.svg','icon-192.png','icon-512.png'];
+const IMGHOST=['i.ytimg.com','upload.wikimedia.org','thumb.wikimedia.org','fonts.gstatic.com','fonts.googleapis.com'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(PRE)))});
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;
-if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).then(r=>{const c=r.clone();caches.open(C).then(x=>x.put('index.html',c));return r}).catch(()=>caches.match('index.html')));return}
-e.respondWith(caches.match(e.request).then(m=>m||fetch(e.request).then(r=>{if(r.ok){const c=r.clone();caches.open(C).then(x=>x.put(e.request,c))}return r})))});`);
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C&&x!==IMG).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+const trim=async(n,max)=>{const c=await caches.open(n),k=await c.keys();for(let i=0;i<k.length-max;i++)await c.delete(k[i])};
+self.addEventListener('fetch',e=>{
+const r=e.request,u=new URL(r.url);
+if(r.method!=='GET')return;
+if(u.origin!==location.origin){
+if(IMGHOST.includes(u.hostname)||u.hostname.endsWith('.mzstatic.com'))e.respondWith(caches.open(IMG).then(c=>c.match(r).then(m=>{const n=fetch(r).then(x=>{if(x.ok||x.type==='opaque'){c.put(r,x.clone());if(Math.random()<.04)trim(IMG,900)}return x}).catch(()=>m);return m||n})));
+return}
+if(r.mode==='navigate'){e.respondWith(caches.match('index.html').then(m=>{const n=fetch(r).then(x=>{const c=x.clone();caches.open(C).then(y=>y.put('index.html',c));return x}).catch(()=>m);return m||n}));return}
+e.respondWith(caches.match(r).then(m=>m||fetch(r).then(x=>{if(x.ok){const c=x.clone();caches.open(C).then(y=>y.put(r,c))}return x})))});`);
 put('.nojekyll', '');
 
 const gz = f => (zlib.gzipSync(fs.readFileSync(new URL(f, dist))).length / 1024).toFixed(0) + 'KB';
