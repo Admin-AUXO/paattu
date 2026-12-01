@@ -1,0 +1,29 @@
+English|Livin' on a Prayer|Livin' on a Prayer|mass,happy|4|drive-group,drinks-peak,house-party|5|5|male|||tags=artist-best
+English|Sweet Child o' Mine|Sweet Child o' Mine|happy,romance|4|drive-group,bike,drinks-peak|4|5|male|||tags=artist-best
+English|Don't Stop Believin'|Don't Stop Believin'|happy,mass|4|drive-group,bonfire,drinks-peak|5|5|male|||tags=artist-best
+English|Africa|Africa (Toto song)|nostalgia,happy|3|drive-solo,drive-group,bonfire|5|5|male|||tags=cult
+English|Take On Me|Take On Me|happy,romance|4|drive-group,house-party|4|5|male|||tags=artist-best
+English|Every Breath You Take|Every Breath You Take|longing|3|drive-solo,drinks-late|4|5|male|||tags=artist-best
+English|Here I Go Again|Here I Go Again|mass,reflective|4|drive-solo,bike,drive-group|4|4|male|||
+English|Pour Some Sugar on Me|Pour Some Sugar on Me|dance,mass|5|house-party,drinks-peak,gym|4|4|male|||
+English|Back in Black|Back in Black (song)|mass|5|gym,bike,drive-group|4|5|male|||tags=artist-best
+English|You Shook Me All Night Long|You Shook Me All Night Long|dance,happy|5|house-party,drinks-peak,drive-group|5|5|male|||
+English|Eye of the Tiger|Eye of the Tiger|mass|5|gym,bike|4|5|male|||
+English|Jump|Jump (Van Halen song)|happy,dance|5|house-party,gym,drive-group|4|4|male|||
+English|Paradise City|Paradise City|mass,happy|5|drive-group,bike,drinks-peak|4|4|male|||
+English|Welcome to the Jungle|Welcome to the Jungle|mass|5|gym,bike,drinks-peak|3|4|male|||
+English|With or Without You|With or Without You|longing,romance|3|drive-solo,drinks-late|4|5|male|||tags=artist-best
+English|Where the Streets Have No Name|Where the Streets Have No Name|mass,reflective|4|drive-solo,drive-group|4|4|male|||
+English|Born in the U.S.A.|Born in the U.S.A. (song)|mass|4|drive-group,bike|4|4|male|||
+English|The Final Countdown|The Final Countdown (song)|mass,happy|5|gym,house-party,drinks-peak|4|5|male|||
+English|Another One Bites the Dust|Another One Bites the Dust|dance,mass|4|house-party,gym,drive-group|4|5|male|||
+English|Under Pressure|Under Pressure|reflective,mass|4|drive-solo,drive-group|4|5|male|||
+English|Money for Nothing|Money for Nothing (song)|mass,happy|4|drive-group,bike|3|4|male|||
+English|Wanted Dead or Alive|Wanted Dead or Alive (Bon Jovi song)|reflective,mass|3|bonfire,drive-solo|4|4|male|||
+English|Still Loving You|Still Loving You|heartbreak,longing|3|drinks-late,drive-solo|4|4|male|||
+English|Highway to Hell|Highway to Hell (song)|mass|5|bike,gym,drive-group|4|5|male|||
+English|November Rain|November Rain|heartbreak,longing|3|drinks-late,drive-solo,rain|4|5|male|||
+English|Smells Like Teen Spirit|Smells Like Teen Spirit|mass|5|gym,bike,drinks-peak|4|5|male|||tags=cult
+English|Enter Sandman|Enter Sandman|mass|5|gym,bike|3|5|male|||
+English|Zombie|Zombie (The Cranberries song)|reflective,mass|4|drive-solo,drinks-late|4|5|female|||
+English|Wind of Change|Wind of Change|reflective,nostalgia|3|drive-solo,bonfire|4|5|male|||

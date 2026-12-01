@@ -1,0 +1,3421 @@
+[
+ {
+  "title": "Levels",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Levels",
+  "year": 2011,
+  "apple": null,
+  "ms": null,
+  "singers": "Avicii",
+  "md": null,
+  "lyricist": "Tim Bergling, Arash Pournouri, Leroy Kirkland, Etta James",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "gym"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Levels_(Avicii_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Wake Me Up",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Wake Me Up",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Avicii",
+  "md": "lyricist =",
+  "lyricist": "Tim Bergling, Egbert Dawkins, Mike Einziger",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Wake_Me_Up_(Avicii_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Hey Brother",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Hey Brother",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Avicii",
+  "md": null,
+  "lyricist": "Salem Al Fakir|Tim Bergling|Veronica Maggio|Vincent Pontare|Ash Pournouri",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "friends",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Hey_Brother",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Waiting for Love",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Waiting for Love",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Avicii",
+  "md": null,
+  "lyricist": "Salem Al Fakir, Simon Aldred, Tim Bergling, Martijn Garritsen, Vincent Pontare",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "gym"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Waiting_for_Love_(Avicii_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "The Nights",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "The Nights",
+  "year": 2014,
+  "apple": null,
+  "ms": null,
+  "singers": "Avicii",
+  "md": null,
+  "lyricist": "Tim Bergling|Nicholas Furlong|Gabriel Benjamin|Jordan Suecof|John Feldmann",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "nostalgia",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/The_Nights",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Get Lucky",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Get Lucky",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Pharrell Williams",
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Get_Lucky_(Daft_Punk_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "One More Time",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "One More Time",
+  "year": 2000,
+  "apple": null,
+  "ms": null,
+  "singers": "Daft Punk",
+  "md": null,
+  "lyricist": "Thomas Bangalter, Guy-Manuel de Homem-Christo, Anthony Moore",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/One_More_Time_(Daft_Punk_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Harder, Better, Faster, Stronger",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Harder, Better, Faster, Stronger",
+  "year": 2001,
+  "apple": null,
+  "ms": null,
+  "singers": "Daft Punk",
+  "md": null,
+  "lyricist": "Thomas Bangalter, Guy-Manuel de Homem-Christo, Edwin Birdsong",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "house-party"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Harder%2C_Better%2C_Faster%2C_Stronger",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Don't You Worry Child",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Don't You Worry Child",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Swedish House Mafia featuring John Martin",
+  "md": null,
+  "lyricist": "Axel Hedfors|Steve Angello|Sebastian Ingrosso|John Martin Lindström|Michel Zitron",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Don't_You_Worry_Child",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Save the World",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Save the World",
+  "year": 2011,
+  "apple": null,
+  "ms": null,
+  "singers": "Swedish House Mafia",
+  "md": null,
+  "lyricist": "Axel Hedfors, Steve Angello, Sebastian Ingrosso, John Martin, Michel Zitron, Vincent Pontare",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Save_the_World_(Swedish_House_Mafia_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Summer",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Summer",
+  "year": 2014,
+  "apple": null,
+  "ms": null,
+  "singers": "Calvin Harris",
+  "md": null,
+  "lyricist": "Calvin Harris",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Summer_(Calvin_Harris_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "We Found Love",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "We Found Love",
+  "year": 2011,
+  "apple": null,
+  "ms": null,
+  "singers": "Rihanna featuring Calvin Harris",
+  "md": null,
+  "lyricist": "Adam Wiles",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/We_Found_Love",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "One Kiss",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "One Kiss",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Calvin Harris and Dua Lipa",
+  "md": null,
+  "lyricist": "Adam Wiles, Jessie Reyez, Dua Lipa",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/One_Kiss",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Strobe",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Strobe (instrumental)",
+  "year": 2009,
+  "apple": null,
+  "ms": null,
+  "singers": "Deadmau5",
+  "md": null,
+  "lyricist": "Joel Zimmerman",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drinks-peak",
+   "gym"
+  ],
+  "sing": 2,
+  "familiar": 3,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Strobe_(instrumental)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ghosts 'n' Stuff",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Ghosts 'n' Stuff",
+  "year": 2008,
+  "apple": null,
+  "ms": null,
+  "singers": "Deadmau5 featuring Rob Swire",
+  "md": null,
+  "lyricist": "Rob Swire, Joel Zimmerman",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "gym"
+  ],
+  "sing": 2,
+  "familiar": 3,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ghosts_'n'_Stuff",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Animals",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Animals",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Martin Garrix",
+  "md": null,
+  "lyricist": "Martijn Garritsen",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "house-party"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Animals_(Martin_Garrix_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "In the Name of Love",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "In the Name of Love",
+  "year": 2016,
+  "apple": null,
+  "ms": null,
+  "singers": "Martin Garrix and Bebe Rexha",
+  "md": "Martijn Garritsen|Matthew Radosevich|Stephen Philibin|Yael Nahar",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/In_the_Name_of_Love_(Martin_Garrix_and_Bebe_Rexha_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Firestone",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Firestone",
+  "year": 2014,
+  "apple": null,
+  "ms": null,
+  "singers": "Kygo featuring Conrad Sewell",
+  "md": null,
+  "lyricist": "Kyrre Gørvell-Dahll, Conrad Sewell, Martijn Konijnenburg",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Firestone_(song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Scary Monsters and Nice Sprites",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Scary Monsters and Nice Sprites",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Skrillex",
+  "md": null,
+  "lyricist": "Skrillex",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "house-party"
+  ],
+  "sing": 2,
+  "familiar": 3,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Scary_Monsters_and_Nice_Sprites",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Bangarang",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Bangarang",
+  "year": 2011,
+  "apple": null,
+  "ms": null,
+  "singers": "Skrillex featuring Sirah",
+  "md": null,
+  "lyricist": "Sonny Moore",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "house-party"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "edm"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bangarang",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Comfortably Numb",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Comfortably Numb",
+  "year": 1980,
+  "apple": null,
+  "ms": null,
+  "singers": "Pink Floyd",
+  "md": null,
+  "lyricist": "David Gilmour, Roger Waters",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Comfortably_Numb",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Shine On You Crazy Diamond",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Shine On You Crazy Diamond",
+  "year": 1975,
+  "apple": null,
+  "ms": null,
+  "singers": "Pink Floyd",
+  "md": "David Gilmour, Richard Wright, Roger Waters",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "drinks-late"
+  ],
+  "sing": 2,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Shine_On_You_Crazy_Diamond",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "The Less I Know the Better",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "The Less I Know the Better",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Tame Impala",
+  "md": null,
+  "lyricist": "Kevin Parker",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/The_Less_I_Know_the_Better",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Let It Happen",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Let It Happen",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Tame Impala",
+  "md": null,
+  "lyricist": "Kevin Parker",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Let_It_Happen",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Feels Like We Only Go Backwards",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Feels Like We Only Go Backwards",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Tame Impala",
+  "md": null,
+  "lyricist": "Kevin Parker",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Feels_Like_We_Only_Go_Backwards",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Electric Feel",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Electric Feel",
+  "year": 2008,
+  "apple": null,
+  "ms": null,
+  "singers": "MGMT",
+  "md": "Andrew VanWyngarden, Ben Goldwasser, Will Berman",
+  "lyricist": "Andrew VanWyngarden, Ben Goldwasser, Will Berman",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Electric_Feel",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kids",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Kids",
+  "year": 2008,
+  "apple": null,
+  "ms": null,
+  "singers": "MGMT",
+  "md": null,
+  "lyricist": "Andrew VanWyngarden, Ben Goldwasser",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "nostalgia",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kids_(MGMT_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Time to Pretend",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Time to Pretend",
+  "year": 2008,
+  "apple": null,
+  "ms": null,
+  "singers": "MGMT",
+  "md": "Andrew VanWyngarden, Ben Goldwasser",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Time_to_Pretend",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Teardrop",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Teardrop",
+  "year": 1998,
+  "apple": null,
+  "ms": null,
+  "singers": "Massive Attack",
+  "md": null,
+  "lyricist": "Robert Del Naja, Elizabeth Fraser, Grantley Marshall, Andrew Vowles",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Teardrop_(song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Glory Box",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Glory Box",
+  "year": 1994,
+  "apple": null,
+  "ms": null,
+  "singers": "Portishead",
+  "md": null,
+  "lyricist": "Portishead, Isaac Hayes",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Glory_Box",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Riders on the Storm",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Riders on the Storm",
+  "year": 1971,
+  "apple": null,
+  "ms": null,
+  "singers": "the Doors",
+  "md": null,
+  "lyricist": "John Densmore, Robby Krieger, Ray Manzarek, Jim Morrison",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "bonfire"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Riders_on_the_Storm",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Light My Fire",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Light My Fire",
+  "year": 1967,
+  "apple": null,
+  "ms": null,
+  "singers": "the Doors",
+  "md": null,
+  "lyricist": "Jim Morrison, Robby Krieger, John Densmore, Ray Manzarek",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Light_My_Fire",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "White Rabbit",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "White Rabbit",
+  "year": 1967,
+  "apple": null,
+  "ms": null,
+  "singers": "Jefferson Airplane",
+  "md": null,
+  "lyricist": "Grace Slick",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/White_Rabbit_(song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Lucy in the Sky with Diamonds",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Lucy in the Sky with Diamonds",
+  "year": 1967,
+  "apple": null,
+  "ms": null,
+  "singers": "the Beatles",
+  "md": "lyricist =",
+  "lyricist": "Lennon–McCartney",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Lucy_in_the_Sky_with_Diamonds",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "No Woman, No Cry",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "No Woman, No Cry",
+  "year": 1974,
+  "apple": null,
+  "ms": null,
+  "singers": "Bob Marley and the Wailers",
+  "md": null,
+  "lyricist": "Bob Marley|Vincent Ford",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "nostalgia",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "bonfire",
+   "drinks-early"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "reggae"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/No_Woman%2C_No_Cry",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Three Little Birds",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Three Little Birds",
+  "year": 1980,
+  "apple": null,
+  "ms": null,
+  "singers": "Bob Marley and the Wailers",
+  "md": null,
+  "lyricist": "Bob Marley",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 2,
+  "scenes": [
+   "beach",
+   "bonfire"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "reggae"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Three_Little_Birds",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Redemption Song",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Redemption Song",
+  "year": 1980,
+  "apple": null,
+  "ms": null,
+  "singers": "Bob Marley and the Wailers",
+  "md": null,
+  "lyricist": "Bob Marley",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 1,
+  "scenes": [
+   "bonfire",
+   "beach"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "reggae"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Redemption_Song",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Is This Love",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Is This Love",
+  "year": 1978,
+  "apple": null,
+  "ms": null,
+  "singers": "Bob Marley and the Wailers",
+  "md": null,
+  "lyricist": "Bob Marley",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "beach",
+   "drinks-early"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "reggae"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Is_This_Love_(Bob_Marley_and_the_Wailers_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Could You Be Loved",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Could You Be Loved",
+  "year": 1980,
+  "apple": null,
+  "ms": null,
+  "singers": "Bob Marley and the Wailers",
+  "md": null,
+  "lyricist": "Bob Marley",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "beach",
+   "drinks-early"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "reggae"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Could_You_Be_Loved",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Get Up, Stand Up",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Get Up, Stand Up",
+  "year": 1973,
+  "apple": null,
+  "ms": null,
+  "singers": "The Wailers",
+  "md": null,
+  "lyricist": "Bob Marley|Peter Tosh",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drinks-early"
+  ],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "reggae"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Get_Up%2C_Stand_Up",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Legalize It",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Legalize It",
+  "year": 1976,
+  "apple": null,
+  "ms": null,
+  "singers": "Peter Tosh",
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 2,
+  "scenes": [
+   "bonfire",
+   "beach"
+  ],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "reggae",
+   "stoner"
+  ],
+  "why": "Peter Tosh song advocating cannabis legalisation (Wikipedia: Legalize It (song))",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Legalize_It",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Red Red Wine",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Red Red Wine",
+  "year": 1967,
+  "apple": null,
+  "ms": null,
+  "singers": "Neil Diamond",
+  "md": null,
+  "lyricist": "Neil Diamond",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "beach",
+   "drinks-early"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "reggae"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Red_Red_Wine",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Welcome to Jamrock",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Welcome to Jamrock",
+  "year": 2005,
+  "apple": null,
+  "ms": null,
+  "singers": "Damian \"Jr. Gong\" Marley",
+  "md": null,
+  "lyricist": "D. Marley|S. Marley|Ini Kamoze|Robert Russell",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drinks-early"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "reggae"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Welcome_to_Jamrock",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Many Rivers to Cross",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Many Rivers to Cross",
+  "year": 1969,
+  "apple": null,
+  "ms": null,
+  "singers": "Jimmy Cliff",
+  "md": null,
+  "lyricist": "Jimmy Cliff",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "bonfire",
+   "drinks-early"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "reggae"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Many_Rivers_to_Cross",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "The Harder They Come",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "The Harder They Come",
+  "year": 1972,
+  "apple": null,
+  "ms": null,
+  "singers": "Jimmy Cliff",
+  "md": null,
+  "lyricist": "Jimmy Cliff",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drinks-early"
+  ],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "reggae"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/The_Harder_They_Come_(song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Take Five",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Take Five",
+  "year": 1959,
+  "apple": null,
+  "ms": null,
+  "singers": "Dave Brubeck Quartet",
+  "md": "Paul Desmond",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "drinks-early"
+  ],
+  "sing": 1,
+  "familiar": 5,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "jazz"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Take_Five",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Blue Rondo à la Turk",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Blue Rondo à la Turk",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": "Dave Brubeck Quartet",
+  "md": "Dave Brubeck",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "focus",
+   "drinks-early"
+  ],
+  "sing": 1,
+  "familiar": 3,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "jazz"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Blue_Rondo_%C3%A0_la_Turk",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "So What",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "So What (Miles Davis composition)",
+  "year": 1959,
+  "apple": null,
+  "ms": null,
+  "singers": "Miles Davis",
+  "md": "Miles Davis",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "rain"
+  ],
+  "sing": 1,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "jazz"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/So_What_(Miles_Davis_composition)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Blue in Green",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Blue in Green",
+  "year": 1959,
+  "apple": null,
+  "ms": null,
+  "singers": "Bill Evans and Miles Davis",
+  "md": "William Evans, Miles Davis",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing"
+  ],
+  "energy": 1,
+  "scenes": [
+   "rain",
+   "gf-intimate"
+  ],
+  "sing": 1,
+  "familiar": 3,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "jazz"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Blue_in_Green",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "My Favorite Things",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "My Favorite Things",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": "album =",
+  "md": "Richard Rodgers",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "rain"
+  ],
+  "sing": 1,
+  "familiar": 3,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "jazz"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/My_Favorite_Things_(song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "What a Wonderful World",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "What a Wonderful World",
+  "year": 1967,
+  "apple": null,
+  "ms": null,
+  "singers": "Louis Armstrong",
+  "md": null,
+  "lyricist": "Bob Thiele (as George Douglas), George David Weiss",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 1,
+  "scenes": [
+   "gf-intimate",
+   "drinks-early"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "jazz"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/What_a_Wonderful_World",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Don't Know Why",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Don't Know Why",
+  "year": 2002,
+  "apple": null,
+  "ms": null,
+  "singers": "Norah Jones",
+  "md": null,
+  "lyricist": "Jesse Harris",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing"
+  ],
+  "energy": 1,
+  "scenes": [
+   "rain",
+   "gf-intimate"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "jazz"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Don't_Know_Why",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Come Away with Me",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Come Away with Me",
+  "year": 2002,
+  "apple": null,
+  "ms": null,
+  "singers": "Norah Jones",
+  "md": null,
+  "lyricist": "Norah Jones",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance"
+  ],
+  "energy": 1,
+  "scenes": [
+   "gf-intimate",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "jazz"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Come_Away_with_Me_(song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Cantaloupe Island",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Cantaloupe Island",
+  "year": 1964,
+  "apple": null,
+  "ms": null,
+  "singers": "Herbie Hancock",
+  "md": null,
+  "lyricist": "Herbie Hancock",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-early",
+   "focus"
+  ],
+  "sing": 1,
+  "familiar": 3,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "jazz"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Cantaloupe_Island",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Watermelon Man",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Watermelon Man (composition)",
+  "year": 1962,
+  "apple": null,
+  "ms": null,
+  "singers": "Herbie Hancock",
+  "md": null,
+  "lyricist": "Herbie Hancock",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-early",
+   "focus"
+  ],
+  "sing": 1,
+  "familiar": 3,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "jazz"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Watermelon_Man_(composition)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "The Girl from Ipanema",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "The Girl from Ipanema",
+  "year": 1964,
+  "apple": null,
+  "ms": null,
+  "singers": "Stan Getz and João Gilberto",
+  "md": "Antônio Carlos Jobim",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-early",
+   "gf-intimate"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "jazz"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/The_Girl_from_Ipanema",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Fly Me to the Moon",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Fly Me to the Moon",
+  "year": 1954,
+  "apple": null,
+  "ms": null,
+  "singers": "Kaye Ballard",
+  "md": null,
+  "lyricist": "Bart Howard",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drinks-early"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "jazz"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Fly_Me_to_the_Moon",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Sunset Lover",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Sunset Lover",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Petit Biscuit",
+  "md": null,
+  "lyricist": "Petit Biscuit",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "focus"
+  ],
+  "sing": 1,
+  "familiar": 3,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "lofi"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Sunset_Lover",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Intro",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Intro",
+  "year": 2009,
+  "apple": null,
+  "ms": null,
+  "singers": "The xx",
+  "md": null,
+  "lyricist": "Romy Madley Croft|Oliver Sim|Jamie Smith|Baria Qureshi",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "drive-solo"
+  ],
+  "sing": 1,
+  "familiar": 3,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "lofi"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Intro_(The_xx_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Pretty Girl",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Pretty Girl",
+  "year": 2017,
+  "apple": null,
+  "ms": null,
+  "singers": "Clairo",
+  "md": null,
+  "lyricist": "Claire Cottrill",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "lofi"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Pretty_Girl_(Clairo_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Holocene",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Holocene",
+  "year": 2011,
+  "apple": null,
+  "ms": null,
+  "singers": "Bon Iver",
+  "md": null,
+  "lyricist": "Justin Vernon",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "lofi"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Holocene_(song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Sofia",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Sofia",
+  "year": 2019,
+  "apple": null,
+  "ms": null,
+  "singers": "Clairo",
+  "md": null,
+  "lyricist": "Claire Cottrill, Rostam Batmanglij",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "morning"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "lofi"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Sofia_(Clairo_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Last Last",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Last Last",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Burna Boy",
+  "md": null,
+  "lyricist": "Damini Ogulu, LaShawn Daniels, Harvey Mason Jr., Fred Jerkins III, Rodney Jerkins, Mikael Haataja, Samuel Haataja, James Olagundoye, Santeri Kauppinen, Robert Laukkanen",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drinks-peak",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "afro"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Last_Last",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ye",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Ye",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Burna Boy",
+  "md": null,
+  "lyricist": "Damini Ogulu",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "afro"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ye_(song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "On the Low",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "On the Low",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Burna Boy",
+  "md": null,
+  "lyricist": "Damini Ebunoluwa Ogulu|Peter Kelvin Amba Udoma|Piriye Isokrari",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drinks-early"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "afro"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/On_the_Low_(Burna_Boy_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Essence",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Essence",
+  "year": 2020,
+  "apple": null,
+  "ms": null,
+  "singers": "Wizkid featuring Tems",
+  "md": null,
+  "lyricist": "Ayodeji Balogun, Temilade Openiyi, Uzezi Oniko, Okiemute Oniko, Richard Isong",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "dance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-early",
+   "gf-drive"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "afro"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Essence_(Wizkid_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ojuelegba",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Ojuelegba",
+  "year": 2014,
+  "apple": null,
+  "ms": null,
+  "singers": "Wizkid",
+  "md": null,
+  "lyricist": "Ayodeji Balogun",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-early"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "afro"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ojuelegba_(song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Calm Down",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Calm Down",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Rema",
+  "md": null,
+  "lyricist": "Divine Ikubor, Andre Vibez, Michael Hunter",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "dance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "afro"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Calm_Down_(Rema_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Zombie",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Zombie",
+  "year": 1976,
+  "apple": null,
+  "ms": null,
+  "singers": "Fela Kuti and Africa 70",
+  "md": null,
+  "lyricist": "Fela Kuti",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drinks-peak",
+   "house-party"
+  ],
+  "sing": 2,
+  "familiar": 2,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "afro",
+   "cult"
+  ],
+  "why": "Fela Kuti Afrobeat protest classic, Wikipedia: Zombie (Fela Kuti song)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Zombie_(Fela_Kuti_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Peru",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Peru",
+  "year": 2021,
+  "apple": null,
+  "ms": null,
+  "singers": "Fireboy DML",
+  "md": null,
+  "lyricist": "Fireboy DML, Ivory Scott IV, Kolten Perine",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drinks-peak",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "afro"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Peru_(song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Danza Kuduro",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Danza Kuduro",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Don Omar and Lucenzo",
+  "md": null,
+  "lyricist": "William Landrón, Philippe Louis De Oliveira, Faouze Barkati, Fabrice Toigo",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "latin"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Danza_Kuduro",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ginza",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Ginza",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "J Balvin",
+  "md": null,
+  "lyricist": "José Osorio|Alejandro Ramírez|Rene Cano|Alejandro Patiño|Salomón Villada Hoyos",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "latin"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ginza_(song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Vivir Mi Vida",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "C'est la vie",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Sergio George",
+  "md": null,
+  "lyricist": "Khaled|RedOne|Alex Papaconstantinou|Bilal Hajji|Björn Djupström",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drinks-peak",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "latin"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/C'est_la_vie_(Khaled_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "La Camisa Negra",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "La Camisa Negra",
+  "year": 2005,
+  "apple": null,
+  "ms": null,
+  "singers": "Juanes",
+  "md": null,
+  "lyricist": "Juanes, Octavio Mesa",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "latin"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/La_Camisa_Negra",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Oye Como Va",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Oye Cómo Va",
+  "year": 1962,
+  "apple": null,
+  "ms": null,
+  "singers": "Tito Puente",
+  "md": "lyricist =",
+  "lyricist": "Ernest Puente Jr.",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "drinks-early"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "latin"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Oye_C%C3%B3mo_Va",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Bailando",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Bailando",
+  "year": 2014,
+  "apple": null,
+  "ms": null,
+  "singers": "Enrique Iglesias featuring Descemer Bueno and Gente de Zona and/or Sean Paul or Luan Santana or Mickael Carreira",
+  "md": null,
+  "lyricist": "Enrique Iglesias|Descemer Bueno|Alexander Delgado|Randy Malcom Martinez|Sean Paul",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "latin"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bailando_(Enrique_Iglesias_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "A Real Hero",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "A Real Hero",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Garrick, Grellier",
+  "md": null,
+  "lyricist": "Austin Garrick, David Grellier",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "gf-drive"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "synthwave"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/A_Real_Hero",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Oh Yeah",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Oh Yeah",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": "Yello",
+  "md": null,
+  "lyricist": "Boris Blank, Dieter Meier",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 1,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "synthwave"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Oh_Yeah_(Yello_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Self Control",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Self Control",
+  "year": 1984,
+  "apple": null,
+  "ms": null,
+  "singers": "Raf",
+  "md": null,
+  "lyricist": "Giancarlo Bigazzi, Raffaele Riefoli, Steve Piccolo",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-solo",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "synthwave"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Self_Control_(Raf_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Alors on danse",
+  "title_native": null,
+  "lang": "World",
+  "group": null,
+  "film": "Alors on danse",
+  "year": 2009,
+  "apple": null,
+  "ms": null,
+  "singers": "Stromae",
+  "md": null,
+  "lyricist": "Stromae (Paul Van Haver)",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "indie-world"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Alors_on_danse",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Dragostea din tei",
+  "title_native": null,
+  "lang": "World",
+  "group": null,
+  "film": "Dragostea din tei",
+  "year": 2003,
+  "apple": null,
+  "ms": null,
+  "singers": "O-Zone",
+  "md": null,
+  "lyricist": "Dan Balan",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "indie-world"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Dragostea_din_tei",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Mas que nada",
+  "title_native": null,
+  "lang": "World",
+  "group": null,
+  "film": "Mas que nada",
+  "year": 1963,
+  "apple": null,
+  "ms": null,
+  "singers": "Jorge Ben",
+  "md": null,
+  "lyricist": "Jorge Ben",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-early",
+   "beach"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "indie-world"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Mas_que_nada",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Pata Pata",
+  "title_native": null,
+  "lang": "World",
+  "group": null,
+  "film": "Pata Pata",
+  "year": 1967,
+  "apple": null,
+  "ms": null,
+  "singers": "Miriam Makeba | B-side = The Ballad of the Sad Young Men",
+  "md": null,
+  "lyricist": "Miriam Makeba and Jerry Ragovoy",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "dance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-early",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "indie-world"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Pata_Pata",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Rasputin",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Rasputin",
+  "year": 1978,
+  "apple": null,
+  "ms": null,
+  "singers": "Boney M.",
+  "md": null,
+  "lyricist": "Frank Farian, George Reyam, Fred Jay",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "indie-world"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Rasputin_(song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Sandstorm",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Sandstorm (instrumental)",
+  "year": 1999,
+  "apple": null,
+  "ms": null,
+  "singers": "Darude",
+  "md": null,
+  "lyricist": "Ville Virtanen",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "house-party"
+  ],
+  "sing": 2,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "indie-world"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Sandstorm_(instrumental)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ }
+]

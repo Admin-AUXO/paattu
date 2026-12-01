@@ -1,0 +1,2179 @@
+[
+ {
+  "title": "Mere Sapnon Ki Rani",
+  "title_native": "मेरे सपनों की रानी",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Aradhana",
+  "year": 1969,
+  "singers": [
+   "Kishore Kumar"
+  ],
+  "md": "S. D. Burman",
+  "lyricist": null,
+  "hero": [
+   "Rajesh Khanna"
+  ],
+  "heroine": [
+   "Sharmila Tagore"
+  ],
+  "director": "Shakti Samanta",
+  "moods": [
+   "happy",
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "train",
+   "morning",
+   "drinks-early"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Aradhana_(1969_film)",
+  "check": "partial",
+  "notes": "Singer, lyricist or cast not on the fetched page; singer filled from editorial knowledge."
+ },
+ {
+  "title": "Roop Tera Mastana",
+  "title_native": "रूप तेरा मस्ताना",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Aradhana",
+  "year": 1969,
+  "singers": [
+   "Kishore Kumar"
+  ],
+  "md": "S. D. Burman",
+  "lyricist": null,
+  "hero": [
+   "Rajesh Khanna"
+  ],
+  "heroine": [
+   "Sharmila Tagore"
+  ],
+  "director": "Shakti Samanta",
+  "moods": [
+   "romance",
+   "night",
+   "nostalgia"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-intimate",
+   "drinks-late",
+   "gf-missing"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Aradhana_(1969_film)",
+  "check": "partial",
+  "notes": "Singer, lyricist or cast not on the fetched page; singer filled from editorial knowledge."
+ },
+ {
+  "title": "Chala Jata Hoon",
+  "title_native": "चला जाता हूँ",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Mere Jeevan Saathi",
+  "year": 1972,
+  "singers": [
+   "Kishore Kumar"
+  ],
+  "md": "R. D. Burman",
+  "lyricist": "Majrooh Sultanpuri",
+  "hero": [
+   "Rajesh Khanna"
+  ],
+  "heroine": [],
+  "director": "Ravikant Nagaich",
+  "moods": [
+   "happy",
+   "friends",
+   "nostalgia"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-solo",
+   "bike",
+   "drive-group"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Mere_Jeevan_Saathi_(1972_film)",
+  "check": "verified",
+  "notes": "Singer, composer, lyricist from film page; heroine left empty as picturisation not confirmed."
+ },
+ {
+  "title": "Yeh Shaam Mastani",
+  "title_native": "ये शाम मस्तानी",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kati Patang",
+  "year": 1970,
+  "singers": [
+   "Kishore Kumar"
+  ],
+  "md": "R. D. Burman",
+  "lyricist": null,
+  "hero": [
+   "Rajesh Khanna"
+  ],
+  "heroine": [
+   "Asha Parekh"
+  ],
+  "director": "Shakti Samanta",
+  "moods": [
+   "romance",
+   "night",
+   "nostalgia"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "gf-drive",
+   "drinks-late",
+   "rain"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kati_Patang",
+  "check": "partial",
+  "notes": "Lyricist not on page."
+ },
+ {
+  "title": "Musafir Hoon Yaaron",
+  "title_native": "मुसाफ़िर हूँ यारों",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Parichay",
+  "year": 1972,
+  "singers": [
+   "Kishore Kumar"
+  ],
+  "md": "R. D. Burman",
+  "lyricist": "Gulzar",
+  "hero": [
+   "Jeetendra"
+  ],
+  "heroine": [
+   "Jaya Bhaduri"
+  ],
+  "director": "Gulzar",
+  "moods": [
+   "reflective",
+   "nostalgia",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "train",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Parichay_(1972_film)",
+  "check": "partial",
+  "notes": "Music and lyrics on page; singer editorial."
+ },
+ {
+  "title": "Tere Mere Milan Ki Yeh Raina",
+  "title_native": "तेरे मेरे मिलन की ये रैना",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Abhimaan",
+  "year": 1973,
+  "singers": [
+   "Kishore Kumar",
+   "Lata Mangeshkar"
+  ],
+  "md": "S. D. Burman",
+  "lyricist": null,
+  "hero": [
+   "Amitabh Bachchan"
+  ],
+  "heroine": [
+   "Jaya Bachchan"
+  ],
+  "director": "Hrishikesh Mukherjee",
+  "moods": [
+   "romance",
+   "night",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drinks-late",
+   "rain"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Abhimaan_(1973_film)",
+  "check": "partial",
+  "notes": "Singer, lyricist or cast not on the fetched page; singer filled from editorial knowledge."
+ },
+ {
+  "title": "Dum Maro Dum",
+  "title_native": "दम मारो दम",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Hare Rama Hare Krishna",
+  "year": 1971,
+  "singers": [
+   "Asha Bhosle"
+  ],
+  "md": "R. D. Burman",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass",
+   "night",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "bonfire"
+  ],
+  "avoid": [
+   "parents",
+   "temple"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Hare_Rama_Hare_Krishna_(1971_film)",
+  "check": "partial",
+  "notes": "Asha Bhosle and composer from page; lyricist and cast not on page."
+ },
+ {
+  "title": "Ek Do Teen",
+  "title_native": "एक दो तीन",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Tezaab",
+  "year": 1988,
+  "singers": [
+   "Alka Yagnik"
+  ],
+  "md": "Laxmikant-Pyarelal",
+  "lyricist": null,
+  "hero": [
+   "Anil Kapoor"
+  ],
+  "heroine": [
+   "Madhuri Dixit"
+  ],
+  "director": "N. Chandra",
+  "moods": [
+   "dance",
+   "happy",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "gym"
+  ],
+  "avoid": [
+   "gf-missing"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Tezaab",
+  "check": "partial",
+  "notes": "Composer and film on page; singer and lyricist editorial."
+ },
+ {
+  "title": "Pehla Nasha",
+  "title_native": "पहला नशा",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Jo Jeeta Wohi Sikandar",
+  "year": 1992,
+  "singers": [
+   "Udit Narayan",
+   "Sadhana Sargam"
+  ],
+  "md": "Jatin-Lalit",
+  "lyricist": null,
+  "hero": [
+   "Aamir Khan"
+  ],
+  "heroine": [
+   "Ayesha Jhulka"
+  ],
+  "director": "Mansoor Khan",
+  "moods": [
+   "romance",
+   "nostalgia",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "morning",
+   "drive-solo",
+   "rain"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Jo_Jeeta_Wohi_Sikandar",
+  "check": "partial",
+  "notes": "Udit Narayan and composer on page; co-singer and lyricist editorial."
+ },
+ {
+  "title": "Tujhe Dekha To",
+  "title_native": "तुझे देखा तो",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Dilwale Dulhania Le Jayenge",
+  "year": 1995,
+  "singers": [
+   "Kumar Sanu",
+   "Lata Mangeshkar"
+  ],
+  "md": "Jatin-Lalit",
+  "lyricist": "Anand Bakshi",
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Kajol"
+  ],
+  "director": "Aditya Chopra",
+  "moods": [
+   "romance",
+   "happy",
+   "nostalgia"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "gf-intimate",
+   "morning",
+   "parents"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge",
+  "check": "partial",
+  "notes": "Composer and lyricist on page; singers editorial."
+ },
+ {
+  "title": "Kal Ho Naa Ho",
+  "title_native": "कल हो ना हो",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kal Ho Naa Ho",
+  "year": 2003,
+  "singers": [
+   "Sonu Nigam"
+  ],
+  "md": "Shankar-Ehsaan-Loy",
+  "lyricist": "Javed Akhtar",
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Preity Zinta"
+  ],
+  "director": null,
+  "moods": [
+   "reflective",
+   "friends",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drive-group",
+   "drinks-late",
+   "parents"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kal_Ho_Naa_Ho_(song)",
+  "check": "verified",
+  "notes": "Artist, composer, lyricist from song page; director left null."
+ },
+ {
+  "title": "Tere Bina",
+  "title_native": "तेरे बिना",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Guru",
+  "year": 2007,
+  "singers": [
+   "A. R. Rahman",
+   "Chinmayi",
+   "Murtuza Khan",
+   "Quadir Khan"
+  ],
+  "md": "A. R. Rahman",
+  "lyricist": "Gulzar",
+  "hero": [
+   "Abhishek Bachchan"
+  ],
+  "heroine": [
+   "Aishwarya Rai"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "romance",
+   "night",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drinks-late",
+   "rain"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Tere_Bina_(Guru_song)",
+  "check": "verified",
+  "notes": "Soundtrack released Nov 2006, film 2007."
+ },
+ {
+  "title": "Tum Se Hi",
+  "title_native": "तुम से ही",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Jab We Met",
+  "year": 2007,
+  "singers": [
+   "Mohit Chauhan"
+  ],
+  "md": "Pritam",
+  "lyricist": null,
+  "hero": [
+   "Shahid Kapoor"
+  ],
+  "heroine": [
+   "Kareena Kapoor"
+  ],
+  "director": "Imtiaz Ali",
+  "moods": [
+   "romance",
+   "calm",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "morning",
+   "gf-drive",
+   "train"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Jab_We_Met",
+  "check": "partial",
+  "notes": "Composer Pritam on page (with Sandesh Shandilya); singer and lyricist editorial."
+ },
+ {
+  "title": "Badtameez Dil",
+  "title_native": "बदतमीज़ दिल",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Yeh Jawaani Hai Deewani",
+  "year": 2013,
+  "singers": [
+   "Benny Dayal"
+  ],
+  "md": "Pritam",
+  "lyricist": "Amitabh Bhattacharya",
+  "hero": [
+   "Ranbir Kapoor"
+  ],
+  "heroine": [
+   "Deepika Padukone"
+  ],
+  "director": "Ayan Mukerji",
+  "moods": [
+   "dance",
+   "happy",
+   "friends"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "drive-group"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Yeh_Jawaani_Hai_Deewani",
+  "check": "partial",
+  "notes": "Composer and lyricist family on page; singer editorial."
+ },
+ {
+  "title": "London Thumakda",
+  "title_native": "लंदन ठुमकदा",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Queen",
+  "year": 2014,
+  "singers": [
+   "Labh Janjua",
+   "Sonu Kakkar",
+   "Neha Kakkar"
+  ],
+  "md": "Amit Trivedi",
+  "lyricist": null,
+  "hero": [],
+  "heroine": [
+   "Kangana Ranaut"
+  ],
+  "director": "Vikas Bahl",
+  "moods": [
+   "dance",
+   "happy",
+   "friends"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "drive-group"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Queen_(soundtrack)",
+  "check": "partial",
+  "notes": "Composer on page; singers, lyricist, director editorial."
+ },
+ {
+  "title": "Kala Chashma",
+  "title_native": "काला चश्मा",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Baar Baar Dekho",
+  "year": 2016,
+  "singers": [
+   "Badshah",
+   "Neha Kakkar",
+   "Amar Arshi"
+  ],
+  "md": "Badshah",
+  "lyricist": null,
+  "hero": [
+   "Sidharth Malhotra"
+  ],
+  "heroine": [
+   "Katrina Kaif"
+  ],
+  "director": "Nitya Mehra",
+  "moods": [
+   "dance",
+   "happy",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "drive-group"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Baar_Baar_Dekho",
+  "check": "partial",
+  "notes": "Recreation of a Punjabi hit; page lists Badshah among composers; singers editorial."
+ },
+ {
+  "title": "Tum Hi Ho",
+  "title_native": "तुम ही हो",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Aashiqui 2",
+  "year": 2013,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": "Mithoon",
+  "lyricist": "Mithoon",
+  "hero": [
+   "Aditya Roy Kapur"
+  ],
+  "heroine": [
+   "Shraddha Kapoor"
+  ],
+  "director": "Mohit Suri",
+  "moods": [
+   "heartbreak",
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drinks-late",
+   "rain",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Tum_Hi_Ho",
+  "check": "verified",
+  "notes": "Artist, writer, album from song page."
+ },
+ {
+  "title": "Kesariya",
+  "title_native": "केसरिया",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Brahmastra: Part One - Shiva",
+  "year": 2022,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": "Pritam",
+  "lyricist": "Amitabh Bhattacharya",
+  "hero": [
+   "Ranbir Kapoor"
+  ],
+  "heroine": [
+   "Alia Bhatt"
+  ],
+  "director": "Ayan Mukerji",
+  "moods": [
+   "romance",
+   "calm",
+   "happy"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "gf-intimate",
+   "morning",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kesariya_(song)",
+  "check": "verified",
+  "notes": "All credits from song page."
+ },
+ {
+  "title": "Jhoome Jo Pathaan",
+  "title_native": "झूमे जो पठान",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Pathaan",
+  "year": 2023,
+  "singers": [
+   "Arijit Singh",
+   "Sukriti Kakar"
+  ],
+  "md": "Vishal-Shekhar",
+  "lyricist": "Kumaar",
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Deepika Padukone"
+  ],
+  "director": "Siddharth Anand",
+  "moods": [
+   "dance",
+   "happy",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "gym",
+   "bike"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Jhoome_Jo_Pathaan",
+  "check": "verified",
+  "notes": "Single released Dec 2022; film Jan 2023."
+ },
+ {
+  "title": "Aaj Ki Raat",
+  "title_native": "आज की रात",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Stree 2",
+  "year": 2024,
+  "singers": [
+   "Madhubanti Bagchi"
+  ],
+  "md": "Sachin-Jigar",
+  "lyricist": null,
+  "hero": [
+   "Rajkummar Rao"
+  ],
+  "heroine": [
+   "Tamannaah Bhatia"
+  ],
+  "director": "Amar Kaushik",
+  "moods": [
+   "dance",
+   "mass",
+   "night"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Stree_2",
+  "check": "partial",
+  "notes": "Singer from page (Filmfare win); composer, lyricist, cast editorial."
+ },
+ {
+  "title": "Senorita",
+  "title_native": "सेनोरिटा",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Zindagi Na Milegi Dobara",
+  "year": 2011,
+  "singers": [
+   "Hrithik Roshan",
+   "Farhan Akhtar",
+   "Abhay Deol"
+  ],
+  "md": "Shankar-Ehsaan-Loy",
+  "lyricist": "Javed Akhtar",
+  "hero": [
+   "Hrithik Roshan",
+   "Farhan Akhtar",
+   "Abhay Deol"
+  ],
+  "heroine": [
+   "Katrina Kaif"
+  ],
+  "director": "Zoya Akhtar",
+  "moods": [
+   "friends",
+   "happy",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "bonfire",
+   "beach",
+   "drinks-early"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Zindagi_Na_Milegi_Dobara",
+  "check": "partial",
+  "notes": "Composer and cast on film page; singers and lyricist editorial."
+ },
+ {
+  "title": "Apna Time Aayega",
+  "title_native": "अपना टाइम आएगा",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Gully Boy",
+  "year": 2019,
+  "singers": [
+   "Ranveer Singh"
+  ],
+  "md": "DIVINE, Dub Sharma",
+  "lyricist": null,
+  "hero": [
+   "Ranveer Singh"
+  ],
+  "heroine": [
+   "Alia Bhatt"
+  ],
+  "director": "Zoya Akhtar",
+  "moods": [
+   "mass",
+   "reflective",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gym",
+   "drive-solo",
+   "bike",
+   "drinks-peak"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Gully_Boy",
+  "check": "partial",
+  "notes": "Song named on film page; composers editorial."
+ },
+ {
+  "title": "Tujhe Kitna Chahne Lage",
+  "title_native": "तुझे कितना चाहने लगे",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kabir Singh",
+  "year": 2019,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": "Mithoon",
+  "lyricist": "Mithoon",
+  "hero": [
+   "Shahid Kapoor"
+  ],
+  "heroine": [
+   "Kiara Advani"
+  ],
+  "director": "Sandeep Reddy Vanga",
+  "moods": [
+   "heartbreak",
+   "longing",
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "gf-missing",
+   "rain",
+   "drive-solo"
+  ],
+  "avoid": [
+   "gf-drive",
+   "gf-intimate"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kabir_Singh",
+  "check": "verified",
+  "notes": "Singer and composer from film page; lyricist per same credit list."
+ },
+ {
+  "title": "Kasoor",
+  "title_native": "कसूर",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Cold/Mess",
+  "year": 2018,
+  "singers": [
+   "Prateek Kuhad"
+  ],
+  "md": "Prateek Kuhad",
+  "lyricist": "Prateek Kuhad",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing",
+   "romance",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "gf-missing",
+   "drinks-late",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Prateek_Kuhad",
+  "check": "partial",
+  "notes": "Page names it his best-known track; album and year editorial."
+ },
+ {
+  "title": "Baarishein",
+  "title_native": "बारिशें",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Baarishein",
+  "year": 2018,
+  "singers": [
+   "Anuv Jain"
+  ],
+  "md": "Anuv Jain",
+  "lyricist": "Anuv Jain",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing",
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "rain",
+   "gf-missing",
+   "drive-solo",
+   "sleep"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Anuv_Jain",
+  "check": "partial",
+  "notes": "Year 2018 from page; writer credit editorial."
+ },
+ {
+  "title": "Aap Jaisa Koi",
+  "title_native": "आप जैसा कोई",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Qurbani",
+  "year": 1980,
+  "singers": [
+   "Nazia Hassan"
+  ],
+  "md": "Biddu",
+  "lyricist": null,
+  "hero": [
+   "Feroz Khan"
+  ],
+  "heroine": [
+   "Zeenat Aman"
+  ],
+  "director": "Feroz Khan",
+  "moods": [
+   "dance",
+   "night",
+   "nostalgia"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "drinks-early"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": "singer-one-hit",
+  "oneoff_reason": "Page: \"sung by Pakistani popstar Nazia Hassan, composed by Indian producer Biddu\"; 1980 best-selling soundtrack in India.",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Qurbani_(1980_film)",
+  "check": "partial",
+  "notes": "Singer and composer on page; lyricist null."
+ },
+ {
+  "title": "O Sanam",
+  "title_native": "ओ सनम",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Sunoh",
+  "year": 1996,
+  "singers": [
+   "Lucky Ali"
+  ],
+  "md": "Lucky Ali",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "reflective",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "bonfire",
+   "drive-solo",
+   "beach",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": "indie-single",
+  "oneoff_reason": "Page: Ali debuted with album Sunoh and O Sanam is its showcased track.",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Lucky_Ali",
+  "check": "partial",
+  "notes": "Album Sunoh on page; composer and writer editorial."
+ },
+ {
+  "title": "Made in India",
+  "title_native": "मेड इन इंडिया",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Made in India",
+  "year": 1995,
+  "singers": [
+   "Alisha Chinai"
+  ],
+  "md": "Biddu",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "dance",
+   "nostalgia"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-early",
+   "drive-group"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": "singer-one-hit",
+  "oneoff_reason": "Page: noted for her 1995 hit single and eponymous studio album Made in India, composed by Biddu.",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Alisha_Chinai",
+  "check": "partial",
+  "notes": "Page: 1995 hit single and album composed by Biddu; lyricist null."
+ },
+ {
+  "title": "Zara Zara Behekta Hai",
+  "title_native": "ज़रा ज़रा बहकता है",
+  "lang": "Hindi",
+  "group": null,
+  "film": "Rehnaa Hai Terre Dil Mein",
+  "year": 2001,
+  "singers": [
+   "Bombay Jayashri"
+  ],
+  "md": "Harris Jayaraj",
+  "lyricist": null,
+  "hero": [
+   "R. Madhavan"
+  ],
+  "heroine": [
+   "Dia Mirza"
+  ],
+  "director": "Gautham Vasudev Menon",
+  "moods": [
+   "romance",
+   "night",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drinks-late",
+   "rain",
+   "gf-drive"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": "obscure-film",
+  "oneoff_reason": "Page: Harris Jayaraj score for Rehnaa Hai Terre Dil Mein; Zara Zara is the standout track of a modest film.",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Rehnaa_Hai_Terre_Dil_Mein",
+  "check": "partial",
+  "notes": "Film, composer, cast on page; Jayashri named on a club-mix title; lyricist null."
+ },
+ {
+  "title": "Choo Lo",
+  "title_native": "छू लो",
+  "lang": "Hindi",
+  "group": null,
+  "film": "The Local Train",
+  "year": null,
+  "singers": [
+   "Raman Negi"
+  ],
+  "md": "The Local Train",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing",
+   "romance",
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drive-group",
+   "drinks-late"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": "indie-single",
+  "oneoff_reason": "Page lists Choo Lo among tracks of the Chandigarh pop-rock band The Local Train.",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/The_Local_Train",
+  "check": "partial",
+  "notes": "Track on band page; year, album, writer unverified."
+ },
+ {
+  "title": "Bohemian Rhapsody",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "A Night at the Opera",
+  "year": 1975,
+  "singers": [
+   "Freddie Mercury"
+  ],
+  "md": "Queen, Roy Thomas Baker",
+  "lyricist": "Freddie Mercury",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "mass",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "bonfire",
+   "drinks-peak"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+  "check": "verified",
+  "notes": ""
+ },
+ {
+  "title": "Hey Jude",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Hey Jude (single)",
+  "year": 1968,
+  "singers": [
+   "Paul McCartney"
+  ],
+  "md": "The Beatles, George Martin",
+  "lyricist": "Lennon-McCartney",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm",
+   "nostalgia",
+   "friends"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drive-group",
+   "drinks-late"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Hey_Jude",
+  "check": "verified",
+  "notes": "Lead singer McCartney editorial."
+ },
+ {
+  "title": "Wish You Were Here",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Wish You Were Here",
+  "year": 1975,
+  "singers": [
+   "David Gilmour"
+  ],
+  "md": "Pink Floyd",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing",
+   "nostalgia",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "bonfire",
+   "drinks-late",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Wish_You_Were_Here_(Pink_Floyd_song)",
+  "check": "partial",
+  "notes": "Lead singer editorial; writer blank on page."
+ },
+ {
+  "title": "Sweet Child o' Mine",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Appetite for Destruction",
+  "year": 1988,
+  "singers": [
+   "Axl Rose"
+  ],
+  "md": "Guns N' Roses, Mike Clink",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass",
+   "nostalgia",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "bike",
+   "drinks-peak"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Sweet_Child_o'_Mine",
+  "check": "partial",
+  "notes": "Page gives 1988 release; writer blank."
+ },
+ {
+  "title": "Don't Stop Believin'",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Escape",
+  "year": 1981,
+  "singers": [
+   "Steve Perry"
+  ],
+  "md": "Journey, Kevin Elson",
+  "lyricist": "Jonathan Cain",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "friends",
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "bonfire",
+   "drinks-peak"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Don't_Stop_Believin'",
+  "check": "partial",
+  "notes": "Only Cain named on page; co-writers omitted."
+ },
+ {
+  "title": "Stand by Me",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Don't Play That Song!",
+  "year": 1961,
+  "singers": [
+   "Ben E. King"
+  ],
+  "md": "Jerry Leiber, Mike Stoller",
+  "lyricist": "Ben E. King, Jerry Leiber, Mike Stoller",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "nostalgia",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "bonfire",
+   "gf-intimate",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Stand_by_Me_(Ben_E._King_song)",
+  "check": "partial",
+  "notes": "Producers editorial; writer list truncated on read."
+ },
+ {
+  "title": "Perfect",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "÷",
+  "year": 2017,
+  "singers": [
+   "Ed Sheeran"
+  ],
+  "md": "Ed Sheeran",
+  "lyricist": "Ed Sheeran",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "calm",
+   "family"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "gf-drive",
+   "parents",
+   "sleep"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Perfect_(Ed_Sheeran_song)",
+  "check": "partial",
+  "notes": "Producer blank on page."
+ },
+ {
+  "title": "Can't Help Falling in Love",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Blue Hawaii",
+  "year": 1961,
+  "singers": [
+   "Elvis Presley"
+  ],
+  "md": "Elvis Presley",
+  "lyricist": "Hugo Peretti, Luigi Creatore, George David Weiss",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "calm",
+   "nostalgia"
+  ],
+  "energy": 1,
+  "scenes": [
+   "gf-intimate",
+   "sleep",
+   "drinks-late"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Can't_Help_Falling_in_Love",
+  "check": "verified",
+  "notes": "Producer credit on page is Elvis Presley."
+ },
+ {
+  "title": "Thinking Out Loud",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "x",
+  "year": 2014,
+  "singers": [
+   "Ed Sheeran"
+  ],
+  "md": "Jake Gosling",
+  "lyricist": "Ed Sheeran, Amy Wadge",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "calm",
+   "family"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "gf-drive",
+   "parents"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Thinking_Out_Loud",
+  "check": "verified",
+  "notes": ""
+ },
+ {
+  "title": "All of Me",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Love in the Future",
+  "year": 2013,
+  "singers": [
+   "John Legend"
+  ],
+  "md": "Dave Tozer, John Legend",
+  "lyricist": "John Stephens, Toby Gad",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "calm",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drinks-late",
+   "sleep"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/All_of_Me_(John_Legend_song)",
+  "check": "verified",
+  "notes": ""
+ },
+ {
+  "title": "Uptown Funk",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Uptown Special",
+  "year": 2014,
+  "singers": [
+   "Bruno Mars",
+   "Mark Ronson"
+  ],
+  "md": "Mark Ronson",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance",
+   "happy",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "gym",
+   "drive-group"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Uptown_Funk",
+  "check": "partial",
+  "notes": "Writers and producer blank on page."
+ },
+ {
+  "title": "Dancing Queen",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Arrival",
+  "year": 1976,
+  "singers": [
+   "Agnetha Faltskog",
+   "Anni-Frid Lyngstad"
+  ],
+  "md": "ABBA",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance",
+   "happy",
+   "nostalgia"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "drive-group"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Dancing_Queen",
+  "check": "partial",
+  "notes": "Writers blank on page."
+ },
+ {
+  "title": "Happy",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Despicable Me 2 (soundtrack)",
+  "year": 2013,
+  "singers": [
+   "Pharrell Williams"
+  ],
+  "md": "Pharrell Williams",
+  "lyricist": "Pharrell Williams",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "dance",
+   "family"
+  ],
+  "energy": 4,
+  "scenes": [
+   "morning",
+   "drive-group",
+   "house-party",
+   "parents"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Happy_(Pharrell_Williams_song)",
+  "check": "verified",
+  "notes": ""
+ },
+ {
+  "title": "Riptide",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "God Loves You When You're Dancing",
+  "year": 2013,
+  "singers": [
+   "Vance Joy"
+  ],
+  "md": "Vance Joy, Edwin White, John Castle",
+  "lyricist": "Vance Joy",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "romance",
+   "friends"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drive-group",
+   "beach",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Riptide_(Vance_Joy_song)",
+  "check": "verified",
+  "notes": ""
+ },
+ {
+  "title": "The Night We Met",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Strange Trails",
+  "year": 2017,
+  "singers": [
+   "Ben Schneider"
+  ],
+  "md": "Ben Schneider",
+  "lyricist": "Ben Schneider",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "longing",
+   "night"
+  ],
+  "energy": 1,
+  "scenes": [
+   "drinks-late",
+   "rain",
+   "sleep"
+  ],
+  "avoid": [
+   "gf-intimate",
+   "gf-drive"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/The_Night_We_Met",
+  "check": "verified",
+  "notes": "Page infobox gives 2017; album Strange Trails is 2015."
+ },
+ {
+  "title": "Let Her Go",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "All the Little Lights",
+  "year": 2012,
+  "singers": [
+   "Passenger"
+  ],
+  "md": "Mike Rosenberg, Chris Vallejo",
+  "lyricist": "Michael Rosenberg",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "reflective",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "bonfire",
+   "drinks-late",
+   "drive-solo"
+  ],
+  "avoid": [
+   "gf-intimate",
+   "gf-drive"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Let_Her_Go",
+  "check": "verified",
+  "notes": ""
+ },
+ {
+  "title": "Yellow",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Parachutes",
+  "year": 2000,
+  "singers": [
+   "Chris Martin"
+  ],
+  "md": "Coldplay",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "night",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "gf-drive",
+   "drinks-late",
+   "bonfire"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Yellow_(Coldplay_song)",
+  "check": "partial",
+  "notes": "Writer and producer blank on page."
+ },
+ {
+  "title": "Waka Waka (This Time for Africa)",
+  "title_native": null,
+  "lang": "World",
+  "group": null,
+  "film": "Listen Up! The Official 2010 FIFA World Cup Album",
+  "year": 2010,
+  "singers": [
+   "Shakira",
+   "Freshlyground"
+  ],
+  "md": "John Hill",
+  "lyricist": "Shakira",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance",
+   "happy",
+   "friends"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drive-group",
+   "gym"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Waka_Waka_(This_Time_for_Africa)",
+  "check": "verified",
+  "notes": "Spanish and English; Freshlyground credited."
+ },
+ {
+  "title": "Spring Day",
+  "title_native": null,
+  "lang": "World",
+  "group": null,
+  "film": "You Never Walk Alone",
+  "year": 2017,
+  "singers": [
+   "BTS"
+  ],
+  "md": "Pdogg",
+  "lyricist": "Pdogg, RM, Suga, Adora, Hitman Bang",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing",
+   "reflective",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "rain",
+   "drinks-late",
+   "morning",
+   "train"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Spring_Day_(BTS_song)",
+  "check": "verified",
+  "notes": "Korean."
+ },
+ {
+  "title": "Derniere Danse",
+  "title_native": null,
+  "lang": "World",
+  "group": null,
+  "film": "Mini World",
+  "year": 2013,
+  "singers": [
+   "Indila"
+  ],
+  "md": "Skalpovich",
+  "lyricist": "Adila Sedraia",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing",
+   "night",
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late",
+   "train"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Derni%C3%A8re_Danse",
+  "check": "verified",
+  "notes": "French."
+ },
+ {
+  "title": "Somebody That I Used to Know",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Making Mirrors",
+  "year": 2011,
+  "singers": [
+   "Gotye",
+   "Kimbra"
+  ],
+  "md": "Wally De Backer",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "reflective",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "drive-solo",
+   "rain"
+  ],
+  "avoid": [
+   "gf-intimate",
+   "gf-drive"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": "singer-one-hit",
+  "oneoff_reason": "Page: Gotye featuring Kimbra, from Making Mirrors (2011); his one global chart hit.",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Somebody_That_I_Used_to_Know",
+  "check": "partial",
+  "notes": "Writer blank on page."
+ },
+ {
+  "title": "Pumped Up Kicks",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Torches",
+  "year": 2010,
+  "singers": [
+   "Mark Foster"
+  ],
+  "md": "Mark Foster",
+  "lyricist": "Mark Foster",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "friends",
+   "dance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "beach",
+   "house-party"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": "singer-one-hit",
+  "oneoff_reason": "Page: Foster the People debut single by Mark Foster, 2010; the act is best known for this song.",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Pumped_Up_Kicks",
+  "check": "partial",
+  "notes": "Album Torches editorial."
+ }
+]

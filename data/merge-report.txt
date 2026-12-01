@@ -1,0 +1,229 @@
+in 1336 out 1047
+
+## merged duplicates
+Vaseegara (Minnale) ← tamil + seed
+Uyirin Uyire (Kaakha Kaakha) ← tamil + seed
+Chinna Chinna Aasai (Roja) ← tamil + seed
+Mandram Vantha Thendralukku (Mouna Ragam) ← tamil + seed
+Rakkamma Kaiyaththattu (Thalapathi) ← tamil + seed
+Thenpandi Seemayile (Nayakan) ← tamil + seed
+Kannae Kalaimaane (Moondram Pirai) ← tamil + seed
+Pathala Pathala (Vikram) ← tamil + seed
+Vaathi Coming (Master) ← tamil + seed
+Neruppu Da (Kabali) ← tamil + seed
+Veyyon Silli (Soorarai Pottru) ← tamil + seed
+Kanaa Kaanum Kaalangal (7/G Rainbow Colony) ← tamil + seed
+Appadi Podu (Ghilli) ← tamil + seed
+Malarndhum Malaradha (Pasamalar) ← tamil + seed
+Athisaya Raagam (Apoorva Raagangal) ← tamil + seed
+Why This Kolaveri Di (3) ← picks + seed
+Mukkala Muqabla (Kaadhalan) ← tamil + seed
+Naatu Naatu (RRR) ← picks + seed
+Srivalli (Pushpa: The Rise) ← picks + seed
+Butta Bomma (Ala Vaikunthapurramuloo) ← picks + seed
+Kalaavathi (Sarkaru Vaari Paata) ← picks + seed
+Inkem Inkem Inkem Kaavaale (Geetha Govindam) ← picks + seed
+Cheppave Chirugaali (Okkadu) ← picks + seed
+Malare (Premam) ← scenes + seed
+Cherathukal (Kumbalangi Nights) ← picks + seed
+Chaiyya Chaiyya (Dil Se..) ← picks + seed
+Kun Faya Kun (Rockstar) ← special + seed
+Kabira (Yeh Jawaani Hai Deewani) ← scenes + seed
+Phir Le Aya Dil (Barfi!) ← picks + seed
+Ek Ladki Ko Dekha (1942: A Love Story) ← seed + picks
+Hotel California (Hotel California) ← scenes + seed
+Smells Like Teen Spirit (Smells Like Teen Spirit) ← picks-80s-rock + seed
+Hosanna (Vinnaithaandi Varuvaayaa) ← tamil + scenes
+Kannalane (Bombay) ← tamil + scenes
+Mere Sapno Ki Rani (Aradhana) ← picks + hi-en
+Pehla Nasha (Jo Jeeta Wohi Sikandar) ← picks + hi-en
+Tujhe Dekha To (Dilwale Dulhania Le Jayenge) ← picks + hi-en
+Kal Ho Naa Ho (Kal Ho Naa Ho) ← hi-en + picks
+Tere Bina (Guru) ← hi-en + picks
+Tum Se Hi (Jab We Met) ← picks + hi-en
+Badtameez Dil (Yeh Jawaani Hai Deewani) ← picks + hi-en
+London Thumakda (Queen) ← picks + hi-en
+Kesariya (Brahmastra: Part One - Shiva) ← hi-en + picks
+Senorita (Zindagi Na Milegi Dobara) ← picks + hi-en
+Apna Time Aayega (Gully Boy) ← picks + hi-en
+Hey Jude (Hey Jude (single)) ← hi-en + picks
+Sweet Child o' Mine (Sweet Child o' Mine) ← picks-80s-rock + picks + hi-en
+Don't Stop Believin' (Don't Stop Believin') ← picks-80s-rock + hi-en
+Stand by Me (Don't Play That Song!) ← picks + hi-en
+Perfect (÷) ← picks + hi-en
+Thinking Out Loud (x) ← hi-en + picks
+Uptown Funk (Uptown Special) ← picks + hi-en
+Dancing Queen (Arrival) ← picks + hi-en
+Let Her Go (All the Little Lights) ← hi-en + picks
+Yellow (Parachutes) ← picks + hi-en
+Africa (Africa) ← picks-english-charts + picks-80s-rock
+Take On Me (Take On Me) ← picks-english-charts + picks-80s-rock
+Every Breath You Take (Every Breath You Take) ← picks-english-charts + picks-80s-rock
+Another One Bites the Dust (Another One Bites the Dust) ← picks-english-charts + picks-80s-rock
+Under Pressure (Under Pressure) ← picks-english-charts + picks-80s-rock
+Zombie (Zombie) ← picks-genres + picks-80s-rock
+Comfortably Numb (Comfortably Numb) ← picks-english-charts + picks-genres
+No Woman, No Cry (No Woman, No Cry) ← picks-english-charts + picks-genres
+Redemption Song (Redemption Song) ← picks-english-charts + picks-genres
+Three Little Birds (Three Little Birds) ← picks-english-charts + picks-genres
+Is This Love (Is This Love) ← picks-english-charts + picks-genres
+Legalize It (Legalize It) ← picks-english-charts + picks-genres
+Lucy in the Sky with Diamonds (Lucy in the Sky with Diamonds) ← picks-english-charts + picks-genres
+Aasa Kooda (null) ← picks-hits-2026 + picks-tamil-sounds
+Rathamaarey (Jailer) ← picks-hits-2026 + picks-tamil-discog
+Vaathi Raid (Master) ← picks-tamil-discog + picks-tamil-sounds + picks-hits-2026
+Vaa Vaathi (Vaathi) ← picks-tamil-discog + picks-hits-2026
+Vandhenda Paalkaaran (Annaamalai) ← picks-tamil-charts + picks-tamil-eras
+Kanmani Anbodu Kaadhalan (Gunaa) ← picks-tamil-charts + picks-tamil-eras
+Poraale Ponnuthayi (Karuthamma) ← picks-tamil-charts + picks-tamil-eras
+Naan Autokaaran (Baashha) ← picks-tamil-charts + picks-tamil-eras
+Narumugaye (Iruvar) ← picks-tamil-charts + picks-tamil-eras
+Poovukkul Olinthirukkum (Jeans) ← picks-tamil-charts + picks-tamil-eras
+Arjunaru Villu (Ghilli) ← picks-tamil-eras + picks-tamil-charts
+Raa Raa (Chandramukhi) ← picks-tamil-charts + picks-tamil-eras
+My Name Is Billa (Billa) ← picks-tamil-charts + picks-tamil-eras
+Anal Mele Panithuli (Vaaranam Aayiram) ← picks-tamil-charts + picks-tamil-eras
+Omana Penne (Vinnaithaandi Varuvaayaa) ← picks-tamil-charts + picks-tamil-eras
+Yathe Yathe (Aadukalam) ← picks-tamil-charts + picks-tamil-eras
+Pirai Thedum (Mayakkam Enna) ← picks-tamil-charts + picks-tamil-eras
+Google Google (Thuppakki) ← picks-tamil-charts + picks-tamil-eras
+Maari Thara Local (Maari) ← picks-tamil-charts + picks-tamil-eras
+Tasakku Tasakku (Vikram Vedha) ← picks-tamil-charts + picks-tamil-eras
+Karuthavanlaam Galeejaam (Velaikkaran) ← picks-tamil-charts + picks-tamil-eras
+Ullaallaa (Petta) ← picks-tamil-charts + picks-tamil-eras
+Kandaa Vara Sollunga (Karnan) ← picks-tamil-charts + picks-tamil-eras
+Neeye Oli (Sarpatta Parambarai) ← picks-tamil-charts + picks-tamil-eras
+Nenjam Marappathillai (Nenjam Marappathillai) ← picks-tamil-charts + picks-tamil-eras
+Ninaithale Inikkum (Ninaithale Inikkum) ← picks-tamil-charts + picks-tamil-eras
+Powerhouse (Coolie) ← picks-tamil-discog + picks-tamil-sounds
+Onnoda Nadandhaa (Viduthalai Part 1) ← picks-tamil-discog + picks-tamil-sounds
+Kaattumalli (Viduthalai Part 1) ← picks-tamil-discog + picks-tamil-sounds
+Hunter Vantaar (Vettaiyan) ← picks-tamil-discog + picks-tamil-sounds
+Pillaa Raa (RX 100) ← picks-te-ml-charts + picks
+Jeevamshamayi (Theevandi) ← picks-te-ml-charts + picks
+Thuli Thuli (Paiyaa) ← tamil-gaps + picks
+Adada Mazhaida (Paiyaa) ← picks + tamil-gaps
+Po Nee Po (3) ← tamil-gaps + picks
+Vachindamma (Geetha Govindam) ← picks + te-ml
+Chuttamalle (Devara: Part 1) ← te-ml + picks
+Neeli Neeli Aakasam (30 Rojullo Preminchadam Ela) ← te-ml + picks
+Ammadi (Hi Nanna) ← picks + te-ml
+
+## fixes
+fixed kan-pona-pokkile-panam-padaithavan singers
+fixed chinna-veeda-ottran singers
+fixed saroja-saman-nikalo-chennai-600028 singers
+fixed saroja-saman-nikalo-chennai-600028 lyricist
+fixed sambo-siva-sambo-naadodigal singers
+fixed sambo-siva-sambo-naadodigal check
+fixed asku-laska-nanban singers
+fixed asku-laska-nanban lyricist
+fixed vevela-gopemmala-sagara-sangamam singers
+fixed vevela-gopemmala-sagara-sangamam lyricist
+fixed jamu-rathiri-jabilamma-kshana-kshanam singers
+fixed jamu-rathiri-jabilamma-kshana-kshanam lyricist
+fixed bommani-geesthe-bommarillu singers
+fixed bommani-geesthe-bommarillu lyricist
+fixed adhento-gaani-vunnapaatuga-jersey singers
+fixed adhento-gaani-vunnapaatuga-jersey lyricist
+fixed oru-chirikandal-ponmudipuzhayorathu singers
+fixed appangalembadum-ustad-hotel singers
+fixed parudeesa-bheeshma-parvam singers
+fixed parudeesa-bheeshma-parvam lyricist
+fixed tum-na-jaane-kis-jahan-mein-kho-gaye-sazaa singers
+fixed tum-na-jaane-kis-jahan-mein-kho-gaye-sazaa lyricist
+fixed shiva-tandava-stotram-baahubali-film-version-baa singers
+fixed shiva-tandava-stotram-baahubali-film-version-baa lyricist
+no row spirit-of-chennai-tamil
+no row spirit-of-chennai-tamil
+fixed urvasi-urvasi-kaadhalan singers
+fixed urvasi-urvasi-kaadhalan md
+fixed urvasi-urvasi-kaadhalan year
+fixed munbe-vaa-sillunu-oru-kaadhal singers
+fixed kanave-kanave-david singers
+fixed akale-charlie singers
+fixed akale-charlie md
+fixed akale-charlie year
+fixed chamma-chamma-china-gate singers
+fixed chamma-chamma-china-gate md
+fixed chamma-chamma-china-gate year
+fixed dil-chahta-hai-dil-chahta-hai singers
+fixed nothing-but-wind-nothing-but-wind year
+fixed nothing-but-wind-nothing-but-wind singers
+fixed aaromale-vinnaithaandi-varuvaayaa singers
+fixed aaromale-vinnaithaandi-varuvaayaa check
+fixed aaromale-vinnaithaandi-varuvaayaa note
+fixed saahore-baahubali-baahubali-2-the-conclusion singers
+fixed saahore-baahubali-baahubali-2-the-conclusion check
+fixed saahore-baahubali-baahubali-2-the-conclusion note
+fixed na-roja-nuvve-kushi singers
+fixed na-roja-nuvve-kushi check
+fixed na-roja-nuvve-kushi note
+fixed kurchi-madathapetti-guntur-kaaram singers
+fixed kurchi-madathapetti-guntur-kaaram check
+fixed kurchi-madathapetti-guntur-kaaram note
+fixed thalli-pogathey-achcham-yenbadhu-madamaiyada singers
+fixed thalli-pogathey-achcham-yenbadhu-madamaiyada check
+fixed thalli-pogathey-achcham-yenbadhu-madamaiyada note
+fixed kannana-kanne-viswasam singers
+fixed kannana-kanne-viswasam check
+fixed kannana-kanne-viswasam note
+fixed priyatama-priyatama-majili singers
+fixed priyatama-priyatama-majili check
+fixed priyatama-priyatama-majili note
+fixed machi-open-the-bottle-mankatha singers
+fixed machi-open-the-bottle-mankatha check
+fixed machi-open-the-bottle-mankatha note
+
+## curation
+removed Do They Know It's Christmas? (charity Christmas single)
+removed Candle in the Wind 1997 (funeral tribute)
+removed Macarena (Bayside Boys Mix) (novelty)
+removed Dragostea din tei (meme novelty)
+removed Gangnam Style (meme novelty)
+removed Never Gonna Give You Up (rickroll meme)
+removed Tik Tok (dated, cringe)
+removed Low (dated, cringe)
+removed Believe (dated, cringe)
+removed How You Remind Me (cringe)
+removed Lungi Dance (cringe)
+removed Jumme Ki Raat (cringe)
+removed Aati Kya Khandala (cringe)
+removed Dard-e-Disco (comic novelty)
+removed Sweety Tera Drama (cringe)
+removed Illegal Weapon 2.0 (remix of a remix)
+removed Peelings (cringe)
+removed Love Anthem For World Peace (cringe)
+removed Loosu Penne (cringe)
+removed Spirit of Chennai (charity single)
+removed Kanmani Anbodu Kadhalan (matched a cover, original is the Tamil Gunaa song)
+removed O Sainaba (no singer found)
+removed Sneha Thumbi (no singer found)
+removed Payye Veeshum Kaatil (no singer found)
+removed Aaraaro Aariraro (no singer found)
+removed Gayatri Mantra (no recording found)
+removed Raghupati Raghav Raja Ram (1970 film song, before the 1990 cut-off)
+removed Dama Dam Mast Qalandar (1956 film song, before the 1990 cut-off)
+fixed I Will Always Love You
+fixed Red Red Wine
+fixed Fly Me to the Moon
+fixed Take On Me
+fixed My Favorite Things
+fixed Blue Rondo à la Turk
+fixed Oh Yeah
+fixed With or Without You
+fixed Where the Streets Have No Name
+fixed Love the Way You Lie
+fixed The Night We Met
+fixed Yellow
+fixed Sandstorm
+fixed Gabriel's Oboe
+fixed Karmukil Varnante
+fixed Zara Sa
+fixed Kun Faya Kun
+fixed Arjunaru Villu
+fixed Yeah!
+fixed Lose Yourself
+fixed Satranga
+fixed Dheema
+fixed Vaa Vaathi

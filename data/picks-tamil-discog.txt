@@ -1,0 +1,77 @@
+Tamil|Ethir Neechal|Ethir Neechal|mass,friends|4|gym,drive-group,bike|4|4|male|Sivakarthikeyan|Priya Anand|tags=artist-best;why=One of the best-known songs of Anirudh Ravichander (2013); film page lists the credits
+Tamil|Jolly O Gymkhana|Beast|dance,happy|5|house-party,drive-group,gym|4|4|male|Vijay|Pooja Hegde|tags=artist-best;why=One of the best-known songs of Anirudh Ravichander (2022); film page lists the credits
+Tamil|Vaathi Raid|Master (2021 film)|mass,dance|5|gym,drive-group,bike|4|4|male|Vijay||tags=artist-best;why=One of the best-known songs of Anirudh Ravichander (2021); film page lists the credits
+Tamil|Pakkam Vanthu|Kaththi|romance,happy|3|gf-drive,drive-group|4|3|duet|Vijay|Samantha Ruth Prabhu|tags=artist-best;why=One of the best-known songs of Anirudh Ravichander (2014); film page lists the credits
+Tamil|Rathamaarey|Jailer|family,reflective|3|parents,drive-solo|3|4|duet|Rajinikanth||tags=artist-best;why=One of the best-known songs of Anirudh Ravichander (2023); film page lists the credits
+Tamil|Dippam Dappam|Kaathuvaakula Rendu Kaadhal|dance,happy|4|house-party,drinks-peak|4|4|duet|Vijay Sethupathi|Nayanthara;Samantha Ruth Prabhu|tags=artist-best;why=One of the best-known songs of Anirudh Ravichander (2022); film page lists the credits
+Tamil|Badass|Leo (2023 Indian film)|mass|5|gym,drive-group|3|4|male|Vijay||tags=artist-best;why=One of the best-known songs of Anirudh Ravichander (2023); film page lists the credits
+Tamil|Oh Penne|Vanakkam Chennai|romance,happy|3|gf-drive,morning|4|3|duet|Siva|Priya Anand|tags=artist-best;why=One of the best-known songs of Anirudh Ravichander (2013); film page lists the credits
+Tamil|Hayyoda|Jawan (film)|romance,calm|2|gf-intimate,drive-solo|3|3|duet|Shah Rukh Khan|Nayanthara|tags=artist-best;why=One of the best-known songs of Anirudh Ravichander (2023); film page lists the credits
+Tamil|Soul of Varisu|Varisu|family,reflective|2|parents,morning|3|4|female|Vijay||tags=artist-best;why=One of the best-known songs of Anirudh Ravichander (2023); film page lists the credits
+Tamil|Ordinary Person|Leo (2023 Indian film)|mass|4|gym,drive-solo|3|3|male|Vijay||tags=artist-best;why=One of the best-known songs of Anirudh Ravichander (2023); film page lists the credits
+Tamil|Evan Di Unna Pethan|Vaanam|mass,friends|4|drinks-peak,drive-group|4|3|male|Silambarasan||tags=artist-best;why=One of the best-known songs of Yuvan Shankar Raja (2011); film page lists the credits
+Tamil|Iragai Pole|Naan Mahaan Alla|longing,reflective|2|drive-solo,rain,gf-missing|3|3|male|Karthi|Kajal Aggarwal|tags=artist-best;why=One of the best-known songs of Yuvan Shankar Raja (2010); film page lists the credits
+Tamil|Thottu Thottu Pesum Sultana|Kaadhal Kondein|romance,dance|3|gf-drive,drive-group|3|3|duet|Dhanush|Sonia Agarwal|tags=artist-best;why=One of the best-known songs of Yuvan Shankar Raja (2003); film page lists the credits
+Tamil|Seval Kodi Parakkuthu|Billa (2007 film)|mass,dance|4|drive-group,bike|3|3|male|Ajith Kumar|Nayanthara|tags=artist-best;why=One of the best-known songs of Yuvan Shankar Raja (2007); film page lists the credits
+Tamil|Chinna Chinna Kangal|The Greatest of All Time|romance,family|2|gf-intimate,parents|4|4|duet|Vijay||tags=artist-best;why=One of the best-known songs of Yuvan Shankar Raja (2024); film page lists the credits
+Tamil|Anbae Peranbae|NGK (film)|romance|2|gf-intimate,drive-solo|3|3|male|Suriya|Rakul Preet Singh;Sai Pallavi|tags=artist-best;why=One of the best-known songs of Yuvan Shankar Raja (2019); film page lists the credits
+Tamil|Ennamo Yedho|Ko (film)|romance|3|gf-drive,morning|4|4|duet|Jiiva|Karthika Nair|tags=artist-best;why=One of the best-known songs of Harris Jayaraj (2011); film page lists the credits
+Tamil|Amali Thumali|Ko (film)|dance,happy|4|house-party,drive-group|3|4|duet|Jiiva|Karthika Nair|tags=artist-best;why=One of the best-known songs of Harris Jayaraj (2011); film page lists the credits
+Tamil|Venmathi|Ko (film)|romance|3|gf-drive,morning|3|3|duet|Jiiva|Karthika Nair|tags=artist-best;why=One of the best-known songs of Harris Jayaraj (2011); film page lists the credits
+Tamil|Hasili Fisiliye|Aadhavan|romance,happy|3|gf-drive,bike|3|3|duet|Suriya|Nayanthara|tags=artist-best;why=One of the best-known songs of Harris Jayaraj (2009); film page lists the credits
+Tamil|Yaaro Yaaro|Maattrraan|romance,calm|2|gf-intimate,drive-solo|3|3|duet|Suriya|Kajal Aggarwal|tags=artist-best;why=One of the best-known songs of Harris Jayaraj (2012); film page lists the credits
+Tamil|Theeye Theeye|Maattrraan|longing,heartbreak|2|gf-missing,drive-solo,rain|3|3|duet|Suriya|Kajal Aggarwal|tags=artist-best;why=One of the best-known songs of Harris Jayaraj (2012); film page lists the credits
+Tamil|Kutti Puli Kootam|Thuppakki|mass,dance|4|drive-group,gym|4|3|group|Vijay|Kajal Aggarwal|tags=artist-best;why=One of the best-known songs of Harris Jayaraj (2012); film page lists the credits
+Tamil|Anbe En Anbe|Dhaam Dhoom|romance,longing|2|gf-intimate,drive-solo|3|3|duet|Jayam Ravi|Kangana Ranaut|tags=artist-best;why=One of the best-known songs of Harris Jayaraj (2008); film page lists the credits
+Tamil|Ragasiya Kanavugal|Bheemaa|romance|3|gf-drive|3|3|duet|Vikram|Trisha|tags=artist-best;why=One of the best-known songs of Harris Jayaraj (2008); film page lists the credits
+Tamil|Aval Appadi Onrum|Angadi Theru|longing,heartbreak|2|gf-missing,rain,drive-solo|3|3|male|Mahesh|Anjali|tags=artist-best;why=One of the best-known songs of G. V. Prakash Kumar (2011); film page lists the credits
+Tamil|Unn Perai Sollum|Angadi Theru|romance,longing|2|gf-intimate,rain|3|3|duet|Mahesh|Anjali|tags=artist-best;why=One of the best-known songs of G. V. Prakash Kumar (2011); film page lists the credits
+Tamil|Ellu Vaya Pookalaye|Asuran|reflective,longing|2|drive-solo,morning|3|3|duet|Dhanush|Manju Warrier|tags=artist-best;why=One of the best-known songs of G. V. Prakash Kumar (2019); film page lists the credits
+Tamil|Yaar Indha Saalai Oram|Thalaivaa|romance,longing|2|gf-intimate,drive-solo|3|3|duet|Vijay|Amala Paul|tags=artist-best;why=One of the best-known songs of G. V. Prakash Kumar (2013); film page lists the credits
+Tamil|Vaa Vaathi|Vaathi|romance,longing|3|gf-drive,drive-solo|4|4|duet|Dhanush|Samyuktha|tags=artist-best;why=One of the best-known songs of G. V. Prakash Kumar (2023); film page lists the credits
+Tamil|En Jeevan|Theri|romance,family|2|parents,gf-intimate|4|4|male|Vijay|Samantha Ruth Prabhu;Amy Jackson|tags=artist-best;why=One of the best-known songs of G. V. Prakash Kumar (2016); film page lists the credits
+Tamil|Kandangi Kandangi|Jilla|dance,happy|4|house-party,drive-group|4|4|duet|Vijay|Kajal Aggarwal|tags=artist-best;why=One of the best-known songs of D. Imman (2014); film page lists the credits
+Tamil|Vetti Kattu|Viswasam|mass,dance|5|gym,drive-group,bike|4|4|male|Ajith Kumar|Nayanthara|tags=artist-best;why=One of the best-known songs of D. Imman (2019); film page lists the credits
+Tamil|Thooku Durai|Viswasam|mass,dance|4|drive-group,house-party|4|3|male|Ajith Kumar||tags=artist-best;why=One of the best-known songs of D. Imman (2019); film page lists the credits
+Tamil|Onnum Puriyala|Kumki|romance|2|gf-drive,morning|3|3|duet|Vikram Prabhu|Lakshmi Menon|tags=artist-best;why=One of the best-known songs of D. Imman (2012); film page lists the credits
+Tamil|Nadukadalula Kappala|Attakathi|mass,dance|4|drinks-peak,house-party|4|3|male|Dinesh|Nandita Swetha|tags=artist-best;why=One of the best-known songs of Santhosh Narayanan (2012); film page lists the credits
+Tamil|Rakita Rakita Rakita|Jagame Thandhiram|mass,dance|5|gym,drive-group|3|4|male|Dhanush|Aishwarya Lekshmi|tags=artist-best;why=One of the best-known songs of Santhosh Narayanan (2021); film page lists the credits
+Tamil|Boom Boom|Boys (2003 film)|dance,happy|5|house-party,drive-group|4|4|male|Siddharth|Genelia D'Souza|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2003); film page lists the credits
+Tamil|Ale Ale|Boys (2003 film)|dance,friends|4|drive-group,house-party|4|3|group|Siddharth|Genelia D'Souza|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2003); film page lists the credits
+Tamil|Vidai Kodu Engal Naade|Kannathil Muthamittal|reflective,longing|2|drive-solo,train|3|4|male|||tags=artist-best;why=One of the best-known songs of A. R. Rahman (2002); film page lists the credits
+Tamil|Yaakkai Thiri|Aayutha Ezhuthu|reflective,mass|3|drive-solo,gym|3|3|male|Suriya||tags=artist-best;why=One of the best-known songs of A. R. Rahman (2004); film page lists the credits
+Tamil|Sahana Saaral Thoovudho|Sivaji: The Boss|romance|2|gf-intimate,rain|4|4|duet|Rajinikanth|Shriya Saran|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2007); film page lists the credits
+Tamil|Balleilakka|Sivaji: The Boss|mass,dance|5|drive-group,gym|4|5|male|Rajinikanth|Shriya Saran|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2007); film page lists the credits
+Tamil|Pudhiya Manidha|Enthiran|mass|4|gym,drive-solo|3|3|male|Rajinikanth|Aishwarya Rai|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2010); film page lists the credits
+Tamil|Elay Keechan|Kadal|dance,friends|4|bonfire,beach|3|3|male|Gautham Karthik|Thulasi Nair|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2013); film page lists the credits
+Tamil|Kedakkari|Raavanan (2010 film)|dance,mass|4|house-party,drinks-peak|3|3|female|Vikram|Aishwarya Rai|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2010); film page lists the credits
+Tamil|Verithanam|Bigil|mass,dance|5|gym,house-party,drive-group|4|4|male|Vijay|Nayanthara|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2019); film page lists the credits
+Tamil|Oru Viral Puratchi|Sarkar (2018 film)|mass,reflective|4|gym,drive-solo|3|3|male|Vijay|Keerthy Suresh|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2018); film page lists the credits
+Tamil|Pookkalae Sattru Oyivedungal|I (2015 film)|romance|2|gf-intimate,rain|3|4|duet|Vikram|Amy Jackson|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2015); film page lists the credits
+Tamil|Mona Gasolina|Lingaa|dance,mass|4|house-party,drinks-peak|3|3|male|Rajinikanth|Sonakshi Sinha|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2014); film page lists the credits
+Tamil|Ratchasa Maamaney|Ponniyin Selvan: I|mass,dance|4|gym,drive-group|3|3|female|Karthi|Trisha|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2022); film page lists the credits
+Tamil|Enna Solla Pogirai|Kandukondain Kandukondain|romance,longing|2|gf-intimate,rain|4|4|male|Ajith Kumar|Tabu|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2000); film page lists the credits
+Tamil|Swasame|Thenali|romance|2|gf-intimate|3|3|male|Kamal Haasan|Jyothika|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2000); film page lists the credits
+Tamil|Maacho|Mersal|dance,mass|4|drive-group,house-party|3|3|male|Vijay|Samantha Ruth Prabhu|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2017); film page lists the credits
+Tamil|Panikatre|Run (2002 film)|romance,calm|3|gf-drive,morning|3|4|duet|Madhavan|Meera Jasmine|tags=artist-best;why=One of the best-known songs of Vidyasagar (2002); film page lists the credits
+Tamil|Kokkara Kokkarakko|Ghilli|mass,dance|4|bike,drive-group|3|3|duet|Vijay|Trisha|tags=artist-best;why=One of the best-known songs of Vidyasagar (2004); film page lists the credits
+Tamil|Devuda Devuda|Chandramukhi|happy,dance|4|drive-group,house-party|3|3|male|Rajinikanth|Nayanthara|tags=artist-best;why=One of the best-known songs of Vidyasagar (2005); film page lists the credits
+Tamil|Aadungada Ennai Suththi|Pokkiri|dance,mass|4|house-party,drinks-peak|4|3|male|Vijay|Asin|tags=artist-best;why=One of the best-known songs of Mani Sharma (2007); film page lists the credits
+Tamil|Kallai Mattum Kandal|Dasavathaaram|romance|2|gf-intimate,drive-solo|3|4|male|Kamal Haasan|Asin|tags=artist-best;why=One of the best-known songs of Himesh Reshammiya (2008); film page lists the credits
+Tamil|Muththa Mazhai|Thug Life (2025 film)|longing,reflective|2|gf-missing,rain|4|4|female|Silambarasan|Trisha|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2025); film page lists the credits
+Tamil|Powerhouse|Coolie (2025 film)|mass|5|gym,drive-group|3|3|male|Rajinikanth||tags=artist-best;why=One of the best-known songs of Anirudh Ravichander (2025); film page lists the credits
+Tamil|Onnoda Nadandhaa|Viduthalai Part 1|longing,romance|2|gf-missing,drive-solo,rain|4|3|male|Soori|Bhavani Sre|tags=artist-best;why=One of the best-known songs of Ilaiyaraaja (2023); film page lists the credits
+Tamil|Kaattumalli|Viduthalai Part 1|romance,calm|2|gf-intimate,morning|3|3|duet|Soori|Bhavani Sre|tags=artist-best;why=One of the best-known songs of Ilaiyaraaja (2023); film page lists the credits
+Tamil|Kasethan Kadavulada|Thunivu|mass,dance|4|drinks-peak,house-party|4|3|male|Ajith Kumar||tags=artist-best;why=One of the best-known songs of Ghibran (2023); film page lists the credits
+Tamil|Water Packet|Raayan|romance,happy|3|gf-drive,drive-group|4|4|duet|Sundeep Kishan|Dushara Vijayan|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2024); film page lists the credits
+Tamil|Adangaatha Asuran|Raayan|mass|5|gym,drive-solo|3|3|male|Dhanush||tags=artist-best;why=One of the best-known songs of A. R. Rahman (2024); film page lists the credits
+Tamil|Jigu Jigu Rail|Maamannan|mass,dance|4|gym,drive-group|3|3|male|Udhayanidhi Stalin|Keerthy Suresh|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2023); film page lists the credits
+Tamil|Thaai Kizhavi|Thiruchitrambalam|happy,family|3|drive-group,parents|4|4|duet|Dhanush|Nithya Menen|tags=artist-best;why=One of the best-known songs of Anirudh Ravichander (2022); film page lists the credits
+Tamil|Adhi Dha Surprisu|Mark Antony (film)|dance,mass|5|house-party,drinks-peak|4|3|male|Vishal|S. J. Suryah|tags=artist-best;why=One of the best-known songs of G. V. Prakash Kumar (2023); film page lists the credits
+Tamil|Hunter Vantaar|Vettaiyan|mass|5|gym,drive-group|3|3|male|Rajinikanth||tags=artist-best;why=One of the best-known songs of Anirudh Ravichander (2024); film page lists the credits
+Tamil|Endendrum Punnagai|Alaipayuthey|happy,friends|3|drive-group,morning|4|3|group|Madhavan|Shalini|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2000); film page lists the credits
+Tamil|Style|Sivaji: The Boss|mass,dance|5|gym,drive-group|3|4|male|Rajinikanth|Shriya Saran|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2007); film page lists the credits
+Tamil|Boom Boom Robo Da|Enthiran|dance,mass|5|house-party,gym|3|3|male|Rajinikanth|Aishwarya Rai|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2010); film page lists the credits
+Tamil|Innum Konjam Neram|Maryan|longing,romance|2|gf-missing,rain,drive-solo|4|4|male|Dhanush|Parvathy Thiruvothu|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2013); film page lists the credits
+Tamil|Anbin Vaasale|Kadal|romance,calm|2|gf-intimate,beach|3|3|duet|Gautham Karthik|Thulasi Nair|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2013); film page lists the credits
+Tamil|Kadhal Anukkal|Enthiran|romance,dance|3|gf-drive,morning|3|3|duet|Rajinikanth|Aishwarya Rai|tags=artist-best;why=One of the best-known songs of A. R. Rahman (2010); film page lists the credits

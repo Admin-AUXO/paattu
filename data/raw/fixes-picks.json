@@ -1,0 +1,161 @@
+[
+ {
+  "id": "kan-pona-pokkile-panam-padaithavan",
+  "field": "singers",
+  "value": "T. M. Soundararajan",
+  "src": "https://en.wikipedia.org/wiki/Panam_Padaithavan"
+ },
+ {
+  "id": "chinna-veeda-ottran",
+  "field": "singers",
+  "value": "Manikka Vinayagam, Srilekha Parthasarathy",
+  "src": "https://en.wikipedia.org/wiki/Ottran"
+ },
+ {
+  "id": "saroja-saman-nikalo-chennai-600028",
+  "field": "singers",
+  "value": "Shankar Mahadevan, Premgi Amaren",
+  "src": "https://en.wikipedia.org/wiki/Chennai_600028_(soundtrack)"
+ },
+ {
+  "id": "saroja-saman-nikalo-chennai-600028",
+  "field": "lyricist",
+  "value": "Gangai Amaran",
+  "src": "https://en.wikipedia.org/wiki/Chennai_600028_(soundtrack)"
+ },
+ {
+  "id": "sambo-siva-sambo-naadodigal",
+  "field": "singers",
+  "value": [
+   "Shankar Mahadevan",
+   "Sundar C Babu"
+  ],
+  "src": "https://music.apple.com/in/album/sambo-siva-sambo/317563233?i=317563322"
+ },
+ {
+  "id": "sambo-siva-sambo-naadodigal",
+  "field": "check",
+  "value": "catalogue",
+  "src": null
+ },
+ {
+  "id": "asku-laska-nanban",
+  "field": "singers",
+  "value": "Vijay Prakash, Chinmayi, SuVi",
+  "src": "https://en.wikipedia.org/wiki/Nanban_(soundtrack)"
+ },
+ {
+  "id": "asku-laska-nanban",
+  "field": "lyricist",
+  "value": "Madhan Karky",
+  "src": "https://en.wikipedia.org/wiki/Nanban_(soundtrack)"
+ },
+ {
+  "id": "vevela-gopemmala-sagara-sangamam",
+  "field": "singers",
+  "value": "S. P. Balasubrahmanyam, S. P. Sailaja",
+  "src": "https://en.wikipedia.org/wiki/Sagara_Sangamam"
+ },
+ {
+  "id": "vevela-gopemmala-sagara-sangamam",
+  "field": "lyricist",
+  "value": "Veturi Sundararama Murthy except where noted",
+  "src": "https://en.wikipedia.org/wiki/Sagara_Sangamam"
+ },
+ {
+  "id": "jamu-rathiri-jabilamma-kshana-kshanam",
+  "field": "singers",
+  "value": "S. P. Balasubrahmanyam, Chitra",
+  "src": "https://en.wikipedia.org/wiki/Kshana_Kshanam"
+ },
+ {
+  "id": "jamu-rathiri-jabilamma-kshana-kshanam",
+  "field": "lyricist",
+  "value": "Sirivennela Sitaramasastri",
+  "src": "https://en.wikipedia.org/wiki/Kshana_Kshanam"
+ },
+ {
+  "id": "bommani-geesthe-bommarillu",
+  "field": "singers",
+  "value": "Gopika Poornima & Jeans Srinivas",
+  "src": "https://en.wikipedia.org/wiki/Bommarillu_(soundtrack)"
+ },
+ {
+  "id": "bommani-geesthe-bommarillu",
+  "field": "lyricist",
+  "value": "Bhaskarabhatla",
+  "src": "https://en.wikipedia.org/wiki/Bommarillu_(soundtrack)"
+ },
+ {
+  "id": "adhento-gaani-vunnapaatuga-jersey",
+  "field": "singers",
+  "value": "Anirudh Ravichander",
+  "src": "https://en.wikipedia.org/wiki/Jersey_(soundtrack)"
+ },
+ {
+  "id": "adhento-gaani-vunnapaatuga-jersey",
+  "field": "lyricist",
+  "value": "Krishna Kanth",
+  "src": "https://en.wikipedia.org/wiki/Jersey_(soundtrack)"
+ },
+ {
+  "id": "oru-chirikandal-ponmudipuzhayorathu",
+  "field": "singers",
+  "value": "Manjari, Vijay Yesudas",
+  "src": "https://en.wikipedia.org/wiki/Ponmudipuzhayorathu"
+ },
+ {
+  "id": "appangalembadum-ustad-hotel",
+  "field": "singers",
+  "value": "Anna Katharina Valayil and Gopi Sundar",
+  "src": "https://en.wikipedia.org/wiki/Ustad_Hotel_(soundtrack)"
+ },
+ {
+  "id": "parudeesa-bheeshma-parvam",
+  "field": "singers",
+  "value": "Sreenath Bhasi",
+  "src": "https://en.wikipedia.org/wiki/Bheeshma_Parvam_(soundtrack)"
+ },
+ {
+  "id": "parudeesa-bheeshma-parvam",
+  "field": "lyricist",
+  "value": "Vinayak Sasikumar",
+  "src": "https://en.wikipedia.org/wiki/Bheeshma_Parvam_(soundtrack)"
+ },
+ {
+  "id": "tum-na-jaane-kis-jahan-mein-kho-gaye-sazaa",
+  "field": "singers",
+  "value": "rowspan=\"4\" | Lata Mangeshkar",
+  "src": "https://en.wikipedia.org/wiki/Sazaa_(1951_film)"
+ },
+ {
+  "id": "tum-na-jaane-kis-jahan-mein-kho-gaye-sazaa",
+  "field": "lyricist",
+  "value": "Sahir Ludhianvi",
+  "src": "https://en.wikipedia.org/wiki/Sazaa_(1951_film)"
+ },
+ {
+  "id": "shiva-tandava-stotram-baahubali-film-version-baa",
+  "field": "singers",
+  "value": "M. M. Keeravani, Vaikom Vijayalakshmi",
+  "src": "https://en.wikipedia.org/wiki/Baahubali%3A_The_Beginning_(soundtrack)"
+ },
+ {
+  "id": "shiva-tandava-stotram-baahubali-film-version-baa",
+  "field": "lyricist",
+  "value": "Madhan Karky",
+  "src": "https://en.wikipedia.org/wiki/Baahubali%3A_The_Beginning_(soundtrack)"
+ },
+ {
+  "id": "spirit-of-chennai-tamil",
+  "field": "singers",
+  "value": "C. Girinandh",
+  "src": "https://en.wikipedia.org/wiki/Spirit_of_Chennai"
+ },
+ {
+  "id": "spirit-of-chennai-tamil",
+  "field": "lyricist",
+  "value": "Gana Bala, Madhan Karky & Rokesh",
+  "src": "https://en.wikipedia.org/wiki/Spirit_of_Chennai"
+ }
+]

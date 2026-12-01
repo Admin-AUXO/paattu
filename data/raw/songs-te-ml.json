@@ -1,0 +1,2192 @@
+[
+ {
+  "title": "Muddabanthi Puvvulo",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Mutyala Muggu",
+  "year": 1975,
+  "singers": [],
+  "md": "K. V. Mahadevan",
+  "lyricist": null,
+  "hero": [],
+  "heroine": [],
+  "director": "Bapu",
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "morning",
+   "parents"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Mutyala_Muggu",
+  "check": "partial",
+  "notes": "Film year, director and music verified on page; the song and its singers are not listed there."
+ },
+ {
+  "title": "Vevela Gopemmala",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Sagara Sangamam",
+  "year": 1983,
+  "singers": [],
+  "md": "Ilaiyaraaja",
+  "lyricist": null,
+  "hero": [
+   "Kamal Haasan"
+  ],
+  "heroine": [
+   "Jaya Prada"
+  ],
+  "director": "K. Viswanath",
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-intimate",
+   "drinks-late",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Sagara_Sangamam",
+  "check": "partial",
+  "notes": "Song listed on page; singers and lyricist not shown. Page names Veturi as Telugu lyricist."
+ },
+ {
+  "title": "O Papa Lali",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Geethanjali",
+  "year": 1989,
+  "singers": [
+   "S. P. Balasubrahmanyam"
+  ],
+  "md": "Ilaiyaraaja",
+  "lyricist": null,
+  "hero": [
+   "Nagarjuna"
+  ],
+  "heroine": [
+   "Girija"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "longing",
+   "reflective",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "sleep",
+   "gf-missing",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Geethanjali_(1989_film)",
+  "check": "partial",
+  "notes": "Lyricist not on page."
+ },
+ {
+  "title": "Abbanee Teeyani Debba",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Jagadeka Veerudu Athiloka Sundari",
+  "year": 1990,
+  "singers": [
+   "S. P. Balasubrahmanyam",
+   "K. S. Chithra"
+  ],
+  "md": "Ilaiyaraaja",
+  "lyricist": "Veturi",
+  "hero": [
+   "Chiranjeevi"
+  ],
+  "heroine": [
+   "Sridevi"
+  ],
+  "director": "K. Raghavendra Rao",
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "gf-intimate",
+   "parents"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Jagadeka_Veerudu_Athiloka_Sundari",
+  "check": "verified",
+  "notes": "Page notes Ilaiyaraaja composed it in under a day."
+ },
+ {
+  "title": "Jamu Rathiri Jabilamma",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Kshana Kshanam",
+  "year": 1991,
+  "singers": [],
+  "md": "M. M. Keeravani",
+  "lyricist": null,
+  "hero": [
+   "Venkatesh"
+  ],
+  "heroine": [
+   "Sridevi"
+  ],
+  "director": "Ram Gopal Varma",
+  "moods": [
+   "romance",
+   "night"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-intimate",
+   "drive-group",
+   "drinks-late"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kshana_Kshanam",
+  "check": "partial",
+  "notes": "Film credits verified; song not listed on the page so singers and lyricist are null."
+ },
+ {
+  "title": "Mellaga (Ee Varsham Saakshiga)",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Varsham",
+  "year": 2004,
+  "singers": [
+   "S. P. B. Charan",
+   "Sumangali"
+  ],
+  "md": "Devi Sri Prasad",
+  "lyricist": null,
+  "hero": [
+   "Prabhas"
+  ],
+  "heroine": [
+   "Trisha"
+  ],
+  "director": "Sobhan",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "rain",
+   "gf-intimate",
+   "gf-drive"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Varsham_(2004_film)",
+  "check": "partial",
+  "notes": "Lyricist not on page."
+ },
+ {
+  "title": "Aa Ante Amalapuram",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Arya",
+  "year": 2004,
+  "singers": [
+   "Malathy",
+   "Ranjith"
+  ],
+  "md": "Devi Sri Prasad",
+  "lyricist": "Veturi",
+  "hero": [
+   "Allu Arjun"
+  ],
+  "heroine": [
+   "Abhinayasri"
+  ],
+  "director": "Sukumar",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "bonfire"
+  ],
+  "avoid": [
+   "gf-intimate",
+   "gf-drive"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Arya_(2004_film)",
+  "check": "verified",
+  "notes": "Page says its success led to a Hindi adaptation in Maximum (2012)."
+ },
+ {
+  "title": "Gala Gala",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Pokiri",
+  "year": 2006,
+  "singers": [
+   "Nihal"
+  ],
+  "md": "Mani Sharma",
+  "lyricist": "Kandikonda",
+  "hero": [
+   "Mahesh Babu"
+  ],
+  "heroine": [
+   "Ileana D'Cruz"
+  ],
+  "director": "Puri Jagannadh",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "bike",
+   "gym",
+   "drive-group"
+  ],
+  "avoid": [
+   "gf-intimate",
+   "gf-drive"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Pokiri",
+  "check": "verified",
+  "notes": ""
+ },
+ {
+  "title": "Bommani Geesthe",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Bommarillu",
+  "year": 2006,
+  "singers": [],
+  "md": "Devi Sri Prasad",
+  "lyricist": null,
+  "hero": [
+   "Siddharth"
+  ],
+  "heroine": [],
+  "director": "Bhaskar",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bommarillu",
+  "check": "partial",
+  "notes": "Film, year and music verified; song and singers not listed on the page."
+ },
+ {
+  "title": "Arere Arere",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Happy Days",
+  "year": 2007,
+  "singers": [
+   "Karthik"
+  ],
+  "md": "Mickey J. Meyer",
+  "lyricist": "Vanamali",
+  "hero": [
+   "Varun Sandesh"
+  ],
+  "heroine": [
+   "Tamannaah Bhatia"
+  ],
+  "director": "Sekhar Kammula",
+  "moods": [
+   "friends",
+   "nostalgia",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drive-group",
+   "drinks-early"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Happy_Days_(2007_film)",
+  "check": "verified",
+  "notes": "Karthik won Best Male Playback Singer and Vanamali Best Lyricist for it (page)."
+ },
+ {
+  "title": "Saahore Baahubali",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Baahubali 2: The Conclusion",
+  "year": 2017,
+  "singers": [],
+  "md": "M. M. Keeravani",
+  "lyricist": null,
+  "hero": [
+   "Prabhas"
+  ],
+  "heroine": [
+   "Anushka Shetty"
+  ],
+  "director": "S. S. Rajamouli",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "drive-group",
+   "house-party"
+  ],
+  "avoid": [
+   "gf-intimate",
+   "gf-drive"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion",
+  "check": "partial",
+  "notes": "Page says it topped the most-searched songs in India for 2017; singers and lyricist not on page."
+ },
+ {
+  "title": "Vachinde",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Fidaa",
+  "year": 2017,
+  "singers": [
+   "Madhu Priya",
+   "Ramky"
+  ],
+  "md": "Shakthikanth Karthick",
+  "lyricist": "Suddala Ashok Teja",
+  "hero": [
+   "Varun Tej"
+  ],
+  "heroine": [
+   "Sai Pallavi"
+  ],
+  "director": "Sekhar Kammula",
+  "moods": [
+   "happy",
+   "dance",
+   "romance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": "singer-one-hit",
+  "oneoff_reason": "Fidaa page awards table: Madhu Priya won Best Female Playback for Vachinde",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Fidaa",
+  "check": "verified",
+  "notes": "Madhu Priya won an award for it per the page awards table."
+ },
+ {
+  "title": "Vachindamma",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Geetha Govindam",
+  "year": 2018,
+  "singers": [
+   "Sid Sriram"
+  ],
+  "md": "Gopi Sundar",
+  "lyricist": "Sri Mani",
+  "hero": [
+   "Vijay Deverakonda"
+  ],
+  "heroine": [
+   "Rashmika Mandanna"
+  ],
+  "director": "Parasuram",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Geetha_Govindam",
+  "check": "verified",
+  "notes": ""
+ },
+ {
+  "title": "Maate Vinadhuga",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Taxiwaala",
+  "year": 2018,
+  "singers": [
+   "Sid Sriram"
+  ],
+  "md": "Jakes Bejoy",
+  "lyricist": "Krishna Kanth",
+  "hero": [
+   "Vijay Deverakonda"
+  ],
+  "heroine": [
+   "Priyanka Jawalkar"
+  ],
+  "director": "Rahul Sankrityan",
+  "moods": [
+   "romance",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "gf-drive",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": "obscure-film",
+  "oneoff_reason": "Taxiwaala page: Maate Vinadhuga was the first song released from Jakes Bejoy's Telugu debut soundtrack",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Taxiwaala",
+  "check": "verified",
+  "notes": ""
+ },
+ {
+  "title": "Hoyna Hoyna",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Nani's Gang Leader",
+  "year": 2019,
+  "singers": [
+   "Inno Genga"
+  ],
+  "md": "Anirudh Ravichander",
+  "lyricist": "Anantha Sriram, Inno Genga",
+  "hero": [
+   "Nani"
+  ],
+  "heroine": [
+   "Priyanka Mohan"
+  ],
+  "director": "Vikram Kumar",
+  "moods": [
+   "happy",
+   "dance",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party",
+   "drinks-early"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Nani's_Gang_Leader",
+  "check": "verified",
+  "notes": ""
+ },
+ {
+  "title": "Adhento Gaani Vunnapaatuga",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Jersey",
+  "year": 2019,
+  "singers": [],
+  "md": "Anirudh Ravichander",
+  "lyricist": null,
+  "hero": [
+   "Nani"
+  ],
+  "heroine": [
+   "Shraddha Srinath"
+  ],
+  "director": "Gowtam Tinnanuri",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-missing",
+   "drive-solo",
+   "rain"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Jersey_(2019_film)",
+  "check": "partial",
+  "notes": "Film credits verified; song, singers and lyricist not listed on the page."
+ },
+ {
+  "title": "Dosti",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "RRR",
+  "year": 2022,
+  "singers": [
+   "Hemachandra"
+  ],
+  "md": "M. M. Keeravani",
+  "lyricist": null,
+  "hero": [
+   "N. T. Rama Rao Jr.",
+   "Ram Charan"
+  ],
+  "heroine": [],
+  "director": "S. S. Rajamouli",
+  "moods": [
+   "friends",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "bonfire",
+   "drinks-early"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/RRR",
+  "check": "partial",
+  "notes": "Promotional music video filmed July 2021; Hemachandra named in the video credit. Lyricist not on page."
+ },
+ {
+  "title": "Oo Antava",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Pushpa: The Rise",
+  "year": 2021,
+  "singers": [
+   "Indravathi Chauhan"
+  ],
+  "md": "Devi Sri Prasad",
+  "lyricist": "Chandrabose",
+  "hero": [
+   "Allu Arjun"
+  ],
+  "heroine": [
+   "Samantha Ruth Prabhu"
+  ],
+  "director": "Sukumar",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "gym"
+  ],
+  "avoid": [
+   "gf-intimate",
+   "gf-drive"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": "singer-one-hit",
+  "oneoff_reason": "Song page: single recorded by Indravathi Chauhan for Pushpa: The Rise",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Oo_Antava_Oo_Oo_Antava",
+  "check": "verified",
+  "notes": "Hero not read on the page."
+ },
+ {
+  "title": "Saami Saami",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Pushpa: The Rise",
+  "year": 2021,
+  "singers": [
+   "Mounika Yadav"
+  ],
+  "md": "Devi Sri Prasad",
+  "lyricist": "Chandrabose",
+  "hero": [
+   "Allu Arjun"
+  ],
+  "heroine": [
+   "Rashmika Mandanna"
+  ],
+  "director": "Sukumar",
+  "moods": [
+   "dance",
+   "mass",
+   "happy"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "bonfire"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": "singer-one-hit",
+  "oneoff_reason": "Song page: recorded by Mounika Yadav as the third single of Pushpa: The Rise",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Saami_Saami",
+  "check": "verified",
+  "notes": "Cast not read on the page."
+ },
+ {
+  "title": "Maguva Maguva",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Vakeel Saab",
+  "year": 2021,
+  "singers": [
+   "Sid Sriram"
+  ],
+  "md": "S. Thaman",
+  "lyricist": "Ramajogayya Sastry",
+  "hero": [],
+  "heroine": [],
+  "director": "Venu Sriram",
+  "moods": [
+   "reflective",
+   "calm",
+   "family"
+  ],
+  "energy": 2,
+  "scenes": [
+   "parents",
+   "morning",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vakeel_Saab",
+  "check": "partial",
+  "notes": "Cast not read on the page."
+ },
+ {
+  "title": "Neeli Neeli Aakasam",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "30 Rojullo Preminchadam Ela",
+  "year": 2021,
+  "singers": [
+   "Sid Sriram",
+   "Sunitha Upadrashta"
+  ],
+  "md": "Anup Rubens",
+  "lyricist": "Chandrabose",
+  "hero": [
+   "Pradeep Machiraju"
+  ],
+  "heroine": [
+   "Amritha Aiyer"
+  ],
+  "director": "Munna",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "gf-intimate",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": "obscure-film",
+  "oneoff_reason": "Film page: the song became one of the biggest hits in Telugu music and topped the charts",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/30_Rojullo_Preminchadam_Ela",
+  "check": "verified",
+  "notes": ""
+ },
+ {
+  "title": "Na Roja Nuvve",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Kushi",
+  "year": 2023,
+  "singers": [],
+  "md": "Hesham Abdul Wahab",
+  "lyricist": null,
+  "hero": [
+   "Vijay Deverakonda"
+  ],
+  "heroine": [
+   "Samantha"
+  ],
+  "director": "Shiva Nirvana",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "gf-intimate",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kushi_(2023_film)",
+  "check": "partial",
+  "notes": "Page confirms first single, 9 May 2023, Hesham's Telugu debut; singer and lyricist not on page."
+ },
+ {
+  "title": "Ammaadi",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Hi Nanna",
+  "year": 2023,
+  "singers": [
+   "Shakthisree Gopalan"
+  ],
+  "md": "Hesham Abdul Wahab",
+  "lyricist": null,
+  "hero": [
+   "Nani"
+  ],
+  "heroine": [
+   "Mrunal Thakur"
+  ],
+  "director": "Shouryuv",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "gf-missing",
+   "rain"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Hi_Nanna",
+  "check": "partial",
+  "notes": "Shakthisree Gopalan nominated for the song per awards table; lyricist not on page."
+ },
+ {
+  "title": "Chuttamalle",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Devara: Part 1",
+  "year": 2024,
+  "singers": [
+   "Shilpa Rao"
+  ],
+  "md": "Anirudh Ravichander",
+  "lyricist": "Ramajogayya Sastry",
+  "hero": [
+   "N. T. Rama Rao Jr."
+  ],
+  "heroine": [
+   "Janhvi Kapoor"
+  ],
+  "director": "Koratala Siva",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "beach",
+   "gf-intimate"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Devara:_Part_1",
+  "check": "verified",
+  "notes": "Shot in Krabi, Thailand per page."
+ },
+ {
+  "title": "Kurchi Madathapetti",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Guntur Kaaram",
+  "year": 2024,
+  "singers": [],
+  "md": "S. Thaman",
+  "lyricist": null,
+  "hero": [
+   "Mahesh Babu"
+  ],
+  "heroine": [
+   "Poorna"
+  ],
+  "director": "Trivikram Srinivas",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "gym"
+  ],
+  "avoid": [
+   "gf-intimate",
+   "gf-drive"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Guntur_Kaaram",
+  "check": "partial",
+  "notes": "Poorna appears in a special appearance in the song (page); singers and lyricist not on page."
+ },
+ {
+  "title": "Dabidi Dibidi",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Daaku Maharaaj",
+  "year": 2025,
+  "singers": [
+   "Thaman S",
+   "Vagdevi"
+  ],
+  "md": "Thaman S",
+  "lyricist": "Kasarla Shyam",
+  "hero": [
+   "Nandamuri Balakrishna"
+  ],
+  "heroine": [],
+  "director": "Bobby Kolli",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "gym"
+  ],
+  "avoid": [
+   "gf-intimate",
+   "gf-drive"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": "viral",
+  "oneoff_reason": "Film page: third single, released 2 January 2025, drew public criticism on release and wide online discussion",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Daaku_Maharaaj",
+  "check": "partial",
+  "notes": "Heroine not read on the page."
+ },
+ {
+  "title": "Devadoothar Paadi",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Kathodu Kathoram",
+  "year": 1985,
+  "singers": [
+   "K. J. Yesudas",
+   "Lathika",
+   "Krishnachandran"
+  ],
+  "md": "Ouseppachan",
+  "lyricist": null,
+  "hero": [
+   "Mammootty"
+  ],
+  "heroine": [
+   "Saritha"
+  ],
+  "director": "Bharathan",
+  "moods": [
+   "nostalgia",
+   "family",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "parents",
+   "sleep"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kathodu_Kathoram",
+  "check": "partial",
+  "notes": "Singer list on page is cut at three names; lyricist not shown."
+ },
+ {
+  "title": "Devanganangal",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Njan Gandharvan",
+  "year": 1991,
+  "singers": [
+   "K. J. Yesudas"
+  ],
+  "md": "Johnson",
+  "lyricist": "Kaithapram Damodaran Namboothiri",
+  "hero": [
+   "Nitish Bharadwaj"
+  ],
+  "heroine": [
+   "Suparna Anand"
+  ],
+  "director": "P. Padmarajan",
+  "moods": [
+   "romance",
+   "reflective",
+   "night"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "sleep",
+   "meditation"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": "obscure-film",
+  "oneoff_reason": "Page: the film got a cold response and Padmarajan died within a week of release, while its songs endured",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Njan_Gandharvan",
+  "check": "verified",
+  "notes": "Raga Yaman and Puriya Dhanashree per page."
+ },
+ {
+  "title": "Paalapoove",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Njan Gandharvan",
+  "year": 1991,
+  "singers": [
+   "K. S. Chithra"
+  ],
+  "md": "Johnson",
+  "lyricist": "Kaithapram Damodaran Namboothiri",
+  "hero": [
+   "Nitish Bharadwaj"
+  ],
+  "heroine": [
+   "Suparna Anand"
+  ],
+  "director": "P. Padmarajan",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "morning",
+   "sleep"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Njan_Gandharvan",
+  "check": "verified",
+  "notes": ""
+ },
+ {
+  "title": "Sayanthanam",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Kamaladalam",
+  "year": 1992,
+  "singers": [
+   "K. J. Yesudas",
+   "K. S. Chithra"
+  ],
+  "md": "Raveendran",
+  "lyricist": null,
+  "hero": [
+   "Mohanlal"
+  ],
+  "heroine": [
+   "Monisha"
+  ],
+  "director": "Sibi Malayil",
+  "moods": [
+   "romance",
+   "calm",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "sleep",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kamaladalam",
+  "check": "partial",
+  "notes": "Raag Maand; Johnson did the score. Lyricist not on page."
+ },
+ {
+  "title": "Aananda Nadanam",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Kamaladalam",
+  "year": 1992,
+  "singers": [
+   "K. J. Yesudas",
+   "Latha Raju"
+  ],
+  "md": "Raveendran",
+  "lyricist": null,
+  "hero": [
+   "Mohanlal"
+  ],
+  "heroine": [
+   "Monisha"
+  ],
+  "director": "Sibi Malayil",
+  "moods": [
+   "devotion",
+   "reflective",
+   "focus"
+  ],
+  "energy": 3,
+  "scenes": [
+   "temple",
+   "morning",
+   "meditation"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kamaladalam",
+  "check": "partial",
+  "notes": "Two versions on page, Yesudas solo and Latha Raju."
+ },
+ {
+  "title": "Aaraaro Aariraro",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Thovalappookkal",
+  "year": 1995,
+  "singers": [],
+  "md": "Johnson",
+  "lyricist": "Kaithapram Damodaran Namboothiri",
+  "hero": [],
+  "heroine": [],
+  "director": null,
+  "moods": [
+   "calm",
+   "family",
+   "nostalgia"
+  ],
+  "energy": 1,
+  "scenes": [
+   "sleep",
+   "parents",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": "obscure-film",
+  "oneoff_reason": "Johnson (composer) page lists it among his notable songs though the film has no article",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Johnson_(composer)",
+  "check": "partial",
+  "notes": "Listed on Johnson's page only; film page and singer not found."
+ },
+ {
+  "title": "Raathinkal Poothaali",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Ee Puzhayum Kadannu",
+  "year": 1996,
+  "singers": [
+   "K. J. Yesudas"
+  ],
+  "md": "Johnson",
+  "lyricist": null,
+  "hero": [
+   "Dileep"
+  ],
+  "heroine": [
+   "Manju Warrier"
+  ],
+  "director": "Kamal",
+  "moods": [
+   "romance",
+   "night",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "gf-intimate",
+   "sleep"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ee_Puzhayum_Kadannu",
+  "check": "partial",
+  "notes": "Lyricist not on page."
+ },
+ {
+  "title": "Sreelalolayam",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Ee Puzhayum Kadannu",
+  "year": 1996,
+  "singers": [
+   "K. S. Chithra"
+  ],
+  "md": "Johnson",
+  "lyricist": null,
+  "hero": [
+   "Dileep"
+  ],
+  "heroine": [
+   "Manju Warrier"
+  ],
+  "director": "Kamal",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "gf-intimate",
+   "parents"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ee_Puzhayum_Kadannu",
+  "check": "partial",
+  "notes": "Raga Sankarabharanam per page."
+ },
+ {
+  "title": "Chingamaasam",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Meesa Madhavan",
+  "year": 2002,
+  "singers": [
+   "Shankar Mahadevan",
+   "Rimy Tomy"
+  ],
+  "md": "Vidyasagar",
+  "lyricist": null,
+  "hero": [
+   "Dileep"
+  ],
+  "heroine": [
+   "Kavya Madhavan"
+  ],
+  "director": "Lal Jose",
+  "moods": [
+   "happy",
+   "dance",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-early",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Meesa_Madhavan",
+  "check": "partial",
+  "notes": "Lyricist not on page."
+ },
+ {
+  "title": "Penne Penne",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Meesa Madhavan",
+  "year": 2002,
+  "singers": [
+   "M. G. Sreekumar",
+   "K. S. Chithra",
+   "Kalyani Menon"
+  ],
+  "md": "Vidyasagar",
+  "lyricist": null,
+  "hero": [
+   "Dileep"
+  ],
+  "heroine": [
+   "Kavya Madhavan"
+  ],
+  "director": "Lal Jose",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "morning",
+   "drinks-early"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Meesa_Madhavan",
+  "check": "partial",
+  "notes": "Lyricist not on page."
+ },
+ {
+  "title": "Shivamallikaavil",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Anandabhadram",
+  "year": 2005,
+  "singers": [
+   "K. S. Chithra"
+  ],
+  "md": "M. G. Radhakrishnan",
+  "lyricist": null,
+  "hero": [
+   "Prithviraj Sukumaran"
+  ],
+  "heroine": [
+   "Kavya Madhavan"
+  ],
+  "director": "Santosh Sivan",
+  "moods": [
+   "romance",
+   "night"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "sleep",
+   "rain"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Anandabhadram",
+  "check": "partial",
+  "notes": "Kannan scored; M. G. Radhakrishnan did songs. Lyricist not on page."
+ },
+ {
+  "title": "Thiranurayum",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Anandabhadram",
+  "year": 2005,
+  "singers": [
+   "K. J. Yesudas"
+  ],
+  "md": "M. G. Radhakrishnan",
+  "lyricist": null,
+  "hero": [
+   "Prithviraj Sukumaran"
+  ],
+  "heroine": [
+   "Kavya Madhavan"
+  ],
+  "director": "Santosh Sivan",
+  "moods": [
+   "reflective",
+   "night"
+  ],
+  "energy": 2,
+  "scenes": [
+   "meditation",
+   "sleep",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Anandabhadram",
+  "check": "partial",
+  "notes": "Lyricist not on page."
+ },
+ {
+  "title": "Appangalembadum",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Ustad Hotel",
+  "year": 2012,
+  "singers": [],
+  "md": "Gopi Sundar",
+  "lyricist": null,
+  "hero": [
+   "Dulquer Salmaan"
+  ],
+  "heroine": [
+   "Nithya Menen"
+  ],
+  "director": "Anwar Rasheed",
+  "moods": [
+   "happy",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "bonfire",
+   "drinks-early"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ustad_Hotel",
+  "check": "partial",
+  "notes": "Page confirms the song sequence; singers and lyricist not listed."
+ },
+ {
+  "title": "Aathmavil",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Amen",
+  "year": 2013,
+  "singers": [
+   "Kavita Mohan",
+   "Shweta Mohan",
+   "Preeti Pillai"
+  ],
+  "md": "Prashant Pillai",
+  "lyricist": null,
+  "hero": [
+   "Fahadh Faasil"
+  ],
+  "heroine": [
+   "Swathi Reddy"
+  ],
+  "director": "Lijo Jose Pellissery",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "morning",
+   "rain"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Amen_(2013_film)",
+  "check": "partial",
+  "notes": "Singer list cut at three names; lyricist not shown."
+ },
+ {
+  "title": "Kaayalinarike",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Annayum Rasoolum",
+  "year": 2013,
+  "singers": [
+   "Shahabaz Aman"
+  ],
+  "md": null,
+  "lyricist": "Meppalli Balan",
+  "hero": [
+   "Fahadh Faasil"
+  ],
+  "heroine": [
+   "Andrea Jeremiah"
+  ],
+  "director": "Rajeev Ravi",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "beach",
+   "rain"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Annayum_Rasoolum",
+  "check": "partial",
+  "notes": "Composer field is cut off on the page."
+ },
+ {
+  "title": "Mounam Chorum Neram",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Ohm Shanthi Oshaana",
+  "year": 2014,
+  "singers": [
+   "Rinu Razak",
+   "Hesham"
+  ],
+  "md": "Shaan Rahman",
+  "lyricist": null,
+  "hero": [
+   "Nivin Pauly"
+  ],
+  "heroine": [
+   "Nazriya Nazim"
+  ],
+  "director": "Jude Anthany Joseph",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "gf-intimate",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ohm_Shanthi_Oshaana",
+  "check": "partial",
+  "notes": "Lyricist not on page."
+ },
+ {
+  "title": "Chennai Pattanam",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Oru Vadakkan Selfie",
+  "year": 2015,
+  "singers": [
+   "Vineeth Sreenivasan",
+   "Arya Mohandas"
+  ],
+  "md": "Shaan Rahman",
+  "lyricist": "Vineeth Sreenivasan",
+  "hero": [
+   "Nivin Pauly"
+  ],
+  "heroine": [
+   "Manjima Mohan"
+  ],
+  "director": "G. Prajith",
+  "moods": [
+   "happy",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "drinks-early",
+   "bike"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Oru_Vadakkan_Selfie",
+  "check": "verified",
+  "notes": ""
+ },
+ {
+  "title": "Manathe Marikurumbe",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Pulimurugan",
+  "year": 2016,
+  "singers": [
+   "Vani Jairam"
+  ],
+  "md": "Gopi Sundar",
+  "lyricist": "Murukan Kattakada",
+  "hero": [
+   "Mohanlal"
+  ],
+  "heroine": [
+   "Kamalini Mukherjee"
+  ],
+  "director": "Vysakh",
+  "moods": [
+   "dance",
+   "happy",
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "bonfire",
+   "house-party",
+   "drinks-peak"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Pulimurugan",
+  "check": "verified",
+  "notes": ""
+ },
+ {
+  "title": "Mizhiyil Ninnum",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Mayaanadhi",
+  "year": 2017,
+  "singers": [
+   "Shahabaz Aman"
+  ],
+  "md": "Rex Vijayan",
+  "lyricist": "Anwar Ali",
+  "hero": [
+   "Tovino Thomas"
+  ],
+  "heroine": [
+   "Aishwarya Lekshmi"
+  ],
+  "director": "Aashiq Abu",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "rain",
+   "gf-missing"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Mayaanadhi",
+  "check": "verified",
+  "notes": ""
+ },
+ {
+  "title": "Enthaavo",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Njandukalude Nattil Oridavela",
+  "year": 2017,
+  "singers": [
+   "Sooraj Santhosh"
+  ],
+  "md": "Justin Varghese",
+  "lyricist": "Santhosh Varma",
+  "hero": [
+   "Nivin Pauly"
+  ],
+  "heroine": [
+   "Aishwarya Lekshmi"
+  ],
+  "director": "Althaf Salim",
+  "moods": [
+   "longing",
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-missing",
+   "drive-solo",
+   "rain"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Njandukalude_Nattil_Oridavela",
+  "check": "verified",
+  "notes": ""
+ },
+ {
+  "title": "Ayalathe",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Angamaly Diaries",
+  "year": 2017,
+  "singers": [
+   "Shreekumar Vakkiyil"
+  ],
+  "md": "Prashant Pillai",
+  "lyricist": "P. S. Rafeeque",
+  "hero": [
+   "Antony Varghese"
+  ],
+  "heroine": [
+   "Anna Rajan"
+  ],
+  "director": "Lijo Jose Pellissery",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "morning",
+   "bike"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Angamaly_Diaries",
+  "check": "verified",
+  "notes": ""
+ },
+ {
+  "title": "Manikya Malaraya Poovi",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Oru Adaar Love",
+  "year": 2018,
+  "singers": [
+   "Vineeth Sreenivasan"
+  ],
+  "md": "Shaan Rahman",
+  "lyricist": "PMA Jabbar",
+  "hero": [
+   "Roshan Abdul Rahoof"
+  ],
+  "heroine": [
+   "Priya Prakash Varrier"
+  ],
+  "director": "Omar Lulu",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "morning",
+   "house-party"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": "viral",
+  "oneoff_reason": "Song page: fastest video from South India to reach 50 million YouTube views",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Manikya_Malaraya_Poovi",
+  "check": "verified",
+  "notes": "Mappila song first composed by Thalassery Rafeeque in 1978 and sung by Eranjoli Moosa; recomposed for the film, released February 2018."
+ },
+ {
+  "title": "Parudeesa",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Bheeshma Parvam",
+  "year": 2022,
+  "singers": [],
+  "md": "Sushin Shyam",
+  "lyricist": null,
+  "hero": [
+   "Mammootty"
+  ],
+  "heroine": [],
+  "director": "Amal Neerad",
+  "moods": [
+   "mass",
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "focus",
+   "gym"
+  ],
+  "avoid": [],
+  "sing": 2,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bheeshma_Parvam",
+  "check": "partial",
+  "notes": "Page quotes Sushin Shyam on composing it; singers and lyricist not listed."
+ },
+ {
+  "title": "Aadharanjali",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Romancham",
+  "year": 2023,
+  "singers": [
+   "Sushin Shyam",
+   "Madhuvanthi Narayan"
+  ],
+  "md": "Sushin Shyam",
+  "lyricist": null,
+  "hero": [
+   "Soubin Shahir"
+  ],
+  "heroine": [],
+  "director": "Jithu Madhavan",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "morning",
+   "rain"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Romancham",
+  "check": "partial",
+  "notes": "Lyricist not on page."
+ },
+ {
+  "title": "Illuminati",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Aavesham",
+  "year": 2024,
+  "singers": [
+   "Dabzee"
+  ],
+  "md": "Sushin Shyam",
+  "lyricist": "Vinayak Sasikumar",
+  "hero": [
+   "Fahadh Faasil"
+  ],
+  "heroine": [],
+  "director": "Jithu Madhavan",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "house-party",
+   "drinks-peak"
+  ],
+  "avoid": [
+   "gf-intimate",
+   "gf-drive"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": "indie-single",
+  "oneoff_reason": "Song page: performed by independent artist Dabzee; Aavesham soundtrack had nine songs by independent artists",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Illuminati_(Dabzee_song)",
+  "check": "verified",
+  "notes": "Single released 28 March 2024; played in the film end credits."
+ },
+ {
+  "title": "Voice of Voiceless",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Voice of Voiceless",
+  "year": null,
+  "singers": [
+   "Vedan"
+  ],
+  "md": null,
+  "lyricist": "Vedan",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gym",
+   "drive-solo",
+   "focus"
+  ],
+  "avoid": [
+   "gf-intimate",
+   "gf-drive"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": "indie-single",
+  "oneoff_reason": "Vedan (rapper) page lists it as an independent release by the Kerala rapper",
+  "deity": null,
+  "genre": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vedan_(rapper)",
+  "check": "partial",
+  "notes": "Independent single by Vedan, listed on his page; year, producer and other credits not confirmed."
+ }
+]

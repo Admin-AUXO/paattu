@@ -1,0 +1,74 @@
+Tamil|Nee Paartha Vizhigal|3 (2012 Indian film)|heartbreak,longing|2|gf-missing,drive-solo|3|4|male|Dhanush|Shruti Haasan|
+Tamil|Aaruyire|Madrasapattinam|heartbreak,longing|2|gf-missing,rain|3|3|male|Arya|Amy Jackson|
+Tamil|Pirai Thedum|Mayakkam Enna|heartbreak,longing|2|drive-solo,gf-missing|3|3|male|Dhanush|Richa Gangopadhyay|
+Tamil|Ninaithu Ninaithu Paarthen|7/G Rainbow Colony|heartbreak,longing|2|rain,drive-solo|4|4|male|Ravi Krishna|Sonia Agarwal|
+Tamil|Devathayai Kanden|Kaadhal Kondein|heartbreak,longing|3|gf-missing,drive-solo|4|4|male|Dhanush|Sonia Agarwal|
+Tamil|Enna Solla Pogirai|Kandukondain Kandukondain|heartbreak,longing|2|gf-missing,rain|3|4|male|Ajith Kumar|Tabu|
+Tamil|Pookkalae Sattru Oyivedungal|I (2015 film)|heartbreak,romance|2|gf-missing,drive-solo|3|3|male|Vikram|Amy Jackson|
+Tamil|Omana Penne|Vinnaithaandi Varuvaayaa|heartbreak,romance|2|gf-missing,drive-solo|4|4|male|Silambarasan|Trisha|
+Tamil|Anthaathi|'96 (film)|heartbreak,nostalgia|2|gf-missing,rain|2|3|male|Vijay Sethupathi|Trisha|
+Tamil|Thaabangale|'96 (film)|heartbreak,longing|2|gf-missing,drive-solo|3|3|male|Vijay Sethupathi|Trisha|
+Tamil|Yamma Yamma|7 Aum Arivu|heartbreak,longing|3|drinks-late,drive-solo|4|4|male|Suriya|Shruti Haasan|
+Tamil|Azhagiye|Kaatru Veliyidai|heartbreak,longing|2|train,sleep|3|3|male|Karthi|Aditi Rao Hydari|
+Tamil|Kannamma|Kaala (2018 film)|calm,romance|2|train,sleep|3|3|male|Rajinikanth|Huma Qureshi|
+Tamil|Gnabagam Varudhe|Autograph (2004 film)|nostalgia,friends|2|train,drive-solo|3|4|male|Cheran|Gopika|
+Tamil|Vasantha Kaalangal|'96 (film)|nostalgia,calm|2|train,drive-solo|3|3|male|Vijay Sethupathi|Trisha|
+Tamil|Lesa Parakkudhu|Vennila Kabadi Kuzhu|nostalgia,romance|3|train,drive-solo|3|3|duet|Vishnu Vishal|Saranya Mohan|
+Tamil|Venpani Malare|Pa. Pandi|nostalgia,romance|2|train,morning|3|3|male|Rajkiran|Revathi|
+Tamil|Yaaro|Chennai 600028|nostalgia,friends|3|bonfire,drive-group|4|4|duet|Jai;Shiva;Premgi Amaren||
+Tamil|Natpukulle|Chennai 600028|nostalgia,friends|2|bonfire,drive-solo|3|3|male|Jai;Shiva||
+Tamil|Mella Mella|Autograph (2004 film)|nostalgia,friends|2|train,morning|3|3|duet|Cheran|Gopika|
+Tamil|Kallai Mattum Kandaal|Dasavathaaram|reflective,devotion|2|morning,temple|3|3|male|Kamal Haasan|Asin|
+Tamil|Kallikaattil Perandha Thaayae|Thenmerku Paruvakaatru|reflective,family|2|morning,parents|3|3|male|Vijay Sethupathi|Saranya Ponvannan|
+Tamil|Pichai Paathiram|Naan Kadavul|reflective,devotion|2|temple,meditation|2|3|male|Arya|Pooja Umashankar|
+Tamil|Evan Di Unna Pethan|Vaanam|reflective,mass|3|drive-solo,gym|3|3|male|Silambarasan|Anushka Shetty|
+Tamil|Veyilodu Vilaiyaadi|Veyil|reflective,nostalgia|2|morning,drive-solo|3|3|male|Pasupathy|Bhavana|
+Tamil|Anbe Sivam|Anbe Sivam|reflective,devotion|2|morning,meditation|3|3|male|Kamal Haasan|Kiran Rathod|
+Tamil|Celebration of Life|Aayirathil Oruvan (2010 film)|reflective,mass|3|drive-solo,focus|2|3|male|Karthi|Reema Sen|
+Tamil|Vaanam Mella|Neethaane En Ponvasantham|reflective,calm|2|meditation,sleep|2|3|male|Jiiva|Samantha|
+Tamil|Saami Kulasaami|Mookuthi Amman|devotion,happy|3|temple,morning|3|3|male|R. J. Balaji|Nayanthara|artist=Girishh Gopalakrishnan
+Tamil|Aadi Kuththu|Mookuthi Amman|devotion,dance|4|temple,morning|3|3|female|R. J. Balaji|Nayanthara|artist=Girishh Gopalakrishnan
+Tamil|Om Sivoham|Naan Kadavul|devotion,mass|4|temple,meditation|3|4|male|Arya||
+Tamil|Pallikkattu Sabarimalaku|-|devotion,calm|3|temple,morning|4|5|male|||artist=Veeramani Raju;film=Pallikkattu Sabarimalaku - Golden Songs on Ayyappa
+Tamil|Bagavan Saranam|-|devotion,calm|3|temple,morning|4|4|male|||artist=Veeramani Raju;film=Pallikkattu Sabarimalaku - Golden Songs on Ayyappa
+Tamil|Vinayagar Agaval|-|devotion,calm|2|temple,morning|3|4|male|||artist=Veeramani Raju;film=Bhakthi Paamalai
+Tamil|Ulagalum Rajaganapathy|-|devotion,calm|3|temple,morning|3|3|male|||artist=Veeramani Raju;film=Vinayagar Tamil Devotional Songs
+Tamil|Elay Keechan|Kadal (2013 film)|happy,dance|3|beach,drive-group|3|3|male|Gautham Karthik|Thulasi Nair|
+Tamil|Chithirai Nila|Kadal (2013 film)|romance,calm|2|beach,drive-solo|3|3|duet|Gautham Karthik|Thulasi Nair|
+Tamil|Amali Thumali|Ko (film)|happy,romance|3|beach,drive-group|3|3|duet|Jiiva|Karthika Nair|
+Tamil|Ennamo Yedho|Ko (film)|romance,happy|3|beach,drive-solo|4|4|duet|Jiiva|Karthika Nair|
+Tamil|Vizhi Moodi Yosithaal|Ayan (film)|romance,happy|3|beach,drive-solo|3|4|male|Suriya|Tamannaah|
+Tamil|Iragai Pole|Naan Mahaan Alla|romance,happy|3|beach,drive-solo|3|3|male|Karthi|Kajal Aggarwal|
+Tamil|Vaarayo Vaarayo|Aadhavan|happy,dance|3|beach,drive-group|3|3|duet|Suriya|Nayanthara|
+Tamil|Kaasu Panam|Soodhu Kavvum|friends,happy|3|drinks-early,drive-group|4|3|male|Vijay Sethupathi||
+Tamil|Tasakku Tasakku|Vikram Vedha|dance,friends|3|drinks-early,house-party|3|3|group|R. Madhavan;Vijay Sethupathi||
+Tamil|Karuppu Vellai|Vikram Vedha|friends,mass|3|drinks-early,drive-group|3|3|group|R. Madhavan;Vijay Sethupathi||
+Tamil|Halena|Iru Mugan|happy,romance|3|drinks-early,drive-group|3|3|duet|Vikram|Nayanthara|
+Tamil|Dosth Bada Dosth|Saroja|friends,happy|3|drinks-early,drive-group|4|4|group|Shiva;Premgi Amaren||
+Tamil|Vilayadu Mankatha|Mankatha|dance,friends|4|drinks-early,house-party|4|4|group|Ajith Kumar||
+Tamil|Google Google|Thuppakki|happy,dance|3|drinks-early,drive-group|3|4|male|Vijay|Kajal Aggarwal|
+Tamil|Kokku Para Para|Chandramukhi|dance,mass|4|bonfire,drive-group|5|5|group|Rajinikanth|Jyothika|
+Tamil|Kannum Kannum Nokia|Anniyan|dance,romance|4|bonfire,drive-group|4|5|duet|Vikram|Sadha|
+Tamil|O Podu|Gemini (2002 film)|dance,mass|4|bonfire,drive-group|5|5|male|Vikram|Kiran Rathod|
+Tamil|Aadungada Ennai Suthi|Pokkiri|mass,dance|4|bonfire,drive-group|5|5|group|Vijay|Asin|
+Tamil|Sahana|Sivaji: The Boss|romance,calm|3|bonfire,drive-solo|4|5|duet|Rajinikanth|Shriya Saran|
+Tamil|Neela Vaanam|Manmadan Ambu|romance,happy|3|bonfire,drive-solo|4|4|male|Kamal Haasan|Trisha|
+Tamil|Kaatre En Vaasal Vandhaai|Rhythm (2000 film)|romance,calm|3|bonfire,drive-solo|4|5|duet|Arjun|Meena|
+Tamil|Kilimanjaro|Enthiran|dance,happy|4|bonfire,drive-group|4|4|duet|Rajinikanth|Aishwarya Rai|
+Tamil|Arima Arima|Enthiran|dance,romance|4|bonfire,house-party|4|4|duet|Rajinikanth|Aishwarya Rai|
+Tamil|Pookkal Pookkum Tharunam|Madrasapattinam|romance,calm|2|train,sleep|3|4|duet|Arya|Amy Jackson|
+Tamil|Aarariraro|Raam (2005 film)|calm,family|1|sleep,train|3|4|male|Jiiva|Saranya Ponvannan|
+Tamil|Ayayayoo Aananthamey|Kumki|calm,romance|2|train,sleep|3|4|male|Vikram Prabhu|Lakshmi Menon|
+Tamil|Onnum Puriyala|Kumki|calm,romance|2|train,sleep|3|3|male|Vikram Prabhu|Lakshmi Menon|
+Tamil|Saayndhu Saayndhu|Neethaane En Ponvasantham|calm,romance|2|train,sleep|3|3|duet|Jiiva|Samantha|
+Tamil|Vinmeen Vidhaiyil|Neethaane En Ponvasantham|calm,romance|1|sleep,train|2|3|female|Jiiva|Samantha|
+Tamil|Anbin Vaasale|Kadal (2013 film)|calm,devotion|2|train,sleep|2|3|male|Gautham Karthik||
+Tamil|Mankatha Theme Music|Mankatha|mass,dance|4|focus,drive-solo|1|3|none|||artist=Yuvan Shankar Raja;film=Mankatha;genre=film score
+Tamil|Jailer Theme (Instrumental)|Jailer|mass,dance|4|focus,drive-solo|1|3|none|||artist=Anirudh Ravichander;film=Jailer;genre=film score
+Tamil|Vedha's Swag|Vikram Vedha|mass,dance|4|focus,drive-solo|1|3|none|||artist=Sam C.S.;film=Vikram Vedha;genre=film score
+Tamil|Night Is Dark|Kaithi (2019 film)|calm,mass|3|focus,drive-solo|1|3|none|||artist=Sam C S;film=Kaithi;genre=film score
+Tamil|Rolex Theme (Background Score)|Vikram (2022 film)|mass,dance|4|focus,drive-solo|1|4|none|||artist=Anirudh Ravichander;film=Vikram;genre=film score
+Tamil|Bhavani Theme (Background Score)|Master (2021 film)|mass,dance|4|focus,drive-solo|1|3|none|||artist=Anirudh Ravichander;film=Master;genre=film score
+Tamil|VadaChennai Theme|Vada Chennai|mass,calm|3|focus,drive-solo|1|3|none|||artist=Santhosh Narayanan;film=VadaChennai;genre=film score
+Tamil|Vaazhvin Ragasiyam|Super Deluxe|reflective,calm|2|focus,drive-solo|1|2|none|||artist=Yuvan Shankar Raja;film=Super Deluxe;genre=film score
+Tamil|Yella Oorum|Kumki|nostalgia,happy|3|drive-group,train|3|3|male|Vikram Prabhu|Lakshmi Menon|

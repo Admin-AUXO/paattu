@@ -1,0 +1,2921 @@
+[
+ {
+  "title": "Vivaha Bhojanambu",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Mayabazar",
+  "year": 1957,
+  "apple": null,
+  "ms": null,
+  "singers": "Madhavapeddi Satyam",
+  "md": "Ghantasala",
+  "lyricist": null,
+  "hero": [
+   "N. T. Rama Rao",
+   "S. V. Ranga Rao"
+  ],
+  "heroine": null,
+  "director": "K. V. Reddy",
+  "moods": [
+   "happy",
+   "family"
+  ],
+  "energy": 3,
+  "scenes": [
+   "house-party",
+   "parents"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "cult"
+  ],
+  "why": "Banquet song from the 1957 classic Mayabazar (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Mayabazar_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Mayabazar",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Jagame Maya",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Devadasu",
+  "year": 1953,
+  "apple": null,
+  "ms": null,
+  "singers": "Ghantasala",
+  "md": "Soundtrack:, C. R. Subburaman",
+  "lyricist": null,
+  "hero": [
+   "Akkineni Nageswara Rao"
+  ],
+  "heroine": [
+   "Savitri"
+  ],
+  "director": "Vedantam Raghavayya",
+  "moods": [
+   "heartbreak",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "gf-missing"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "cult"
+  ],
+  "why": "Signature ANR song from the 1953 Devadasu (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Devadasu_(1953_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Suvvi Suvvi Suvvalamma",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Swathi Muthyam",
+  "year": 1986,
+  "apple": null,
+  "ms": null,
+  "singers": "S. P. Balasubrahmanyam, S. Janaki",
+  "md": "Ilaiyaraaja",
+  "lyricist": "C. Narayana Reddy",
+  "hero": [
+   "Kamal Haasan"
+  ],
+  "heroine": [
+   "Radhika"
+  ],
+  "director": "K. Viswanath",
+  "moods": [
+   "calm",
+   "devotion"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "sleep"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "Ilaiyaraaja Telugu classic from the K. Viswanath film (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Swathi_Muthyam",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Koluvaiyunnade",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Swarnakamalam",
+  "year": 1988,
+  "apple": null,
+  "ms": null,
+  "singers": "P. Susheela & S. P. Balasubrahmanyam",
+  "md": "Ilayaraja",
+  "lyricist": "Shahaji Maharaja of Tanjore",
+  "hero": [
+   "Venkatesh"
+  ],
+  "heroine": [
+   "Bhanupriya"
+  ],
+  "director": "K. Viswanath",
+  "moods": [
+   "romance",
+   "devotion"
+  ],
+  "energy": 3,
+  "scenes": [
+   "morning",
+   "temple"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Venkatesh and Ilaiyaraaja, Swarnakamalam 1988 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Swarnakamalam",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Botany Patamundi",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Shiva",
+  "year": 1989,
+  "apple": null,
+  "ms": null,
+  "singers": "S. P. Sailaja, S. P. Balasubrahmanyam",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Sirivennela Seetharama Sastry",
+  "hero": [
+   "Nagarjuna"
+  ],
+  "heroine": [
+   "Amala Akkineni"
+  ],
+  "director": "Ram Gopal Varma",
+  "moods": [
+   "happy",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "bike"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "cult"
+  ],
+  "why": "Nagarjuna and Ilaiyaraaja, Ram Gopal Varma debut (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Shiva_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Shiva_(1989_Telugu_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Vaana Vaana Velluvaye",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Gang Leader",
+  "year": 1991,
+  "apple": null,
+  "ms": null,
+  "singers": "S. P. Balasubrahmanyam, K. S. Chithra",
+  "md": "Bappi Lahari",
+  "lyricist": "Bhuvana Chandra",
+  "hero": [
+   "Chiranjeevi"
+  ],
+  "heroine": [
+   "Vijayashanti"
+  ],
+  "director": "Vijaya Bapineedu",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "rain",
+   "gf-drive"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Chiranjeevi rain duet from Gang Leader (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Gang_Leader",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Bangaru Kodipetta",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Gharana Mogudu",
+  "year": 1992,
+  "apple": null,
+  "ms": null,
+  "singers": "S. P. Balasubrahmanyam, K. S. Chitra",
+  "md": "M. M. Keeravani",
+  "lyricist": "Bhuvanachandra",
+  "hero": [
+   "Chiranjeevi"
+  ],
+  "heroine": [
+   "Nagma",
+   "Vani Viswanath"
+  ],
+  "director": "K. Raghavendra Rao",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Chiranjeevi and M. M. Keeravani, Gharana Mogudu 1992 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Gharana_Mogudu",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Telusa Manasa",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Criminal",
+  "year": 1994,
+  "apple": null,
+  "ms": null,
+  "singers": "K. S. Chithra, S. P. Balasubrahmanyam",
+  "md": "M. M. Keeravani.",
+  "lyricist": "Sirivennela Sitaramasastri",
+  "hero": [
+   "Nagarjuna"
+  ],
+  "heroine": [
+   "Manisha Koirala"
+  ],
+  "director": "Mahesh Bhatt",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "gf-intimate"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best",
+   "cult"
+  ],
+  "why": "Keeravani Telugu hit, Criminal (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Criminal_(1994_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Cheliya Cheliya",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Kushi",
+  "year": 2001,
+  "apple": null,
+  "ms": null,
+  "singers": "Harini and Srinivas",
+  "md": "Mani Sharma",
+  "lyricist": "A. M. Rathnam",
+  "hero": [
+   "Pawan Kalyan"
+  ],
+  "heroine": [
+   "Bhumika Chawla"
+  ],
+  "director": "S. J. Suryah",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Pawan Kalyan and Mani Sharma, Kushi 2001 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kushi_(2001_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Alanati Ramachandrudu",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Murari",
+  "year": 2001,
+  "apple": null,
+  "ms": null,
+  "singers": "Jikki, Sunitha, Sandhya",
+  "md": "Mani Sharma",
+  "lyricist": "Sirivennela Seetharama Sastry",
+  "hero": [
+   "Mahesh Babu"
+  ],
+  "heroine": [
+   "Sonali Bendre"
+  ],
+  "director": "Krishna Vamsi",
+  "moods": [
+   "family",
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "parents",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Mahesh Babu and Mani Sharma, Murari wedding song (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Murari_(2001_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Sada Siva",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Khaleja",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Ramesh Vinayagam, Karunya, Hema chandra",
+  "md": "Mani Sharma",
+  "lyricist": "Ramajogayya Sastry",
+  "hero": [
+   "Mahesh Babu"
+  ],
+  "heroine": [
+   "Anushka Shetty"
+  ],
+  "director": "Trivikram Srinivas",
+  "moods": [
+   "mass",
+   "devotion"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gym",
+   "bike"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Mahesh Babu and Mani Sharma, Khaleja 2010 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Khaleja",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Guruvaram",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Dookudu",
+  "year": 2011,
+  "apple": null,
+  "ms": null,
+  "singers": "Rahul Nambiar",
+  "md": "Thaman S",
+  "lyricist": "Ramajogayya Sastry",
+  "hero": [
+   "Mahesh Babu"
+  ],
+  "heroine": [
+   "Samantha"
+  ],
+  "director": "Srinu Vaitla",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Mahesh Babu and S. Thaman, Dookudu 2011 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Dookudu_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Dookudu",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Jatha Kalise",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Srimanthudu",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Sagar, Suchitra",
+  "md": "Devi Sri Prasad",
+  "lyricist": "Ramajogayya Sastry, except where noted",
+  "hero": [
+   "Mahesh Babu"
+  ],
+  "heroine": [
+   "Shruti Haasan"
+  ],
+  "director": "Koratala Siva",
+  "moods": [
+   "friends",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "bike"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Mahesh Babu and Devi Sri Prasad, Srimanthudu 2015 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Srimanthudu_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Srimanthudu",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Vachadayyo Saami",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Bharat Ane Nenu",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Kailash Kher, Divya Kumar",
+  "md": "Devi Sri Prasad",
+  "lyricist": "Ramajogayya Sastry",
+  "hero": [
+   "Mahesh Babu"
+  ],
+  "heroine": [
+   "Kiara Advani"
+  ],
+  "director": "Koratala Siva",
+  "moods": [
+   "mass",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "bike"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Mahesh Babu and DSP, Bharat Ane Nenu 2018 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bharat_Ane_Nenu",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Mind Block",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Sarileru Neekevvaru",
+  "year": 2020,
+  "apple": null,
+  "ms": null,
+  "singers": "Blaaze, Ranina Reddy",
+  "md": "Devi Sri Prasad",
+  "lyricist": "Sri Mani, Devi Sri Prasad",
+  "hero": [
+   "Mahesh Babu"
+  ],
+  "heroine": [
+   "Rashmika Mandanna"
+  ],
+  "director": "Anil Ravipudi",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "gym"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Widely shared Sarileru Neekevvaru track, DSP 2020 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kevvu Keka",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Gabbar Singh",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Mamta Sharma, Murali",
+  "md": "Devi Sri Prasad",
+  "lyricist": "Sahithi",
+  "hero": [
+   "Pawan Kalyan"
+  ],
+  "heroine": [
+   "Shruti Haasan"
+  ],
+  "director": "Harish Shankar",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Pawan Kalyan and DSP, Gabbar Singh 2012 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Gabbar_Singh_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Gabbar_Singh_(film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kaatama Rayudaa",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Attarintiki Daredi",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Pawan Kalyan",
+  "md": "Devi Sri Prasad",
+  "lyricist": "Samudrala Sr. / Yedla Ramadasu",
+  "hero": [
+   "Pawan Kalyan"
+  ],
+  "heroine": [
+   "Samantha"
+  ],
+  "director": "Trivikram Srinivas",
+  "moods": [
+   "mass",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "gym"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Pawan Kalyan and DSP, Attarintiki Daredi 2013 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Attarintiki_Daredi_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Attarintiki_Daredi",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Lala Bheemla",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Bheemla Nayak",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Arun Kaundinya",
+  "md": "Thaman S",
+  "lyricist": "Trivikram Srinivas",
+  "hero": [
+   "Pawan Kalyan"
+  ],
+  "heroine": null,
+  "director": "Saagar K. Chandra",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "bike"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Pawan Kalyan and S. Thaman, Bheemla Nayak 2022 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bheemla_Nayak_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Bheemla_Nayak",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Firestorm",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "They Call Him OG",
+  "year": 2025,
+  "apple": null,
+  "ms": null,
+  "singers": "Thaman S, Silambarasan TR, Raja Kumari, Deepak Blue, Nazeeruddin, Bharathraj R",
+  "md": "Thaman S",
+  "lyricist": "Vishwa Vemuri, Srinivasa Mouli, Raja Kumari, Adviteeya Vojjala",
+  "hero": [
+   "Pawan Kalyan"
+  ],
+  "heroine": null,
+  "director": "Sujeeth",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "bike"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Widely shared Thaman track from OG 2025 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/They_Call_Him_OG_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/They_Call_Him_OG",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Cinema Chupista Mama",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Race Gurram",
+  "year": 2014,
+  "apple": "https://music.apple.com/in/album/cinema-choopistha-mama/1792142278?i=1792142281",
+  "ms": 269061,
+  "singers": [
+   "M.M. Manasi",
+   "Malavika",
+   "SIMHA",
+   "MM Monisha"
+  ],
+  "md": "S. Thaman",
+  "lyricist": null,
+  "hero": [
+   "Allu Arjun"
+  ],
+  "heroine": [
+   "Shruti Haasan"
+  ],
+  "director": "Surender Reddy",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Allu Arjun and S. Thaman, Race Gurram 2014 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/cinema-choopistha-mama/1792142278?i=1792142281",
+  "src2": "https://en.wikipedia.org/wiki/Race_Gurram",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Race Gurram)."
+ },
+ {
+  "title": "Blockbuster",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Sarrainodu",
+  "year": 2016,
+  "apple": null,
+  "ms": null,
+  "singers": "Shreya Ghoshal, Nakash Aziz, Simha, Sri Krishna, Deepu",
+  "md": "S. Thaman",
+  "lyricist": "Ramajogayya Sastry",
+  "hero": [
+   "Allu Arjun"
+  ],
+  "heroine": [
+   "Rakul Preet Singh"
+  ],
+  "director": "Boyapati Srinu",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "gym"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Allu Arjun and Thaman, Sarrainodu 2016 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Sarrainodu_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Sarrainodu",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Seeti Maar",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "DJ: Duvvada Jagannadham",
+  "year": 2017,
+  "apple": null,
+  "ms": null,
+  "singers": "Jaspreet Jasz, Rita",
+  "md": "Devi Sri Prasad",
+  "lyricist": "Balaji",
+  "hero": [
+   "Allu Arjun"
+  ],
+  "heroine": [
+   "Pooja Hegde"
+  ],
+  "director": "Harish Shankar",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Allu Arjun and DSP, DJ 2017 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/DJ%3A_Duvvada_Jagannadham_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/DJ%3A_Duvvada_Jagannadham",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Peelings",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Pushpa 2: The Rule",
+  "year": 2024,
+  "apple": null,
+  "ms": null,
+  "singers": "Shankarr Babu Kandukoori, Laxmi Dasa",
+  "md": "Devi Sri Prasad",
+  "lyricist": "Chandrabose.",
+  "hero": [
+   "Allu Arjun"
+  ],
+  "heroine": [
+   "Rashmika Mandanna"
+  ],
+  "director": "Sukumar",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Widely shared Pushpa 2 dance track, DSP 2024 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Pushpa_2%3A_The_Rule_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Pushpa_2%3A_The_Rule",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Pandagala Digivachchavu",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Mirchi",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Kailash Kher",
+  "md": "Devi Sri Prasad",
+  "lyricist": "Ramajogayya Sastry",
+  "hero": [
+   "Prabhas"
+  ],
+  "heroine": [
+   "Anushka Shetty"
+  ],
+  "director": "Koratala Siva",
+  "moods": [
+   "family",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "parents",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Prabhas and DSP, Mirchi 2013 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Mirchi_(film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Bhairava Anthem",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Kalki 2898 AD",
+  "year": 2024,
+  "apple": null,
+  "ms": null,
+  "singers": "Diljit Dosanjh, Deepak Blue, Santhosh Narayanan",
+  "md": "Santhosh Narayanan",
+  "lyricist": "Ramajogayya Sastry, Kumaar",
+  "hero": [
+   "Prabhas",
+   "Diljit Dosanjh"
+  ],
+  "heroine": null,
+  "director": "Nag Ashwin",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "drive-group"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Widely shared Kalki 2898 AD track 2024 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kalki_2898_AD_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Kalki_2898_AD",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Pakka Local",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Janatha Garage",
+  "year": 2016,
+  "apple": null,
+  "ms": null,
+  "singers": "Geetha Madhuri, Sagar",
+  "md": "Devi Sri Prasad",
+  "lyricist": "Ramajogayya Sastry",
+  "hero": [
+   "Jr. NTR"
+  ],
+  "heroine": [
+   "Kajal Aggarwal"
+  ],
+  "director": "Koratala Siva",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Jr NTR and DSP, Janatha Garage 2016 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Janatha_Garage",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Swing Zara",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Jai Lava Kusa",
+  "year": 2017,
+  "apple": null,
+  "ms": null,
+  "singers": "Neha Bhasin, Devi Sri Prasad, M. M. Manasi",
+  "md": "Devi Sri Prasad",
+  "lyricist": "Ramajogayya Sastry",
+  "hero": [
+   "Jr. NTR"
+  ],
+  "heroine": [
+   "Tamannaah Bhatia"
+  ],
+  "director": "Bobby Kolli",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Jr NTR and DSP, Jai Lava Kusa 2017 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Jai_Lava_Kusa_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Jai_Lava_Kusa",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Reddy Ikkada Soodu",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Aravinda Sametha Veera Raghava",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Daler Mehndi, Anjana Sowmya",
+  "md": "S. Thaman",
+  "lyricist": "Ramajogayya Sastry",
+  "hero": [
+   "Jr. NTR"
+  ],
+  "heroine": [
+   "Pooja Hegde"
+  ],
+  "director": "Trivikram Srinivas",
+  "moods": [
+   "mass",
+   "reflective"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-solo",
+   "gym"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Jr NTR and Thaman, Aravinda Sametha 2018 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Aravinda_Sametha_Veera_Raghava_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Aravinda_Sametha_Veera_Raghava",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Fear Song",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Devara: Part 1",
+  "year": 2024,
+  "apple": null,
+  "ms": null,
+  "singers": "Anirudh Ravichander",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Ramajogayya Sastry.",
+  "hero": [
+   "Jr. NTR"
+  ],
+  "heroine": null,
+  "director": "Koratala Siva",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Widely shared Anirudh track from Devara 2024 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Devara%3A_Part_1_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Devara%3A_Part_1",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Nenu Nuvvantu",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Orange",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Naresh Iyer, Nadeesha, U.V. Jackey",
+  "md": "Harris Jayaraj",
+  "lyricist": "Vanamali",
+  "hero": [
+   "Ram Charan"
+  ],
+  "heroine": [
+   "Genelia D'Souza"
+  ],
+  "director": "Bhaskar",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Ram Charan and Harris Jayaraj, Orange 2010 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Orange_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Orange_(2010_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Jaragandi",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Game Changer",
+  "year": 2025,
+  "apple": null,
+  "ms": null,
+  "singers": "Daler Mehndi, Sunidhi Chauhan",
+  "md": "Thaman S",
+  "lyricist": "Anantha Sriram",
+  "hero": [
+   "Ram Charan"
+  ],
+  "heroine": [
+   "Kiara Advani"
+  ],
+  "director": "Shankar",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Ram Charan and Thaman, Game Changer 2025 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Game_Changer_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Game_Changer_(film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ammadu Let's Do Kummudu",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Khaidi No. 150",
+  "year": 2017,
+  "apple": null,
+  "ms": null,
+  "singers": "Devi Sri Prasad, Ranina Reddy",
+  "md": "Devi Sri Prasad",
+  "lyricist": "Devi Sri Prasad",
+  "hero": [
+   "Chiranjeevi"
+  ],
+  "heroine": [
+   "Kajal Aggarwal"
+  ],
+  "director": "V. V. Vinayak",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Chiranjeevi comeback film with DSP, 2017 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Khaidi_No._150",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Boss Party",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Waltair Veerayya",
+  "year": 2023,
+  "apple": null,
+  "ms": null,
+  "singers": "Devi Sri Prasad, Nakash Aziz, Haripriya",
+  "md": "Devi Sri Prasad",
+  "lyricist": "Devi Sri Prasad",
+  "hero": [
+   "Chiranjeevi"
+  ],
+  "heroine": [
+   "Shruti Haasan"
+  ],
+  "director": "Bobby Kolli",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Widely shared Waltair Veerayya track, DSP 2023 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Waltair_Veerayya",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Godari Gattu Mida",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Sankranthiki Vasthunam",
+  "year": 2025,
+  "apple": null,
+  "ms": null,
+  "singers": "Ramana Gogula, Madhu Priya",
+  "md": "Bheems Ceciroleo",
+  "lyricist": "Bhaskarabhatla",
+  "hero": [
+   "Venkatesh"
+  ],
+  "heroine": [
+   "Aishwarya Rajesh",
+   "Meenakshii Chaudhary"
+  ],
+  "director": "Anil Ravipudi",
+  "moods": [
+   "happy",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Widely shared Bheems track from Sankranthiki Vasthunam 2025 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Sankranthiki_Vasthunam_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Sankranthiki_Vasthunam",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Pillaa Raa",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "RX 100",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Anurag Kulkarni",
+  "md": "Chaitan Bharadwaj, Smaran",
+  "lyricist": "Chaitanya Prasad",
+  "hero": [
+   "Karthikeya Gummakonda"
+  ],
+  "heroine": [
+   "Payal Rajput"
+  ],
+  "director": "Ajay Bhupathi",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "cult"
+  ],
+  "why": "Widely shared RX 100 song 2018 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/RX_100_(film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Telisiney Na Nuvvey",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Arjun Reddy",
+  "year": 2017,
+  "apple": "https://music.apple.com/in/album/telisiney-na-nuvvey/1273980182?i=1273980411",
+  "ms": 252287,
+  "singers": [
+   "Revanth"
+  ],
+  "md": ", Radhan",
+  "lyricist": null,
+  "hero": [
+   "Vijay Deverakonda"
+  ],
+  "heroine": [
+   "Shalini Pandey"
+  ],
+  "director": "Sandeep Reddy Vanga",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "cult"
+  ],
+  "why": "Cult romance track from Arjun Reddy 2017 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/telisiney-na-nuvvey/1273980182?i=1273980411",
+  "src2": "https://en.wikipedia.org/wiki/Arjun_Reddy",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Arjun Reddy)."
+ },
+ {
+  "title": "Adiga Adiga",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Ninnu Kori",
+  "year": 2017,
+  "apple": null,
+  "ms": null,
+  "singers": "Sid Sriram",
+  "md": "Gopi Sunder",
+  "lyricist": "Srijo",
+  "hero": [
+   "Nani"
+  ],
+  "heroine": [
+   "Nivetha Thomas"
+  ],
+  "director": "Shiva Nirvana",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "Sid Sriram Telugu hit, Ninnu Kori 2017 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ninnu_Kori",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Chitti",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Jathi Ratnalu",
+  "year": 2021,
+  "apple": null,
+  "ms": null,
+  "singers": "Ram Miriyala",
+  "md": "Radhan",
+  "lyricist": "Ramajogayya Sastry",
+  "hero": [
+   "Naveen Polishetty"
+  ],
+  "heroine": [
+   "Faria Abdullah"
+  ],
+  "director": "Anudeep K. V.",
+  "moods": [
+   "happy",
+   "friends"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "cult"
+  ],
+  "why": "Widely shared comedy-film song 2021 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Jathi_Ratnalu",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Oh Sita Hey Rama",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Sita Ramam",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "S. P. Charan, Ramya Behara",
+  "md": "Vishal Chandrasekhar",
+  "lyricist": "Ananta Sriram",
+  "hero": [
+   "Dulquer Salmaan"
+  ],
+  "heroine": [
+   "Mrunal Thakur"
+  ],
+  "director": "Hanu Raghavapudi",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "cult"
+  ],
+  "why": "Dulquer Salmaan Telugu debut romance 2022 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Sita_Ramam_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Sita_Ramam",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Jinthaak",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Dhamaka",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Bheems Ceciroleo, Mangli",
+  "md": "Bheems Ceciroleo",
+  "lyricist": "Kasarla Shyam",
+  "hero": [
+   "Ravi Teja"
+  ],
+  "heroine": [
+   "Sreeleela"
+  ],
+  "director": "Trinadha Rao Nakkina",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hit"
+  ],
+  "why": "Widely shared Bheems dance track 2022 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Dhamaka_(2022_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Tillu Anna DJ Pedithe",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "DJ Tillu",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Ram Miriyala",
+  "md": "Ram Miriyala",
+  "lyricist": "Kasarla Shyam",
+  "hero": [
+   "Siddhu Jonnalagadda"
+  ],
+  "heroine": [
+   "Neha Shetty"
+  ],
+  "director": "Vimal Krishna",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "cult"
+  ],
+  "why": "Widely shared DJ Tillu track 2022 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/DJ_Tillu",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ooru Palletooru",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Balagam",
+  "year": 2023,
+  "apple": "https://music.apple.com/in/album/ooru-palletooru/1676737027?i=1676737035",
+  "ms": 247168,
+  "singers": [
+   "Ram Miriyala",
+   "Mangli"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Priyadarshi"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "nostalgia",
+   "family"
+  ],
+  "energy": 2,
+  "scenes": [
+   "parents",
+   "morning"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hit"
+  ],
+  "why": "Widely shared Balagam folk track 2023 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/ooru-palletooru/1676737027?i=1676737035",
+  "src2": "https://en.wikipedia.org/wiki/Balagam",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Balagam)."
+ },
+ {
+  "title": "Srimathi Garu",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Lucky Baskhar",
+  "year": 2024,
+  "apple": null,
+  "ms": null,
+  "singers": "Vishal Mishra, Shweta Mohan",
+  "md": "G. V. Prakash Kumar",
+  "lyricist": "Sri Mani",
+  "hero": [
+   "Dulquer Salmaan"
+  ],
+  "heroine": [
+   "Meenakshii Chaudhary"
+  ],
+  "director": "Venky Atluri",
+  "moods": [
+   "happy",
+   "romance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "morning"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hit"
+  ],
+  "why": "Lucky Baskhar 2024 song widely shared (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Lucky_Baskhar_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Lucky_Baskhar",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Bujji Thalli",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Thandel",
+  "year": 2025,
+  "apple": null,
+  "ms": null,
+  "singers": "Javed Ali",
+  "md": "Devi Sri Prasad",
+  "lyricist": "Sri Mani",
+  "hero": [
+   "Naga Chaitanya"
+  ],
+  "heroine": [
+   "Sai Pallavi"
+  ],
+  "director": "Chandoo Mondeti",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "Widely shared DSP track from Thandel 2025 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Thandel_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Thandel",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Thamasamenthe Varuvan",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Bhargavi Nilayam",
+  "year": 1964,
+  "apple": null,
+  "ms": null,
+  "singers": "K. J. Yesudas",
+  "md": "M. S. Baburaj",
+  "lyricist": "P. Bhaskaran",
+  "hero": [
+   "Prem Nazir"
+  ],
+  "heroine": null,
+  "director": "A. Vincent",
+  "moods": [
+   "longing",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-missing",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "cult"
+  ],
+  "why": "Evergreen Yesudas song from Bhargavi Nilayam 1964 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bhargavi_Nilayam",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kadalinakkare Ponore",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Chemmeen",
+  "year": 1966,
+  "apple": "https://music.apple.com/in/album/kadalinakkare/1393001047?i=1393001394",
+  "ms": 194664,
+  "singers": [
+   "K. J. Yesudas"
+  ],
+  "md": "Salil Chowdhury",
+  "lyricist": null,
+  "hero": [
+   "Madhu"
+  ],
+  "heroine": [
+   "Sheela"
+  ],
+  "director": "Ramu Kariat",
+  "moods": [
+   "longing",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "beach",
+   "gf-missing"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best",
+   "cult"
+  ],
+  "why": "Salil Chowdhury classic from Chemmeen 1965 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/kadalinakkare/1393001047?i=1393001394",
+  "src2": "https://en.wikipedia.org/wiki/Chemmeen",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Chemmeen)."
+ },
+ {
+  "title": "Karutha Penne",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Thenmavin Kombath",
+  "year": 1994,
+  "apple": null,
+  "ms": null,
+  "singers": "M. G. Sreekumar, K. S. Chitra",
+  "md": "Berny-Ignatius",
+  "lyricist": "Girish Puthenchery",
+  "hero": [
+   "Mohanlal"
+  ],
+  "heroine": [
+   "Shobana"
+  ],
+  "director": "Priyadarshan",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "gf-drive"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Mohanlal and Shobana, Thenmavin Kombath 1994 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Thenmavin_Kombath",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ezhimala Poonchola",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Spadikam",
+  "year": 1995,
+  "apple": null,
+  "ms": null,
+  "singers": "K. S. Chithra, Mohanlal",
+  "md": "S. P. Venkatesh",
+  "lyricist": null,
+  "hero": [
+   "Mohanlal"
+  ],
+  "heroine": [
+   "Urvashi"
+  ],
+  "director": "Bhadran",
+  "moods": [
+   "mass",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "bike"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Mohanlal in Spadikam 1995 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Spadikam",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kanneer Poovinte",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Kireedam",
+  "year": 1989,
+  "apple": null,
+  "ms": null,
+  "singers": "M. G. Sreekumar",
+  "md": "Johnson",
+  "lyricist": null,
+  "hero": [
+   "Mohanlal"
+  ],
+  "heroine": [
+   "Parvathy"
+  ],
+  "director": "Sibi Malayil",
+  "moods": [
+   "heartbreak",
+   "family"
+  ],
+  "energy": 2,
+  "scenes": [
+   "rain",
+   "gf-missing"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "cult"
+  ],
+  "why": "Mohanlal, Kireedam 1989 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kireedam_(1989_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Chandana Lepa Sugandham",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Oru Vadakkan Veeragatha",
+  "year": 1989,
+  "apple": null,
+  "ms": null,
+  "singers": "K. J. Yesudas",
+  "md": "Bombay Ravi",
+  "lyricist": null,
+  "hero": [
+   "Mammootty"
+  ],
+  "heroine": [
+   "Madhavi"
+  ],
+  "director": "Hariharan",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "morning"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "cult"
+  ],
+  "why": "Mammootty, Oru Vadakkan Veeragatha 1989 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Oru_Vadakkan_Veeragatha",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ooty Pattanam",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Kilukkam",
+  "year": 1991,
+  "apple": null,
+  "ms": null,
+  "singers": "S. P. Balasubrahmaniam, M. G. Sreekumar, K. S. Chithra",
+  "md": "S. P. Venkatesh",
+  "lyricist": "Bichu Thirumala",
+  "hero": [
+   "Mohanlal"
+  ],
+  "heroine": [
+   "Revathi"
+  ],
+  "director": "Priyadarshan",
+  "moods": [
+   "happy",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "bike"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "cult",
+   "hero-best"
+  ],
+  "why": "Mohanlal comedy classic Kilukkam 1991 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kilukkam",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Sreeragamo",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Pavithram",
+  "year": 1994,
+  "apple": "https://music.apple.com/in/album/sree-ragamo/635241765?i=635241927",
+  "ms": 307907,
+  "singers": [
+   "K. J. Yesudas"
+  ],
+  "md": "Sharreth",
+  "lyricist": null,
+  "hero": [
+   "Mohanlal"
+  ],
+  "heroine": [
+   "Shobana"
+  ],
+  "director": "T. K. Rajeev Kumar",
+  "moods": [
+   "romance",
+   "devotion"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "gf-intimate"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best",
+   "hero-best"
+  ],
+  "why": "Johnson score, Pavithram 1994 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/sree-ragamo/635241765?i=635241927",
+  "src2": "https://en.wikipedia.org/wiki/Pavithram_(1994_film)",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Pavithram)."
+ },
+ {
+  "title": "Karmukil Varnante",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Nandanam",
+  "year": 2002,
+  "apple": null,
+  "ms": null,
+  "singers": "Harikambhoji",
+  "md": "Raveendran, C. Rajamani, (<small>score</small>)",
+  "lyricist": null,
+  "hero": [
+   "Prithviraj Sukumaran"
+  ],
+  "heroine": [
+   "Navya Nair"
+  ],
+  "director": "Ranjith",
+  "moods": [
+   "devotion",
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "temple",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Prithviraj and Raveendran, Nandanam 2002 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Nandanam_(film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Olanjali Kuruvi",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "1983",
+  "year": 2014,
+  "apple": "https://music.apple.com/in/album/olanjali-kuruvi/1641142021?i=1641142024",
+  "ms": 287311,
+  "singers": [
+   "P.Jayachandran",
+   "Vani Jairam"
+  ],
+  "md": "Gopi Sunder",
+  "lyricist": null,
+  "hero": [
+   "Nivin Pauly"
+  ],
+  "heroine": [
+   "Nikki Galrani"
+  ],
+  "director": "Abrid Shine",
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Nivin Pauly and Gopi Sundar, 1983 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/olanjali-kuruvi/1641142021?i=1641142024",
+  "src2": "https://en.wikipedia.org/wiki/1983_(film)",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: 1983)."
+ },
+ {
+  "title": "Pistah",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Neram",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Shabareesh Varma, Krishna Sankar",
+  "md": "Rajesh Murugesan",
+  "lyricist": "Shabareesh Varma, Jagathy Sreekumar",
+  "hero": [
+   "Nivin Pauly"
+  ],
+  "heroine": [
+   "Nazriya Nazim"
+  ],
+  "director": "Alphonse Puthren",
+  "moods": [
+   "happy",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "cult"
+  ],
+  "why": "Nivin Pauly, Neram 2013 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Neram_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Neram",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Theerame",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Malik",
+  "year": 2021,
+  "apple": null,
+  "ms": null,
+  "singers": "K. S. Chithra, Sooraj Santhosh",
+  "md": "Sushin Shyam",
+  "lyricist": "Anwar Ali",
+  "hero": [
+   "Fahadh Faasil"
+  ],
+  "heroine": [
+   "Nimisha Sajayan"
+  ],
+  "director": "Mahesh Narayanan",
+  "moods": [
+   "longing",
+   "heartbreak"
+  ],
+  "energy": 2,
+  "scenes": [
+   "rain",
+   "gf-missing"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Fahadh Faasil and Sushin Shyam, Malik 2021 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Malik_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Malik_(2021_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Jaada",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Aavesham",
+  "year": 2024,
+  "apple": null,
+  "ms": null,
+  "singers": "Sreenath Bhasi",
+  "md": "Sushin Shyam",
+  "lyricist": "Vinayak Sasikumar",
+  "hero": [
+   "Fahadh Faasil"
+  ],
+  "heroine": null,
+  "director": "Jithu Madhavan",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "gym"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "rap"
+  ],
+  "why": "Widely shared Aavesham track 2024 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Aavesham_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Aavesham_(2024_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kalakkatha",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Ayyappanum Koshiyum",
+  "year": 2020,
+  "apple": null,
+  "ms": null,
+  "singers": "Nanjiyamma",
+  "md": "Jakes Bejoy",
+  "lyricist": "Nanjiyamma",
+  "hero": [
+   "Prithviraj Sukumaran",
+   "Biju Menon"
+  ],
+  "heroine": null,
+  "director": "Sachy",
+  "moods": [
+   "mass",
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Nanjiyamma won National Film Award for Best Female Playback Singer for it (68th National Film Awards)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ayyappanum_Koshiyum_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Ayyappanum_Koshiyum",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Omane",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Aadujeevitham",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": "Vijay Yesudas, Chinmayi Sripaada, Rakshita Suresh",
+  "md": null,
+  "lyricist": "Rafeeq Ahamed",
+  "hero": [
+   "Prithviraj Sukumaran"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "A. R. Rahman Malayalam score, Aadujeevitham 2024 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/The_Goat_Life_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Aadujeevitham",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Nee Mukilo",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Uyare",
+  "year": 2019,
+  "apple": null,
+  "ms": null,
+  "singers": "Vijay Yesudas, Sithara",
+  "md": "Gopi Sundar",
+  "lyricist": null,
+  "hero": [
+   "Parvathy Thiruvothu"
+  ],
+  "heroine": null,
+  "director": "Manu Ashokan",
+  "moods": [
+   "longing",
+   "heartbreak"
+  ],
+  "energy": 2,
+  "scenes": [
+   "rain",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "Gopi Sundar score, Uyare 2019 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Uyare",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Neela Nilave",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "RDX",
+  "year": 2023,
+  "apple": "https://music.apple.com/in/album/neela-nilave/1711425597?i=1711425858",
+  "ms": 253000,
+  "singers": [
+   "Kapil Kapilan",
+   "Manu Manjith"
+  ],
+  "md": "Sam C. S.",
+  "lyricist": null,
+  "hero": [
+   "Shane Nigam"
+  ],
+  "heroine": [
+   "Mahima Nambiar"
+  ],
+  "director": "Nahas Hidhayath",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "gf-intimate"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hit"
+  ],
+  "why": "Widely shared RDX romance song 2023 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/neela-nilave/1711425597?i=1711425858",
+  "src2": "https://en.wikipedia.org/wiki/RDX_(film)",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Rdx)."
+ },
+ {
+  "title": "Jeevamshamayi",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Theevandi",
+  "year": 2018,
+  "apple": "https://music.apple.com/in/album/jeevamshamayi/1436286879?i=1436286880",
+  "ms": 323180,
+  "singers": [
+   "K. S. Harisankar",
+   "Shreya Ghoshal"
+  ],
+  "md": "Kailas Menon",
+  "lyricist": null,
+  "hero": [
+   "Tovino Thomas"
+  ],
+  "heroine": [
+   "Samyuktha Menon"
+  ],
+  "director": "Fellini T. P.",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "Widely shared Theevandi 2018 romance song (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/jeevamshamayi/1436286879?i=1436286880",
+  "src2": "https://en.wikipedia.org/wiki/Theevandi",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Theevandi)."
+ },
+ {
+  "title": "Rathipushpam",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Bheeshma Parvam",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Unni Menon",
+  "md": "Sushin Shyam",
+  "lyricist": "Vinayak Sasikumar",
+  "hero": [
+   "Mammootty"
+  ],
+  "heroine": null,
+  "director": "Amal Neerad",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "morning"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Mammootty film with Sushin Shyam score, 2022 (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bheeshma_Parvam_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Bheeshma_Parvam",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Chotta Mumbai",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Chotta Mumbai",
+  "year": 2007,
+  "apple": null,
+  "ms": null,
+  "singers": "Rahul Raj",
+  "md": "Rahul Raj",
+  "lyricist": "Benny P. Nayarambalam",
+  "hero": [
+   "Mohanlal"
+  ],
+  "heroine": null,
+  "director": "Anwar Rasheed",
+  "moods": [
+   "mass",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "cult",
+   "hero-best"
+  ],
+  "why": "Title song of the 2007 Mohanlal film, a party staple (film page)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Chotta_Mumbai",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ }
+]

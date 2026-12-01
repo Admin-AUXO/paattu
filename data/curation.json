@@ -1,0 +1,334 @@
+{
+ "remove": [
+  {
+   "title": "Do They Know It's Christmas?",
+   "why": "charity Christmas single"
+  },
+  {
+   "title": "Candle in the Wind 1997",
+   "why": "funeral tribute"
+  },
+  {
+   "title": "Macarena (Bayside Boys Mix)",
+   "why": "novelty"
+  },
+  {
+   "title": "Dragostea din tei",
+   "why": "meme novelty"
+  },
+  {
+   "title": "Gangnam Style",
+   "why": "meme novelty"
+  },
+  {
+   "title": "Never Gonna Give You Up",
+   "why": "rickroll meme"
+  },
+  {
+   "title": "Tik Tok",
+   "why": "dated, cringe"
+  },
+  {
+   "title": "Low",
+   "lang": "English",
+   "why": "dated, cringe"
+  },
+  {
+   "title": "Believe",
+   "lang": "English",
+   "why": "dated, cringe"
+  },
+  {
+   "title": "How You Remind Me",
+   "why": "cringe"
+  },
+  {
+   "title": "Lungi Dance",
+   "why": "cringe"
+  },
+  {
+   "title": "Jumme Ki Raat",
+   "why": "cringe"
+  },
+  {
+   "title": "Aati Kya Khandala",
+   "why": "cringe"
+  },
+  {
+   "title": "Dard-e-Disco",
+   "why": "comic novelty"
+  },
+  {
+   "title": "Sweety Tera Drama",
+   "why": "cringe"
+  },
+  {
+   "title": "Illegal Weapon 2.0",
+   "why": "remix of a remix"
+  },
+  {
+   "title": "Peelings",
+   "why": "cringe"
+  },
+  {
+   "title": "Love Anthem For World Peace",
+   "why": "cringe"
+  },
+  {
+   "title": "Loosu Penne",
+   "why": "cringe"
+  },
+  {
+   "title": "Spirit of Chennai",
+   "why": "charity single"
+  },
+  {
+   "title": "Kanmani Anbodu Kadhalan",
+   "lang": "Malayalam",
+   "why": "matched a cover, original is the Tamil Gunaa song"
+  },
+  {
+   "title": "O Sainaba",
+   "why": "no singer found"
+  },
+  {
+   "title": "Sneha Thumbi",
+   "why": "no singer found"
+  },
+  {
+   "title": "Payye Veeshum Kaatil",
+   "why": "no singer found"
+  },
+  {
+   "title": "Aaraaro Aariraro",
+   "why": "no singer found"
+  },
+  {
+   "title": "Gayatri Mantra",
+   "why": "no recording found"
+  },
+  {
+   "title": "Raghupati Raghav Raja Ram",
+   "why": "1970 film song, before the 1990 cut-off"
+  },
+  {
+   "title": "Dama Dam Mast Qalandar",
+   "why": "1956 film song, before the 1990 cut-off"
+  }
+ ],
+ "fix": [
+  {
+   "title": "I Will Always Love You",
+   "set": {
+    "singers": [
+     "Whitney Houston"
+    ],
+    "year": 1992
+   }
+  },
+  {
+   "title": "Red Red Wine",
+   "set": {
+    "singers": [
+     "UB40"
+    ],
+    "year": 1983
+   }
+  },
+  {
+   "title": "Fly Me to the Moon",
+   "set": {
+    "singers": [
+     "Frank Sinatra"
+    ],
+    "year": 1964
+   }
+  },
+  {
+   "title": "Take On Me",
+   "set": {
+    "singers": [
+     "a-ha"
+    ]
+   }
+  },
+  {
+   "title": "My Favorite Things",
+   "set": {
+    "singers": [
+     "John Coltrane"
+    ],
+    "year": 1961
+   }
+  },
+  {
+   "title": "Blue Rondo à la Turk",
+   "set": {
+    "year": 1959
+   }
+  },
+  {
+   "title": "Oh Yeah",
+   "set": {
+    "year": 1985
+   }
+  },
+  {
+   "title": "With or Without You",
+   "set": {
+    "singers": [
+     "U2"
+    ]
+   }
+  },
+  {
+   "title": "Where the Streets Have No Name",
+   "set": {
+    "singers": [
+     "U2"
+    ]
+   }
+  },
+  {
+   "title": "Love the Way You Lie",
+   "set": {
+    "singers": [
+     "Eminem",
+     "Rihanna"
+    ]
+   }
+  },
+  {
+   "title": "The Night We Met",
+   "set": {
+    "singers": [
+     "Lord Huron"
+    ]
+   }
+  },
+  {
+   "title": "Yellow",
+   "set": {
+    "singers": [
+     "Coldplay"
+    ]
+   }
+  },
+  {
+   "title": "Sandstorm",
+   "set": {
+    "tags": [
+     "edm"
+    ]
+   }
+  },
+  {
+   "title": "Gabriel's Oboe",
+   "set": {
+    "singers": [
+     "Ennio Morricone"
+    ]
+   }
+  },
+  {
+   "title": "Karmukil Varnante",
+   "set": {
+    "singers": [
+     "K. S. Chithra"
+    ]
+   }
+  },
+  {
+   "title": "Zara Sa",
+   "set": {
+    "film": "Jannat"
+   }
+  },
+  {
+   "title": "Kun Faya Kun",
+   "set": {
+    "lang": "Hindi",
+    "kind": "film"
+   }
+  },
+  {
+   "title": "Arjunaru Villu",
+   "set": {
+    "singers": [
+     "Sukhwinder Singh",
+     "Manikka Vinayagam"
+    ]
+   }
+  },
+  {
+   "title": "Yeah!",
+   "set": {
+    "singers": [
+     "Usher",
+     "Lil Jon",
+     "Ludacris"
+    ]
+   }
+  },
+  {
+   "title": "Lose Yourself",
+   "set": {
+    "singers": [
+     "Eminem"
+    ]
+   }
+  },
+  {
+   "title": "Satranga",
+   "set": {
+    "singers": [
+     "Arijit Singh"
+    ]
+   }
+  },
+  {
+   "title": "Dheema",
+   "set": {
+    "singers": [
+     "Anirudh Ravichander"
+    ]
+   }
+  },
+  {
+   "title": "Vaa Vaathi",
+   "set": {
+    "singers": [
+     "Shweta Mohan"
+    ]
+   }
+  }
+ ],
+ "bands": [
+  "AC/DC",
+  "Tones and I",
+  "The Naked & Famous",
+  "Chase & Status",
+  "Simon & Garfunkel",
+  "Earth, Wind & Fire",
+  "Hall & Oates",
+  "Mumford & Sons",
+  "Florence and the Machine",
+  "Marina and the Diamonds",
+  "Shankar–Ehsaan–Loy",
+  "Vishal–Shekhar",
+  "Sachin–Jigar",
+  "Salim–Sulaiman",
+  "Jatin–Lalit",
+  "Nadeem–Shravan",
+  "Laxmikant–Pyarelal",
+  "Kalyanji–Anandji",
+  "Shankar–Jaikishan",
+  "Viswanathan–Ramamoorthy",
+  "Ajay-Atul",
+  "Vivek-Mervin",
+  "Simon & Garfunkel",
+  "Guns N' Roses",
+  "Tears for Fears",
+  "Earth Wind and Fire"
+ ]
+}

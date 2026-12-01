@@ -1,0 +1,99 @@
+Tamil|Pon Ondru Kanden|Padithal Mattum Podhuma|romance,calm|2|gf-drive,morning|3|4|male|Sivaji Ganesan|Savitri|
+Tamil|Maalai Pozhudhin Mayakkathile|Bhaaga Pirivinai|romance,nostalgia|2|gf-intimate,parents|3|4|duet|Sivaji Ganesan|Saroja Devi|
+Tamil|Kaalangalil Aval Vasantham|Paava Mannippu|romance,nostalgia|2|parents,drive-solo|3|5|male|Sivaji Ganesan|Savitri|
+Tamil|Nenjam Marappathillai|Nenjam Marappathillai|longing,nostalgia|2|gf-missing,rain|3|4|female|Kalyan Kumar|Devika|
+Tamil|Naan Paarthathile|Anbe Vaa (1966 film)|happy,romance|3|morning,drive-group|4|4|male|M. G. Ramachandran|Saroja Devi|
+Tamil|Paattum Naane|Thiruvilaiyadal|devotion,reflective|3|temple,parents|3|4|male|Sivaji Ganesan|Savitri|
+Tamil|Aadaludan Paadalai Kettu|Kudiyirundha Koyil|happy,dance|4|drive-group,morning|4|4|male|M. G. Ramachandran|Jayalalithaa|
+Tamil|Azhagiya Tamil Magal|Ethiroli|romance,calm|2|gf-drive,morning|3|4|male|Sivaji Ganesan|Kanchana|
+Tamil|Ooty Varai Uravu|Ooty Varai Uravu|happy,family|3|drive-group,parents|4|4|male|Sivaji Ganesan|K. R. Vijaya|
+Tamil|Ninaithale Inikkum|Ninaithale Inikkum (1979 film)|friends,happy|4|drive-group,house-party|4|4|male|Rajinikanth;Kamal Haasan|Jayaprada|
+Tamil|Vasantha Kaala Nadhigalile|Moondru Mudichu|romance,calm|2|gf-drive,morning|3|3|male|Kamal Haasan|Sridevi|
+Tamil|Kangal Engey|Karnan (1964 film)|longing,heartbreak|2|gf-missing,drive-solo|3|3|duet|Sivaji Ganesan|Devika|
+Tamil|Sonnadhu Needhana|Nenjil Or Aalayam|heartbreak,longing|2|gf-missing,rain|3|4|male|Kalyan Kumar|Devika|
+Tamil|Andru Vandhadhum Adhe Nila|Periya Idathu Penn|romance,nostalgia|2|gf-intimate,parents|3|3|duet|M. G. Ramachandran|B. Saroja Devi|
+Tamil|Kadavul Amaithu Vaitha Medai|Aval Oru Thodar Kathai|romance,reflective|2|gf-drive,parents|3|3|duet|Kamal Haasan|Sujatha|
+Tamil|Aagaya Gangai|Dharma Yuddham|romance,calm|2|gf-drive,morning|3|3|duet|Rajinikanth|Revathi|
+Tamil|Oho Megam Vandhadho|Mouna Ragam|romance,happy|3|rain,gf-drive|3|4|female|Mohan|Revathi|
+Tamil|Chinna Chinna Vanna Kuyil|Mouna Ragam|happy,romance|3|morning,gf-drive|3|4|female|Mohan|Revathi|
+Tamil|Vaan Megam Poo Poovaai|Punnagai Mannan|romance,calm|2|rain,gf-intimate|3|4|female|Kamal Haasan|Revathi|
+Tamil|Kavithai Kelungal|Punnagai Mannan|longing,romance|2|gf-missing,drive-solo|3|4|male|Kamal Haasan|Revathi|
+Tamil|Yamunai Aatrile|Thalapathi|friends,reflective|2|drive-solo,morning|3|5|duet|Rajinikanth|Shobana|
+Tamil|Putham Pudhu Poo|Thalapathi|romance,happy|3|gf-drive,morning|3|4|female|Rajinikanth|Shobana|
+Tamil|Nee Oru Kadhal Sangeetham|Nayakan|romance,longing|2|gf-intimate,drive-solo|3|4|duet|Kamal Haasan|Saranya|
+Tamil|Poomalai Vaangi Vandhaan|Sindhu Bhairavi (film)|longing,heartbreak|2|gf-missing,drive-solo|3|4|female|Sivakumar|Suhasini|
+Tamil|En Vaanilae|Johnny (1980 film)|romance,calm|2|gf-intimate,rain|3|4|male|Rajinikanth|Sridevi|
+Tamil|Ponmeni Urugudhey|Moondram Pirai|romance,longing|2|gf-intimate,rain|3|4|female|Kamal Haasan|Sridevi|
+Tamil|Raman Aandalum|Mullum Malarum|friends,happy|3|drive-group,parents|4|4|male|Rajinikanth|Shobha|
+Tamil|Kanmani Anbodu Kadhalan|Guna (film)|romance,longing|2|gf-intimate,drive-solo|3|5|duet|Kamal Haasan|Roshini|
+Tamil|Aanandha Raagam|Panneer Pushpangal|romance,calm|2|gf-drive,morning|3|4|female|Suresh|Shanthi Krishna|
+Tamil|Nethu Rathiri Yamma|Sakalakala Vallavan (1982 film)|dance,happy|4|house-party,drinks-peak|4|5|male|Kamal Haasan|Ambika|
+Tamil|Sivarathiri|Michael Madana Kama Rajan|happy,dance|4|house-party,drinks-peak|3|3|male|Kamal Haasan|Kushboo|
+Tamil|Raja Kaiya Vachaa|Apoorva Sagodharargal|mass,happy|4|drive-group,gym|4|4|male|Kamal Haasan|Gautami|
+Tamil|Valaiyosai|Sathya (1988 film)|happy,romance|3|morning,gf-drive|3|4|duet|Kamal Haasan|Amala|
+Tamil|Panivizhum Malarvanam|Ninaivellam Nithya|romance,calm|2|gf-intimate,rain|3|4|female|Karthik|Rajani|
+Tamil|Rajadhi Raja Raja Kulothunga|Rajadhi Raja (1989 film)|mass,happy|4|drive-group,gym|4|4|male|Rajinikanth|Radha|
+Tamil|Poova Eduthu Oru Maala|Chinna Thambi|romance,happy|3|morning,gf-drive|4|4|duet|Prabhu|Kushboo|
+Tamil|Naan Thedum Sevvandhi Poovidhu|Dharma Pathini|romance,calm|2|gf-drive,morning|3|3|duet|Karthik|Revathi|
+Tamil|Azhagiya Kanne|Uthiripookkal|longing,family|2|parents,sleep|3|4|female|Vijayan|Ashwini|
+Tamil|Thaalaattudhe Vaanam|Kadalora Kavithaigal|romance,calm|2|beach,gf-intimate|3|3|male|Sathyaraj|Rekha|
+Tamil|Humma Humma|Bombay (soundtrack)|romance,dance|4|house-party,gf-drive|3|4|duet|Arvind Swamy|Manisha Koirala|
+Tamil|Kuchi Kuchi Rakkamma|Bombay (soundtrack)|happy,dance|4|house-party,drive-group|4|4|duet|Arvind Swamy|Manisha Koirala|
+Tamil|Shakalaka Baby|Mudhalvan|dance,mass|5|house-party,gym|4|4|male|Arjun|Manisha Koirala|
+Tamil|Kurukku Siruthavale|Mudhalvan|romance,happy|3|gf-drive,morning|3|4|duet|Arjun|Manisha Koirala|
+Tamil|Telephone Manipol|Indian (1996 film)|happy,dance|4|house-party,drive-group|4|4|duet|Kamal Haasan|Manisha Koirala|
+Tamil|Roja Roja|Kadhalar Dhinam|romance,longing|2|gf-intimate,rain|3|4|male|Kunal|Sonali Bendre|
+Tamil|Chandralekha|Thiruda Thiruda|dance,happy|4|house-party,drive-group|3|4|duet|Prashanth|Anand|
+Tamil|Veerapandi Kottayile|Thiruda Thiruda|dance,happy|4|house-party,drinks-peak|3|3|group|Prashanth|Anu Agarwal|
+Tamil|Aathangara Marame|Kizhakku Cheemayile|nostalgia,family|2|parents,drive-solo|4|4|male|Vijayakumar|Radhika|
+Tamil|Poraale Ponnuthaayi|Karuththamma|reflective,family|2|parents,morning|4|4|female|Raj Kiran|Rajashree|
+Tamil|Narumugaiye|Iruvar|romance,longing|2|gf-intimate,drive-solo|3|3|duet|Mohanlal|Aishwarya Rai|
+Tamil|Poo Pookum Osai|Minsara Kanavu|romance,calm|2|gf-drive,morning|3|3|female|Prabhu Deva|Kajol|
+Tamil|Strawberry Kannae|Minsara Kanavu|romance,happy|3|gf-drive,morning|3|3|duet|Prabhu Deva|Kajol|
+Tamil|Margazhi Poove|Sangamam (1999 film)|romance,calm|2|morning,gf-intimate|3|3|duet|Rahman|Vindhya|
+Tamil|Poovukkul Olinthirukkum|Jeans (film)|romance,calm|2|gf-intimate,morning|3|4|duet|Prashanth|Aishwarya Rai|
+Tamil|Naan Autokaaran|Baashha|mass,dance|4|drive-group,gym|4|5|male|Rajinikanth|Nagma|tags=hero-best;why=Rajinikanth's signature auto-driver introduction song from Baashha (widely cited)
+Tamil|Vandhenda Paalkaaran|Annaamalai|mass,happy|4|drive-group,gym|4|5|male|Rajinikanth|Khushbu|tags=hero-best;why=Rajinikanth's signature milkman introduction song from Annaamalai (widely cited)
+Tamil|Kavalai Padathey Sagodhara|Kadhal Kottai|reflective,friends|2|drive-solo,drinks-late|4|4|male|Ajith Kumar|Devayani|
+Tamil|Natchathira Jannalil|Suryavamsam|romance,calm|2|gf-drive,morning|3|3|duet|Sarathkumar|Devayani|
+Tamil|Innisai Paadi Varum|Thulladha Manamum Thullum|romance,calm|2|gf-drive,rain|3|4|male|Vijay|Simran|
+Tamil|Paartha Mudhal Naale|Vettaiyaadu Vilaiyaadu|romance,longing|2|gf-drive,rain|3|5|male|Kamal Haasan|Jyothika|
+Tamil|Anal Mele Panithuli|Vaaranam Aayiram|romance,longing|2|gf-drive,rain|3|5|male|Suriya|Sameera Reddy|
+Tamil|Iyengaru Veetu Azhage|Anniyan|romance,happy|3|gf-drive,morning|3|4|female|Vikram|Sadha|
+Tamil|Vaarayo Vaarayo|Aadhavan|romance,dance|3|gf-drive,house-party|3|3|duet|Suriya|Nayanthara|
+Tamil|Azhagiya Theeye|Minnale|romance,longing|2|gf-drive,rain|3|5|duet|Madhavan|Reema Sen|
+Tamil|Nenje Nenje|Ayan (film)|romance,calm|3|gf-drive,morning|3|3|duet|Suriya|Tamannaah|
+Tamil|Devathayai Kanden|Kadhal Kondein|longing,romance|2|gf-missing,drive-solo|3|4|male|Dhanush|Sonia Agarwal|
+Tamil|Vathikuchi|Dheena|mass,friends|4|bike,drive-group|4|4|male|Ajith Kumar|Laila|
+Tamil|Kanda Naal Mudhal|Kanda Naal Mudhal|romance,happy|3|gf-drive,morning|3|3|male|Prasanna|Laila|
+Tamil|Ninaithu Ninaithu Paarthen|7G Rainbow Colony|longing,heartbreak|2|gf-missing,rain|3|4|male|Ravi Krishna|Sonia Agarwal|
+Tamil|My Name Is Billa|Billa (2007 film)|mass,dance|4|house-party,gym|3|4|male|Ajith Kumar|Nayanthara|
+Tamil|Konja Neram|Chandramukhi|romance,calm|2|gf-intimate,morning|3|4|duet|Rajinikanth|Jyothika|
+Tamil|Raa Raa|Chandramukhi|mass,dance|4|house-party,gym|3|4|female|Rajinikanth|Jyothika|
+Tamil|Arjunaru Villu|Ghilli|mass,dance|4|drive-group,gym|4|4|male|Vijay|Trisha|
+Tamil|Poo Vaasam|Anbe Sivam|romance,calm|2|gf-intimate,morning|3|3|duet|Kamal Haasan|Kiran Rathod|
+Tamil|Yaarukku Yaaro|Anbe Sivam|reflective,friends|2|drive-solo,drinks-late|3|4|male|Kamal Haasan;R. Madhavan||
+Tamil|Urugudhe Marugudhe|Veyil|heartbreak,longing|2|gf-missing,rain|3|4|male|Pasupathy|Bharath|
+Tamil|Veyilodu Vilaiyaadi|Veyil|nostalgia,friends|2|drive-solo,morning|3|3|male|Pasupathy|Bharath|
+Tamil|Yedho Ondru|Polladhavan|romance,happy|3|gf-drive,morning|3|3|male|Dhanush|Divya Spandana|
+Tamil|Akkam Pakkam|Kireedam (2007 film)|longing,family|2|parents,drive-solo|3|3|male|Ajith Kumar|Trisha|
+Tamil|Maari Thara Local|Maari (film)|mass,dance|5|house-party,gym|4|4|male|Dhanush|Kajal Aggarwal|
+Tamil|Ullaallaa|Petta (film)|mass,dance|4|house-party,gym|4|4|male|Rajinikanth|Trisha|
+Tamil|Karuthavanlaam Galeejaam|Velaikkaran (2017 film)|dance,happy|4|house-party,drinks-peak|4|4|male|Sivakarthikeyan|Nayanthara|
+Tamil|Halamithi Habibo|Beast (2022 film)|dance,mass|5|house-party,gym|4|5|duet|Vijay|Pooja Hegde|
+Tamil|Porkanda Singam|Vikram (2022 film)|mass,dance|5|gym,house-party|3|4|male|Kamal Haasan||
+Tamil|So Baby|Doctor (2021 film)|romance,dance|3|gf-drive,house-party|3|4|male|Sivakarthikeyan|Priyanka Mohan|
+Tamil|Maya Nadhi|Kabali|longing,romance|2|gf-intimate,rain|3|4|duet|Rajinikanth|Radhika Apte|
+Tamil|Neeye Oli|Sarpatta Parambarai|romance,longing|2|gf-intimate,rain|3|3|male|Arya|Dushara Vijayan|
+Tamil|Kandaa Vara Sollunga|Karnan (2021 film)|mass,reflective|3|bonfire,drive-group|3|3|male|Dhanush|Rajisha Vijayan|
+Tamil|Manasula Soorakaathey|Cuckoo (2014 film)|romance,longing|2|gf-drive,rain|3|3|male|Dinesh|Malavika Nair|
+Tamil|Tasakku Tasakku|Vikram Vedha|mass,dance|4|house-party,gym|3|3|group|R. Madhavan;Vijay Sethupathi||
+Tamil|Anthaathi|96 (film)|longing,nostalgia|2|gf-missing,drive-solo|3|4|male|Vijay Sethupathi|Trisha|
+Tamil|Sollitaley Ava Kaadhala|Kumki|romance,happy|3|gf-drive,morning|4|4|male|Vikram Prabhu|Lakshmi Menon|
+Tamil|Ayyayyo Aananthamey|Kumki|romance,happy|3|gf-drive,morning|3|3|duet|Vikram Prabhu|Lakshmi Menon|
+Tamil|Google Google|Thuppakki|dance,happy|4|house-party,drive-group|4|4|male|Vijay|Kajal Aggarwal|
+Tamil|Yathe Yathe|Aadukalam|mass,dance|4|house-party,drive-group|3|3|male|Dhanush|Taapsee Pannu|
+Tamil|Pirai Thedum Iravile|Mayakkam Enna|longing,heartbreak|2|drinks-late,gf-missing|3|3|male|Dhanush|Richa Gangopadhyay|
+Tamil|Omana Penne|Vinnaithaandi Varuvaayaa|romance,happy|3|gf-drive,morning|4|4|male|Silambarasan|Trisha|
+Tamil|Anbil Avan|Vinnaithaandi Varuvaayaa|romance,longing|2|gf-intimate,drive-solo|3|4|male|Silambarasan|Trisha|
+Tamil|Arima Arima|Enthiran|dance,romance|4|house-party,gf-drive|3|4|duet|Rajinikanth|Aishwarya Rai|

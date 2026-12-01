@@ -1,0 +1,207 @@
+[
+ {
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "lyricist": "Morsi Gamal Aziz",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": "tarab",
+  "id": "sp-alf-leila-umm-kulthum",
+  "title": "Alf Leila wa Leila",
+  "title_native": "ألف ليلة وليلة",
+  "lang": "Arabic",
+  "group": "arabic",
+  "film": null,
+  "year": 1969,
+  "singers": [
+   "Umm Kulthum"
+  ],
+  "md": "Baligh Hamdi",
+  "moods": [
+   "longing",
+   "reflective",
+   "night"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-missing",
+   "drive-solo",
+   "drinks-late"
+  ],
+  "avoid": [
+   "gym",
+   "house-party"
+  ],
+  "sing": 2,
+  "familiar": 5,
+  "vocal": "female",
+  "src": "https://en.wikipedia.org/wiki/Alf_Leila_wa_Leila",
+  "check": "verified",
+  "notes": "Year is first performance (1969)."
+ },
+ {
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "lyricist": null,
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": "Arabic pop",
+  "id": "sp-nour-el-ain-amr-diab",
+  "title": "Nour El Ain",
+  "title_native": "نور العين",
+  "lang": "Arabic",
+  "group": "arabic",
+  "film": "Nour El Ain",
+  "year": 1996,
+  "singers": [
+   "Amr Diab"
+  ],
+  "md": null,
+  "moods": [
+   "romance",
+   "happy",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party",
+   "drinks-early"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "src": "https://en.wikipedia.org/wiki/Nour_El_Ain",
+  "check": "partial",
+  "notes": "Album year from page; song-level composer not verified."
+ },
+ {
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "lyricist": null,
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": "contemporary classical piano",
+  "id": "sp-nuvole-bianche-einaudi",
+  "work_id": "nuvole-bianche",
+  "title": "Nuvole Bianche",
+  "title_native": null,
+  "lang": "Instrumental",
+  "group": "instrumental",
+  "film": "Una mattina",
+  "year": 2004,
+  "singers": [
+   "Ludovico Einaudi"
+  ],
+  "md": "Ludovico Einaudi",
+  "moods": [
+   "calm",
+   "reflective",
+   "focus"
+  ],
+  "energy": 1,
+  "scenes": [
+   "focus",
+   "sleep",
+   "morning",
+   "drive-solo"
+  ],
+  "avoid": [
+   "house-party",
+   "gym"
+  ],
+  "sing": 1,
+  "familiar": 5,
+  "vocal": "none",
+  "src": "https://en.wikipedia.org/wiki/Nuvole_Bianche",
+  "check": "partial",
+  "notes": "Year is the Una Mattina album release (6 Sept 2004)."
+ },
+ {
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "lyricist": null,
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": "classical piano",
+  "id": "sp-rondo-alla-turca-mozart",
+  "work_id": "mozart-k331",
+  "title": "Piano Sonata No. 11, 3rd mvt \"Rondo alla Turca\"",
+  "title_native": null,
+  "lang": "Instrumental",
+  "group": "instrumental",
+  "film": "Piano Sonata No. 11, K. 331",
+  "year": 1783,
+  "year_note": "composition year (published 1784)",
+  "singers": [],
+  "md": "Wolfgang Amadeus Mozart",
+  "moods": [
+   "happy",
+   "focus"
+  ],
+  "energy": 3,
+  "scenes": [
+   "focus",
+   "morning",
+   "drive-solo"
+  ],
+  "avoid": [
+   "sleep"
+  ],
+  "sing": 1,
+  "familiar": 5,
+  "vocal": "none",
+  "src": "https://en.wikipedia.org/wiki/Piano_Sonata_No._11_(Mozart)",
+  "check": "partial",
+  "notes": "Performer not named; page does not mark the movement title in the fields read."
+ },
+ {
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "lyricist": null,
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "deity": null,
+  "genre": "baroque organ",
+  "id": "sp-toccata-fugue-bach",
+  "work_id": "bach-bwv565",
+  "title": "Toccata and Fugue in D minor, BWV 565",
+  "title_native": null,
+  "lang": "Instrumental",
+  "group": "instrumental",
+  "film": "BWV 565",
+  "year": null,
+  "year_note": "written between 1704 and the 1750s; attribution to Bach traditional",
+  "singers": [],
+  "md": "Johann Sebastian Bach",
+  "moods": [
+   "mass",
+   "focus"
+  ],
+  "energy": 4,
+  "scenes": [
+   "focus",
+   "drive-solo"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate"
+  ],
+  "sing": 1,
+  "familiar": 5,
+  "vocal": "none",
+  "src": "https://en.wikipedia.org/wiki/Toccata_and_Fugue_in_D_minor,_BWV_565",
+  "check": "partial",
+  "notes": "Performer not verified; year uncertain."
+ }
+]

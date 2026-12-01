@@ -1,0 +1,3671 @@
+[
+ {
+  "title": "Vandhenda Paalkaaran",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Annaamalai",
+  "year": 1992,
+  "apple": null,
+  "ms": null,
+  "singers": "S. P. Balasubrahmanyam",
+  "md": "Deva",
+  "lyricist": null,
+  "hero": [
+   "Rajinikanth"
+  ],
+  "heroine": [
+   "Khushbu"
+  ],
+  "director": "Suresh Krissna",
+  "moods": [
+   "mass",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "bike",
+   "gym"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "SPB signature intro song from Annaamalai 1992 blockbuster, Rajinikanth hero entry hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Annaamalai_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Annaamalai",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kanmani Anbodu Kaadhalan",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Gunaa",
+  "year": 1991,
+  "apple": null,
+  "ms": null,
+  "singers": "Kamal Haasan, S. Janaki",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Vaali",
+  "hero": [
+   "Kamal Haasan"
+  ],
+  "heroine": [
+   "Roshini"
+  ],
+  "director": "Santhana Bharathi",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "cult"
+  ],
+  "why": "Cult Kamal Haasan love song from Gunaa 1991 widely covered",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Gunaa",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Poraale Ponnuthayi",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Karuthamma",
+  "year": 1994,
+  "apple": null,
+  "ms": null,
+  "singers": "Swarnalatha",
+  "md": "A. R. Rahman",
+  "lyricist": "Vairamuthu",
+  "hero": null,
+  "heroine": [
+   "Rajashree"
+  ],
+  "director": "Bharathiraja",
+  "moods": [
+   "reflective",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "drive-solo",
+   "train"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hit"
+  ],
+  "why": "National Film Award for Best Female Playback for Swarnalatha 1994 for this song",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Karuthamma",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Naan Autokaaran",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Baashha",
+  "year": 1995,
+  "apple": null,
+  "ms": null,
+  "singers": "S. P. Balasubrahmanyam",
+  "md": "Deva",
+  "lyricist": "Vairamuthu",
+  "hero": [
+   "Rajinikanth"
+  ],
+  "heroine": [
+   "Nagma"
+  ],
+  "director": "Suresh Krissna",
+  "moods": [
+   "mass",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "bike",
+   "drive-group",
+   "gym"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Baashha 1995 Rajinikanth intro song widely listed among top Rajinikanth songs",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Baashha",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Thanga Thamarai Magale",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Minsara Kanavu",
+  "year": 1997,
+  "apple": null,
+  "ms": null,
+  "singers": "S. P. Balasubrahmanyam, Malgudi Subha",
+  "md": "A. R. Rahman",
+  "lyricist": "Vairamuthu",
+  "hero": [
+   "Prabhu Deva"
+  ],
+  "heroine": [
+   "Kajol"
+  ],
+  "director": "Rajiv Menon",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "rain",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "Minsara Kanavu 1997 A. R. Rahman soundtrack hit with Hariharan",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Minsara_Kanavu",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Narumugaye",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Iruvar",
+  "year": 1997,
+  "apple": null,
+  "ms": null,
+  "singers": "P. Unnikrishnan, Bombay Jayashri",
+  "md": "A. R. Rahman",
+  "lyricist": "Vairamuthu",
+  "hero": [
+   "Mohanlal"
+  ],
+  "heroine": [
+   "Aishwarya Rai"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "rain",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "Iruvar 1997 A. R. Rahman soundtrack acclaimed",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Iruvar",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Poovukkul Olinthirukkum",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Jeans",
+  "year": 1998,
+  "apple": null,
+  "ms": null,
+  "singers": "Unnikrishnan, Sujatha Mohan",
+  "md": "A. R. Rahman",
+  "lyricist": "Vairamuthu",
+  "hero": [
+   "Prashanth"
+  ],
+  "heroine": [
+   "Aishwarya Rai"
+  ],
+  "director": "Shankar",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "morning",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "Jeans 1998 A. R. Rahman soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Jeans_(film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Margazhi Thingal Allava",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Sangamam",
+  "year": 1999,
+  "apple": null,
+  "ms": null,
+  "singers": "S. Janaki, P. Unnikrishnan, Srimathumitha",
+  "md": "A. R. Rahman",
+  "lyricist": null,
+  "hero": [
+   "Rahman"
+  ],
+  "heroine": [
+   "Vindhya"
+  ],
+  "director": "Suresh Krissna",
+  "moods": [
+   "devotion",
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "temple",
+   "calm"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hit"
+  ],
+  "why": "Sangamam 1999 A. R. Rahman soundtrack acclaimed",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Sangamam_(1999_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kaatre En Vaasal",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Rhythm",
+  "year": 2000,
+  "apple": null,
+  "ms": null,
+  "singers": "Kavita Krishnamurthy, Unni Krishnan",
+  "md": "A. R. Rahman",
+  "lyricist": null,
+  "hero": [
+   "Arjun"
+  ],
+  "heroine": [
+   "Meena"
+  ],
+  "director": "Vasanth",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "rain",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hit"
+  ],
+  "why": "Rhythm 2000 A. R. Rahman soundtrack acclaimed",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Rhythm_(2000_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kandukondain Kandukondain",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Kandukondain Kandukondain",
+  "year": 2000,
+  "apple": null,
+  "ms": null,
+  "singers": "Hariharan, Mahalakshmi Iyer",
+  "md": "A. R. Rahman",
+  "lyricist": "Vairamuthu",
+  "hero": [
+   "Ajith Kumar"
+  ],
+  "heroine": [
+   "Tabu"
+  ],
+  "director": "Rajiv Menon",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hit"
+  ],
+  "why": "Kandukondain Kandukondain 2000 A. R. Rahman title song hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kandukondain_Kandukondain",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kannathil Muthamittal",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Kannathil Muthamittal",
+  "year": 2002,
+  "apple": null,
+  "ms": null,
+  "singers": "A. R. Rahman",
+  "md": "A. R. Rahman",
+  "lyricist": null,
+  "hero": null,
+  "heroine": [
+   "Simran"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "calm",
+   "reflective"
+  ],
+  "energy": 1,
+  "scenes": [
+   "sleep",
+   "morning",
+   "meditation"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hit"
+  ],
+  "why": "Title song of Kannathil Muthamittal 2002 A. R. Rahman won National Film Award for Best Music",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kannathil_Muthamittal",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "O Podu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Gemini",
+  "year": 2002,
+  "apple": null,
+  "ms": null,
+  "singers": "S. P. Balasubrahmanyam, Anuradha Sriram",
+  "md": "Bharadwaj",
+  "lyricist": null,
+  "hero": [
+   "Vikram"
+  ],
+  "heroine": [
+   "Kiran Rathod"
+  ],
+  "director": "Saran",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "bike",
+   "gym"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Gemini 2002 Bharadwaj song huge mass hit with Vikram",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Gemini_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Gemini_(2002_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Elangaathu Veesudhey",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Pithamagan",
+  "year": 2003,
+  "apple": null,
+  "ms": null,
+  "singers": "Sriram Parthasarathy, Shreya Ghoshal",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Palani Bharathi",
+  "hero": [
+   "Vikram"
+  ],
+  "heroine": [
+   "Laila"
+  ],
+  "director": "Bala",
+  "moods": [
+   "reflective",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Pithamagan 2003 Ilaiyaraaja soundtrack song popular with Vikram",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Pithamagan",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Arjunar Villu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Ghilli",
+  "year": 2004,
+  "apple": "https://music.apple.com/in/album/arjunar-villu-from-gilli/1874971765?i=1874972011",
+  "ms": 266310,
+  "singers": [
+   "Sukhwinder Singh",
+   "Manikka Vinayagam",
+   "Kabilan"
+  ],
+  "md": "Vidyasagar",
+  "lyricist": null,
+  "hero": [
+   "Vijay"
+  ],
+  "heroine": [
+   "Trisha"
+  ],
+  "director": "Dharani",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "bike",
+   "gym",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Ghilli 2004 Vidyasagar mass hit Vijay",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/arjunar-villu-from-gilli/1874971765?i=1874972011",
+  "src2": "https://en.wikipedia.org/wiki/Ghilli",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Gilli)."
+ },
+ {
+  "title": "Raa Raa",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Chandramukhi",
+  "year": 2005,
+  "apple": "https://music.apple.com/in/album/raa-raa/1495008685?i=1495008823",
+  "ms": 326427,
+  "singers": [
+   "Tippu",
+   "Binni Krishna Kumar"
+  ],
+  "md": "Vidyasagar",
+  "lyricist": null,
+  "hero": [
+   "Rajinikanth"
+  ],
+  "heroine": [
+   "Jyothika"
+  ],
+  "director": "P. Vasu",
+  "moods": [
+   "mass",
+   "cult"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "gym"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "cult",
+   "hero-best"
+  ],
+  "why": "Cult Chandramukhi 2005 song",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/raa-raa/1495008685?i=1495008823",
+  "src2": "https://en.wikipedia.org/wiki/Chandramukhi",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Chandramukhi)."
+ },
+ {
+  "title": "Kumari",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Anniyan",
+  "year": 2005,
+  "apple": null,
+  "ms": null,
+  "singers": "Unni Krishnan, Harini",
+  "md": "Harris Jayaraj",
+  "lyricist": "Mehboob",
+  "hero": [
+   "Vikram"
+  ],
+  "heroine": [
+   "Sadha"
+  ],
+  "director": "Shankar",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Anniyan 2005 Harris Jayaraj soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Anniyan_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Anniyan",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Manjal Veyil",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vettaiyaadu Vilaiyaadu",
+  "year": 2006,
+  "apple": null,
+  "ms": null,
+  "singers": "Hariharan, Krish, Nakkhul",
+  "md": "Harris Jayaraj",
+  "lyricist": "Thamarai",
+  "hero": [
+   "Kamal Haasan"
+  ],
+  "heroine": [
+   "Jyothika"
+  ],
+  "director": "Gautham Vasudev Menon",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "rain",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Vettaiyaadu Vilaiyaadu 2006 Harris Jayaraj soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vettaiyaadu_Vilaiyaadu",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Loosu Penne",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vallavan",
+  "year": 2006,
+  "apple": null,
+  "ms": null,
+  "singers": "Silambarasan TR, Blaaze",
+  "md": "Yuvan Shankar Raja",
+  "lyricist": "Silambarasan TR",
+  "hero": [
+   "Silambarasan"
+  ],
+  "heroine": [
+   "Nayanthara"
+  ],
+  "director": "Silambarasan",
+  "moods": [
+   "dance",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group",
+   "bike"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Vallavan 2006 Yuvan Shankar Raja hit with Simbu",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vallavan",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ariyaadha Vayasu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Paruthiveeran",
+  "year": 2007,
+  "apple": null,
+  "ms": null,
+  "singers": "Ilaiyaraaja, Derrick",
+  "md": "Yuvan Shankar Raja",
+  "lyricist": null,
+  "hero": [
+   "Karthi"
+  ],
+  "heroine": [
+   "Priyamani"
+  ],
+  "director": "Ameer",
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "rain",
+   "morning",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Paruthiveeran 2007 Yuvan Shankar Raja soundtrack acclaimed",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Paruthiveeran",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Athiradee",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Sivaji: The Boss",
+  "year": 2007,
+  "apple": null,
+  "ms": null,
+  "singers": "A. R. Rahman, Sayanora Philip <small>Backing vocal: Naresh Iyer, Karthik</small>",
+  "md": "A. R. Rahman",
+  "lyricist": "Vaali",
+  "hero": [
+   "Rajinikanth"
+  ],
+  "heroine": [
+   "Shriya Saran"
+  ],
+  "director": "Shankar",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "house-party",
+   "bike"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Sivaji 2007 A. R. Rahman soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Sivaji%3A_The_Boss_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Sivaji%3A_The_Boss",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "My Name Is Billa",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Billa",
+  "year": 2007,
+  "apple": null,
+  "ms": null,
+  "singers": "Naveen, KK",
+  "md": "Yuvan Shankar Raja",
+  "lyricist": "Pa. Vijay",
+  "hero": [
+   "Ajith Kumar"
+  ],
+  "heroine": [
+   "Nayanthara"
+  ],
+  "director": "Vishnuvardhan",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gym",
+   "bike",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Billa 2007 Yuvan Shankar Raja soundtrack hit with Ajith",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Billa_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Billa_(2007_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Mukundha Mukundha",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Dasavathaaram",
+  "year": 2008,
+  "apple": null,
+  "ms": null,
+  "singers": "Sadhana Sargam, Kamal Haasan",
+  "md": ", Himesh Reshammiya",
+  "lyricist": "Vaalee",
+  "hero": [
+   "Kamal Haasan"
+  ],
+  "heroine": [
+   "Asin"
+  ],
+  "director": "K. S. Ravikumar",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "gf-drive",
+   "focus"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Dasavathaaram 2008 Himesh Reshammiya soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Dasavathaaram",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Anal Mele Panithuli",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vaaranam Aayiram",
+  "year": 2008,
+  "apple": null,
+  "ms": null,
+  "singers": "Sudha Ragunathan",
+  "md": "Harris Jayaraj",
+  "lyricist": "Thamarai, except where noted",
+  "hero": [
+   "Suriya"
+  ],
+  "heroine": [
+   "Sameera Reddy"
+  ],
+  "director": "Gautham Vasudev Menon",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "rain",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Vaaranam Aayiram 2008 Harris Jayaraj soundtrack awarded",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vaaranam_Aayiram_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Vaaranam_Aayiram",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Vizhi Moodi Yosithaal",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Ayan",
+  "year": 2009,
+  "apple": null,
+  "ms": null,
+  "singers": "Karthik, Prashanthini",
+  "md": "Harris Jayaraj",
+  "lyricist": "Na. Muthukumar",
+  "hero": [
+   "Suriya"
+  ],
+  "heroine": [
+   "Tamannaah"
+  ],
+  "director": "K. V. Anand",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "gf-drive",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Ayan 2009 Harris Jayaraj soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ayan_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Ayan_(film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Naan Adicha Thaangamaatta",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vettaikaaran",
+  "year": 2009,
+  "apple": null,
+  "ms": null,
+  "singers": "Shankar Mahadevan, Jason Sanjay <small>(Uncredited)</small>",
+  "md": "Vijay Antony",
+  "lyricist": "Kabilan",
+  "hero": [
+   "Vijay"
+  ],
+  "heroine": [
+   "Anushka Shetty"
+  ],
+  "director": "B. Babusivan",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "bike",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Vettaikaaran 2009 Vijay Antony hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vettaikaaran_(2009_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kilimanjaro",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Enthiran",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Javed Ali, Chinmayi",
+  "md": "A. R. Rahman",
+  "lyricist": "Pa. Vijay",
+  "hero": [
+   "Rajinikanth"
+  ],
+  "heroine": [
+   "Aishwarya Rai"
+  ],
+  "director": "Shankar",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "gym",
+   "drive-group"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Enthiran 2010 A. R. Rahman soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Enthiran_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Enthiran",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Omana Penne",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vinnaithaandi Varuvaayaa",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Benny Dayal, Kalyani Menon",
+  "md": "A. R. Rahman",
+  "lyricist": "Thamarai, except where noted",
+  "hero": [
+   "Silambarasan"
+  ],
+  "heroine": [
+   "Trisha"
+  ],
+  "director": "Gautham Vasudev Menon",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Vinnaithaandi Varuvaayaa 2010 A. R. Rahman soundtrack awarded",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vinnaithaandi_Varuvaayaa_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Vinnaithaandi_Varuvaayaa",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Maalai Neram",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Aayirathil Oruvan",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Andrea Jeremiah, G. V. Prakash Kumar",
+  "md": "G. V. Prakash Kumar, except the track \"Un Mela Aasadhaan\" was composed by Yuvan Shankar Raja and remixed and recorded by the former. The remix version of \"Atho Andha Paravai\" from the 1965 Tamil film Aayirathil Oruvan was not included in the soundtrack release due to the rights of original song are held by Saregama music label, despite being featured in the film.",
+  "lyricist": "Selvaraghavan",
+  "hero": [
+   "Karthi"
+  ],
+  "heroine": [
+   "Andrea Jeremiah"
+  ],
+  "director": "Selvaraghavan",
+  "moods": [
+   "longing",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "rain",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Aayirathil Oruvan 2010 G. V. Prakash Kumar soundtrack acclaimed",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Aayirathil_Oruvan_(2010_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Pookal Pookum Tharunam",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Madrasapattinam",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Harini, Roopkumar Rathod, Andrea Jeremiah, G. V. Prakash Kumar",
+  "md": "G. V. Prakash Kumar",
+  "lyricist": "Na. Muthukumar",
+  "hero": [
+   "Arya"
+  ],
+  "heroine": [
+   "Amy Jackson"
+  ],
+  "director": "Vijay",
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "gf-intimate",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "Madrasapattinam 2010 G. V. Prakash Kumar soundtrack awarded",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Madrasapattinam",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Yathe Yathe",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Aadukalam",
+  "year": 2011,
+  "apple": null,
+  "ms": null,
+  "singers": "G. V. Prakash Kumar",
+  "md": "G. V. Prakash Kumar",
+  "lyricist": "Snehan",
+  "hero": [
+   "Dhanush"
+  ],
+  "heroine": [
+   "Taapsee Pannu"
+  ],
+  "director": "Vetrimaaran",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Aadukalam 2011 G. V. Prakash Kumar National award winning soundtrack",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Aadukalam_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Aadukalam",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Otha Sollaala",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Aadukalam",
+  "year": 2011,
+  "apple": null,
+  "ms": null,
+  "singers": "Velmurugan",
+  "md": "G. V. Prakash Kumar",
+  "lyricist": "Ekadesi",
+  "hero": [
+   "Dhanush"
+  ],
+  "heroine": [
+   "Taapsee Pannu"
+  ],
+  "director": "Vetrimaaran",
+  "moods": [
+   "mass",
+   "cult"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "cult",
+   "hero-best"
+  ],
+  "why": "Aadukalam 2011 cult folk number widely loved",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Aadukalam_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Aadukalam",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Innum Enna Thozha",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "7 Aum Arivu",
+  "year": 2011,
+  "apple": null,
+  "ms": null,
+  "singers": "Balram, Naresh Iyer, Suchith Suresan",
+  "md": "Harris Jayaraj",
+  "lyricist": "Pa. Vijay",
+  "hero": [
+   "Suriya"
+  ],
+  "heroine": [
+   "Shruti Haasan"
+  ],
+  "director": "A. R. Murugadoss",
+  "moods": [
+   "friends",
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "bonfire",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "7aam Arivu 2011 Harris Jayaraj soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/7_Aum_Arivu_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/7_Aum_Arivu",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Pirai Thedum",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Mayakkam Enna",
+  "year": 2011,
+  "apple": null,
+  "ms": null,
+  "singers": "G. V. Prakash Kumar, Saindhavi",
+  "md": "G. V. Prakash Kumar",
+  "lyricist": "Dhanush",
+  "hero": [
+   "Dhanush"
+  ],
+  "heroine": [
+   "Richa Gangopadhyay"
+  ],
+  "director": "Selvaraghavan",
+  "moods": [
+   "longing",
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "rain",
+   "gf-missing"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Mayakkam Enna 2011 G. V. Prakash Kumar soundtrack acclaimed",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Mayakkam_Enna_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Mayakkam_Enna",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Sara Sara Saara Kaathu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vaagai Sooda Vaa",
+  "year": 2011,
+  "apple": null,
+  "ms": null,
+  "singers": "Chinmayi",
+  "md": "Ghibran",
+  "lyricist": "Vairamuthu",
+  "hero": [
+   "Vimal"
+  ],
+  "heroine": [
+   "Iniya"
+  ],
+  "director": "A. Sarkunam",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "morning",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hit"
+  ],
+  "why": "Vaagai Sooda Vaa 2011 Ghibran soundtrack acclaimed",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vaagai_Sooda_Vaa_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Vaagai_Sooda_Vaa",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Google Google",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Thuppakki",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Vijay, Andrea Jeremiah, Krishna Iyer, Joe",
+  "md": "Harris Jayaraj",
+  "lyricist": "Madhan Karky",
+  "hero": [
+   "Vijay"
+  ],
+  "heroine": [
+   "Kajal Aggarwal"
+  ],
+  "director": "A. R. Murugadoss",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group",
+   "bike"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Thuppakki 2012 Harris Jayaraj soundtrack hit with Vijay",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Thuppakki_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Thuppakki",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Saayndhu Saayndhu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Neethaane En Ponvasantham",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Yuvan Shankar Raja, Ramya NSK",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Na. Muthukumar",
+  "hero": [
+   "Jiiva"
+  ],
+  "heroine": [
+   "Samantha"
+  ],
+  "director": "Gautham Vasudev Menon",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "rain",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "Neethaane En Ponvasantham 2012 Ilaiyaraaja soundtrack acclaimed",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Neethaane_En_Ponvasantham_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Neethaane_En_Ponvasantham",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kaasu Panam Thuttu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Soodhu Kavvum",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Gana Bala, Anthony Daasan",
+  "md": "Santhosh Narayanan",
+  "lyricist": "Gana Bala",
+  "hero": [
+   "Vijay Sethupathi"
+  ],
+  "heroine": [
+   "Sanchita Shetty"
+  ],
+  "director": "Nalan Kumarasamy",
+  "moods": [
+   "friends",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "drinks-peak",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best",
+   "cult",
+   "hero-best"
+  ],
+  "why": "Soodhu Kavvum 2013 Santhosh Narayanan cult soundtrack",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Soodhu_Kavvum_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Soodhu_Kavvum",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Amma Amma",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Velaiilla Pattadhari",
+  "year": 2014,
+  "apple": null,
+  "ms": null,
+  "singers": "Dhanush, S. Janaki",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Dhanush",
+  "hero": [
+   "Dhanush"
+  ],
+  "heroine": [
+   "Amala Paul"
+  ],
+  "director": "Velraj",
+  "moods": [
+   "family",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "parents",
+   "morning",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Velaiyilla Pattadhari 2014 Anirudh Ravichander mother song hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Velaiilla_Pattadhari_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Velaiilla_Pattadhari",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kannamma",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Jigarthanda",
+  "year": 2014,
+  "apple": null,
+  "ms": null,
+  "singers": "Rita Daasan, Anthony Daasan",
+  "md": "Santhosh Narayanan",
+  "lyricist": "Muthamil",
+  "hero": [
+   "Siddharth"
+  ],
+  "heroine": [
+   "Lakshmi Menon"
+  ],
+  "director": "Karthik Subbaraj",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "rain",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "Jigarthanda 2014 Santhosh Narayanan soundtrack acclaimed",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Music_of_Jigarthanda_(2014_film)",
+  "src2": "https://en.wikipedia.org/wiki/Jigarthanda_(2014_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kannala Kannala",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Thani Oruvan",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Kaushik Krish, Padmalatha",
+  "md": "Hiphop Tamizha",
+  "lyricist": "Hiphop Tamizha, except \"Aasai Perasai\" was written by Mohan Raja",
+  "hero": [
+   "Jayam Ravi"
+  ],
+  "heroine": [
+   "Nayanthara"
+  ],
+  "director": "Mohan Raja",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "morning",
+   "bike"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "rap"
+  ],
+  "why": "Thani Oruvan 2015 Hiphop Tamizha soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Thani_Oruvan_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Thani_Oruvan",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Theemai Dhaan Vellum",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Thani Oruvan",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Arvind Swamy, Hiphop Tamizha",
+  "md": "Hiphop Tamizha",
+  "lyricist": "Hiphop Tamizha, except \"Aasai Perasai\" was written by Mohan Raja",
+  "hero": [
+   "Jayam Ravi"
+  ],
+  "heroine": [
+   "Nayanthara"
+  ],
+  "director": "Mohan Raja",
+  "moods": [
+   "mass",
+   "reflective"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gym",
+   "drive-solo",
+   "bike"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "rap"
+  ],
+  "why": "Thani Oruvan 2015 Hiphop Tamizha rap track",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Thani_Oruvan_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Thani_Oruvan",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Maari Thara Local",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Maari",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Dhanush, Anirudh Ravichander",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Dhanush",
+  "hero": [
+   "Dhanush"
+  ],
+  "heroine": [
+   "Kajal Aggarwal"
+  ],
+  "director": "Balaji Mohan",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "house-party",
+   "bike"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Maari 2015 Anirudh Ravichander mass hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Maari_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Maari_(film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Thangamey",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Naanum Rowdy Dhaan",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Anirudh Ravichander",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Vignesh Shivan",
+  "hero": [
+   "Vijay Sethupathi"
+  ],
+  "heroine": [
+   "Nayanthara"
+  ],
+  "director": "Vignesh Shivan",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Naanum Rowdy Dhaan 2015 Anirudh Ravichander soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Naanum_Rowdy_Dhaan_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Naanum_Rowdy_Dhaan",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Adhaaru Adhaaru",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Yennai Arindhaal",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Vijay Prakash, Gaana Bala",
+  "md": "Harris Jayaraj",
+  "lyricist": "Vignesh Shivan",
+  "hero": [
+   "Ajith Kumar"
+  ],
+  "heroine": [
+   "Anushka Shetty"
+  ],
+  "director": "Gautham Vasudev Menon",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "gym"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Yennai Arindhaal 2015 Harris Jayaraj soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Yennai_Arindhaal_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Yennai_Arindhaal",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Jithu Jilladi",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Theri",
+  "year": 2016,
+  "apple": null,
+  "ms": null,
+  "singers": "Deva, Balachandran",
+  "md": "G. V. Prakash Kumar",
+  "lyricist": "Rokesh",
+  "hero": [
+   "Vijay"
+  ],
+  "heroine": [
+   "Samantha"
+  ],
+  "director": "Atlee",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gym",
+   "house-party",
+   "bike"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Theri 2016 G. V. Prakash Kumar soundtrack hit with Vijay",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Theri_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Theri_(film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Neethanae",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Mersal",
+  "year": 2017,
+  "apple": null,
+  "ms": null,
+  "singers": "Shreya Ghoshal, A. R. Rahman",
+  "md": "A. R. Rahman",
+  "lyricist": "Vivek",
+  "hero": [
+   "Vijay"
+  ],
+  "heroine": [
+   "Nithya Menen"
+  ],
+  "director": "Atlee",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "rain",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hit"
+  ],
+  "why": "Mersal 2017 A. R. Rahman soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Mersal_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Mersal",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Tasakku Tasakku",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vikram Vedha",
+  "year": 2017,
+  "apple": null,
+  "ms": null,
+  "singers": "Mukesh Mohamed, M. L. R. Karthikeyan, Gana Guna",
+  "md": "Sam C. S.",
+  "lyricist": "Muthamil and Manikandan",
+  "hero": [
+   "Vijay Sethupathi"
+  ],
+  "heroine": null,
+  "director": "Pushkar–Gayathri",
+  "moods": [
+   "mass",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gym",
+   "bike",
+   "drinks-peak"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Vikram Vedha 2017 Sam C. S. soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vikram_Vedha_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Vikram_Vedha",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Karuthavanlaam Galeejaam",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Velaikkaran",
+  "year": 2017,
+  "apple": null,
+  "ms": null,
+  "singers": "Anirudh Ravichander",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Viveka",
+  "hero": [
+   "Sivakarthikeyan"
+  ],
+  "heroine": [
+   "Nayanthara"
+  ],
+  "director": "Mohan Raja",
+  "moods": [
+   "mass",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gym",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Velaikkaran 2017 Anirudh Ravichander soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Velaikkaran_(2017_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Surviva",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vivegam",
+  "year": 2017,
+  "apple": null,
+  "ms": null,
+  "singers": "Yogi B|Anirudh Ravichander|Mali Manoj",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Siva|Yogi B",
+  "hero": [
+   "Ajith Kumar"
+  ],
+  "heroine": [
+   "Kajal Aggarwal"
+  ],
+  "director": "Siva",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "bike"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Vivegam 2017 Anirudh Ravichander soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vivegam",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Azhagiye",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Kaatru Veliyidai",
+  "year": 2017,
+  "apple": null,
+  "ms": null,
+  "singers": "Arjun Chandy, Haricharan, Jonita Gandhi",
+  "md": ", A. R. Rahman",
+  "lyricist": "Madhan Karky",
+  "hero": [
+   "Karthi"
+  ],
+  "heroine": [
+   "Aditi Rao Hydari"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "rain",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Kaatru Veliyidai 2017 A. R. Rahman soundtrack acclaimed",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kaatru_Veliyidai_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Kaatru_Veliyidai",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Simtaangaran",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Sarkar",
+  "year": 2018,
+  "apple": "https://music.apple.com/in/album/simtaangaran/1437977149?i=1437977154",
+  "ms": 282965,
+  "singers": [
+   "Bamba Bakya",
+   "Vipin Aneja",
+   "Aparna Narayanan"
+  ],
+  "md": ", A. R. Rahman",
+  "lyricist": null,
+  "hero": [
+   "Vijay"
+  ],
+  "heroine": [
+   "Keerthy Suresh"
+  ],
+  "director": "A. R. Murugadoss",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "gym"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Sarkar 2018 A. R. Rahman soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/simtaangaran/1437977149?i=1437977154",
+  "src2": "https://en.wikipedia.org/wiki/Sarkar_(2018_film)",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Sarkar)."
+ },
+ {
+  "title": "Sodakku",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Thaanaa Serndha Koottam",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Anthony Daasan",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Mani Amudhavan, Vignesh Shivan",
+  "hero": [
+   "Suriya"
+  ],
+  "heroine": [
+   "Keerthy Suresh"
+  ],
+  "director": "Vignesh Shivan",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drive-group",
+   "bike"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "viral"
+  ],
+  "why": "Thaana Serndha Koottam 2018 Anirudh Ravichander hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Thaanaa_Serndha_Koottam_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Thaanaa_Serndha_Koottam",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Singappenney",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Bigil",
+  "year": 2019,
+  "apple": null,
+  "ms": null,
+  "singers": "A. R. Rahman, Shashaa Tirupati",
+  "md": ", A. R. Rahman",
+  "lyricist": "Vivek",
+  "hero": [
+   "Vijay"
+  ],
+  "heroine": [
+   "Nayanthara"
+  ],
+  "director": "Atlee",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Bigil 2019 A. R. Rahman women anthem hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bigil_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Bigil",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ullaallaa",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Petta",
+  "year": 2019,
+  "apple": null,
+  "ms": null,
+  "singers": "Nakash Aziz, Inno Genga",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Vivek",
+  "hero": [
+   "Rajinikanth"
+  ],
+  "heroine": [
+   "Simran"
+  ],
+  "director": "Karthik Subbaraj",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "gym"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Petta 2019 Anirudh Ravichander soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Petta_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Petta_(film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Adchithooku",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Viswasam",
+  "year": 2019,
+  "apple": null,
+  "ms": null,
+  "singers": "D. Imman, Aditya Gadhvi, Narayanan",
+  "md": "D. Imman",
+  "lyricist": "Viveka",
+  "hero": [
+   "Ajith Kumar"
+  ],
+  "heroine": [
+   "Nayanthara"
+  ],
+  "director": "Siva",
+  "moods": [
+   "mass",
+   "family"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gym",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Viswasam 2019 D. Imman soundtrack hit with Ajith",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Viswasam_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Viswasam",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Chumma Kizhi",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Darbar",
+  "year": 2020,
+  "apple": null,
+  "ms": null,
+  "singers": "S. P. Balasubrahmanyam, Anirudh Ravichander",
+  "md": "Anirudh Ravichander",
+  "lyricist": null,
+  "hero": [
+   "Rajinikanth"
+  ],
+  "heroine": [
+   "Nayanthara"
+  ],
+  "director": "AR Murugadoss",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "house-party",
+   "bike"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Darbar 2020 Anirudh Ravichander soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Darbar_(film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kandaa Vara Sollunga",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Karnan",
+  "year": 2021,
+  "apple": null,
+  "ms": null,
+  "singers": "Santhosh Narayanan, Kidakkuzhi Mariyammal",
+  "md": "Santhosh Narayanan",
+  "lyricist": "Mari Selvaraj",
+  "hero": [
+   "Dhanush"
+  ],
+  "heroine": [
+   "Rajisha Vijayan"
+  ],
+  "director": "Mari Selvaraj",
+  "moods": [
+   "mass",
+   "reflective"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gym",
+   "bike",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "Karnan 2021 Santhosh Narayanan soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Karnan_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Karnan_(2021_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Neeye Oli",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Sarpatta Parambarai",
+  "year": 2021,
+  "apple": null,
+  "ms": null,
+  "singers": "Santhosh Narayanan, Navz-47, Shan Vincent de Paul",
+  "md": "Santhosh Narayanan",
+  "lyricist": "Arivu, Shan Vincent de Paul",
+  "hero": [
+   "Arya"
+  ],
+  "heroine": [
+   "Dushara Vijayan"
+  ],
+  "director": "Pa. Ranjith",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "rain",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best",
+   "viral"
+  ],
+  "why": "Sarpatta Parambarai 2021 Santhosh Narayanan Sid Sriram romantic hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Sarpatta_Parambarai_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Sarpatta_Parambarai",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Meherezylaa",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Maanaadu",
+  "year": 2021,
+  "apple": null,
+  "ms": null,
+  "singers": "Yuvan Shankar Raja, Bhavatharini, Rizwan",
+  "md": "Yuvan Shankar Raja",
+  "lyricist": "Madhan Karky",
+  "hero": [
+   "Silambarasan"
+  ],
+  "heroine": [
+   "Kalyani Priyadarshan"
+  ],
+  "director": "Venkat Prabhu",
+  "moods": [
+   "romance",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "gf-drive"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Maanaadu 2021 Yuvan Shankar Raja soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Maanaadu_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Maanaadu",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Chola Chola",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Ponniyin Selvan: I",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Sathya Prakash, V. M. Mahalingam, Nakul Abhyankar",
+  "md": "A. R. Rahman",
+  "lyricist": "Siva Ananth",
+  "hero": [
+   "Karthi"
+  ],
+  "heroine": [
+   "Aishwarya Lekshmi"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "mass",
+   "devotion"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gym",
+   "drive-group"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Ponniyin Selvan I 2022 A. R. Rahman soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ponniyin_Selvan%3A_I_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Ponniyin_Selvan%3A_I",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Thenmozhi",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Thiruchitrambalam",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Santhosh Narayanan",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Dhanush",
+  "hero": [
+   "Dhanush"
+  ],
+  "heroine": [
+   "Nithya Menen"
+  ],
+  "director": "Mithran R. Jawahar",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "morning",
+   "gf-drive"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hit"
+  ],
+  "why": "Thiruchitrambalam 2022 Anirudh Ravichander soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Thiruchitrambalam_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Thiruchitrambalam",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Mallipoo",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vendhu Thanindhathu Kaadu",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Madhushree",
+  "md": "A. R. Rahman",
+  "lyricist": "Thamarai",
+  "hero": [
+   "Silambarasan"
+  ],
+  "heroine": [
+   "Siddhi Idnani"
+  ],
+  "director": "Gautham Vasudev Menon",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "rain",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "viral",
+   "artist-best"
+  ],
+  "why": "Vendhu Thanindhathu Kaadu 2022 A. R. Rahman romantic hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vendhu_Thanindhathu_Kaadu_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Vendhu_Thanindhathu_Kaadu",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Vannarapettayila",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Maaveeran",
+  "year": 2023,
+  "apple": null,
+  "ms": null,
+  "singers": "Sivakarthikeyan, Aditi Shankar",
+  "md": "Bharath Sankar",
+  "lyricist": "Yugabharathi",
+  "hero": [
+   "Sivakarthikeyan"
+  ],
+  "heroine": [
+   "Aditi Shankar"
+  ],
+  "director": "Madonne Ashwin",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Maaveeran 2023 Bharath Sankar soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Maaveeran_(2023_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Thee Thalapathy",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Varisu",
+  "year": 2023,
+  "apple": null,
+  "ms": null,
+  "singers": "Silambarasan",
+  "md": "Thaman S",
+  "lyricist": "Vivek",
+  "hero": [
+   "Vijay"
+  ],
+  "heroine": null,
+  "director": "Vamshi Paidipally",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "bike",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "Varisu 2023 Thaman S soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Varisu_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Varisu",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Whistle Podu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "The Greatest of All Time",
+  "year": 2024,
+  "apple": null,
+  "ms": null,
+  "singers": "Vijay, Yuvan Shankar Raja",
+  "md": "Yuvan Shankar Raja",
+  "lyricist": "Madhan Karky",
+  "hero": [
+   "Vijay"
+  ],
+  "heroine": null,
+  "director": "Venkat Prabhu",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "gym"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "viral"
+  ],
+  "why": "The Greatest of All Time 2024 Yuvan Shankar Raja hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/The_Greatest_of_All_Time_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/The_Greatest_of_All_Time",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Manasilaayo",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vettaiyan",
+  "year": 2024,
+  "apple": null,
+  "ms": null,
+  "singers": "Malaysia Vasudevan, Yugendran, Anirudh Ravichander, Deepthi Suresh",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Super Subu, Vishnu Edavan",
+  "hero": [
+   "Rajinikanth"
+  ],
+  "heroine": [
+   "Manju Warrier"
+  ],
+  "director": "T. J. Gnanavel",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "gym"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "viral",
+   "hero-best"
+  ],
+  "why": "Vettaiyan 2024 Anirudh Ravichander hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vettaiyan_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Vettaiyan",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Chikitu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Coolie",
+  "year": 2025,
+  "apple": null,
+  "ms": null,
+  "singers": "T. Rajendar, Arivu, Anirudh Ravichander",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Arivu",
+  "hero": [
+   "Rajinikanth"
+  ],
+  "heroine": null,
+  "director": "Lokesh Kanagaraj",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "gym"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "viral",
+   "hero-best"
+  ],
+  "why": "Coolie 2025 Anirudh Ravichander hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Coolie_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Coolie_(2025_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Monica",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Coolie",
+  "year": 2025,
+  "apple": null,
+  "ms": null,
+  "singers": "Sublahshini, Anirudh Ravichander, Asal Kolaar",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Vishnu Edavan, Asal Kolaar",
+  "hero": [
+   "Pooja Hegde"
+  ],
+  "heroine": null,
+  "director": "Lokesh Kanagaraj",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "viral"
+  ],
+  "why": "Coolie 2025 Anirudh Ravichander hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Coolie_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Coolie_(2025_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kanimaa",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Retro",
+  "year": 2025,
+  "apple": null,
+  "ms": null,
+  "singers": "Santhosh Narayanan, The Indian Choral Ensemble",
+  "md": "Santhosh Narayanan",
+  "lyricist": "Vivek",
+  "hero": [
+   "Suriya"
+  ],
+  "heroine": [
+   "Pooja Hegde"
+  ],
+  "director": "Karthik Subbaraj",
+  "moods": [
+   "romance",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gf-drive",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "viral"
+  ],
+  "why": "Retro 2025 Santhosh Narayanan hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Retro_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Retro_(film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Jinguchaa",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Thug Life",
+  "year": 2025,
+  "apple": null,
+  "ms": null,
+  "singers": "Vaishali Samant, Shakthisree Gopalan, Adithya RK",
+  "md": "A. R. Rahman",
+  "lyricist": "Kamal Haasan",
+  "hero": [
+   "Kamal Haasan"
+  ],
+  "heroine": null,
+  "director": "Mani Ratnam",
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "gym"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "viral",
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Thug Life 2025 A. R. Rahman soundtrack single",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Thug_Life_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Thug_Life_(2025_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Golden Sparrow",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Nilavuku En Mel Ennadi Kobam",
+  "year": 2025,
+  "apple": null,
+  "ms": null,
+  "singers": "Sublahshini, G. V. Prakash Kumar, Dhanush, Arivu",
+  "md": "G. V. Prakash Kumar",
+  "lyricist": "Arivu",
+  "hero": null,
+  "heroine": null,
+  "director": "Dhanush",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "viral"
+  ],
+  "why": "Nilavuku En Mel Ennadi Kobam 2025 G. V. Prakash Kumar hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Nilavuku_En_Mel_Ennadi_Kobam",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Oorum Blood",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Dude",
+  "year": 2025,
+  "apple": null,
+  "ms": null,
+  "singers": "Sai Abhyankkar, Paal Dabba, Bebhumika, Deepthi Suresh",
+  "md": "Sai Abhyankkar",
+  "lyricist": "Paal Dabba",
+  "hero": [
+   "Pradeep Ranganathan"
+  ],
+  "heroine": [
+   "Mamitha Baiju"
+  ],
+  "director": "Keerthiswaran",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "gym"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "viral",
+   "rap"
+  ],
+  "why": "Dude 2025 Sai Abhyankkar hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Dude_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Dude_(2025_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ondra Renda",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Kaakha Kaakha",
+  "year": 2003,
+  "apple": null,
+  "ms": null,
+  "singers": "Bombay Jayashri",
+  "md": "Harris Jayaraj",
+  "lyricist": null,
+  "hero": [
+   "Suriya"
+  ],
+  "heroine": [
+   "Jyothika"
+  ],
+  "director": "Gautham Vasudev Menon",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "gf-intimate"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "Kaakha Kaakha 2003 Harris Jayaraj soundtrack hit",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kaakha_Kaakha",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Naalai Namadhe",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Naalai Namadhe",
+  "year": 1975,
+  "apple": null,
+  "ms": null,
+  "singers": "P. Susheela, L. R. Anjali, Shoba & Sasirekha",
+  "md": "M. S. Viswanathan",
+  "lyricist": null,
+  "hero": [
+   "M. G. Ramachandran"
+  ],
+  "heroine": [
+   "Latha"
+  ],
+  "director": "K. S. Sethumadhavan",
+  "moods": [
+   "mass",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "gym"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": "MGR title song Naalai Namadhe 1975 M. S. Viswanathan",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Naalai_Namadhe_(1975_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Anbe Vaa",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Anbe Vaa",
+  "year": 1966,
+  "apple": null,
+  "ms": null,
+  "singers": "T. M. Soundararajan",
+  "md": "M. S. Viswanathan",
+  "lyricist": null,
+  "hero": [
+   "M. G. Ramachandran"
+  ],
+  "heroine": [
+   "Saroja Devi"
+  ],
+  "director": "A. C. Tirulokchandar",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "morning",
+   "gf-drive"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best",
+   "artist-best"
+  ],
+  "why": "MGR Anbe Vaa 1966 M. S. Viswanathan title song",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Anbe_Vaa_(1966_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Nenjam Marappathillai",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Nenjam Marappathillai",
+  "year": 1963,
+  "apple": null,
+  "ms": null,
+  "singers": "P. B. Sreenivas, P. Susheela",
+  "md": "Viswanathan–Ramamoorthy",
+  "lyricist": null,
+  "hero": [
+   "Kalyan Kumar"
+  ],
+  "heroine": [
+   "Devika"
+  ],
+  "director": "Sridhar",
+  "moods": [
+   "longing",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "rain",
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "Title song 1963 M. S. Viswanathan T. K. Ramamoorthy classic",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Nenjam_Marappathillai_(1963_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ninaithale Inikkum",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Ninaithale Inikkum",
+  "year": 1979,
+  "apple": null,
+  "ms": null,
+  "singers": "S. P. Balasubrahmanyam, S. Janaki",
+  "md": "M. S. Viswanathan",
+  "lyricist": "Kannadasan",
+  "hero": [
+   "Kamal Haasan"
+  ],
+  "heroine": [
+   "Jayaprada"
+  ],
+  "director": "K. Balachander",
+  "moods": [
+   "friends",
+   "nostalgia"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "bonfire"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best",
+   "cult"
+  ],
+  "why": "Ninaithale Inikkum 1979 M. S. Viswanathan cult soundtrack",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ninaithale_Inikkum_(1979_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Putham Pudhu Kaalai",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Alaigal Oivathillai",
+  "year": 1981,
+  "apple": null,
+  "ms": null,
+  "singers": "S. Janaki",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Gangai Amaran",
+  "hero": null,
+  "heroine": [
+   "Radha"
+  ],
+  "director": "Bharathirajaa",
+  "moods": [
+   "calm",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best",
+   "cult"
+  ],
+  "why": "Alaigal Oivathillai 1981 Ilaiyaraaja Janaki morning classic",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Alaigal_Oivathillai",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Sangeetha Megam",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Udaya Geetham",
+  "year": 1985,
+  "apple": null,
+  "ms": null,
+  "singers": "S. P. Balasubrahmanyam",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Muthulingam",
+  "hero": [
+   "Mohan"
+  ],
+  "heroine": [
+   "Revathi"
+  ],
+  "director": "K. Rangaraj",
+  "moods": [
+   "longing",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "rain",
+   "drive-solo",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best",
+   "cult"
+  ],
+  "why": "Udhaya Geetham 1985 Ilaiyaraaja SPB classic",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Udaya_Geetham",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Poove Sempoove",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Solla Thudikuthu Manasu",
+  "year": 1988,
+  "apple": null,
+  "ms": null,
+  "singers": "K. J. Yesudas",
+  "md": "Ilaiyaraaja",
+  "lyricist": null,
+  "hero": [
+   "Vijayakumar"
+  ],
+  "heroine": [
+   "Revathi"
+  ],
+  "director": "B. Lenin",
+  "moods": [
+   "calm",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "rain",
+   "focus"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": "Yesudas Ilaiyaraaja evergreen from Solla Thudikuthu Manasu 1988",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Solla_Thudikuthu_Manasu",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ }
+]

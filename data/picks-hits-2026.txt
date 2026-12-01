@@ -1,0 +1,35 @@
+Tamil|Aasa Kooda|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|duet|||artist=Sai Abhyankkar;year=2024;tags=viral,indie;why=Independent single that topped Indian streaming charts in 2024.
+Tamil|Ennai Vittu|Love Today (2022 film)|heartbreak,longing|2|drinks-late,drive-solo,gf-missing|4|5|male|Pradeep Ranganathan|Ivana
+Tamil|Dheema|-|romance,happy|3|gf-drive,drive-solo|4|4|male|||film=Love Insurance Kompany;artist=Anirudh Ravichander
+Tamil|Nee Singam Dhan|Pathu Thala|pumped,reflective|4|drive-solo,gym,bike|4|4|male|Silambarasan|
+Tamil|Rathamaarey|Jailer (2023 Tamil film)|family,peaceful|2|parents,drive-solo|4|4|male|Rajinikanth|
+Tamil|Kadhaippoma|Oh My Kadavule|romance,happy|3|gf-drive,drive-solo|4|5|male|Ashok Selvan|Ritika Singh
+Tamil|Chillanjirukkiye|Lubber Pandhu|romance,happy|3|gf-drive,drive-group|4|4|duet|Harish Kalyan|Sanjana Krishnamoorthy
+Tamil|Unakku Thaan|Chithha|romance,family|2|gf-intimate,drive-solo,sleep|4|4|duet|Siddharth|Nimisha Sajayan
+Tamil|Vaathi Raid|Master (2021 film)|pumped,party|5|gym,drinks-peak,drive-group|4|5|male|Vijay|
+Tamil|Quit Pannuda|Master (2021 film)|reflective,pumped|3|drive-solo,drinks-late|4|4|male|Vijay|
+Tamil|Vaa Vaathi|-|romance,peaceful|2|gf-intimate,drive-solo,train|4|5|female|Dhanush|Samyuktha|film=Vaathi;artist=Shweta Mohan
+Hindi|Heeriye|-|romance,happy|3|gf-drive,drive-solo,drinks-early|5|5|duet|||artist=Jasleen Royal;year=2023;tags=viral;why=Independent single with Arijit Singh that topped Indian charts in 2023.
+Hindi|Satranga|Animal (2023 film)|heartbreak,longing|2|drinks-late,drive-solo|5|5|male|Ranbir Kapoor|Rashmika Mandanna
+Hindi|Ve Kamleya|Rocky Aur Rani Kii Prem Kahaani|romance,longing|3|gf-drive,drive-solo|5|5|duet|Ranveer Singh|Alia Bhatt
+Hindi|O Maahi|Dunki (film)|romance,longing|2|gf-intimate,drive-solo,gf-missing|5|5|male|Shah Rukh Khan|Taapsee Pannu
+Hindi|Sajni|Laapataa Ladies|longing,peaceful|2|train,drive-solo,rain|4|5|male|||why=Arijit Singh song from the 2024 film, a streaming hit.
+Hindi|Husn|-|heartbreak,longing|2|drinks-late,drive-solo,gf-missing|5|5|male|||artist=Anuv Jain;year=2023;tags=indie,viral;why=Indie single that went viral across India in 2024.
+Hindi|Phir Aur Kya Chahiye|Zara Hatke Zara Bachke|romance,peaceful|2|gf-intimate,gf-drive|4|5|male|Vicky Kaushal|Sara Ali Khan
+English|APT.|APT. (song)|party,happy|5|house-party,drinks-peak,drive-group|5|5|duet|||tags=viral,chart
+English|Golden Hour|Golden Hour (JVKE song)|romance|3|gf-drive,gf-intimate,drive-solo|4|5|male|||tags=viral
+English|Ordinary|Ordinary (Alex Warren song)|romance,longing|3|gf-drive,drive-solo|4|4|male|||tags=viral
+English|Sapphire|Sapphire (Ed Sheeran song)|party,happy|4|house-party,drive-group|4|4|male|||tags=viral;why=Ed Sheeran's 2025 single with Arijit Singh.
+English|Beautiful Things|Beautiful Things (Benson Boone song)|longing,romance|4|drive-solo,drinks-late|5|5|male|||tags=chart,viral
+English|Too Sweet|Too Sweet (song)|happy,romance|3|drinks-early,drive-solo|4|4|male|||tags=viral
+English|Sweater Weather|Sweater Weather|romance,nostalgic|3|drive-solo,gf-drive,bonfire|5|5|male|||tags=cult,viral
+English|Daylight|Daylight (David Kushner song)|longing,reflective|3|drive-solo,drinks-late|4|4|male|||tags=viral
+English|Kill Bill|Kill Bill (song)|heartbreak,party|3|drinks-late,drive-solo|4|4|female|||tags=viral
+English|Something Just Like This|Something Just Like This|happy,romance|4|drive-group,house-party|5|5|male|||tags=edm
+English|Closer|Closer (The Chainsmokers song)|romance,nostalgia|3|drive-group,drinks-early|5|5|duet|||tags=edm,chart
+English|Faded|Faded (Alan Walker song)|longing,pumped|4|drive-solo,gym|4|5|female|||tags=edm
+English|Titanium|Titanium (song)|pumped|4|gym,drive-solo,house-party|5|5|female|||tags=edm
+English|Lean On|Lean On (song)|party|4|house-party,drinks-peak|4|5|female|||tags=edm
+English|Golden|Golden (Huntrix song)|pumped,happy|4|drive-group,house-party,gym|5|5|female|||tags=viral,chart
+Telugu|Pushpa Pushpa|Pushpa 2: The Rule|pumped,party|5|drinks-peak,house-party,gym|4|5|male|Allu Arjun|
+Telugu|Kissik|Pushpa 2: The Rule|party|5|house-party,drinks-peak|4|5|female|Allu Arjun|Sreeleela

@@ -1,0 +1,112 @@
+0|nostalgia|3|parents,morning|2|3|female|Gemini Ganesan|Vyjayanthimala|
+1|family,longing|2|parents,sleep|4|4|duet|Sivaji Ganesan|Savitri|
+3|happy,nostalgia|3|parents,drive-group,morning|4|4|male|M. G. Ramachandran|Jayalalithaa|year=1965;md=Viswanathan–Ramamoorthy;director=B. R. Panthulu
+4|mass,reflective|3|parents,drive-group|4|5|male|M. G. Ramachandran|B. Saroja Devi|
+5|devotion,calm|2|parents,morning,temple|1|4|male|Sivaji Ganesan|Savitri|
+6|longing,nostalgia|2|parents,drive-solo,drinks-late|3|4|female|Sivaji Ganesan|B. Saroja Devi|
+7|reflective|2|parents,drinks-late,drive-solo|4|5|male|Gemini Ganesan|Devika|
+8|romance,happy|3|parents,gf-drive|3|4|duet|||
+9|romance|2|parents,gf-intimate,drive-solo|4|5|duet|M. G. Ramachandran|Jayalalithaa|
+11|romance|3|parents|3|3|duet|M. G. Ramachandran|B. Saroja Devi|lyricist=
+16|reflective|2|parents,drinks-late|4|4|male|Gemini Ganesan|Devika|
+20|longing,nostalgia|2|parents,drive-solo,train|4|4|female|Sivakumar|Sujatha|
+21|longing,calm|2|parents,morning,train|4|5|female||Sridevi|singers=S. Janaki;lyricist=Gangai Amaren;check=partial
+22|calm,happy|2|drive-solo,train,parents,morning|4|5|male|Sarath Babu|Shoba|
+23|romance,calm|2|parents,gf-intimate|3|4|male|Kamal Haasan|Srividya|
+24|romance|3|gf-drive,parents,drive-solo|4|5|duet|Kamal Haasan|Sridevi|
+25|romance,happy|3|parents,train,morning|4|4|duet|Sudhakar|Radhika|
+28|family,calm|1|sleep,parents,gf-intimate|4|5|male|Kamal Haasan|Sridevi|
+29|family,longing|2|parents,drinks-late,drive-solo|5|5|male|Kamal Haasan||
+30|happy,dance|4|drinks-peak,house-party,drive-group|5|5|male|Kamal Haasan||
+31|longing,heartbreak|2|drive-solo,drinks-late,rain,gf-missing|5|5|male|Mohan|Revathi|
+32|happy,romance|3|morning,gf-drive,drive-group|4|4|female|||
+33|romance,calm|2|gf-intimate,drive-solo,sleep|4|5|male|Kamal Haasan|Revathi|
+34|happy,reflective|2|parents,morning|3|4|female|Sivakumar|Suhasini|
+35|romance,calm|2|drive-solo,gf-intimate|5|5|male|Mohan|Poornima Jayaram|singers=S. P. Balasubrahmanyam;check=partial
+36|romance,night|2|rain,gf-intimate,drive-solo|4|5|duet|Kamal Haasan|Madhavi|
+37|romance,calm|2|gf-intimate,rain,morning|3|4|duet|||
+38|romance,longing|2|gf-intimate,drive-solo|3|5|duet|Karthik|Radha|
+39|romance,happy|3|drive-group,parents,bonfire|5|5|duet|Ramarajan|Kanaka|
+40|heartbreak|2|drinks-late,drive-solo|5|4|male|Shankar|Roopa|
+41|friends,happy,dance|4|drinks-peak,house-party,drive-group|5|5|male|Rajinikanth; Sathyaraj||
+43|longing,calm|2|rain,drive-solo,train,gf-missing|3|5|female|Rajinikanth|Sridevi|
+44|happy,romance|3|morning,drive-solo|4|5|female|||singers=S. P. Sailaja;check=partial
+47|reflective,happy|3|parents,drinks-late,drive-group|5|5|male|Rahman (actor)||
+48|longing,reflective|2|parents,drinks-late,drive-solo|4|5|duet|Sivaji Ganesan|Radha|
+49|romance,night|2|gf-intimate,drive-solo|4|5|duet|Mohan|Amala|
+51|heartbreak|2|drinks-late,drive-solo|4|3|male|Shankar|Roopa|
+52|longing|2|drive-solo,drinks-late,rain|4|4|male|Mohan||
+54|happy,family|3|parents,drive-group|4|4|male|Rajinikanth|Gautami|
+56|happy,calm|3|morning,drive-solo,train,parents|5|5|female||Madhoo|
+57|romance,calm|2|gf-intimate,rain,drive-solo|4|5|duet|Arvind Swamy|Madhoo|
+58|romance,longing|2|gf-drive,gf-missing,drive-solo|4|5|duet|Rajinikanth|Shobana|
+59|dance,happy|4|house-party,drinks-peak,drive-group|5|5|duet|Rajinikanth|Sonu Walia|
+60|dance,happy|4|house-party,drive-group,drinks-peak|4|5|duet|||
+61|dance|5|house-party,drinks-peak,drive-group,gym|5|5|duet|Prabhu Deva|Nagma|
+62|romance,happy|3|gf-drive,morning,parents|4|5|female|Arvind Swamy|Manisha Koirala|
+63|longing,romance|3|gf-missing,drive-solo,drinks-late,rain|5|5|duet|Arvind Swamy|Manisha Koirala|
+64|romance,happy|3|parents,gf-drive|3|3|duet|Kamal Haasan|Sukanya|lyricist=
+65|romance,night|2|gf-intimate,sleep,drive-solo|4|5|duet|Prabhu Deva|Kajol|
+66|mass,reflective|4|drive-group,gym,parents|5|5|male|Rajinikanth||
+67|happy,dance|4|house-party,drive-group|4|4|group|Rajinikanth|Meena|
+70|mass,happy|4|drive-group,parents,drinks-peak|5|5|male|Kamal Haasan||
+71|romance,longing|2|gf-intimate,drive-solo|4|5|female|Kamal Haasan|Revathi|
+74|romance|2|gf-drive,drive-solo|4|4|duet|Ajith Kumar|Devayani|
+75|romance,happy|3|gf-drive,drive-group|5|5|duet|Prabhu|Meenakshi Seshadri|
+76|dance,romance|3|house-party,gf-drive|3|4|female|Prashanth|Aishwarya Rai|lyricist=
+77|dance,happy|4|house-party,drinks-peak,parents|4|5|group|Rajinikanth|Soundarya|
+78|longing,nostalgia|3|drive-solo,bonfire|4|4|group|||
+80|romance,happy|3|gf-drive,house-party|3|4|duet|Mohanlal|Aishwarya Rai|lyricist=
+81|romance,happy|3|gf-drive,drive-group|4|4|male|Rahman (actor)|Vindhya|singers=Shankar Mahadevan;check=partial
+82|mass,happy|4|drive-group,parents|4|5|male|Rajinikanth||singers=S. P. Balasubrahmanyam;check=partial
+83|romance,dance|4|house-party,gf-drive,drive-group|4|4|group|Nagarjuna|Sushmita Sen|
+87|romance,night|2|gf-intimate,drive-solo|4|5|duet|R. Madhavan|Shalini|singers=Sadhana Sargam; Srinivas;check=partial
+88|happy,dance|4|house-party,drinks-peak,drive-group|4|5|duet|R. Madhavan|Shalini|
+89|romance,longing|2|gf-missing,drive-solo|4|5|duet|Dhanush|Sonia Agarwal|
+90|romance,calm|2|gf-intimate,rain,drive-solo|4|5|female|R. Madhavan|Reema Sen|
+91|nostalgia,friends|3|drinks-late,drive-group,bonfire|4|5|group|Ravi Krishna|Sonia Agarwal|
+92|reflective,mass|2|morning,drive-solo,parents|5|5|female|Cheran|Sneha|
+95|romance,longing|3|gf-drive,drive-solo,rain|5|5|male|Suriya|Sameera Reddy|lyricist=Thamarai
+96|romance,longing|3|drive-solo,gf-drive|4|5|duet|Suriya|Jyothika|
+97|romance|3|gf-drive,parents|4|4|duet|Rajinikanth|Shriya Saran|singers=Hariharan; Madhushree;check=partial
+98|dance|5|house-party,drinks-peak,gym,drive-group|5|5|duet|Vijay|Trisha|
+101|romance,longing|2|gf-intimate,drive-solo,train|4|5|duet|Jai|Swathi|
+102|romance,happy|4|gf-drive,drive-group|3|4|male|Vikram|Sadha|
+106|dance|5|house-party,drinks-peak,gym|5|5|duet|Dhanush|Chaya Singh|
+107|romance,happy|3|gf-drive,drive-solo,morning|4|5|male|Suriya|Asin|singers=Karthik;lyricist=Thamarai
+108|longing,romance|2|gf-missing,drive-solo,rain|3|5|duet|Silambarasan|Trisha|lyricist=Thamarai
+109|romance,happy|3|gf-drive,drive-group|4|5|group|Silambarasan|Trisha|lyricist=Thamarai
+110|romance|2|gf-drive,train,drive-solo|3|3|duet|Vidharth|Amala Paul|
+112|romance|3|gf-drive|3|3|duet|||
+113|longing,romance|2|drive-solo,gf-missing,train|4|5|female|Gautham Karthik|Thulasi Nair|year=2013;md=A. R. Rahman;director=Mani Ratnam
+114|dance,happy|4|house-party,drive-group,drinks-peak|5|5|duet|Vijay|Samantha Ruth Prabhu|
+115|romance,longing|2|gf-intimate,drive-solo|4|5|duet|Vikram|Amy Jackson|
+116|mass|5|gym,bike,drive-group|4|5|male|Rajinikanth||lyricist=
+117|romance,happy|3|gf-drive,drive-group|4|4|duet|Sivakarthikeyan|Keerthy Suresh|
+118|dance|5|house-party,drinks-peak,drive-group|5|5|duet|Dhanush|Sai Pallavi|
+119|reflective,calm|2|drive-solo,train,bike|4|5|male|Vijay Sethupathi||
+120|longing,romance|2|gf-missing,drive-solo,drinks-late|4|5|duet|Vijay Sethupathi|Trisha|
+121|mass,dance|5|gym,drive-group,drinks-peak|4|5|male|Rajinikanth||
+122|romance|3|gf-drive,drive-solo|3|4|group|Vijay Sethupathi|Varalaxmi Sarathkumar|
+123|mass,happy|4|drive-group,parents,gym|5|5|group|Vijay||
+124|romance,happy|3|gf-drive,drive-solo|4|5|duet|Vijay Sethupathi|Nayanthara|
+125|happy,dance|4|drive-group,house-party|4|5|male|Yogi Babu|Nayanthara|
+126|dance|5|house-party,drinks-peak|5|4|group|Dhanush||
+127|dance,mass|5|house-party,drinks-peak,gym|4|5|male|Ajith Kumar||singers=Anirudh Ravichander; Badshah;check=partial
+128|dance,mass|5|house-party,drinks-peak,gym,drive-group|4|5|male|Vijay||
+129|dance|5|house-party,drinks-peak,gym|4|5|duet|Vijay|Pooja Hegde|year=2022;md=Anirudh Ravichander;director=Nelson Dilipkumar
+130|romance|3|gf-drive,drive-solo,morning|4|4|male|Suriya|Aparna Balamurali|
+131|romance,happy|3|gf-drive,drive-group|4|5|female|Suriya|Aparna Balamurali|
+132|dance,happy|4|house-party,drive-group|5|5|duet|Sivakarthikeyan|Priyanka Arul Mohan|
+133|dance,mass|4|drinks-peak,house-party|4|4|male|Kamal Haasan||
+134|happy,nostalgia|3|drive-group,morning,drive-solo|3|5|group|Karthi||
+135|dance|5|house-party,drinks-peak|4|5|female|Rajinikanth|Tamannaah Bhatia|year=2023;md=Anirudh Ravichander;director=Nelson Dilipkumar
+136|mass|5|gym,bike,drive-group|4|5|male|Rajinikanth||year=2023;md=Anirudh Ravichander;director=Nelson Dilipkumar
+137|mass,dance|5|drinks-peak,house-party,gym|4|5|group|Vijay||
+138|mass,dance|5|gym,house-party|3|4|male|Ajith Kumar||
+139|dance,happy|4|house-party,drive-group|5|5|duet|Vijay|Rashmika Mandanna|
+140|romance|3|gf-drive,gf-intimate,drive-solo|4|5|duet|Sivakarthikeyan|Sai Pallavi|
+141|dance|4|house-party,drive-group|3|3|male|Ajith Kumar||
+146|romance,calm|2|gf-intimate,drive-solo,rain|3|4|female||Amala Paul|
+148|happy,reflective|3|drive-group,morning|4|5|male|Vijay||singers=Vijay; Anirudh Ravichander;lyricist=Arunraja Kamaraj;check=partial
+154|nostalgia,longing|2|drinks-late,drive-solo|4|4|male|Kishen Das|Meetha Raghunath|

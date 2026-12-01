@@ -1,0 +1,176 @@
+# lang|title|wiki page|moods|energy|scenes|sing|familiar|vocal|hero|heroine|overrides
+# fix|row id|wiki page|title on page|overrides
+fix|kan-pona-pokkile-panam-padaithavan|Panam Padaithavan|Kan Pona Pokkile
+fix|chinna-veeda-ottran|Ottran|Chinna Veeda
+fix|saroja-saman-nikalo-chennai-600028|Chennai 600028|Saroja Saman Nikalo
+fix|sambo-siva-sambo-naadodigal|Naadodigal|Sambo Siva Sambo
+fix|asku-laska-nanban|Nanban (2012 film)|Asku Laska
+fix|muddabanthi-puvvulo-mutyala-muggu|Mutyala Muggu|Muddabanthi
+fix|vevela-gopemmala-sagara-sangamam|Sagara Sangamam|Vevela Gopemmala
+fix|jamu-rathiri-jabilamma-kshana-kshanam|Kshana Kshanam|Jamu Rathiri
+fix|bommani-geesthe-bommarillu|Bommarillu|Bommani Geesthe
+fix|adhento-gaani-vunnapaatuga-jersey|Jersey (2019 film)|Adhento Gaani
+fix|o-sainaba-amrutham|Amrutham (2004 film)|O Sainaba
+fix|sneha-thumbi-december|December (2005 film)|Sneha Thumbi
+fix|payye-veeshum-kaatil-anandam|Anandam (2016 film)|Payye Veeshum
+fix|aaraaro-aariraro-thovalappookkal|Thovalappookkal|Aaraaro
+fix|oru-chirikandal-ponmudipuzhayorathu|Ponmudipuzhayorathu|Oru Chirikandal
+fix|appangalembadum-ustad-hotel|Ustad Hotel|Appangalembadum
+fix|parudeesa-bheeshma-parvam|Bheeshma Parvam|Parudeesa
+fix|tum-na-jaane-kis-jahan-mein-kho-gaye-sazaa|Sazaa (1951 film)|Tum Na Jaane
+fix|shiva-tandava-stotram-baahubali-film-version-baa|Baahubali: The Beginning|Shiva Sivaya
+fix|spirit-of-chennai-tamil|Spirit of Chennai|Spirit of Chennai
+Arabic|Zidini Ishqan|Kadim Al Sahir|romance,longing|2|drive-solo,gf-intimate,drinks-late|3|4|male|||group=arabic;singers=Kadim Al Sahir;md=Kadim Al Sahir;lyricist=Nizar Qabbani;year=1996;album=none;check=partial;note=Lyrics by Nizar Qabbani and video filmed in 1996, per the artist page.
+Arabic|Ana Wa Laila|Kadim Al Sahir|longing,heartbreak|2|drinks-late,drive-solo|3|4|male|||group=arabic;singers=Kadim Al Sahir;md=Kadim Al Sahir;year=1997;film=Ana Wa Laila;check=partial;note=Title track of the 1997 Rotana album listed on the artist page.
+Arabic|Hal Endak Shak|Kadim Al Sahir|romance|2|gf-intimate,drive-solo|2|3|male|||group=arabic;singers=Kadim Al Sahir;md=Kadim Al Sahir;lyricist=Nizar Qabbani;album=none;check=partial;note=Lyrics by Nizar Qabbani per the artist page.
+Instrumental|West Meets East|West Meets East|calm,focus|2|focus,morning,meditation|1|3|none|||group=instrumental;singers=Ravi Shankar, Yehudi Menuhin;md=Ravi Shankar;genre=Hindustani and Western duets;check=partial;note=Won the 1967 Grammy for Best Chamber Music Performance.
+Instrumental|Concerto for Sitar and Orchestra|Ravi Shankar|calm,focus|2|focus,meditation|1|2|none|||group=instrumental;singers=Ravi Shankar, London Symphony Orchestra;md=Ravi Shankar;year=1971;album=none;check=partial;note=Performed with the London Symphony Orchestra under Andre Previn, per the artist page.
+Instrumental|Planet Drum|Planet Drum|happy,focus|4|gym,drive-solo,focus|1|3|none|||group=instrumental;singers=Mickey Hart, Zakir Hussain;md=Mickey Hart;year=1991;check=partial;note=Won the 1992 Grammy for Best World Music Album.
+Instrumental|Pashto|Zakir Hussain (musician)|calm,focus|3|focus,drive-solo,train|1|3|none|||group=instrumental;singers=Bela Fleck, Zakir Hussain, Edgar Meyer, Rakesh Chaurasia;year=2023;album=none;check=partial;note=Won Best Global Music Performance at the 2024 Grammys.
+Instrumental|Shakti|Shakti with John McLaughlin|focus,happy|4|focus,drive-solo|1|2|none|||group=instrumental;singers=John McLaughlin, Zakir Hussain, L. Shankar;year=1975;check=partial
+Tamil|Kuruvi Kodanja|Pushpavanam Kuppusamy|happy,nostalgia|3|drive-group,parents,bonfire|4|3|duet|||singers=Pushpavanam Kuppusamy, Swarnalatha;md=Ilaiyaraaja;film=Azhagi;year=2002;genre=folk;check=verified;note=From the singer's film-song table.
+Tamil|Manasirukka Manasirukka|Pushpavanam Kuppusamy|happy,nostalgia|3|drive-group,parents|4|3|duet|||singers=Pushpavanam Kuppusamy, Swarnalatha;md=Ilaiyaraaja;film=Karisakattu Poove;year=2000;genre=folk;check=verified;note=From the singer's film-song table.
+Tamil|Singam Pola|Dhool (film)|mass,dance|4|drive-group,house-party,gym|4|4|female|Vikram||genre=folk;track=Singam Pola
+Tamil|Nalam Thana|Thillana Mohanambal|nostalgia,longing|2|parents,morning|3|5|female|Sivaji Ganesan|Padmini|track=Nalanthana;genre=nadaswaram film song
+Tamil|Ennai Konjam Maatri|Kaakha Kaakha|romance|3|gf-drive,drive-solo|4|5|male|Suriya|Jyothika
+Tamil|Oru Naalil|Pudhupettai|reflective,longing|2|drinks-late,drive-solo|4|4|male|Dhanush|
+Tamil|Suttum Vizhi Sudare|Ghajini (2005 film)|romance,calm|2|gf-intimate,drive-solo|4|5|duet|Suriya|Asin
+Tamil|Unakkenna Venum Sollu|Yennai Arindhaal|family,calm|2|sleep,parents,drive-solo|4|5|male|Ajith Kumar|
+Tamil|Ava Enna Enna|Vaaranam Aayiram|heartbreak,longing|3|drinks-late,drive-solo|5|5|male|Suriya|
+Tamil|Yethi Yethi|Vaaranam Aayiram|happy,friends|4|drive-group,house-party,bike|4|4|male|Suriya|
+Tamil|Mundhinam Paarthene|Vaaranam Aayiram|romance|3|gf-drive,drive-solo,train|5|5|male|Suriya|Sameera Reddy
+Tamil|Thuli Thuli|Paiyaa|romance,happy|3|gf-drive,drive-solo,rain|4|5|duet|Karthi|Tamannaah Bhatia
+Tamil|Adada Mazhaida|Paiyaa|happy,dance|4|rain,drive-group,house-party|5|5|duet|Karthi|Tamannaah Bhatia
+Tamil|En Kadhal Solla|Paiyaa|longing,romance|2|drive-solo,gf-missing,night|4|5|male|Karthi|Tamannaah Bhatia
+Tamil|Poongatrile|Uyire (1998 film)|longing,night|2|drive-solo,gf-missing,drinks-late|4|5|duet|Shah Rukh Khan|Manisha Koirala
+Tamil|Kadhal Rojave|Roja (film)|longing|2|gf-missing,drive-solo,drinks-late|4|5|duet|Arvind Swamy|Madhoo
+Tamil|Nila Kaigirathu|Indira (film)|longing,calm|2|rain,drive-solo,train|3|4|female||
+Tamil|Megham Karukatha|Thiruchitrambalam|romance,happy|3|gf-drive,drive-solo|4|5|male|Dhanush|Nithya Menen
+Tamil|Thaai Kizhavi|Thiruchitrambalam|dance,friends|4|house-party,drinks-peak,drive-group|5|5|male|Dhanush|
+Tamil|Ennai Thalatta Varuvala|Kadhalukku Mariyadhai|longing,romance|2|gf-missing,drive-solo,drinks-late|5|5|male|Vijay|Shalini
+Tamil|Ennavale Adi Ennavale|Kaadhalan|romance,longing|2|gf-drive,drive-solo|5|5|male|Prabhu Deva|Nagma
+Tamil|Pettai Rap|Kaadhalan|dance,happy|4|house-party,drive-group|4|5|group|Prabhu Deva|
+Tamil|Vaadi Pulla Vaadi|Meesaya Murukku|dance,happy|4|house-party,drive-group,drinks-peak|5|5|male|Hiphop Tamizha Adhi|
+Tamil|Vaa Vaathi|Vaathi (film)|romance,calm|2|gf-intimate,drive-solo,train|4|5|female|Dhanush|Samyuktha
+Tamil|Unna Nenachu|Psycho (2020 film)|longing,calm|2|gf-missing,drive-solo,sleep|4|5|male|Udhayanidhi Stalin|
+Tamil|Naan Pizhai|Kaathuvaakula Rendu Kaadhal|romance,calm|2|gf-intimate,drive-solo|4|5|duet|Vijay Sethupathi|Nayanthara
+Tamil|Two Two Two|Kaathuvaakula Rendu Kaadhal|dance,happy|4|house-party,drive-group|4|4|duet|Vijay Sethupathi|
+Tamil|Jalabulajangu|Don (2022 film)|dance,happy|4|house-party,drive-group,drinks-peak|4|5|male|Sivakarthikeyan|
+Tamil|Kannazhaga|3 (2012 Tamil film)|romance|2|gf-intimate,drive-solo|4|5|duet|Dhanush|Shruti Haasan
+Tamil|Po Nee Po|3 (2012 Tamil film)|heartbreak|3|drinks-late,drive-solo|4|5|male|Dhanush|
+Tamil|Why This Kolaveri Di|3 (2012 Tamil film)|heartbreak,happy|4|drinks-peak,drinks-late,drive-group|5|5|male|Dhanush||oneoff=viral;why=Released online before the film and went viral worldwide in 2011.
+Tamil|Nee Kavithaigala|Maragatha Naanayam|romance|2|gf-drive,drive-solo|4|4|male|Aadhi|Nikki Galrani
+Tamil|Ennadi Maayavi Nee|Vada Chennai|romance|3|gf-drive,drive-solo|4|5|male|Dhanush|Aishwarya Rajesh
+Tamil|Kaatrin Mozhi|Mozhi (film)|calm,reflective|2|drive-solo,train,rain|4|5|male|Prithviraj Sukumaran|Jyothika
+Tamil|Mun Andhi|7aum Arivu|romance|3|gf-drive,drive-solo|4|5|duet|Suriya|Shruti Haasan
+Tamil|Yellae Lama|7aum Arivu|romance,happy|3|gf-drive,drive-group|4|4|group|Suriya|Shruti Haasan
+Tamil|Ennamo Yedho|Ko (film)|romance|3|gf-drive,drive-solo|4|5|duet|Jiiva|Karthika Nair
+Tamil|Aga Naga|Ponniyin Selvan: II|romance,calm|2|gf-intimate,drive-solo,night|3|5|female|Karthi|Trisha
+Tamil|Usure Pogudhey|Raavanan (film)|longing,romance|3|drive-solo,gf-missing,drinks-late|4|5|male|Vikram|Aishwarya Rai
+Tamil|Kalvare|Raavanan (film)|romance,calm|2|gf-intimate,night|3|4|female|Vikram|Aishwarya Rai
+Tamil|Moongil Thottam|Kadal (film)|romance,calm|2|gf-intimate,drive-solo,train|4|5|duet|Gautham Karthik|Thulasi Nair
+Tamil|Adiye|Kadal (film)|romance,happy|3|gf-drive,drive-group|4|5|male|Gautham Karthik|Thulasi Nair
+Tamil|Kadhal Sadugudu|Alaipayuthey|romance,happy|3|gf-drive,drive-group|5|5|male|R. Madhavan|Shalini
+Tamil|Oru Deivam Thantha Poovae|Kannathil Muthamittal|family,calm|2|parents,sleep,drive-solo|4|5|duet||
+Tamil|Vellai Pookal|Kannathil Muthamittal|reflective,calm|2|morning,drive-solo,train|4|5|male||
+Tamil|Unnai Kaanadhu Naan|Vishwaroopam|romance,calm|2|gf-intimate,parents|3|4|duet|Kamal Haasan|
+Tamil|Mental Manadhil|O Kadhal Kanmani|romance,happy|3|gf-drive,drive-solo|4|5|duet|Dulquer Salmaan|Nithya Menen
+Tamil|Malargal Kaettaen|O Kadhal Kanmani|calm,romance|2|gf-intimate,morning|3|4|female||Nithya Menen
+Tamil|Ilamai Thirumbudhe|Petta (film)|romance,nostalgia|3|gf-drive,parents|4|5|male|Rajinikanth|Simran
+Tamil|Thendral Vanthu Theendum Bothu|Avatharam (1995 film)|romance,calm|2|gf-intimate,drive-solo,rain|4|5|duet|Nassar|Revathi
+Tamil|Rasathi Unna|Vaidehi Kaathirunthal|longing,night|2|drive-solo,drinks-late,gf-missing|5|5|male|Vijayakanth|
+Tamil|Kaathirundhu Kaathirundhu|Vaidehi Kaathirunthal|longing,heartbreak|2|drinks-late,drive-solo|5|5|male|Vijayakanth|
+Tamil|Azhagu Malar Aada|Vaidehi Kaathirunthal|longing|2|drive-solo,drinks-late|3|4|female||Revathi
+Tamil|Vellai Pura Ondru|Pudhu Kavithai|romance,calm|2|gf-intimate,drive-solo|4|4|duet|Rajinikanth|Jyothi
+Tamil|Senorita|Johnny (1980 film)|romance,happy|3|gf-drive,drive-solo|4|5|male|Rajinikanth|Sridevi
+Tamil|Ninnukori Varnam|Agni Natchathiram|romance,happy|3|gf-drive,drive-group|4|5|female|Karthik|Amala
+Tamil|Raja Rajathi|Agni Natchathiram|dance|4|house-party,drinks-peak,drive-group|4|5|male|Prabhu|
+Tamil|Thoongatha Vizhigal Rendu|Agni Natchathiram|romance,night|2|gf-intimate,night,drive-solo|4|5|duet|Prabhu|Amala
+Tamil|Mazhai Varudhu|Raja Kaiya Vacha|romance,happy|3|rain,gf-drive|4|4|duet|Prabhu|Gautami
+Tamil|Sundari Neeyum|Michael Madana Kama Rajan|romance,happy|3|gf-drive,parents|4|5|duet|Kamal Haasan|Urvashi
+Telugu|Butta Bomma|Ala Vaikunthapurramuloo|romance,happy|3|gf-drive,drive-group,house-party|5|5|male|Allu Arjun|Pooja Hegde
+Telugu|Ramuloo Ramulaa|Ala Vaikunthapurramuloo|dance|5|house-party,drinks-peak,drive-group|5|5|duet|Allu Arjun|Pooja Hegde
+Telugu|Inkem Inkem Inkem Kaavaale|Geetha Govindam|romance|3|gf-drive,drive-solo|5|5|male|Vijay Deverakonda|Rashmika Mandanna
+Telugu|Vachindamma|Geetha Govindam|romance,family|3|gf-drive,parents|4|5|male|Vijay Deverakonda|Rashmika Mandanna
+Telugu|Naatu Naatu|RRR (film)|dance,friends|5|house-party,drinks-peak,drive-group,gym|5|5|duet|N. T. Rama Rao Jr.; Ram Charan|
+Telugu|Nee Kannu Neeli Samudram|Uppena|romance|2|gf-drive,drive-solo|4|5|male|Panja Vaisshnav Tej|Krithi Shetty
+Telugu|Srivalli|Pushpa: The Rise|romance|3|gf-drive,drive-solo,drive-group|5|5|male|Allu Arjun|Rashmika Mandanna
+Telugu|Emai Poyave|Padi Padi Leche Manasu|heartbreak|2|drinks-late,drive-solo|4|4|male|Sharwanand|Sai Pallavi
+Telugu|Pillaa Raa|RX 100|longing,heartbreak|3|drinks-late,drive-solo|5|5|male|Kartikeya Gummakonda|Payal Rajput
+Telugu|Undiporaadhey|Husharu|heartbreak,longing|2|drinks-late,drive-solo|4|4|male|||oneoff=obscure-film;why=The song is far better known than the 2018 film.
+Telugu|Choosi Chudangane|Chalo (2018 film)|romance|3|gf-drive,drive-solo|4|5|male|Naga Shaurya|Rashmika Mandanna
+Telugu|Vellipomaakey|Saahasam Swaasaga Saagipo|longing,romance|2|gf-missing,drive-solo,night|4|4|male|Naga Chaitanya|Manjima Mohan
+Telugu|Mellaga Tellarindoi|Shatamanam Bhavati|family,happy|3|parents,morning|4|4|male|Sharwanand|Anupama Parameswaran
+Telugu|Saranga Dariya|Love Story (2021 film)|dance,happy|4|house-party,drive-group,parents|5|5|female||Sai Pallavi
+Telugu|Ee Raathale|Radhe Shyam|romance,calm|2|gf-intimate,drive-solo,night|3|4|duet|Prabhas|Pooja Hegde
+Telugu|Dhoom Dhaam Dhosthaan|Dasara (film)|dance,friends|5|house-party,drinks-peak|5|4|group|Nani|
+Telugu|Chuttamalle|Devara: Part 1|romance|3|gf-drive,gf-intimate|4|5|female|N. T. Rama Rao Jr.|Janhvi Kapoor
+Telugu|Kalaavathi|Sarkaru Vaari Paata|romance,happy|3|gf-drive,drive-group|5|5|male|Mahesh Babu|Keerthy Suresh
+Telugu|Neeli Neeli Aakasam|30 Rojullo Preminchadam Ela|romance|2|gf-drive,drive-solo|5|5|duet|Pradeep Machiraju|Amritha Aiyer
+Telugu|Samayama|Hi Nanna|romance,calm|2|gf-intimate,drive-solo|4|4|male|Nani|Mrunal Thakur
+Telugu|Ammadi|Hi Nanna|romance,family|2|gf-intimate,parents|4|4|duet|Nani|Mrunal Thakur
+Telugu|Nuvve Nuvve|Nuvve Nuvve|romance,longing|2|gf-missing,drive-solo|4|4|male|Tarun|Shriya Saran
+Telugu|Cheppave Chirugaali|Okkadu|romance|3|gf-drive,drive-solo|4|5|male|Mahesh Babu|Bhumika Chawla
+Malayalam|Jeevamshamayi|Theevandi|romance|3|gf-drive,drive-solo,train|5|5|duet|Tovino Thomas|Samyuktha
+Malayalam|Kudukku|Love Action Drama|dance,happy|4|house-party,drive-group|5|5|male|Nivin Pauly|Nayanthara
+Malayalam|Uyiril Thodum|Kumbalangi Nights|romance,calm|2|gf-intimate,drive-solo,beach|4|5|duet|Shane Nigam|Anna Ben
+Malayalam|Cherathukal|Kumbalangi Nights|longing,calm|2|drive-solo,beach,train|4|5|female|||
+Malayalam|Darshana|Hridayam (film)|romance|3|gf-drive,drive-solo|5|5|male|Pranav Mohanlal|Darshana Rajendran
+Malayalam|Onakka Munthiri|Hridayam (film)|romance,calm|2|gf-intimate,drive-solo|4|4|female|Pranav Mohanlal|Kalyani Priyadarshan
+Malayalam|Pavizha Mazha|Athiran|romance,calm|2|gf-intimate,rain,drive-solo|4|5|male|Fahadh Faasil|Sai Pallavi
+Malayalam|Kalippu|Premam|mass,friends|4|drive-group,drinks-peak,bike|4|4|male|Nivin Pauly|
+Malayalam|Aluva Puzhayude|Premam|romance|2|gf-drive,drive-solo,rain|5|5|male|Nivin Pauly|Anupama Parameswaran
+Malayalam|Ente Khalbile|Classmates (2006 film)|romance,nostalgia|2|gf-intimate,drinks-late,bonfire|5|5|male|Prithviraj Sukumaran|Kavya Madhavan
+Malayalam|Mukkathe Penne|Ennu Ninte Moideen|romance|2|gf-drive,drive-solo|4|5|male|Prithviraj Sukumaran|Parvathy Thiruvothu
+Malayalam|Kaathirunnu Kaathirunnu|Ennu Ninte Moideen|longing|2|gf-missing,drive-solo,rain|4|5|female|Prithviraj Sukumaran|Parvathy Thiruvothu
+Malayalam|Pinneyum Pinneyum|Krishnagudiyil Oru Pranayakalathu|longing,romance|2|gf-missing,drive-solo,night|5|5|male|Jayaram|Manju Warrier
+Malayalam|Etho Nidrathan|Ayal Kathayezhuthukayanu|romance,calm|2|gf-intimate,drive-solo|4|5|male|Mohanlal|Nandini
+Malayalam|Thumbi Vaa|Olangal|calm,nostalgia|2|morning,train,drive-solo|4|5|female|||
+Malayalam|Pramadavanam|His Highness Abdullah|calm,longing|2|drive-solo,drinks-late,parents|4|5|male|Mohanlal|
+Malayalam|Aayiram Paadasarangal|Nadhi (1969 film)|romance,nostalgia|2|parents,drive-solo|4|5|male|Prem Nazir|
+Malayalam|Manasa Maine Varu|Chemmeen (1965 film)|longing,heartbreak|2|drinks-late,drive-solo,parents|4|5|male|Madhu|Sheela
+Malayalam|Kadali Chenkadali|Nellu (1974 film)|longing,calm|2|parents,train,morning|3|4|female|||
+Malayalam|Chakravarthini|Chembarathi (1972 film)|romance,nostalgia|2|parents,drive-solo|4|5|male|||
+Malayalam|Swargaputhri Navarathri|Nizhalattam|romance,nostalgia|2|parents,drive-solo|4|4|male|||
+Malayalam|Kaathil Thenmazhayayi|Thumboli Kadappuram|romance|2|gf-intimate,beach|4|4|male|Mammootty|
+Malayalam|Manavalan Thug|Thallumaala|dance,mass|5|house-party,drinks-peak,drive-group|4|5|male|Tovino Thomas|
+Hindi|Pehla Nasha|Jo Jeeta Wohi Sikandar|romance,nostalgia|2|gf-drive,drive-solo|5|5|duet|Aamir Khan|Ayesha Jhulka
+Hindi|Tujhe Dekha To|Dilwale Dulhania Le Jayenge|romance|2|gf-drive,gf-intimate,parents|5|5|duet|Shah Rukh Khan|Kajol
+Hindi|Kal Ho Naa Ho|Kal Ho Naa Ho|reflective,longing|2|drinks-late,drive-solo,bonfire|5|5|male|Shah Rukh Khan|
+Hindi|Tum Se Hi|Jab We Met|romance|2|gf-drive,drive-solo|5|5|male|Shahid Kapoor|Kareena Kapoor
+Hindi|Ilahi|Yeh Jawaani Hai Deewani|happy,friends|3|drive-group,bike,bonfire|5|5|male|Ranbir Kapoor|
+Hindi|Badtameez Dil|Yeh Jawaani Hai Deewani|dance|4|house-party,drinks-peak|5|5|male|Ranbir Kapoor|Deepika Padukone
+Hindi|Zinda|Bhaag Milkha Bhaag|mass|5|gym,bike|3|4|male|Farhan Akhtar|
+Hindi|Chak De India|Chak De! India|mass|5|gym,drive-group|5|5|male|Shah Rukh Khan|
+Hindi|London Thumakda|Queen (2014 film)|dance,happy|4|house-party,drinks-peak|5|5|group||Kangana Ranaut
+Hindi|Gallan Goodiyaan|Dil Dhadakne Do|dance,friends|4|house-party,drinks-peak,drive-group|5|5|group|Ranveer Singh|Priyanka Chopra
+Hindi|Kesariya|Brahmastra: Part One – Shiva|romance|3|gf-drive,drive-solo|5|5|male|Ranbir Kapoor|Alia Bhatt
+Hindi|Agar Tum Saath Ho|Tamasha (2015 film)|heartbreak|2|drinks-late,drive-solo|5|5|duet|Ranbir Kapoor|Deepika Padukone
+Hindi|Phir Le Aya Dil|Barfi!|longing|2|drive-solo,drinks-late,gf-missing|4|4|male|Ranbir Kapoor|Ileana D'Cruz
+Hindi|Kabhi Kabhi Aditi|Jaane Tu... Ya Jaane Na|happy,friends|3|drive-group,bonfire|5|5|male|Imran Khan|Genelia D'Souza
+Hindi|Lag Jaa Gale|Woh Kaun Thi?|longing,romance|2|gf-intimate,parents,night|4|5|female||Sadhana
+Hindi|Mere Sapno Ki Rani|Aradhana (1969 film)|romance,happy|3|gf-drive,parents,drive-group|5|5|male|Rajesh Khanna|Sharmila Tagore
+Hindi|Ek Ladki Ko Dekha|1942: A Love Story|romance|2|gf-drive,drive-solo|5|5|male|Anil Kapoor|Manisha Koirala
+Hindi|Kuch Kuch Hota Hai|Kuch Kuch Hota Hai|romance|2|gf-drive,parents|5|5|duet|Shah Rukh Khan|Kajol
+Hindi|Chaiyya Chaiyya|Dil Se..|dance,happy|4|drive-group,house-party,train|5|5|male|Shah Rukh Khan|Malaika Arora
+Hindi|Senorita|Zindagi Na Milegi Dobara|happy,friends|4|drive-group,bonfire,house-party|5|5|male|Hrithik Roshan; Farhan Akhtar; Abhay Deol|Katrina Kaif
+Hindi|Apna Time Aayega|Gully Boy|mass|4|gym,bike,drive-group|4|5|male|Ranveer Singh|
+Hindi|Tere Bina|Guru (2007 film)|romance|2|gf-intimate,drive-solo|4|4|duet|Abhishek Bachchan|Aishwarya Rai
+Hindi|Ae Dil Hai Mushkil|Ae Dil Hai Mushkil|heartbreak|3|drinks-late,drive-solo|5|5|male|Ranbir Kapoor|Anushka Sharma
+Hindi|Zara Sa|Jannat (film)|longing,romance|2|drive-solo,gf-missing|5|5|male|Emraan Hashmi|Sonal Chauhan
+Hindi|Dil Diyan Gallan|Tiger Zinda Hai|romance|2|gf-intimate,gf-drive|5|5|male|Salman Khan|Katrina Kaif
+English|Perfect|Perfect (Ed Sheeran song)|romance|2|gf-intimate,gf-drive|5|5|male|||album=none
+English|Shallow|Shallow (Lady Gaga and Bradley Cooper song)|romance,longing|3|gf-drive,drinks-late,drive-solo|5|5|duet|||album=none
+English|Thinking Out Loud|Thinking Out Loud|romance|2|gf-intimate,gf-drive|5|5|male|||album=none
+English|Let Her Go|Let Her Go|heartbreak,longing|2|drinks-late,drive-solo,bonfire|5|5|male|||album=none
+English|Hey Jude|Hey Jude|nostalgia,happy|3|bonfire,drive-group,drinks-late|5|5|male|||album=none
+English|Stand by Me|Stand by Me (Ben E. King song)|romance,nostalgia|2|bonfire,gf-drive,drive-solo|5|5|male|||album=none
+English|Yellow|Yellow (Coldplay song)|romance,longing|3|drive-solo,gf-drive,bonfire|5|5|male|||album=none
+English|Viva la Vida|Viva la Vida|mass,happy|4|drive-group,house-party|5|5|male|||album=none
+English|Counting Stars|Counting Stars|happy|4|drive-group,house-party|5|5|male|||album=none
+English|Photograph|Photograph (Ed Sheeran song)|nostalgia,longing|2|drive-solo,gf-missing,bonfire|5|5|male|||album=none
+English|Uptown Funk|Uptown Funk|dance,happy|5|house-party,drinks-peak,gym|4|5|male|||album=none
+English|Dancing Queen|Dancing Queen|dance,happy|4|house-party,drinks-peak|5|5|group|||album=none
+English|Sweet Child o' Mine|Sweet Child o' Mine|happy,mass|4|drive-group,bike,drinks-peak|4|5|male|||album=none
+English|Summer of '69|Summer of '69|nostalgia,friends|4|drive-group,bonfire,drinks-peak|5|5|male|||album=none
+English|Someone You Loved|Someone You Loved|heartbreak|2|drinks-late,drive-solo|5|5|male|||album=none

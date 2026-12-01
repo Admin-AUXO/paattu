@@ -1,0 +1,5954 @@
+[
+ {
+  "title": "Zidini Ishqan",
+  "title_native": null,
+  "lang": "Arabic",
+  "group": "arabic",
+  "film": null,
+  "year": 1996,
+  "apple": null,
+  "ms": null,
+  "singers": "Kadim Al Sahir",
+  "md": "Kadim Al Sahir",
+  "lyricist": "Nizar Qabbani",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "gf-intimate",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kadim_Al_Sahir",
+  "src2": null,
+  "check": "partial",
+  "notes": "Lyrics by Nizar Qabbani and video filmed in 1996, per the artist page."
+ },
+ {
+  "title": "Ana Wa Laila",
+  "title_native": null,
+  "lang": "Arabic",
+  "group": "arabic",
+  "film": "Ana Wa Laila",
+  "year": 1997,
+  "apple": null,
+  "ms": null,
+  "singers": "Kadim Al Sahir",
+  "md": "Kadim Al Sahir",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing",
+   "heartbreak"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kadim_Al_Sahir",
+  "src2": null,
+  "check": "partial",
+  "notes": "Title track of the 1997 Rotana album listed on the artist page."
+ },
+ {
+  "title": "Hal Endak Shak",
+  "title_native": null,
+  "lang": "Arabic",
+  "group": "arabic",
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": "Kadim Al Sahir",
+  "md": "Kadim Al Sahir",
+  "lyricist": "Nizar Qabbani",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo"
+  ],
+  "sing": 2,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kadim_Al_Sahir",
+  "src2": null,
+  "check": "partial",
+  "notes": "Lyrics by Nizar Qabbani per the artist page."
+ },
+ {
+  "title": "West Meets East",
+  "title_native": null,
+  "lang": "Instrumental",
+  "group": "instrumental",
+  "film": "West Meets East",
+  "year": 1967,
+  "apple": null,
+  "ms": null,
+  "singers": "Ravi Shankar, Yehudi Menuhin",
+  "md": "Ravi Shankar",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm",
+   "focus"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "morning",
+   "meditation"
+  ],
+  "sing": 1,
+  "familiar": 3,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": "Hindustani and Western duets",
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/West_Meets_East",
+  "src2": null,
+  "check": "partial",
+  "notes": "Won the 1967 Grammy for Best Chamber Music Performance."
+ },
+ {
+  "title": "Concerto for Sitar and Orchestra",
+  "title_native": null,
+  "lang": "Instrumental",
+  "group": "instrumental",
+  "film": null,
+  "year": 1971,
+  "apple": null,
+  "ms": null,
+  "singers": "Ravi Shankar, London Symphony Orchestra",
+  "md": "Ravi Shankar",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm",
+   "focus"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "meditation"
+  ],
+  "sing": 1,
+  "familiar": 2,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+  "src2": null,
+  "check": "partial",
+  "notes": "Performed with the London Symphony Orchestra under Andre Previn, per the artist page."
+ },
+ {
+  "title": "Planet Drum",
+  "title_native": null,
+  "lang": "Instrumental",
+  "group": "instrumental",
+  "film": "Planet Drum",
+  "year": 1991,
+  "apple": null,
+  "ms": null,
+  "singers": "Mickey Hart, Zakir Hussain",
+  "md": "Mickey Hart",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "focus"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gym",
+   "drive-solo",
+   "focus"
+  ],
+  "sing": 1,
+  "familiar": 3,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Planet_Drum",
+  "src2": null,
+  "check": "partial",
+  "notes": "Won the 1992 Grammy for Best World Music Album."
+ },
+ {
+  "title": "Pashto",
+  "title_native": null,
+  "lang": "Instrumental",
+  "group": "instrumental",
+  "film": null,
+  "year": 2023,
+  "apple": null,
+  "ms": null,
+  "singers": "Bela Fleck, Zakir Hussain, Edgar Meyer, Rakesh Chaurasia",
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm",
+   "focus"
+  ],
+  "energy": 3,
+  "scenes": [
+   "focus",
+   "drive-solo",
+   "train"
+  ],
+  "sing": 1,
+  "familiar": 3,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Zakir_Hussain_(musician)",
+  "src2": null,
+  "check": "partial",
+  "notes": "Won Best Global Music Performance at the 2024 Grammys."
+ },
+ {
+  "title": "Shakti",
+  "title_native": null,
+  "lang": "Instrumental",
+  "group": "instrumental",
+  "film": "Shakti (Shakti album)",
+  "year": 1975,
+  "apple": null,
+  "ms": null,
+  "singers": "John McLaughlin, Zakir Hussain, L. Shankar",
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "focus",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "focus",
+   "drive-solo"
+  ],
+  "sing": 1,
+  "familiar": 2,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Shakti_(Shakti_album)",
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "Kuruvi Kodanja",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Azhagi",
+  "year": 2002,
+  "apple": null,
+  "ms": null,
+  "singers": "Pushpavanam Kuppusamy, Swarnalatha",
+  "md": "Ilaiyaraaja",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "nostalgia"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "parents",
+   "bonfire"
+  ],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": "folk",
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Pushpavanam_Kuppusamy",
+  "src2": null,
+  "check": "verified",
+  "notes": "From the singer's film-song table."
+ },
+ {
+  "title": "Manasirukka Manasirukka",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Karisakattu Poove",
+  "year": 2000,
+  "apple": null,
+  "ms": null,
+  "singers": "Pushpavanam Kuppusamy, Swarnalatha",
+  "md": "Ilaiyaraaja",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "nostalgia"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "parents"
+  ],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": "folk",
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Pushpavanam_Kuppusamy",
+  "src2": null,
+  "check": "verified",
+  "notes": "From the singer's film-song table."
+ },
+ {
+  "title": "Nalam Thana",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Thillana Mohanambal",
+  "year": 1968,
+  "apple": null,
+  "ms": null,
+  "singers": "P. Susheela",
+  "md": "K. V. Mahadevan",
+  "lyricist": null,
+  "hero": [
+   "Sivaji Ganesan"
+  ],
+  "heroine": [
+   "Padmini"
+  ],
+  "director": "A. P. Nagarajan",
+  "moods": [
+   "nostalgia",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "parents",
+   "morning"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": "nadaswaram film song",
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Thillana_Mohanambal",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ennai Konjam Maatri",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Kaakha Kaakha",
+  "year": 2003,
+  "apple": null,
+  "ms": null,
+  "singers": "Timmy, Tippu, Pop Shalini",
+  "md": "Harris Jayaraj",
+  "lyricist": null,
+  "hero": [
+   "Suriya"
+  ],
+  "heroine": [
+   "Jyothika"
+  ],
+  "director": "Gautham Vasudev Menon",
+  "moods": [
+   "romance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kaakha_Kaakha",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Oru Naalil",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Pudhupettai",
+  "year": 2006,
+  "apple": null,
+  "ms": null,
+  "singers": "Yuvan Shankar Raja",
+  "md": "Yuvan Shankar Raja",
+  "lyricist": null,
+  "hero": [
+   "Dhanush"
+  ],
+  "heroine": null,
+  "director": "Selvaraghavan",
+  "moods": [
+   "reflective",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Pudhupettai",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Suttum Vizhi Sudare",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Ghajini",
+  "year": 2005,
+  "apple": null,
+  "ms": null,
+  "singers": "Sriram Parthasarathy, Bombay Jayashree",
+  "md": "Harris Jayaraj",
+  "lyricist": "Na. Muthukumar",
+  "hero": [
+   "Suriya"
+  ],
+  "heroine": [
+   "Asin"
+  ],
+  "director": "A. R. Murugadoss",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ghajini_(2005_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Unakkenna Venum Sollu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Yennai Arindhaal",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Benny Dayal, Mahathi",
+  "md": "Harris Jayaraj",
+  "lyricist": "Thamarai",
+  "hero": [
+   "Ajith Kumar"
+  ],
+  "heroine": null,
+  "director": "Gautham Vasudev Menon",
+  "moods": [
+   "family",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "sleep",
+   "parents",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Yennai_Arindhaal_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Yennai_Arindhaal",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ava Enna Enna",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vaaranam Aayiram",
+  "year": 2008,
+  "apple": null,
+  "ms": null,
+  "singers": "Karthik, V. V. Prasanna",
+  "md": "Harris Jayaraj",
+  "lyricist": "Thamarai, except where noted",
+  "hero": [
+   "Suriya"
+  ],
+  "heroine": null,
+  "director": "Gautham Vasudev Menon",
+  "moods": [
+   "heartbreak",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vaaranam_Aayiram_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Vaaranam_Aayiram",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Yethi Yethi",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vaaranam Aayiram",
+  "year": 2008,
+  "apple": null,
+  "ms": null,
+  "singers": "Naresh Iyer, Benny Dayal, Solar Sai",
+  "md": "Harris Jayaraj",
+  "lyricist": "Thamarai, except where noted",
+  "hero": [
+   "Suriya"
+  ],
+  "heroine": null,
+  "director": "Gautham Vasudev Menon",
+  "moods": [
+   "happy",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party",
+   "bike"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vaaranam_Aayiram_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Vaaranam_Aayiram",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Mundhinam Paarthene",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vaaranam Aayiram",
+  "year": 2008,
+  "apple": null,
+  "ms": null,
+  "singers": "Naresh Iyer, Krish, Prashanthini",
+  "md": "Harris Jayaraj",
+  "lyricist": "Thamarai, except where noted",
+  "hero": [
+   "Suriya"
+  ],
+  "heroine": [
+   "Sameera Reddy"
+  ],
+  "director": "Gautham Vasudev Menon",
+  "moods": [
+   "romance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo",
+   "train"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vaaranam_Aayiram_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Vaaranam_Aayiram",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Thuli Thuli",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Paiyaa",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Haricharan, Tanvi Shah(Humming)",
+  "md": "Yuvan Shankar Raja",
+  "lyricist": "Na. Muthukumar",
+  "hero": [
+   "Karthi"
+  ],
+  "heroine": [
+   "Tamannaah Bhatia"
+  ],
+  "director": "N. Lingusamy",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Paiyaa_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Paiyaa",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Adada Mazhaida",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Paiyaa",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Rahul Nambiar, Saindhavi",
+  "md": "Yuvan Shankar Raja",
+  "lyricist": "Na. Muthukumar",
+  "hero": [
+   "Karthi"
+  ],
+  "heroine": [
+   "Tamannaah Bhatia"
+  ],
+  "director": "N. Lingusamy",
+  "moods": [
+   "happy",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "rain",
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Paiyaa_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Paiyaa",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "En Kadhal Solla",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Paiyaa",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Yuvan Shankar Raja",
+  "md": "Yuvan Shankar Raja",
+  "lyricist": "Na. Muthukumar",
+  "hero": [
+   "Karthi"
+  ],
+  "heroine": [
+   "Tamannaah Bhatia"
+  ],
+  "director": "N. Lingusamy",
+  "moods": [
+   "longing",
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "gf-missing",
+   "night"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Paiyaa_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Paiyaa",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kadhal Rojave",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Roja",
+  "year": 1992,
+  "apple": null,
+  "ms": null,
+  "singers": "S. P. Balasubrahmanyam, Sujatha Mohan",
+  "md": "A. R. Rahman",
+  "lyricist": "Vairamuthu",
+  "hero": [
+   "Arvind Swamy"
+  ],
+  "heroine": [
+   "Madhoo"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-missing",
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Roja_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Roja_(film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Nila Kaigirathu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Indira",
+  "year": 1995,
+  "apple": "https://music.apple.com/in/album/nila-kaaigiradhu/1836708564?i=1836708663",
+  "ms": 253910,
+  "singers": [
+   "Hariharan"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "rain",
+   "drive-solo",
+   "train"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/nila-kaaigiradhu/1836708564?i=1836708663",
+  "src2": "https://en.wikipedia.org/wiki/Indira",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Indira)."
+ },
+ {
+  "title": "Megham Karukatha",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Thiruchitrambalam",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Dhanush",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Dhanush",
+  "hero": [
+   "Dhanush"
+  ],
+  "heroine": [
+   "Nithya Menen"
+  ],
+  "director": "Mithran R. Jawahar",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Thiruchitrambalam_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Thiruchitrambalam",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ennai Thalatta Varuvala",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Kadhalukku Mariyadhai",
+  "year": 1997,
+  "apple": null,
+  "ms": null,
+  "singers": "Hariharan, Bhavatharini",
+  "md": "Ilaiyaraaja",
+  "lyricist": null,
+  "hero": [
+   "Vijay"
+  ],
+  "heroine": [
+   "Shalini"
+  ],
+  "director": "Fazil",
+  "moods": [
+   "longing",
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-missing",
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kadhalukku_Mariyadhai",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ennavale Adi Ennavale",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Kaadhalan",
+  "year": 1994,
+  "apple": null,
+  "ms": null,
+  "singers": "Unni Krishnan, Sujatha Mohan",
+  "md": "A. R. Rahman",
+  "lyricist": "Vairamuthu",
+  "hero": [
+   "Prabhu Deva"
+  ],
+  "heroine": [
+   "Nagma"
+  ],
+  "director": "Shankar",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kaadhalan_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Kaadhalan",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Pettai Rap",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Kaadhalan",
+  "year": 1994,
+  "apple": null,
+  "ms": null,
+  "singers": "Suresh Peters, Theni Kunjarammal, Shahul Hameed",
+  "md": "A. R. Rahman",
+  "lyricist": "Vairamuthu, S. Shankar",
+  "hero": [
+   "Prabhu Deva"
+  ],
+  "heroine": null,
+  "director": "Shankar",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kaadhalan_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Kaadhalan",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Vaadi Pulla Vaadi",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Meesaya Murukku",
+  "year": 2017,
+  "apple": null,
+  "ms": null,
+  "singers": "Hiphop Tamizha",
+  "md": "Hiphop Tamizha",
+  "lyricist": "Hiphop Tamizha",
+  "hero": [
+   "Hiphop Tamizha Adhi"
+  ],
+  "heroine": null,
+  "director": "Hiphop Tamizha",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Meesaya_Murukku",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Unna Nenachu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Psycho",
+  "year": 2020,
+  "apple": null,
+  "ms": null,
+  "singers": "Sid Sriram",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Kabilan",
+  "hero": [
+   "Udhayanidhi Stalin"
+  ],
+  "heroine": null,
+  "director": "Mysskin",
+  "moods": [
+   "longing",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-missing",
+   "drive-solo",
+   "sleep"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Psycho_(2020_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Naan Pizhai",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Kaathuvaakula Rendu Kaadhal",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Ravi G, Shashaa Tirupati",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Vignesh Shivan",
+  "hero": [
+   "Vijay Sethupathi"
+  ],
+  "heroine": [
+   "Nayanthara"
+  ],
+  "director": "Vignesh Shivan",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kaathuvaakula_Rendu_Kaadhal",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Two Two Two",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Kaathuvaakula Rendu Kaadhal",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Anirudh Ravichander, Sunidhi Chauhan, Sanjana Kalmanje",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Vignesh Shivan",
+  "hero": [
+   "Vijay Sethupathi"
+  ],
+  "heroine": null,
+  "director": "Vignesh Shivan",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kaathuvaakula_Rendu_Kaadhal",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Jalabulajangu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Don",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Anirudh Ravichander",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Rokesh",
+  "hero": [
+   "Sivakarthikeyan"
+  ],
+  "heroine": null,
+  "director": "Cibi Chakaravarthi",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Don_(2022_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kannazhaga",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "3",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Dhanush, Shruti Haasan",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Dhanush, except \"Idhazhin Oram\" was written by Aishwarya Dhanush",
+  "hero": [
+   "Dhanush"
+  ],
+  "heroine": [
+   "Shruti Haasan"
+  ],
+  "director": "Aishwarya Rajinikanth",
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/3_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/3_(2012_Indian_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Po Nee Po",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "3",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Mohit Chauhan, Anirudh Ravichander",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Dhanush, except \"Idhazhin Oram\" was written by Aishwarya Dhanush",
+  "hero": [
+   "Dhanush"
+  ],
+  "heroine": null,
+  "director": "Aishwarya Rajinikanth",
+  "moods": [
+   "heartbreak"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/3_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/3_(2012_Indian_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Why This Kolaveri Di",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "3",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Dhanush",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Dhanush, except \"Idhazhin Oram\" was written by Aishwarya Dhanush",
+  "hero": [
+   "Dhanush"
+  ],
+  "heroine": null,
+  "director": "Aishwarya Rajinikanth",
+  "moods": [
+   "heartbreak",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drinks-peak",
+   "drinks-late",
+   "drive-group"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": "viral",
+  "oneoff_reason": "Released online before the film and went viral worldwide in 2011.",
+  "tags": [],
+  "why": "Released online before the film and went viral worldwide in 2011.",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/3_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/3_(2012_Indian_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ennadi Maayavi Nee",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vada Chennai",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Sid Sriram",
+  "md": "Santhosh Narayanan",
+  "lyricist": "Vivek",
+  "hero": [
+   "Dhanush"
+  ],
+  "heroine": [
+   "Aishwarya Rajesh"
+  ],
+  "director": "Vetrimaaran",
+  "moods": [
+   "romance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vada_Chennai_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Vada_Chennai",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kaatrin Mozhi",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Mozhi",
+  "year": 2007,
+  "apple": null,
+  "ms": null,
+  "singers": "Balram",
+  "md": "Vidyasagar",
+  "lyricist": null,
+  "hero": [
+   "Prithviraj Sukumaran"
+  ],
+  "heroine": [
+   "Jyothika"
+  ],
+  "director": "Radha Mohan",
+  "moods": [
+   "calm",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "train",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Mozhi_(film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Mun Andhi",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "7 Aum Arivu",
+  "year": 2011,
+  "apple": null,
+  "ms": null,
+  "singers": "Karthik, Megha",
+  "md": "Harris Jayaraj",
+  "lyricist": "Na. Muthukumar",
+  "hero": [
+   "Suriya"
+  ],
+  "heroine": [
+   "Shruti Haasan"
+  ],
+  "director": "A. R. Murugadoss",
+  "moods": [
+   "romance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/7_Aum_Arivu_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/7_Aum_Arivu",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Yellae Lama",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "7 Aum Arivu",
+  "year": 2011,
+  "apple": null,
+  "ms": null,
+  "singers": "Vijay Prakash, Karthik, Shalini, Shruti Haasan",
+  "md": "Harris Jayaraj",
+  "lyricist": "Na. Muthukumar",
+  "hero": [
+   "Suriya"
+  ],
+  "heroine": [
+   "Shruti Haasan"
+  ],
+  "director": "A. R. Murugadoss",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/7_Aum_Arivu_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/7_Aum_Arivu",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Aga Naga",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Ponniyin Selvan: II",
+  "year": 2023,
+  "apple": null,
+  "ms": null,
+  "singers": "Shakthisree Gopalan",
+  "md": "A. R. Rahman",
+  "lyricist": "Ilango Krishnan",
+  "hero": [
+   "Karthi"
+  ],
+  "heroine": [
+   "Trisha"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo",
+   "night"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ponniyin_Selvan%3A_II_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Ponniyin_Selvan%3A_II",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Usure Pogudhey",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Raavanan",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Karthik, Mohammad Irfan Ali",
+  "md": "A. R. Rahman",
+  "lyricist": "Vairamuthu",
+  "hero": [
+   "Vikram"
+  ],
+  "heroine": [
+   "Aishwarya Rai"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "longing",
+   "romance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "gf-missing",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Raavanan_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Raavanan_(2010_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kalvare",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Raavanan",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Shreya Ghoshal",
+  "md": "A. R. Rahman",
+  "lyricist": "Vairamuthu",
+  "hero": [
+   "Vikram"
+  ],
+  "heroine": [
+   "Aishwarya Rai"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "night"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Raavanan_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Raavanan_(2010_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Moongil Thottam",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Kadal",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": "Abhay Jodhpurkar, Harini",
+  "md": null,
+  "lyricist": "Vairamuthu",
+  "hero": [
+   "Gautham Karthik"
+  ],
+  "heroine": [
+   "Thulasi Nair"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo",
+   "train"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kadal_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Kadal",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Adiye",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Kadal",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": "Sid Sriram, Maria Roe Vincent <small>(Jazz Vocals)</small>",
+  "md": null,
+  "lyricist": "Madhan Karky",
+  "hero": [
+   "Gautham Karthik"
+  ],
+  "heroine": [
+   "Thulasi Nair"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kadal_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Kadal",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kadhal Sadugudu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Alaipayuthey",
+  "year": 2000,
+  "apple": null,
+  "ms": null,
+  "singers": "S. P. B. Charan, Naveen",
+  "md": "A. R. Rahman",
+  "lyricist": null,
+  "hero": [
+   "R. Madhavan"
+  ],
+  "heroine": [
+   "Shalini"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-group"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Alaipayuthey_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Alaipayuthey",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Oru Deivam Thantha Poovae",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Kannathil Muthamittal",
+  "year": 2002,
+  "apple": null,
+  "ms": null,
+  "singers": "P. Jayachandran, Chinmayi",
+  "md": "A. R. Rahman",
+  "lyricist": "Vairamuthu. The track \"Signore Signore\" features Sinhalese lyrics penned by B. H. Abdul Hameed.",
+  "hero": null,
+  "heroine": null,
+  "director": "Mani Ratnam",
+  "moods": [
+   "family",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "parents",
+   "sleep",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kannathil_Muthamittal",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Vellai Pookal",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Kannathil Muthamittal",
+  "year": 2002,
+  "apple": null,
+  "ms": null,
+  "singers": "A. R. Rahman",
+  "md": "A. R. Rahman",
+  "lyricist": "Vairamuthu. The track \"Signore Signore\" features Sinhalese lyrics penned by B. H. Abdul Hameed.",
+  "hero": null,
+  "heroine": null,
+  "director": "Mani Ratnam",
+  "moods": [
+   "reflective",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "drive-solo",
+   "train"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kannathil_Muthamittal",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Unnai Kaanadhu Naan",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vishwaroopam",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Kamal Haasan & Shankar Mahadevan",
+  "md": "Shankar–Ehsaan–Loy",
+  "lyricist": "Kamal Haasan",
+  "hero": [
+   "Kamal Haasan"
+  ],
+  "heroine": null,
+  "director": "Kamal Haasan",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "parents"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vishwaroopam_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Vishwaroopam",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Mental Manadhil",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "O Kadhal Kanmani",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "A. R. Rahman, Aalaap Raju, Jonita Gandhi",
+  "md": ", A. R. Rahman",
+  "lyricist": "A. R. Rahman, Mani Ratnam",
+  "hero": [
+   "Dulquer Salmaan"
+  ],
+  "heroine": [
+   "Nithya Menen"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/O_Kadhal_Kanmani_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/O_Kadhal_Kanmani",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Malargal Kaettaen",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "O Kadhal Kanmani",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "K. S. Chithra, A. R. Rahman",
+  "md": ", A. R. Rahman",
+  "lyricist": "Vairamuthu",
+  "hero": null,
+  "heroine": [
+   "Nithya Menen"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "calm",
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "morning"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/O_Kadhal_Kanmani_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/O_Kadhal_Kanmani",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ilamai Thirumbudhe",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Petta",
+  "year": 2019,
+  "apple": null,
+  "ms": null,
+  "singers": "Anirudh Ravichander",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Dhanush",
+  "hero": [
+   "Rajinikanth"
+  ],
+  "heroine": [
+   "Simran"
+  ],
+  "director": "Karthik Subbaraj",
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "parents"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Petta_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Petta_(film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Thendral Vanthu Theendum Bothu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Avatharam",
+  "year": 1995,
+  "apple": null,
+  "ms": null,
+  "singers": "Ilaiyaraaja, S. Janaki, Ganesh Manivannan",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Vaali, except where noted",
+  "hero": [
+   "Nassar"
+  ],
+  "heroine": [
+   "Revathi"
+  ],
+  "director": "Nassar",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Avatharam_(1995_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Rasathi Unna",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vaidehi Kathirunthal",
+  "year": 1984,
+  "apple": null,
+  "ms": null,
+  "singers": "P. Jayachandran",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Vaali",
+  "hero": [
+   "Vijayakanth"
+  ],
+  "heroine": null,
+  "director": "R. Sundarrajan",
+  "moods": [
+   "longing",
+   "night"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "drinks-late",
+   "gf-missing"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vaidehi_Kathirunthal",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kaathirundhu Kaathirundhu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vaidehi Kathirunthal",
+  "year": 1984,
+  "apple": null,
+  "ms": null,
+  "singers": "P. Jayachandran",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Vaali",
+  "hero": [
+   "Vijayakanth"
+  ],
+  "heroine": null,
+  "director": "R. Sundarrajan",
+  "moods": [
+   "longing",
+   "heartbreak"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vaidehi_Kathirunthal",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Azhagu Malar Aada",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vaidehi Kathirunthal",
+  "year": 1984,
+  "apple": null,
+  "ms": null,
+  "singers": "S. Janaki, T. S. Raghavendra",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Vaali",
+  "hero": null,
+  "heroine": [
+   "Revathi"
+  ],
+  "director": "R. Sundarrajan",
+  "moods": [
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vaidehi_Kathirunthal",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Senorita",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Johnny",
+  "year": 1980,
+  "apple": null,
+  "ms": null,
+  "singers": "S. P. Balasubrahmanyam",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Gangai Amaran",
+  "hero": [
+   "Rajinikanth"
+  ],
+  "heroine": [
+   "Sridevi"
+  ],
+  "director": "Mahendran",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Johnny_(1980_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ninnukori Varnam",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Agni Natchathiram",
+  "year": 1988,
+  "apple": null,
+  "ms": null,
+  "singers": "K. S. Chithra",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Vaalee",
+  "hero": [
+   "Karthik"
+  ],
+  "heroine": [
+   "Amala"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Agni_Natchathiram_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Agni_Natchathiram",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Raja Rajathi",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Agni Natchathiram",
+  "year": 1988,
+  "apple": null,
+  "ms": null,
+  "singers": "Ilaiyaraaja",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Vaalee",
+  "hero": [
+   "Prabhu"
+  ],
+  "heroine": null,
+  "director": "Mani Ratnam",
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Agni_Natchathiram_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Agni_Natchathiram",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Thoongatha Vizhigal Rendu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Agni Natchathiram",
+  "year": 1988,
+  "apple": null,
+  "ms": null,
+  "singers": "K. J. Yesudas, S. Janaki",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Vaalee",
+  "hero": [
+   "Prabhu"
+  ],
+  "heroine": [
+   "Amala"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "romance",
+   "night"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "night",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Agni_Natchathiram_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Agni_Natchathiram",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Mazhai Varudhu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Raja Kaiya Vacha",
+  "year": 1990,
+  "apple": null,
+  "ms": null,
+  "singers": "K. S. Chithra, K. J. Yesudas",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Pulamaipithan",
+  "hero": [
+   "Prabhu"
+  ],
+  "heroine": [
+   "Gautami"
+  ],
+  "director": "Suresh Krissna",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "rain",
+   "gf-drive"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Raja_Kaiya_Vacha",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Sundari Neeyum",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Michael Madana Kama Rajan",
+  "year": 1990,
+  "apple": null,
+  "ms": null,
+  "singers": "Kamal Haasan, S. Janaki",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Panchu Arunachalam, Poovachal Khader",
+  "hero": [
+   "Kamal Haasan"
+  ],
+  "heroine": [
+   "Urvashi"
+  ],
+  "director": "Singeetham Srinivasa Rao",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "parents"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Michael_Madana_Kama_Rajan",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Butta Bomma",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Ala Vaikunthapurramuloo",
+  "year": 2020,
+  "apple": null,
+  "ms": null,
+  "singers": "Armaan Malik",
+  "md": "Thaman S",
+  "lyricist": "Ramajogayya Sastry",
+  "hero": [
+   "Allu Arjun"
+  ],
+  "heroine": [
+   "Pooja Hegde"
+  ],
+  "director": "Trivikram Srinivas",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ramuloo Ramulaa",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Ala Vaikunthapurramuloo",
+  "year": 2020,
+  "apple": null,
+  "ms": null,
+  "singers": "Anurag Kulkarni, Mangli Satyavati",
+  "md": "Thaman S",
+  "lyricist": "Kasarla Shyam",
+  "hero": [
+   "Allu Arjun"
+  ],
+  "heroine": [
+   "Pooja Hegde"
+  ],
+  "director": "Trivikram Srinivas",
+  "moods": [
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "drive-group"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Inkem Inkem Inkem Kaavaale",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Geetha Govindam",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Sid Sriram",
+  "md": "Gopi Sundar",
+  "lyricist": "Ananta Sriram",
+  "hero": [
+   "Vijay Deverakonda"
+  ],
+  "heroine": [
+   "Rashmika Mandanna"
+  ],
+  "director": "Parasuram",
+  "moods": [
+   "romance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Geetha_Govindam",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Vachindamma",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Geetha Govindam",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Sid Sriram",
+  "md": "Gopi Sundar",
+  "lyricist": "Sri Mani",
+  "hero": [
+   "Vijay Deverakonda"
+  ],
+  "heroine": [
+   "Rashmika Mandanna"
+  ],
+  "director": "Parasuram",
+  "moods": [
+   "romance",
+   "family"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "parents"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Geetha_Govindam",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Naatu Naatu",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "RRR",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Rahul Sipligunj, Kaala Bhairava",
+  "md": "M. M. Keeravani",
+  "lyricist": "Chandrabose",
+  "hero": [
+   "N. T. Rama Rao Jr.",
+   "Ram Charan"
+  ],
+  "heroine": null,
+  "director": "S. S. Rajamouli",
+  "moods": [
+   "dance",
+   "friends"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "drive-group",
+   "gym"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/RRR_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/RRR",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Nee Kannu Neeli Samudram",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Uppena",
+  "year": 2021,
+  "apple": null,
+  "ms": null,
+  "singers": "Javed Ali, Sreekanth Chandra",
+  "md": "Devi Sri Prasad",
+  "lyricist": "Sri Mani, Raqueeb Alam",
+  "hero": [
+   "Panja Vaisshnav Tej"
+  ],
+  "heroine": [
+   "Krithi Shetty"
+  ],
+  "director": "Buchi Babu Sana",
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Uppena_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Uppena",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Srivalli",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Pushpa: The Rise",
+  "year": 2021,
+  "apple": null,
+  "ms": null,
+  "singers": "Sid Sriram",
+  "md": "Devi Sri Prasad",
+  "lyricist": "Chandrabose",
+  "hero": [
+   "Allu Arjun"
+  ],
+  "heroine": [
+   "Rashmika Mandanna"
+  ],
+  "director": "Sukumar",
+  "moods": [
+   "romance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo",
+   "drive-group"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Pushpa%3A_The_Rise_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Pushpa%3A_The_Rise",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Emai Poyave",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Padi Padi Leche Manasu",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Sid Sriram",
+  "md": "Vishal Chandrasekhar",
+  "lyricist": "Krishna Kanth",
+  "hero": [
+   "Sharwanand"
+  ],
+  "heroine": [
+   "Sai Pallavi"
+  ],
+  "director": "Hanu Raghavapudi",
+  "moods": [
+   "heartbreak"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Padi_Padi_Leche_Manasu",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Pillaa Raa",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "RX100",
+  "year": 2018,
+  "apple": "https://music.apple.com/in/album/pillaa-raa/1775916441?i=1775916446",
+  "ms": 235299,
+  "singers": [
+   "Anurag Kulkarni",
+   "Chaitan Bharadwaj",
+   "Chaitanya Prasad"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Kartikeya Gummakonda"
+  ],
+  "heroine": [
+   "Payal Rajput"
+  ],
+  "director": null,
+  "moods": [
+   "longing",
+   "heartbreak"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/pillaa-raa/1775916441?i=1775916446",
+  "src2": "https://en.wikipedia.org/wiki/RX100",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Rx 100)."
+ },
+ {
+  "title": "Undiporaadhey",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Husharu",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Sid Sriram",
+  "md": "Radhan",
+  "lyricist": "Kittu Vissapragada",
+  "hero": null,
+  "heroine": null,
+  "director": "Sree Harsha Konuganti",
+  "moods": [
+   "heartbreak",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": "obscure-film",
+  "oneoff_reason": "The song is far better known than the 2018 film.",
+  "tags": [],
+  "why": "The song is far better known than the 2018 film.",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Husharu",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Mellaga Tellarindoi",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Sathamanam Bhavati",
+  "year": 2017,
+  "apple": null,
+  "ms": null,
+  "singers": "Anurag Kulkarni, Ramya Behara, Mohana Bhogaraju",
+  "md": "Mickey J. Meyer",
+  "lyricist": "Sri Mani",
+  "hero": [
+   "Sharwanand"
+  ],
+  "heroine": [
+   "Anupama Parameswaran"
+  ],
+  "director": "Satish Vegesna",
+  "moods": [
+   "family",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "parents",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Sathamanam_Bhavati",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Saranga Dariya",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Love Story",
+  "year": 2021,
+  "apple": null,
+  "ms": null,
+  "singers": "Mangli",
+  "md": "Pawan Ch",
+  "lyricist": "Suddala Ashok Teja",
+  "hero": null,
+  "heroine": [
+   "Sai Pallavi"
+  ],
+  "director": "Sekhar Kammula",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group",
+   "parents"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Love_Story_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Love_Story_(2021_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ee Raathale",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Radhe Shyam",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Yuvan Shankar Raja, Harini Ivaturi",
+  "md": "Justin Prabhakaran",
+  "lyricist": "Krishna Kanth",
+  "hero": [
+   "Prabhas"
+  ],
+  "heroine": [
+   "Pooja Hegde"
+  ],
+  "director": "Radha Krishna Kumar",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo",
+   "night"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Radhe_Shyam_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Radhe_Shyam",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Dhoom Dhaam Dhosthaan",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Dasara",
+  "year": 2023,
+  "apple": null,
+  "ms": null,
+  "singers": "Rahul Sipligunj, Gotte Kanakavva, Gannora Dasa Laxmi, Palamuru Jangireddy, Narsanna",
+  "md": "Santhosh Narayanan",
+  "lyricist": "Kasarla Shyam",
+  "hero": [
+   "Nani"
+  ],
+  "heroine": null,
+  "director": "Srikanth Odela",
+  "moods": [
+   "dance",
+   "friends"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Dasara_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Dasara_(film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Chuttamalle",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Devara: Part 1",
+  "year": 2024,
+  "apple": null,
+  "ms": null,
+  "singers": "Shilpa Rao",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Ramajogayya Sastry.",
+  "hero": [
+   "N. T. Rama Rao Jr."
+  ],
+  "heroine": [
+   "Janhvi Kapoor"
+  ],
+  "director": "Koratala Siva",
+  "moods": [
+   "romance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "gf-intimate"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Devara%3A_Part_1_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Devara%3A_Part_1",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kalaavathi",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Sarkaru Vaari Paata",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Sid Sriram",
+  "md": "Thaman S",
+  "lyricist": "Ananta Sriram",
+  "hero": [
+   "Mahesh Babu"
+  ],
+  "heroine": [
+   "Keerthy Suresh"
+  ],
+  "director": "Parasuram",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-group"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Sarkaru_Vaari_Paata",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Neeli Neeli Aakasam",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "30 Rojullo Preminchadam Ela",
+  "year": 2021,
+  "apple": null,
+  "ms": null,
+  "singers": "Sid Sriram, Sunitha Upadrashta",
+  "md": "Anup Rubens",
+  "lyricist": "Chandrabose",
+  "hero": [
+   "Pradeep Machiraju"
+  ],
+  "heroine": [
+   "Amritha Aiyer"
+  ],
+  "director": "Dhulipudi Phani Pradeep (Munna)",
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/30_Rojullo_Preminchadam_Ela",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Samayama",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Hi Nanna",
+  "year": 2023,
+  "apple": null,
+  "ms": null,
+  "singers": "Anurag Kulkarni, Sithara Krishnakumar",
+  "md": "Hesham Abdul Wahab",
+  "lyricist": "Anantha Sriram",
+  "hero": [
+   "Nani"
+  ],
+  "heroine": [
+   "Mrunal Thakur"
+  ],
+  "director": "Shouryuv",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Hi_Nanna_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Hi_Nanna",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ammadi",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Hi Nanna",
+  "year": 2023,
+  "apple": null,
+  "ms": null,
+  "singers": "Kaala Bhairava, Shakthisree Gopalan",
+  "md": "Hesham Abdul Wahab",
+  "lyricist": "Krishna Kanth",
+  "hero": [
+   "Nani"
+  ],
+  "heroine": [
+   "Mrunal Thakur"
+  ],
+  "director": "Shouryuv",
+  "moods": [
+   "romance",
+   "family"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "parents"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Hi_Nanna_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Hi_Nanna",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Nuvve Nuvve",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Nuvve.. Nuvve...",
+  "year": 2002,
+  "apple": null,
+  "ms": null,
+  "singers": "Koti",
+  "md": "Koti",
+  "lyricist": "Trivikram Srinivas",
+  "hero": [
+   "Tarun"
+  ],
+  "heroine": [
+   "Shriya Saran"
+  ],
+  "director": "Trivikram Srinivas",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-missing",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Nuvve.._Nuvve...",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Cheppave Chirugaali",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Okkadu",
+  "year": 2003,
+  "apple": null,
+  "ms": null,
+  "singers": "Udit Narayan, Sujatha",
+  "md": "Mani Sharma",
+  "lyricist": null,
+  "hero": [
+   "Mahesh Babu"
+  ],
+  "heroine": [
+   "Bhumika Chawla"
+  ],
+  "director": "Gunasekhar",
+  "moods": [
+   "romance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Okkadu",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Jeevamshamayi",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Theevandi",
+  "year": 2018,
+  "apple": "https://music.apple.com/in/album/jeevamshamayi/1436286879?i=1436286880",
+  "ms": 323180,
+  "singers": [
+   "K. S. Harisankar",
+   "Shreya Ghoshal"
+  ],
+  "md": "Kailas Menon",
+  "lyricist": null,
+  "hero": [
+   "Tovino Thomas"
+  ],
+  "heroine": [
+   "Samyuktha"
+  ],
+  "director": "Fellini T. P.",
+  "moods": [
+   "romance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo",
+   "train"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/jeevamshamayi/1436286879?i=1436286880",
+  "src2": "https://en.wikipedia.org/wiki/Theevandi",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Theevandi)."
+ },
+ {
+  "title": "Kudukku",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Love Action Drama",
+  "year": 2019,
+  "apple": null,
+  "ms": null,
+  "singers": "Vineeth Sreenivasan",
+  "md": "Shaan Rahman",
+  "lyricist": "Manu Manjith",
+  "hero": [
+   "Nivin Pauly"
+  ],
+  "heroine": [
+   "Nayanthara"
+  ],
+  "director": "Dhyan Sreenivasan",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Love_Action_Drama",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Uyiril Thodum",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Kumbalangi Nights",
+  "year": 2019,
+  "apple": null,
+  "ms": null,
+  "singers": "Sooraj Santhosh, Anne Amie",
+  "md": "Sushin Shyam",
+  "lyricist": "Anwar Ali",
+  "hero": [
+   "Shane Nigam"
+  ],
+  "heroine": [
+   "Anna Ben"
+  ],
+  "director": "Madhu C. Narayanan",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo",
+   "beach"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kumbalangi_Nights_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Kumbalangi_Nights",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Cherathukal",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Kumbalangi Nights",
+  "year": 2019,
+  "apple": null,
+  "ms": null,
+  "singers": "Sushin Shyam, Sithara Krishnakumar",
+  "md": "Sushin Shyam",
+  "lyricist": "Anwar Ali",
+  "hero": null,
+  "heroine": null,
+  "director": "Madhu C. Narayanan",
+  "moods": [
+   "longing",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "beach",
+   "train"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kumbalangi_Nights_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Kumbalangi_Nights",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Darshana",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Hridayam",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Hesham Abdul Wahab, Darshana Rajendran",
+  "md": "Hesham Abdul Wahab",
+  "lyricist": "Arun Alat",
+  "hero": [
+   "Pranav Mohanlal"
+  ],
+  "heroine": [
+   "Darshana Rajendran"
+  ],
+  "director": "Vineeth Sreenivasan",
+  "moods": [
+   "romance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Hridayam_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Hridayam_(film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Onakka Munthiri",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Hridayam",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Divya Vineeth, Vineeth Sreenivasan",
+  "md": "Hesham Abdul Wahab",
+  "lyricist": "Vineeth Sreenivasan",
+  "hero": [
+   "Pranav Mohanlal"
+  ],
+  "heroine": [
+   "Kalyani Priyadarshan"
+  ],
+  "director": "Vineeth Sreenivasan",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Hridayam_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Hridayam_(film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Pavizha Mazha",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Athiran",
+  "year": 2019,
+  "apple": null,
+  "ms": null,
+  "singers": "K. S. Harisankar",
+  "md": ", P S Jayhari",
+  "lyricist": "Vinayak Sasikumar",
+  "hero": [
+   "Fahadh Faasil"
+  ],
+  "heroine": [
+   "Sai Pallavi"
+  ],
+  "director": "Vivek",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "rain",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Athiran",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kalippu",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Premam",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Murali Gopy, Shabareesh Varma",
+  "md": "Rajesh Murugesan",
+  "lyricist": "Shabareesh Varma, except \"Rockaankuthu\" by Pradeep Paalar",
+  "hero": [
+   "Nivin Pauly"
+  ],
+  "heroine": null,
+  "director": "Alphonse Puthren",
+  "moods": [
+   "mass",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "drinks-peak",
+   "bike"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Premam_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Premam",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Aluva Puzhayude",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Premam",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Vineeth Sreenivasan",
+  "md": "Rajesh Murugesan",
+  "lyricist": "Shabareesh Varma, except \"Rockaankuthu\" by Pradeep Paalar",
+  "hero": [
+   "Nivin Pauly"
+  ],
+  "heroine": [
+   "Anupama Parameswaran"
+  ],
+  "director": "Alphonse Puthren",
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Premam_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Premam",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ente Khalbile",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Classmates",
+  "year": 2006,
+  "apple": null,
+  "ms": null,
+  "singers": "Vineeth Sreenivasan",
+  "md": "Alex Paul",
+  "lyricist": "Vayalar Sarath Chandra Varma",
+  "hero": [
+   "Prithviraj Sukumaran"
+  ],
+  "heroine": [
+   "Kavya Madhavan"
+  ],
+  "director": "Lal Jose",
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drinks-late",
+   "bonfire"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Classmates_(2006_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Mukkathe Penne",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Ennu Ninte Moideen",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Gopi Sundar, Mohammed Maqbool Mansoor",
+  "md": "M. JayachandranGopi SundarRamesh Narayan",
+  "lyricist": "Mohammed Maqbool Mansoor",
+  "hero": [
+   "Prithviraj Sukumaran"
+  ],
+  "heroine": [
+   "Parvathy Thiruvothu"
+  ],
+  "director": "R. S. Vimal",
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ennu_Ninte_Moideen_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Ennu_Ninte_Moideen",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kaathirunnu Kaathirunnu",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Ennu Ninte Moideen",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Shreya Ghoshal",
+  "md": "M. JayachandranGopi SundarRamesh Narayan",
+  "lyricist": "Rafeeq Ahamed",
+  "hero": [
+   "Prithviraj Sukumaran"
+  ],
+  "heroine": [
+   "Parvathy Thiruvothu"
+  ],
+  "director": "R. S. Vimal",
+  "moods": [
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-missing",
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ennu_Ninte_Moideen_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Ennu_Ninte_Moideen",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Thumbi Vaa",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Olangal",
+  "year": 1982,
+  "apple": null,
+  "ms": null,
+  "singers": "S. Janaki",
+  "md": "Ilaiyaraaja",
+  "lyricist": "O. N. V. Kurup",
+  "hero": null,
+  "heroine": null,
+  "director": "Balu Mahendra",
+  "moods": [
+   "calm",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "train",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Olangal",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Pramadavanam",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "His Highness Abdullah",
+  "year": 1990,
+  "apple": "https://music.apple.com/in/album/pramadhavanam/1854240921?i=1854240933",
+  "ms": 346720,
+  "singers": [
+   "K. J. Yesudas"
+  ],
+  "md": ", Raveendran",
+  "lyricist": null,
+  "hero": [
+   "Mohanlal"
+  ],
+  "heroine": null,
+  "director": "Sibi Malayil",
+  "moods": [
+   "calm",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "drinks-late",
+   "parents"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/pramadhavanam/1854240921?i=1854240933",
+  "src2": "https://en.wikipedia.org/wiki/His_Highness_Abdullah",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: His Highness Abdulla)."
+ },
+ {
+  "title": "Aayiram Paadasarangal",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Nadi",
+  "year": 1969,
+  "apple": null,
+  "ms": null,
+  "singers": "K. J. Yesudas",
+  "md": "G. Devarajan",
+  "lyricist": "Vayalar Ramavarma",
+  "hero": [
+   "Prem Nazir"
+  ],
+  "heroine": null,
+  "director": "A. Vincent",
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "parents",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Nadi_(film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kadali Chenkadali",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Nellu",
+  "year": 1974,
+  "apple": null,
+  "ms": null,
+  "singers": "Lata Mangeshkar",
+  "md": "Salil Chowdhury",
+  "lyricist": "Vayalar Ramavarma",
+  "hero": null,
+  "heroine": null,
+  "director": "Ramu Kariat",
+  "moods": [
+   "longing",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "parents",
+   "train",
+   "morning"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Nellu_(1974_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Swargaputhri Navarathri",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Nizhalattam",
+  "year": 1970,
+  "apple": null,
+  "ms": null,
+  "singers": "K. J. Yesudas",
+  "md": "G. Devarajan",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": "A. Vincent",
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "parents",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Nizhalattam",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kaathil Thenmazhayayi",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Thumboli Kadappuram",
+  "year": 1995,
+  "apple": null,
+  "ms": null,
+  "singers": "K. J. Yesudas",
+  "md": "Salil Chowdhury",
+  "lyricist": null,
+  "hero": [
+   "Mammootty"
+  ],
+  "heroine": null,
+  "director": "Jayaraj",
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "beach"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Thumboli_Kadappuram",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Manavalan Thug",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Thallumaala",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Dabzee & SA",
+  "md": "Dabzee",
+  "lyricist": "Dabzee & SA",
+  "hero": [
+   "Tovino Thomas"
+  ],
+  "heroine": null,
+  "director": "Khalid Rahman",
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Thallumaala",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kanmani Anbodu Kadhalan",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Manjummel Boys",
+  "year": 2024,
+  "apple": "https://music.apple.com/in/album/kanmani-anbodu-kadhalan-manjummel-boys-rendition/1735169328?i=1735169329",
+  "ms": 100966,
+  "singers": [
+   "Capsule Musician"
+  ],
+  "md": "Sushin Shyam",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": "Chidambaram",
+  "moods": [
+   "nostalgia",
+   "friends"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "drive-group",
+   "bonfire"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/kanmani-anbodu-kadhalan-manjummel-boys-rendition/1735169328?i=1735169329",
+  "src2": "https://en.wikipedia.org/wiki/Manjummel_Boys",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Kanmani Anbodu Kadhalan  Manjummel Boys Rendition)."
+ },
+ {
+  "title": "Pehla Nasha",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Jo Jeeta Wohi Sikandar",
+  "year": 1992,
+  "apple": null,
+  "ms": null,
+  "singers": "Udit Narayan, Sadhana Sargam",
+  "md": "Jatin–Lalit",
+  "lyricist": "Majrooh Sultanpuri",
+  "hero": [
+   "Aamir Khan"
+  ],
+  "heroine": [
+   "Ayesha Jhulka"
+  ],
+  "director": "Mansoor Khan",
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Jo_Jeeta_Wohi_Sikandar",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Tujhe Dekha To",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Dilwale Dulhania Le Jayenge",
+  "year": 1995,
+  "apple": null,
+  "ms": null,
+  "singers": "Lata Mangeshkar, Kumar Sanu",
+  "md": "Jatin–Lalit",
+  "lyricist": null,
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Kajol"
+  ],
+  "director": "Aditya Chopra",
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "gf-intimate",
+   "parents"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kal Ho Naa Ho",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kal Ho Naa Ho",
+  "year": 2003,
+  "apple": null,
+  "ms": null,
+  "singers": "Sonu Nigam",
+  "md": "Shankar–Ehsaan–Loy",
+  "lyricist": null,
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": null,
+  "director": "Nikhil Advani",
+  "moods": [
+   "reflective",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "drive-solo",
+   "bonfire"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kal_Ho_Naa_Ho_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Kal_Ho_Naa_Ho",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Tum Se Hi",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Jab We Met",
+  "year": 2007,
+  "apple": null,
+  "ms": null,
+  "singers": "Mohit Chauhan",
+  "md": "Pritam",
+  "lyricist": "Irshad Kamil",
+  "hero": [
+   "Shahid Kapoor"
+  ],
+  "heroine": [
+   "Kareena Kapoor"
+  ],
+  "director": "Imtiaz Ali",
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Jab_We_Met",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ilahi",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Yeh Jawaani Hai Deewani",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Arijit Singh",
+  "md": "Pritam",
+  "lyricist": null,
+  "hero": [
+   "Ranbir Kapoor"
+  ],
+  "heroine": null,
+  "director": "Ayan Mukerji",
+  "moods": [
+   "happy",
+   "friends"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "bike",
+   "bonfire"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Yeh_Jawaani_Hai_Deewani_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Yeh_Jawaani_Hai_Deewani",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Badtameez Dil",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Yeh Jawaani Hai Deewani",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Benny Dayal, Shefali Alvares",
+  "md": "Pritam",
+  "lyricist": null,
+  "hero": [
+   "Ranbir Kapoor"
+  ],
+  "heroine": [
+   "Deepika Padukone"
+  ],
+  "director": "Ayan Mukerji",
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Yeh_Jawaani_Hai_Deewani_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Yeh_Jawaani_Hai_Deewani",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Zinda",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Bhaag Milkha Bhaag",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Siddharth Mahadevan",
+  "md": ", Shankar–Ehsaan–Loy",
+  "lyricist": "Prasoon Joshi",
+  "hero": [
+   "Farhan Akhtar"
+  ],
+  "heroine": null,
+  "director": "Rakeysh Omprakash Mehra",
+  "moods": [
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "bike"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bhaag_Milkha_Bhaag_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Bhaag_Milkha_Bhaag",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Chak De India",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Chak De! India",
+  "year": 2007,
+  "apple": null,
+  "ms": null,
+  "singers": "Sukhwinder Singh, Salim–Sulaiman, Marianne D'Cruz",
+  "md": "Salim–Sulaiman",
+  "lyricist": null,
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": null,
+  "director": "Shimit Amin",
+  "moods": [
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "drive-group"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Chak_De!_India_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Chak_De!_India",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "London Thumakda",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Queen",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Labh Janjua, Sonu Kakkar, Neha Kakkar",
+  "md": "Amit Trivedi except where noted",
+  "lyricist": "Anvita Dutt except where noted",
+  "hero": null,
+  "heroine": [
+   "Kangana Ranaut"
+  ],
+  "director": "Vikas Bahl",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Queen_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Queen_(2013_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Gallan Goodiyaan",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Dil Dhadakne Do",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Shankar Mahadevan, Yashita Sharma, Manish Kumar Tipu, Farhan Akhtar, Sukhwinder Singh",
+  "md": "Shankar–Ehsaan–Loy",
+  "lyricist": null,
+  "hero": [
+   "Ranveer Singh"
+  ],
+  "heroine": [
+   "Priyanka Chopra"
+  ],
+  "director": "Zoya Akhtar",
+  "moods": [
+   "dance",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "drive-group"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Dil_Dhadakne_Do_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Dil_Dhadakne_Do",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kesariya",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Brahmāstra: Part One – Shiva",
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": "Arijit Singh",
+  "md": "Pritam",
+  "lyricist": "Amitabh Bhattacharya and Sanskrit Shlokas of Shiva theme are written by Prasun Gupta",
+  "hero": [
+   "Ranbir Kapoor"
+  ],
+  "heroine": [
+   "Alia Bhatt"
+  ],
+  "director": "Ayan Mukerji",
+  "moods": [
+   "romance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Brahm%C4%81stra%3A_Part_One_%E2%80%93_Shiva_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Brahm%C4%81stra%3A_Part_One_%E2%80%93_Shiva",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Agar Tum Saath Ho",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Tamasha",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Alka Yagnik, Arijit Singh",
+  "md": "A. R. Rahman",
+  "lyricist": null,
+  "hero": [
+   "Ranbir Kapoor"
+  ],
+  "heroine": [
+   "Deepika Padukone"
+  ],
+  "director": "Imtiaz Ali",
+  "moods": [
+   "heartbreak"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Tamasha_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Tamasha_(2015_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Phir Le Aya Dil",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Barfi!",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Rekha Bhardwaj",
+  "md": "Pritam",
+  "lyricist": "Sayeed Quadri",
+  "hero": [
+   "Ranbir Kapoor"
+  ],
+  "heroine": [
+   "Ileana D'Cruz"
+  ],
+  "director": "Anurag Basu",
+  "moods": [
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "drinks-late",
+   "gf-missing"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Barfi!_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Barfi!",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kabhi Kabhi Aditi",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Jaane Tu... Ya Jaane Na",
+  "year": 2008,
+  "apple": null,
+  "ms": null,
+  "singers": "Rashid Ali",
+  "md": "A. R. Rahman",
+  "lyricist": "Abbas Tyrewala",
+  "hero": [
+   "Imran Khan"
+  ],
+  "heroine": [
+   "Genelia D'Souza"
+  ],
+  "director": "Abbas Tyrewala",
+  "moods": [
+   "happy",
+   "friends"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "bonfire"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Jaane_Tu..._Ya_Jaane_Na_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Jaane_Tu..._Ya_Jaane_Na",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Lag Jaa Gale",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Woh Kaun Thi?",
+  "year": 1964,
+  "apple": null,
+  "ms": null,
+  "singers": "rowspan=\"3\" | Lata Mangeshkar",
+  "md": "Madan Mohan, Raja Mehdi Ali Khan (lyrics)",
+  "lyricist": null,
+  "hero": null,
+  "heroine": [
+   "Sadhana"
+  ],
+  "director": "Raj Khosla",
+  "moods": [
+   "longing",
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "parents",
+   "night"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Woh_Kaun_Thi%3F",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Mere Sapno Ki Rani",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Aradhana",
+  "year": 1969,
+  "apple": null,
+  "ms": null,
+  "singers": "Kishore Kumar",
+  "md": "S. D. Burman",
+  "lyricist": null,
+  "hero": [
+   "Rajesh Khanna"
+  ],
+  "heroine": [
+   "Sharmila Tagore"
+  ],
+  "director": "Shakti Samanta",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "parents",
+   "drive-group"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Aradhana_(1969_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ek Ladki Ko Dekha",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "1942: A Love Story",
+  "year": 1994,
+  "apple": "https://music.apple.com/in/album/ek-ladki-ko-dekha/1450857375?i=1450857379",
+  "ms": 275296,
+  "singers": [
+   "Kumar Sanu"
+  ],
+  "md": ", R. D. Burman",
+  "lyricist": null,
+  "hero": [
+   "Anil Kapoor"
+  ],
+  "heroine": [
+   "Manisha Koirala"
+  ],
+  "director": "Vidhu Vinod Chopra",
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/ek-ladki-ko-dekha/1450857375?i=1450857379",
+  "src2": "https://en.wikipedia.org/wiki/1942%3A_A_Love_Story",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: 1942 A Love Story)."
+ },
+ {
+  "title": "Kuch Kuch Hota Hai",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kuch Kuch Hota Hai",
+  "year": 1998,
+  "apple": null,
+  "ms": null,
+  "singers": "Udit Narayan, Alka Yagnik",
+  "md": "Jatin–Lalit",
+  "lyricist": null,
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Kajol"
+  ],
+  "director": "Karan Johar",
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "parents"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kuch_Kuch_Hota_Hai",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Chaiyya Chaiyya",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Dil Se..",
+  "year": 1998,
+  "apple": null,
+  "ms": null,
+  "singers": "Sukhwinder Singh & Sapna Awasthi",
+  "md": "A. R. Rahman",
+  "lyricist": "Gulzar and Malayalam lyrics from the song \"Jiya Jale\" was penned by Gireesh Puthenchery",
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Malaika Arora"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party",
+   "train"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Dil_Se..",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Senorita",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Zindagi Na Milegi Dobara",
+  "year": 2011,
+  "apple": null,
+  "ms": null,
+  "singers": "Farhan Akhtar, Hrithik Roshan, Abhay Deol, Maria del Mar Fernández, Carlyta Mouhini",
+  "md": "Shankar-Ehsaan-Loy",
+  "lyricist": null,
+  "hero": [
+   "Hrithik Roshan",
+   "Farhan Akhtar",
+   "Abhay Deol"
+  ],
+  "heroine": [
+   "Katrina Kaif"
+  ],
+  "director": "Zoya Akhtar",
+  "moods": [
+   "happy",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "bonfire",
+   "house-party"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Zindagi_Na_Milegi_Dobara_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Zindagi_Na_Milegi_Dobara",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Apna Time Aayega",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Gully Boy",
+  "year": 2019,
+  "apple": null,
+  "ms": null,
+  "singers": "Ranveer Singh|DIVINE",
+  "md": "Dub Sharma|DIVINE",
+  "lyricist": "DIVINE•Ankur Tewari",
+  "hero": [
+   "Ranveer Singh"
+  ],
+  "heroine": null,
+  "director": "Zoya Akhtar",
+  "moods": [
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gym",
+   "bike",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Gully_Boy_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Gully_Boy",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Tere Bina",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Guru",
+  "year": 2007,
+  "apple": null,
+  "ms": null,
+  "singers": "A. R. Rahman, Chinmayi, Murtuza Khan & Qadir Khan",
+  "md": "A. R. Rahman",
+  "lyricist": "Gulzar",
+  "hero": [
+   "Abhishek Bachchan"
+  ],
+  "heroine": [
+   "Aishwarya Rai"
+  ],
+  "director": "Mani Ratnam",
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Guru_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Guru_(2007_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ae Dil Hai Mushkil",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Ae Dil Hai Mushkil",
+  "year": 2016,
+  "apple": null,
+  "ms": null,
+  "singers": "Arijit Singh",
+  "md": "Pritam",
+  "lyricist": "Amitabh Bhattacharya",
+  "hero": [
+   "Ranbir Kapoor"
+  ],
+  "heroine": [
+   "Anushka Sharma"
+  ],
+  "director": "Karan Johar",
+  "moods": [
+   "heartbreak"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ae_Dil_Hai_Mushkil_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Ae_Dil_Hai_Mushkil",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Zara Sa",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Jannat (disambiguation)",
+  "year": 2008,
+  "apple": "https://music.apple.com/in/album/zara-sa/299583022?i=299583026",
+  "ms": 303680,
+  "singers": [
+   "KK",
+   "Pritam"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Emraan Hashmi"
+  ],
+  "heroine": [
+   "Sonal Chauhan"
+  ],
+  "director": null,
+  "moods": [
+   "longing",
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/zara-sa/299583022?i=299583026",
+  "src2": "https://en.wikipedia.org/wiki/Jannat_(disambiguation)",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Jannat)."
+ },
+ {
+  "title": "Dil Diyan Gallan",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Tiger Zinda Hai",
+  "year": 2017,
+  "apple": null,
+  "ms": null,
+  "singers": "Atif Aslam",
+  "md": ", Vishal–Shekhar",
+  "lyricist": "Irshad Kamil",
+  "hero": [
+   "Salman Khan"
+  ],
+  "heroine": [
+   "Katrina Kaif"
+  ],
+  "director": "Ali Abbas Zafar",
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "gf-drive"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Tiger_Zinda_Hai_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Tiger_Zinda_Hai",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Perfect",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 2017,
+  "apple": null,
+  "ms": null,
+  "singers": "Ed Sheeran",
+  "md": null,
+  "lyricist": "Ed Sheeran",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "gf-drive"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Perfect_(Ed_Sheeran_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Shallow",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Lady Gaga and Bradley Cooper",
+  "md": null,
+  "lyricist": "Lady Gaga, Mark Ronson, Anthony Rossomando, Andrew Wyatt",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Shallow_(Lady_Gaga_and_Bradley_Cooper_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Thinking Out Loud",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 2014,
+  "apple": null,
+  "ms": null,
+  "singers": "Ed Sheeran",
+  "md": null,
+  "lyricist": "Ed Sheeran|Amy Wadge",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "gf-drive"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Thinking_Out_Loud",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Let Her Go",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Passenger",
+  "md": null,
+  "lyricist": "Michael Rosenberg",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "drive-solo",
+   "bonfire"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Let_Her_Go",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Hey Jude",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 1968,
+  "apple": null,
+  "ms": null,
+  "singers": "the Beatles | B-side = Revolution",
+  "md": null,
+  "lyricist": "Lennon–McCartney",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "nostalgia",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drive-group",
+   "drinks-late"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Hey_Jude",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Stand by Me",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 1961,
+  "apple": null,
+  "ms": null,
+  "singers": "Ben E. King",
+  "md": null,
+  "lyricist": "Ben E. King, Jerry Leiber, Mike Stoller",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "bonfire",
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Stand_by_Me_(Ben_E._King_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Yellow",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 2000,
+  "apple": null,
+  "ms": null,
+  "singers": "Coldplay",
+  "md": null,
+  "lyricist": "Chris Martin, Jonny Buckland, Guy Berryman, Will Champion",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "gf-drive",
+   "bonfire"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Yellow_(Coldplay_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Viva la Vida",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 2008,
+  "apple": null,
+  "ms": null,
+  "singers": "Coldplay",
+  "md": null,
+  "lyricist": "Guy Berryman, Jonny Buckland, Will Champion, Chris Martin",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Viva_la_Vida",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Counting Stars",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "OneRepublic",
+  "md": null,
+  "lyricist": "Ryan Tedder",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Counting_Stars",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Photograph",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Ed Sheeran",
+  "md": null,
+  "lyricist": "Ed Sheeran|Johnny McDaid|Martin Harrington|Tom Leonard",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "nostalgia",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "gf-missing",
+   "bonfire"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Photograph_(Ed_Sheeran_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Uptown Funk",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 2014,
+  "apple": null,
+  "ms": null,
+  "singers": "Mark Ronson featuring Bruno Mars",
+  "md": null,
+  "lyricist": "Mark Ronson, Bruno Mars, Philip Lawrence, Jeff Bhasker, Nicholaus Williams, Devon Gallaspy, Charles Wilson, Robert Wilson, Ronnie Wilson, Rudolph Taylor, Lonnie Simmons",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak",
+   "gym"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Uptown_Funk",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Dancing Queen",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 1976,
+  "apple": null,
+  "ms": null,
+  "singers": "ABBA",
+  "md": null,
+  "lyricist": "Benny Andersson, Björn Ulvaeus, Stig Anderson",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Dancing_Queen",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Sweet Child o' Mine",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 1988,
+  "apple": null,
+  "ms": null,
+  "singers": "Guns N' Roses",
+  "md": null,
+  "lyricist": "Guns N' Roses except where noted",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "bike",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Sweet_Child_o'_Mine",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Summer of '69",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 1985,
+  "apple": null,
+  "ms": null,
+  "singers": "Bryan Adams",
+  "md": null,
+  "lyricist": "Bryan Adams, Jim Vallance",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "nostalgia",
+   "friends"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "bonfire",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Summer_of_'69",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Someone You Loved",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Lewis Capaldi",
+  "md": null,
+  "lyricist": "Dennis Spencer, Samuel Romans, Thomas Barnes, Peter Kelleher, Benjamin Kohn",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "heartbreak"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Someone_You_Loved",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ }
+]

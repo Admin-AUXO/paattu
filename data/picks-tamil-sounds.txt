@@ -1,0 +1,65 @@
+Tamil|Maadila Nikkura Maankutty|Vada Chennai|dance,mass|4|house-party,drinks-peak|4|3|group|Dhanush||genre=gaana
+Tamil|Aathangara Orathil|Yaan (film)|dance,friends|4|drive-group,house-party|4|3|group|Jiiva||genre=gaana
+Tamil|Poosani Kaai|Pattathu Yaanai|dance,happy|4|drinks-peak,house-party|4|3|duet|Vishal||genre=gaana
+Tamil|Paatha Oru Lookula|Inimey Ippadithan|dance,happy|4|drinks-early,house-party|4|3|duet|Santhanam||genre=gaana
+Tamil|Ora Kannala|Udhayam NH4|romance,happy|3|drive-group,bike|4|3|duet|Siddharth||genre=gaana
+Tamil|Run for Your Life|Biriyani (film)|dance,mass|4|drive-group,drinks-peak|3|3|group|Karthi||genre=gaana
+Tamil|Vambula Thumbula|Sarpatta Parambarai|mass,dance|4|drinks-peak,house-party|4|3|group|Arya||genre=gaana
+Tamil|Puli Manga Pulip|Parris Jeyaraj|dance,friends|4|drinks-peak,house-party|4|3|male|Santhanam||genre=gaana
+Tamil|Pona Povura|Mahaan (2022 film)|friends,dance|4|drinks-peak,drive-group|4|3|group|||genre=gaana
+Tamil|French Kuthu|DD Returns|dance,happy|4|house-party,drinks-peak|3|2|male|Santhanam||genre=gaana
+Tamil|Madura Veeran|Viruman|mass,dance|4|drive-group,drinks-peak|4|4|duet|Karthi|Aditi Shankar|genre=folk
+Tamil|Kambathu Ponnu|Sandakozhi 2|dance,happy|4|house-party,drive-group|4|3|duet|Vishal||genre=folk
+Tamil|Raasa Kannu|Maamannan|reflective,family|2|rain,drive-solo|4|4|male|Vadivelu||genre=folk
+Tamil|Maamadura|Jigarthanda DoubleX|mass,dance|4|drinks-peak,drive-group|3|3|group|||genre=folk
+Tamil|Kaattumalli|Viduthalai Part 1|romance,longing|2|rain,gf-intimate|4|4|duet|Soori|Bhavani Sre|genre=folk
+Tamil|Onnoda Nadandhaa|Viduthalai Part 1|romance,happy|2|morning,gf-drive|4|3|male|Soori|Bhavani Sre|genre=folk
+Tamil|Vaathi Raid|Master (2021 film)|mass,dance|5|gym,drive-group|4|4|group|Vijay||tags=rap
+Tamil|Hunter Vantaar|Vettaiyan|mass|5|gym,bike|3|4|group|Rajinikanth||tags=rap
+Tamil|Sakkarakatti|Meesaya Murukku|happy,dance|4|drive-group,bike|4|3|male|Hiphop Tamizha||tags=rap
+Tamil|Veedhikor Jaadhi|Natpe Thunai|friends,reflective|4|drive-group,bike|3|3|group|Hiphop Tamizha||tags=rap
+Tamil|Katravai Patravai|Kaala (2018 film)|mass,reflective|4|bike,gym|3|3|group|Rajinikanth||tags=rap
+Tamil|Rich Rich|Mahaan (2022 film)|mass,dance|4|gym,drive-group|3|3|group|||tags=rap
+Tamil|Naan Dhaan Da Mass|Jagame Thandhiram|mass|4|bike,gym|3|3|group|Dhanush||tags=rap
+Tamil|Thani Vazhi|Darbar (film)|mass|4|gym,bike|3|3|group|Rajinikanth||tags=rap
+Tamil|Makkamishi|Brother (2024 Indian film)|dance,friends|4|house-party,drive-group|3|3|group|Jayam Ravi||tags=rap
+Tamil|Vaanaambaa|-|dance,mass|4|gym,drive-solo|3|2|group|||tags=rap;artist=Asal Kolaar & ofRO;year=2020
+Tamil|Semma Bodha|-|dance,friends|4|drinks-late,house-party|3|2|group|||tags=rap,stoner;artist=ofRO & Hyde Karty;year=2021
+Tamil|Kaathu Mela|-|dance,friends|4|drive-group,house-party|3|2|group|||tags=rap,indie;artist=Paal Dabba, ofRO & Deva;year=2024
+Tamil|Anti Indian.|-|mass,reflective|4|gym,drive-solo|2|2|group|||tags=rap;artist=Arivu & ofRO;film=Therukural;year=2019
+Tamil|Kaavaa Ulla|Parris Jeyaraj|dance,mass|4|house-party,gym|3|2|group|Santhanam||tags=rap
+Tamil|Aasa Kooda|-|romance,longing|3|gf-drive,drive-solo|4|5|duet|||tags=indie;artist=Sai Abhyankkar & Sai Smriti;year=2024
+Tamil|Sithira Puthiri|-|romance,calm|3|gf-intimate,drive-solo|3|4|male|||tags=indie;artist=Sai Abhyankkar & Vivek;year=2025
+Tamil|Vizhi Veekura|-|romance,longing|3|gf-drive,rain|3|3|duet|||tags=indie;artist=Sai Abhyankkar & Sai Smriti;year=2025
+Tamil|Pavazha Malli|-|romance,happy|3|morning,gf-drive|3|3|duet|||tags=indie;artist=Sai Abhyankkar, Shruti Haasan & Vivek;year=2026
+Tamil|Radhimaa|-|romance,dance|3|gf-drive,house-party|3|3|duet|||tags=indie;artist=Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek;year=2026
+Tamil|Please Purinjukko|-|happy,romance|3|drive-group,morning|3|3|duet|||tags=indie;artist=Sean Roldan & Aditi Rao Hydari;year=2024
+Tamil|Kalyana Kacheri|-|happy,family|3|morning,parents|3|3|group|||tags=indie;artist=Sithara Krishnakumar, Kapil Kapilan & Justin Prabhakaran;year=2024
+Tamil|Kaakarattan|-|reflective,calm|3|drive-solo,rain|3|3|female|||tags=indie;artist=Vidya Vox, Rajalakshmi Senthilganesan & G.V. Prakash Kumar;year=2024
+Tamil|Elay Makka|-|dance,happy|4|drive-group,drinks-early|3|3|group|||tags=indie;artist=Girishh G, Andrea Jeremiah, Sathyaprakash, Sanjay Subrahmanyan & Navz-47;year=2024
+Tamil|Oh Hoi|-|mass,dance|4|drive-group,house-party|3|3|group|||tags=indie;artist=Benny Dayal, Arivu, Sean Roldan & Mullai Kalai Kuzhu;year=2024
+Tamil|Nammaaley|-|friends,happy|4|drive-group,bonfire|4|3|group|||tags=indie;artist=Girishh G, Asal Kolaar & Yanchan Produced;year=2024
+Tamil|Bodhai Kodhai|-|reflective,longing|2|drive-solo,drinks-late|3|2|male|||tags=indie;artist=Sanjith Hegde & Karthik;year=2020
+Tamil|En Kadhaa|-|heartbreak,longing|2|gf-missing,rain|3|3|male|||tags=indie;artist=Sid Sriram;year=2025
+Tamil|Chi Pae Thu|-|reflective,calm|2|drive-solo,focus|2|2|male|||tags=indie;artist=Santhosh Narayanan & Vaaheesan Rasaiya;year=2025
+Tamil|Paiya Dei|-|friends,dance|4|house-party,drive-group|3|2|group|||tags=indie,rap;artist=Asal Kolaar & Anand Kashinath;year=2024
+Tamil|Powerhouse|Coolie (2025 film)|mass,dance|5|gym,drive-group|4|5|group|Rajinikanth||tags=edm
+Tamil|Bang Bang Bang|Anjaan|dance,mass|5|gym,house-party|3|3|male|Suriya||tags=edm
+Tamil|Vikram (Title Track)|Vikram (2022 film)|mass|5|gym,bike|3|5|male|Kamal Haasan||tags=edm
+Tamil|Mai Pottu|Meendum Oru Kadhal Kadhai|dance,happy|4|house-party,drinks-peak|3|3|male|||tags=edm
+Tamil|Pachigalam Paravaigalam|Bachelor (2021 film)|dance,friends|4|house-party,drinks-peak|3|3|group|G. V. Prakash Kumar||tags=edm
+Tamil|Don'u Don'u Don'u|Maari (film)|romance,dance|4|house-party,gf-drive|4|4|duet|Dhanush|Kajal Aggarwal|tags=edm
+Tamil|Jimikki Ponnu|Varisu|dance,happy|4|house-party,drinks-early|4|4|duet|Vijay||tags=edm
+Tamil|Neee|Yaakkai|longing,reflective|2|drive-solo,rain|2|2|male|||tags=trippy
+Tamil|Idhu Varai|Goa (2010 film)|calm,romance|2|beach,drinks-late|3|3|duet|||tags=trippy
+Tamil|Naan Gaali|Good Night (2023 film)|reflective,calm|2|sleep,focus|2|2|male|||tags=trippy
+Tamil|Jingrudha Dhanga|-|calm,dance|3|drive-solo,drinks-late|2|1|male|||tags=trippy;artist=Sean Roldan;film=Modern Love (Chennai);year=2023
+Tamil|Aeroplane|-|calm,happy|3|drive-solo,beach|3|2|male|||tags=trippy,indie;artist=Paal Dabba;year=2026
+Tamil|Oru Maalai (Lofi Flip)|-|longing,calm|2|rain,sleep|3|4|male|||tags=lofi;artist=Narendar Sankar & Harris Jayaraj;year=2023
+Tamil|Nenjukkul Peidhidum (Lofi Flip)|-|romance,calm|2|rain,gf-intimate|4|4|male|||tags=lofi;artist=Harris Jayaraj, Nakul Abhyankar, Hariharan, Devan Ekambaram & V.V. Prassanna;year=2021
+Tamil|Iravingu Theevai|'96 (film)|longing,romance|2|gf-missing,rain|3|3|duet|Vijay Sethupathi|Trisha|tags=lofi
+Tamil|Aiyo Kadhaley|With Love (2026 film)|romance,happy|2|morning,gf-drive|3|3|male|||tags=lofi
+Tamil|Thaensudare|Lover (2024 film)|romance,calm|2|gf-intimate,rain|3|3|duet|||tags=lofi
+Tamil|Kangal Edho|Chithha|reflective,longing|2|rain,drive-solo|3|3|duet|Siddharth||tags=lofi
+Tamil|Khwaja Endan Khwaja|Jodhaa Akbar|devotion,calm|2|temple,meditation|3|3|male|Hrithik Roshan||genre=sufi
+Tamil|Maula Wa Sallim|O Kadhal Kanmani|devotion,calm|2|meditation,temple|2|3|male|||genre=sufi
