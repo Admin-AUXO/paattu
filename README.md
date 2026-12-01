@@ -178,3 +178,11 @@ Preview locally with `node app/serve.mjs`, then open http://localhost:5178.
 - `js/01-data` to `08-events`: constants and lists, state and ranking, rendering helpers, home and setting views, song card, browse and table, settings and presets, event handlers.
 
 Add a file by choosing the next number. Data files in `data/` are never read by the app directly; the build writes them into `app/dist`.
+
+## Covers, people and packs
+
+- **Song covers** come from three sources, tried in this order by `data/art.mjs`, `data/art-wiki.mjs` and `data/art-yt.mjs`: Apple Music artwork, Wikipedia film and album images, and the thumbnail of the best matching YouTube result. `art.json` stores them as a plain Apple path, `w:` plus a Wikipedia path, or `y:` plus a video id. `art-yt.mjs` takes `--workers=N` (3 is safe; 6 gets throttled), retries each song twice and remembers songs with no match in `art-yt-miss.json`.
+- **Artist photos** come from `data/people-art.mjs` (Wikipedia page images, one batch of 40 names per call, role checked from the page description). They are stored in `people.json` and merged into the same art file under `@Name`.
+- **Unchecked songs** are kept. When `picks.mjs` cannot match a pick on Wikipedia or Apple Music it keeps the row with the pick list's own artist and marks it `unverified`. Setting `NOITUNES=1` skips the Apple lookup so a list converts in seconds. Settings can hide unchecked songs.
+- **Packs** on the home screen are defined in `app/src/js/01-data.js` (`PACKS`): each has a name, hue and a test over song fields. A pack shows only with 12 or more songs.
+- **Rate limits:** iTunes allows about one search per 3.5 seconds and blocks faster callers with HTTP 403. YouTube throttles more than three parallel searches.

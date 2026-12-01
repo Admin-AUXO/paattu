@@ -60,7 +60,9 @@ async function worker() {
       }
     } catch (e) {
       errs++;
-      await sleep(4000);
+      s._t = (s._t || 0) + 1;
+      if (s._t < 3) todo.push(s);
+      await sleep(3000 * s._t);
     }
     if (++done % 25 === 0) flush();
     await sleep(350);
