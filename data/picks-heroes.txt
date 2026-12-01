@@ -1,0 +1,82 @@
+Tamil|Adadaa Arrambame|-|pumped,happy|4|drive-group,gym,bike|4|4|male|Ajith Kumar||film=Arrambam;artist=Yuvan Shankar Raja
+Tamil|Stylish Thamizhachi|-|romantic,happy|4|gf-drive,drive-group|4|4|male|Ajith Kumar||film=Arrambam
+Tamil|Vaaney Vaaney|-|romantic,peaceful|2|gf-intimate,drive-solo,river|4|5|male|Ajith Kumar|Nayanthara|film=Viswasam;artist=Shreya Ghoshal
+Tamil|Naanga Vera Maari|-|pumped|5|gym,bike,drive-group|4|5|male|Ajith Kumar||film=Valimai
+Tamil|Mother Song|-|family,reflective|2|parents,drive-solo|4|4|female|Ajith Kumar||film=Valimai
+Tamil|Kasethan Kadavulada|-|party,pumped|4|drinks-peak,house-party|4|4|male|Ajith Kumar||film=Thunivu
+Tamil|Gangsta|-|pumped|4|drive-solo,gym|3|4|male|Ajith Kumar||film=Thunivu
+Tamil|Idhayam|-|romantic,longing|2|gf-intimate,drive-solo|4|4|male|Ajith Kumar|Trisha|film=Yennai Arindhaal
+Tamil|Mazhai Vara Pogudhae|-|romantic,peaceful|2|rain,gf-intimate,drive-solo|4|4|male|Ajith Kumar|Trisha|film=Yennai Arindhaal
+Tamil|Jingunamani|-|party,happy|4|drive-group,house-party|4|4|male|Ajith Kumar|Taapsee|film=Veeram
+Tamil|Nallavan|-|reflective,pumped|3|drive-solo,bike|4|4|male|Ajith Kumar||film=Veeram
+Tamil|Veera Vinayaka|-|devotional,pumped|3|temple,morning|4|4|male|Ajith Kumar||film=Vedalam
+Tamil|Kadhal Mannan Title|-|romantic,nostalgia|3|gf-drive,parents|4|4|male|Ajith Kumar||film=Kaadhal Mannan
+Tamil|Meena Meena|-|happy,party|4|drive-group,drinks-early|4|4|male|Ajith Kumar||film=Aasai
+Tamil|Thotta Thotta|-|romantic,happy|3|gf-drive,drive-solo|4|4|duet|Ajith Kumar||film=Vaanmathi
+Tamil|Nilavae Nilavae|-|romantic,longing|2|gf-intimate,drive-solo|4|4|duet|Ajith Kumar||film=Vaali
+Tamil|Dhinam Dhinam|-|happy,romantic|3|gf-drive,drive-solo|4|4|male|Ajith Kumar||film=Mugavari
+Tamil|Annakili|-|romantic,happy|3|gf-drive,drive-solo|4|4|male|Ajith Kumar||film=Kadhal Kottai
+Tamil|Venmathi Venmathiye|-|romantic,peaceful|2|gf-intimate,drive-solo|4|4|male|Vijay||film=Minnale
+Tamil|Kokkara Kokkarako|-|party,happy|4|drive-group,drinks-early|4|5|male|Vijay|Trisha|film=Ghilli
+Tamil|Dole Dole|-|party|4|house-party,drinks-peak|4|4|male|Vijay|Asin|film=Pokkiri
+Tamil|Vaadi Vaadi|-|romantic,happy|3|gf-drive,drive-solo|4|4|male|Vijay||film=Thirupaachi
+Tamil|En Jeevan|-|romantic,longing|2|gf-intimate,drive-solo|4|5|male|Vijay|Amy Jackson|film=Theri
+Tamil|Chella Kutti|-|family,happy|3|parents,morning|4|4|female|Vijay||film=Theri
+Tamil|Verithanam|-|pumped|5|gym,drinks-peak,bike|4|5|male|Vijay||film=Bigil
+Tamil|Soul of Varisu|-|family,reflective|2|parents,drive-solo|4|4|female|Vijay||film=Varisu
+Tamil|Badass|-|pumped|5|gym,drinks-peak,bike|3|5|male|Vijay||film=Leo
+Tamil|Chinna Chinna Kangal|-|romantic,peaceful|2|gf-intimate,drive-solo|4|4|male|Vijay||film=The Greatest of All Time
+Tamil|Spark|-|party,pumped|4|house-party,drive-group|4|4|male|Vijay||film=The Greatest of All Time
+Tamil|Style Style|-|pumped,happy|4|drive-group,bike|4|4|male|Rajinikanth||film=Baasha
+Tamil|Rekkai Katti Parakkudhu Mela|-|happy|3|drive-group,drive-solo|4|4|male|Rajinikanth||film=Annamalai
+Tamil|Devuda Devuda|-|devotional,romantic|3|temple,gf-drive|4|4|male|Rajinikanth||film=Chandramukhi
+Tamil|Endhira Logathu Sundariye|-|romantic,happy|3|gf-drive,drive-solo|4|4|duet|Rajinikanth|Amy Jackson|film=2.0
+Tamil|Semma Weight|-|pumped|4|drive-solo,gym|3|4|male|Rajinikanth||film=Kaala
+Tamil|Dumm Dumm|-|party,pumped|4|drive-group,drinks-peak|4|4|male|Rajinikanth||film=Darbar
+Tamil|Kadhal Vandhirichu|-|romantic,happy|3|gf-drive,drive-solo|4|4|male|Kamal Haasan||film=Aalavandhan
+Tamil|Yaar Yaar Shivam|-|reflective,peaceful|2|drive-solo,morning|4|4|male|Kamal Haasan||film=Anbe Sivam
+Tamil|Ennai Kandaen|-|romantic,longing|2|gf-intimate,drive-solo|4|4|female|Kamal Haasan||film=Papanasam
+Tamil|Kaadhal Vandhaalae|-|romantic,happy|3|gf-drive,drive-solo|4|5|male|Suriya||film=Singam
+Tamil|Oh Shanthi Shanthi|-|romantic,longing|3|gf-drive,drive-solo|4|5|male|Suriya||film=Vaaranam Aayiram
+Tamil|Maattrraan Title Song|-|pumped|4|drive-group,gym|4|4|male|Suriya||film=Maattrraan
+Tamil|Naan Un|-|romantic,peaceful|2|gf-intimate,drive-solo|4|4|male|Suriya||film=24
+Tamil|Pani Kaatru|-|romantic,longing|2|drive-solo,rain,gf-intimate|4|5|male|Dhanush||film=Asuran
+Tamil|Adangaatha Asuran|-|pumped|5|gym,drive-solo|3|4|male|Dhanush||film=Raayan
+Tamil|Water Packet|-|romantic,happy|3|gf-drive,drive-solo|4|5|female|Dhanush||film=Raayan
+Tamil|Ennama Kadha|-|party,happy|4|drive-group,drinks-early|4|4|male|Silambarasan||film=Vaalu
+Tamil|Kadhal Sadugudu|-|romantic,happy|3|gf-drive,drive-group|5|5|male|R. Madhavan||film=Alaipayuthey
+Tamil|Thangalaan Title|-|pumped|4|gym,drive-solo|3|4|male|Vikram||film=Thangalaan
+Tamil|Pottikada|-|party,happy|4|drive-group,house-party|4|4|male|Sivakarthikeyan||film=Varuthapadatha Valibar Sangam
+Tamil|Oh Dhaaru|-|party,pumped|4|drinks-peak,drive-group|4|4|male|Karthi||film=Kaithi
+Tamil|Yaar Ivan|-|romantic,happy|3|gf-drive,drive-solo|4|4|male|Karthi||film=Sulthan
+Tamil|Ratchasa Maamaney|-|pumped,happy|4|drive-group,house-party|4|4|male|Vijay Sethupathi||film=Maharaja
+Hindi|Agar Tum Mil Jao|-|romantic,longing|2|gf-intimate,drive-solo|5|5|male|Emraan Hashmi||film=Zeher;artist=Shreya Ghoshal
+Hindi|Khuda Jaane|-|romantic,longing|3|gf-drive,drive-solo|5|5|duet|Ranbir Kapoor||film=Bachna Ae Haseeno;artist=KK
+Hindi|Bol Do Na Zara|-|romantic|2|gf-intimate,drive-solo|5|5|male|Emraan Hashmi||film=Azhar;artist=Armaan Malik
+Hindi|Piya O Re Piya|-|romantic,longing|2|gf-drive,drive-solo|5|5|male|Shahid Kapoor||film=Tere Naal Love Ho Gaya;artist=Atif Aslam
+Hindi|Tere Bina|-|romantic,peaceful|2|gf-intimate,river|4|5|male|Aamir Khan||film=Taare Zameen Par;artist=Shankar Mahadevan
+Hindi|Hum Safar|-|romantic,longing|2|gf-drive,drive-solo|5|5|male|Varun Dhawan||film=Badrinath Ki Dulhania;artist=Akhil Sachdeva
+Hindi|Bekhayali|-|heartbreak,longing|3|drinks-late,drive-solo|5|5|male|Shahid Kapoor||film=Kabir Singh;artist=Sachet Tandon
+Hindi|Phir Mohabbat|-|romantic,longing|2|gf-missing,drive-solo|5|5|male|Emraan Hashmi||film=Murder 2;artist=Mohammed Irfan
+Hindi|Tu Chahiye|-|romantic,longing|3|gf-drive,drive-solo|4|5|male|Ranbir Kapoor||film=Bajrangi Bhaijaan;artist=Atif Aslam
+Hindi|Sajda|-|devotional,romantic|2|drive-solo,river|4|4|male|Shah Rukh Khan||film=My Name Is Khan;artist=Rahat Fateh Ali Khan
+Hindi|Naina|-|reflective,longing|2|drive-solo,drinks-late|4|4|male|Aamir Khan||film=Dangal;artist=Arijit Singh
+Hindi|Teri Mitti|-|reflective,pumped|3|drive-solo,drive-group|4|5|male|Akshay Kumar||film=Kesari;artist=B Praak
+Hindi|Ae Watan|-|reflective,pumped|3|drive-solo,morning|4|5|female|Alia Bhatt||film=Raazi;artist=Arijit Singh
+Hindi|Pal Pal Dil Ke Paas|-|romantic|3|gf-drive,gf-intimate|5|5|male|Karan Deol||film=Pal Pal Dil Ke Paas;artist=Arijit Singh
+Hindi|Humnava Mere|-|romantic,longing|2|gf-intimate,drive-solo|5|5|male|||film=Humnava Mere;artist=Jubin Nautiyal
+Hindi|Maahi Ve|-|romantic,longing|3|gf-drive,drive-solo|4|4|male|Shah Rukh Khan||film=Highway;artist=A. R. Rahman
+Hindi|Tum Ho Toh|-|romantic|2|gf-intimate,river|4|4|male|Ranbir Kapoor||film=Rockstar
+Hindi|Dilbar|-|party|5|house-party,drinks-peak|5|5|female|John Abraham||film=Satyameva Jayate;artist=Neha Kakkar
+Hindi|Garmi|-|party|5|house-party,drinks-peak|5|5|female|Varun Dhawan||film=Street Dancer 3D;artist=Neha Kakkar
+Hindi|Bijlee Bijlee|-|party|4|house-party,drinks-peak|5|5|male|||film=Bijlee Bijlee;artist=Harrdy Sandhu
+Hindi|Chogada|-|party,happy|4|house-party,drive-group|5|5|male|Aayush Sharma||film=Loveyatri;artist=Darshan Raval
+Hindi|Dil To Pagal Hai|-|romantic,happy|3|gf-drive,parents|5|5|male|Shah Rukh Khan||film=Dil To Pagal Hai;artist=Udit Narayan
+Hindi|Pardesi Pardesi|-|romantic,nostalgia|3|gf-drive,drive-solo,parents|5|5|male|Aamir Khan||film=Raja Hindustani;artist=Udit Narayan
+Hindi|Mere Khwabon Mein|-|romantic,happy|3|gf-drive,morning|4|5|female|Kajol||film=Dilwale Dulhania Le Jayenge;artist=Lata Mangeshkar
+Hindi|Tere Naam|-|romantic,longing|3|gf-missing,drive-solo|5|5|male|Salman Khan||film=Tere Naam;artist=Udit Narayan
+Hindi|Dil Ibaadat|-|romantic,longing|2|gf-intimate,drive-solo|4|4|male|Emraan Hashmi||film=Tum Mile;artist=KK
+Hindi|Kabhi Jo Baadal Barse|-|romantic,longing|2|rain,gf-intimate,drive-solo|4|5|male|Sharman Joshi||film=Jackpot;artist=Arijit Singh
+Hindi|Hamdard|-|longing,heartbreak|2|drinks-late,drive-solo|4|5|male|Emraan Hashmi||film=Ek Villain;artist=Arijit Singh
+Hindi|Zaalima|-|romantic,longing|3|gf-drive,drive-solo|4|5|male|Shah Rukh Khan||film=Raees;artist=Arijit Singh
+Hindi|Channa Mereya|-|heartbreak,longing|3|drinks-late,drive-solo|5|5|male|Ranbir Kapoor||film=Ae Dil Hai Mushkil;artist=Arijit Singh

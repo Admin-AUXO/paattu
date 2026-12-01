@@ -44,13 +44,15 @@
   "title_native": null,
   "lang": "English",
   "group": null,
-  "film": "Wake Me Up",
-  "year": 2013,
-  "apple": null,
-  "ms": null,
-  "singers": "Avicii",
-  "md": "lyricist =",
-  "lyricist": "Tim Bergling, Egbert Dawkins, Mike Einziger",
+  "film": "Levels",
+  "year": 2011,
+  "apple": "https://music.apple.com/in/album/wake-me-up/1440872730?i=1440872929",
+  "ms": 249688,
+  "singers": [
+   "Avicii"
+  ],
+  "md": null,
+  "lyricist": null,
   "hero": null,
   "heroine": null,
   "director": null,
@@ -75,10 +77,10 @@
   "genre": null,
   "deity": null,
   "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Wake_Me_Up_(Avicii_song)",
-  "src2": null,
-  "check": "verified",
-  "notes": null
+  "src": "https://music.apple.com/in/album/wake-me-up/1440872730?i=1440872929",
+  "src2": "https://en.wikipedia.org/wiki/Levels_(Avicii_song)",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: True)."
  },
  {
   "title": "Hey Brother",
@@ -166,13 +168,15 @@
   "title_native": null,
   "lang": "English",
   "group": null,
-  "film": "The Nights",
-  "year": 2014,
-  "apple": null,
-  "ms": null,
-  "singers": "Avicii",
+  "film": "Waiting for Love",
+  "year": 2015,
+  "apple": "https://music.apple.com/in/album/the-nights/1440829274?i=1440829549",
+  "ms": 176658,
+  "singers": [
+   "Avicii"
+  ],
   "md": null,
-  "lyricist": "Tim Bergling|Nicholas Furlong|Gabriel Benjamin|Jordan Suecof|John Feldmann",
+  "lyricist": null,
   "hero": null,
   "heroine": null,
   "director": null,
@@ -197,10 +201,10 @@
   "genre": null,
   "deity": null,
   "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/The_Nights",
-  "src2": null,
-  "check": "verified",
-  "notes": null
+  "src": "https://music.apple.com/in/album/the-nights/1440829274?i=1440829549",
+  "src2": "https://en.wikipedia.org/wiki/Waiting_for_Love_(Avicii_song)",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: The Days / Nights)."
  },
  {
   "title": "Get Lucky",
@@ -1130,46 +1134,6 @@
   "notes": null
  },
  {
-  "title": "Teardrop",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "Teardrop",
-  "year": 1998,
-  "apple": null,
-  "ms": null,
-  "singers": "Massive Attack",
-  "md": null,
-  "lyricist": "Robert Del Naja, Elizabeth Fraser, Grantley Marshall, Andrew Vowles",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "calm"
-  ],
-  "energy": 2,
-  "scenes": [
-   "focus",
-   "drinks-late"
-  ],
-  "sing": 3,
-  "familiar": 4,
-  "vocal": "female",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "trippy"
-  ],
-  "why": null,
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Teardrop_(song)",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
   "title": "Glory Box",
   "title_native": null,
   "lang": "English",
@@ -1214,13 +1178,15 @@
   "title_native": null,
   "lang": "English",
   "group": null,
-  "film": "Riders on the Storm",
+  "film": "The Changeling",
   "year": 1971,
-  "apple": null,
-  "ms": null,
-  "singers": "the Doors",
+  "apple": "https://music.apple.com/in/album/riders-on-the-storm/640047463?i=640047752",
+  "ms": 434691,
+  "singers": [
+   "The Doors"
+  ],
   "md": null,
-  "lyricist": "John Densmore, Robby Krieger, Ray Manzarek, Jim Morrison",
+  "lyricist": null,
   "hero": null,
   "heroine": null,
   "director": null,
@@ -1244,10 +1210,10 @@
   "genre": null,
   "deity": null,
   "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Riders_on_the_Storm",
-  "src2": null,
-  "check": "verified",
-  "notes": null
+  "src": "https://music.apple.com/in/album/riders-on-the-storm/640047463?i=640047752",
+  "src2": "https://en.wikipedia.org/wiki/The_Changeling_(song)",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: The Very Best of the Doors)."
  },
  {
   "title": "Light My Fire",
@@ -1285,46 +1251,6 @@
   "deity": null,
   "work_id": null,
   "src": "https://en.wikipedia.org/wiki/Light_My_Fire",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
-  "title": "White Rabbit",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "White Rabbit",
-  "year": 1967,
-  "apple": null,
-  "ms": null,
-  "singers": "Jefferson Airplane",
-  "md": null,
-  "lyricist": "Grace Slick",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "reflective"
-  ],
-  "energy": 3,
-  "scenes": [
-   "bonfire",
-   "drinks-late"
-  ],
-  "sing": 3,
-  "familiar": 4,
-  "vocal": "female",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "trippy"
-  ],
-  "why": null,
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/White_Rabbit_(song)",
   "src2": null,
   "check": "verified",
   "notes": null
@@ -1446,46 +1372,6 @@
   "deity": null,
   "work_id": null,
   "src": "https://en.wikipedia.org/wiki/Three_Little_Birds",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
-  "title": "Redemption Song",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "Redemption Song",
-  "year": 1980,
-  "apple": null,
-  "ms": null,
-  "singers": "Bob Marley and the Wailers",
-  "md": null,
-  "lyricist": "Bob Marley",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "reflective"
-  ],
-  "energy": 1,
-  "scenes": [
-   "bonfire",
-   "beach"
-  ],
-  "sing": 5,
-  "familiar": 5,
-  "vocal": "male",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "reggae"
-  ],
-  "why": null,
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Redemption_Song",
   "src2": null,
   "check": "verified",
   "notes": null
@@ -1893,46 +1779,6 @@
   "notes": null
  },
  {
-  "title": "So What",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "So What (Miles Davis composition)",
-  "year": 1959,
-  "apple": null,
-  "ms": null,
-  "singers": "Miles Davis",
-  "md": "Miles Davis",
-  "lyricist": null,
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "calm"
-  ],
-  "energy": 2,
-  "scenes": [
-   "focus",
-   "rain"
-  ],
-  "sing": 1,
-  "familiar": 4,
-  "vocal": "group",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "jazz"
-  ],
-  "why": null,
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/So_What_(Miles_Davis_composition)",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
   "title": "Blue in Green",
   "title_native": null,
   "lang": "English",
@@ -2008,46 +1854,6 @@
   "deity": null,
   "work_id": null,
   "src": "https://en.wikipedia.org/wiki/My_Favorite_Things_(song)",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
-  "title": "What a Wonderful World",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "What a Wonderful World",
-  "year": 1967,
-  "apple": null,
-  "ms": null,
-  "singers": "Louis Armstrong",
-  "md": null,
-  "lyricist": "Bob Thiele (as George Douglas), George David Weiss",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "calm"
-  ],
-  "energy": 1,
-  "scenes": [
-   "gf-intimate",
-   "drinks-early"
-  ],
-  "sing": 5,
-  "familiar": 5,
-  "vocal": "male",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "jazz"
-  ],
-  "why": null,
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/What_a_Wonderful_World",
   "src2": null,
   "check": "verified",
   "notes": null
@@ -2529,46 +2335,6 @@
   "deity": null,
   "work_id": null,
   "src": "https://en.wikipedia.org/wiki/Last_Last",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
-  "title": "Ye",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "Ye",
-  "year": 2018,
-  "apple": null,
-  "ms": null,
-  "singers": "Burna Boy",
-  "md": null,
-  "lyricist": "Damini Ogulu",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "dance"
-  ],
-  "energy": 4,
-  "scenes": [
-   "drive-group",
-   "house-party"
-  ],
-  "sing": 4,
-  "familiar": 4,
-  "vocal": "male",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "afro"
-  ],
-  "why": null,
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Ye_(song)",
   "src2": null,
   "check": "verified",
   "notes": null
@@ -3097,6 +2863,46 @@
   "notes": null
  },
  {
+  "title": "Resonance",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Resonance",
+  "year": 2014,
+  "apple": null,
+  "ms": null,
+  "singers": "LuvBug featuring Talay Riley",
+  "md": null,
+  "lyricist": "{{flat list|, Aaron Cowan, Marvin Humes, Talay Riley",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "focus"
+  ],
+  "sing": 1,
+  "familiar": 3,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "synthwave"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Resonance_(LuvBug_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
   "title": "Oh Yeah",
   "title_native": null,
   "lang": "English",
@@ -3334,46 +3140,6 @@
   "deity": null,
   "work_id": null,
   "src": "https://en.wikipedia.org/wiki/Pata_Pata",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
-  "title": "Rasputin",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "Rasputin",
-  "year": 1978,
-  "apple": null,
-  "ms": null,
-  "singers": "Boney M.",
-  "md": null,
-  "lyricist": "Frank Farian, George Reyam, Fred Jay",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "dance"
-  ],
-  "energy": 4,
-  "scenes": [
-   "house-party",
-   "drinks-peak"
-  ],
-  "sing": 4,
-  "familiar": 4,
-  "vocal": "group",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "indie-world"
-  ],
-  "why": null,
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Rasputin_(song)",
   "src2": null,
   "check": "verified",
   "notes": null

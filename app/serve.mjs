@@ -1,7 +1,13 @@
 import http from 'http';
 import fs from 'fs';
-const file = new URL('./Paattu.html', import.meta.url);
+import path from 'path';
+import { fileURLToPath } from 'url';
+const root = fileURLToPath(new URL('./', import.meta.url));
+const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.webmanifest': 'application/manifest+json' };
 http.createServer((req, res) => {
-  res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' });
+  let p = decodeURIComponent(req.url.split('?')[0]);
+  let file = p === '/' ? path.join(root, 'Paattu.html') : p === '/dist/' ? path.join(root, 'dist/index.html') : path.join(root, p);
+  if (!file.startsWith(root) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); return res.end('not found'); }
+  res.writeHead(200, { 'Content-Type': types[path.extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-store' });
   res.end(fs.readFileSync(file));
-}).listen(5178, () => console.log('Paattu on http://localhost:5178'));
+}).listen(5178, () => console.log('Paattu on http://localhost:5178 (hosted build at /dist/)'));

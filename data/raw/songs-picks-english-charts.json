@@ -80,46 +80,6 @@
   "notes": null
  },
  {
-  "title": "The Way We Were",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "The Way We Were",
-  "year": 1974,
-  "apple": null,
-  "ms": null,
-  "singers": "Marty Paich",
-  "md": null,
-  "lyricist": "Alan Bergman|Marilyn Bergman|Marvin Hamlisch",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "nostalgia"
-  ],
-  "energy": 2,
-  "scenes": [
-   "gf-missing",
-   "rain"
-  ],
-  "sing": 3,
-  "familiar": 3,
-  "vocal": "female",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "chart"
-  ],
-  "why": "Billboard Year-End Hot 100 number one 1974 (Wikipedia year-end number-one singles)",
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/The_Way_We_Were%3A_Original_Soundtrack_Recording",
-  "src2": "https://en.wikipedia.org/wiki/The_Way_We_Were_(song)",
-  "check": "verified",
-  "notes": null
- },
- {
   "title": "Every Breath You Take",
   "title_native": null,
   "lang": "English",
@@ -441,46 +401,6 @@
   "notes": null
  },
  {
-  "title": "Candle in the Wind 1997",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "Candle in the Wind 1997",
-  "year": 1997,
-  "apple": null,
-  "ms": null,
-  "singers": "Elton John",
-  "md": null,
-  "lyricist": "Elton John, Bernie Taupin",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "reflective"
-  ],
-  "energy": 1,
-  "scenes": [
-   "rain",
-   "parents"
-  ],
-  "sing": 4,
-  "familiar": 4,
-  "vocal": "male",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "chart"
-  ],
-  "why": "Billboard Year-End Hot 100 number one 1997 and UK best seller ever (Wikipedia)",
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Candle_in_the_Wind_1997",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
   "title": "Believe",
   "title_native": null,
   "lang": "English",
@@ -561,47 +481,6 @@
   "notes": null
  },
  {
-  "title": "In da Club",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "In da Club",
-  "year": 2003,
-  "apple": null,
-  "ms": null,
-  "singers": "50 Cent",
-  "md": null,
-  "lyricist": "Curtis Jackson|Andre Young|Mike Elizondo",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "dance"
-  ],
-  "energy": 5,
-  "scenes": [
-   "drinks-peak",
-   "gym"
-  ],
-  "sing": 5,
-  "familiar": 5,
-  "vocal": "male",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "chart",
-   "rap"
-  ],
-  "why": "Billboard Year-End Hot 100 number one 2003 (Wikipedia year-end number-one singles)",
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/In_da_Club",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
   "title": "Yeah!",
   "title_native": null,
   "lang": "English",
@@ -642,56 +521,18 @@
   "notes": null
  },
  {
-  "title": "We Belong Together",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "We Belong Together",
-  "year": 2005,
-  "apple": null,
-  "ms": null,
-  "singers": "Mariah Carey",
-  "md": "Mariah Carey, Jermaine Dupri, Manuel Seal",
-  "lyricist": null,
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "heartbreak"
-  ],
-  "energy": 2,
-  "scenes": [
-   "gf-missing",
-   "drinks-late"
-  ],
-  "sing": 4,
-  "familiar": 4,
-  "vocal": "female",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "chart"
-  ],
-  "why": "Billboard Year-End Hot 100 number one 2005 (Wikipedia year-end number-one singles)",
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/We_Belong_Together",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
   "title": "Irreplaceable",
   "title_native": null,
   "lang": "English",
   "group": null,
-  "film": "Irreplaceable",
+  "film": "Halo",
   "year": 2007,
-  "apple": null,
-  "ms": null,
-  "singers": "Beyoncé",
-  "md": "Beyoncé Knowles, Tor Erik Hermansen, Espen Lind, Amund Bjørklund, Mikkel S. Eriksen",
+  "apple": "https://music.apple.com/in/album/irreplaceable/261707051?i=261707067",
+  "ms": 227780,
+  "singers": [
+   "Beyoncé"
+  ],
+  "md": null,
   "lyricist": null,
   "hero": null,
   "heroine": null,
@@ -716,10 +557,10 @@
   "genre": null,
   "deity": null,
   "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Irreplaceable",
-  "src2": null,
-  "check": "verified",
-  "notes": null
+  "src": "https://music.apple.com/in/album/irreplaceable/261707051?i=261707067",
+  "src2": "https://en.wikipedia.org/wiki/Halo_(Beyonc%C3%A9_song)",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: B'Day Deluxe Edition)."
  },
  {
   "title": "Low",
@@ -758,46 +599,6 @@
   "deity": null,
   "work_id": null,
   "src": "https://en.wikipedia.org/wiki/Low_(Flo_Rida_song)",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
-  "title": "Tik Tok",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "Tik Tok",
-  "year": 2010,
-  "apple": null,
-  "ms": null,
-  "singers": "Kesha",
-  "md": null,
-  "lyricist": "Kesha Sebert, Lukasz Gottwald, Benjamin Levin",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "dance"
-  ],
-  "energy": 5,
-  "scenes": [
-   "house-party",
-   "drinks-peak"
-  ],
-  "sing": 5,
-  "familiar": 4,
-  "vocal": "female",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "chart"
-  ],
-  "why": "Billboard Year-End Hot 100 number one 2010 (Wikipedia year-end number-one singles)",
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Tik_Tok_(song)",
   "src2": null,
   "check": "verified",
   "notes": null
@@ -879,6 +680,47 @@
   "deity": null,
   "work_id": null,
   "src": "https://en.wikipedia.org/wiki/Thrift_Shop",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "God's Plan",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "God's Plan",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Drake",
+  "md": null,
+  "lyricist": "Aubrey Graham, Ronald LaTour, Banko Jackson, Matthew Samuels, Noah Shebib, Brock Korsan",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "gym"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "chart",
+   "rap"
+  ],
+  "why": "Billboard Year-End Hot 100 number one 2018 (Wikipedia year-end number-one singles)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/God's_Plan_(song)",
   "src2": null,
   "check": "verified",
   "notes": null
@@ -1213,11 +1055,13 @@
   "title_native": null,
   "lang": "English",
   "group": null,
-  "film": "Yesterday",
+  "film": "Let It Be",
   "year": 1965,
-  "apple": null,
-  "ms": null,
-  "singers": "Himesh Patel",
+  "apple": "https://music.apple.com/in/album/yesterday/1441164524?i=1441164805",
+  "ms": 125667,
+  "singers": [
+   "The Beatles"
+  ],
   "md": null,
   "lyricist": null,
   "hero": null,
@@ -1243,10 +1087,10 @@
   "genre": null,
   "deity": null,
   "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Yesterday_(soundtrack)",
-  "src2": "https://en.wikipedia.org/wiki/Yesterday_(song)",
-  "check": "verified",
-  "notes": null
+  "src": "https://music.apple.com/in/album/yesterday/1441164524?i=1441164805",
+  "src2": "https://en.wikipedia.org/wiki/Let_It_Be_(song)",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Help!)."
  },
  {
   "title": "Come Together",
@@ -1444,46 +1288,6 @@
   "deity": null,
   "work_id": null,
   "src": "https://en.wikipedia.org/wiki/Under_Pressure",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
-  "title": "Thriller",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "Thriller",
-  "year": 1983,
-  "apple": null,
-  "ms": null,
-  "singers": "Michael Jackson",
-  "md": null,
-  "lyricist": "Rod Temperton",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "dance"
-  ],
-  "energy": 4,
-  "scenes": [
-   "house-party",
-   "drinks-peak"
-  ],
-  "sing": 4,
-  "familiar": 5,
-  "vocal": "male",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "artist-best"
-  ],
-  "why": "Michael Jackson Thriller best-selling album, song Hot 100 top 10 (Wikipedia)",
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Thriller_(song)",
   "src2": null,
   "check": "verified",
   "notes": null
@@ -1812,46 +1616,6 @@
   "notes": null
  },
  {
-  "title": "Redemption Song",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "Redemption Song",
-  "year": 1980,
-  "apple": null,
-  "ms": null,
-  "singers": "Bob Marley and the Wailers",
-  "md": null,
-  "lyricist": "Bob Marley",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "reflective"
-  ],
-  "energy": 1,
-  "scenes": [
-   "meditation",
-   "morning"
-  ],
-  "sing": 4,
-  "familiar": 5,
-  "vocal": "male",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "artist-best"
-  ],
-  "why": "Bob Marley, Rolling Stone 500 list (Wikipedia)",
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Redemption_Song",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
   "title": "Three Little Birds",
   "title_native": null,
   "lang": "English",
@@ -2097,13 +1861,15 @@
   "title_native": null,
   "lang": "English",
   "group": null,
-  "film": "Clocks",
+  "film": "Yellow",
   "year": 2002,
-  "apple": null,
-  "ms": null,
-  "singers": "Coldplay",
+  "apple": "https://music.apple.com/in/album/clocks/1122775993?i=1122776156",
+  "ms": 306906,
+  "singers": [
+   "Coldplay"
+  ],
   "md": null,
-  "lyricist": "Guy Berryman, Jonny Buckland, Will Champion, Chris Martin",
+  "lyricist": null,
   "hero": null,
   "heroine": null,
   "director": null,
@@ -2128,10 +1894,10 @@
   "genre": null,
   "deity": null,
   "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Clocks_(song)",
-  "src2": null,
-  "check": "verified",
-  "notes": null
+  "src": "https://music.apple.com/in/album/clocks/1122775993?i=1122776156",
+  "src2": "https://en.wikipedia.org/wiki/Yellow_(Coldplay_song)",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: A Rush of Blood to the Head)."
  },
  {
   "title": "Lose Yourself",
@@ -2344,13 +2110,15 @@
   "title_native": null,
   "lang": "English",
   "group": null,
-  "film": "Love Story",
+  "film": "Style",
   "year": 2008,
-  "apple": null,
-  "ms": null,
-  "singers": "Taylor Swift",
+  "apple": "https://music.apple.com/in/album/love-story/1440670509?i=1440670792",
+  "ms": 235280,
+  "singers": [
+   "Taylor Swift"
+  ],
   "md": null,
-  "lyricist": "Taylor Swift",
+  "lyricist": null,
   "hero": null,
   "heroine": null,
   "director": null,
@@ -2374,10 +2142,10 @@
   "genre": null,
   "deity": null,
   "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Love_Story_(Taylor_Swift_song)",
-  "src2": null,
-  "check": "verified",
-  "notes": null
+  "src": "https://music.apple.com/in/album/love-story/1440670509?i=1440670792",
+  "src2": "https://en.wikipedia.org/wiki/Style_(Taylor_Swift_song)",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Fearless)."
  },
  {
   "title": "Shake It Off",
@@ -2425,13 +2193,15 @@
   "title_native": null,
   "lang": "English",
   "group": null,
-  "film": "Blank Space",
+  "film": "Style",
   "year": 2014,
-  "apple": null,
-  "ms": null,
-  "singers": "Taylor Swift",
+  "apple": "https://music.apple.com/in/album/blank-space/1445881848?i=1445882174",
+  "ms": 231833,
+  "singers": [
+   "Taylor Swift"
+  ],
   "md": null,
-  "lyricist": "Taylor Swift, Max Martin, Shellback",
+  "lyricist": null,
   "hero": null,
   "heroine": null,
   "director": null,
@@ -2456,10 +2226,10 @@
   "genre": null,
   "deity": null,
   "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Blank_Space",
-  "src2": null,
-  "check": "verified",
-  "notes": null
+  "src": "https://music.apple.com/in/album/blank-space/1445881848?i=1445882174",
+  "src2": "https://en.wikipedia.org/wiki/Style_(Taylor_Swift_song)",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: 1989)."
  },
  {
   "title": "All Too Well",
@@ -2670,13 +2440,15 @@
   "title_native": null,
   "lang": "English",
   "group": null,
-  "film": "In the End",
+  "film": "Numb",
   "year": 2001,
-  "apple": null,
-  "ms": null,
-  "singers": "Linkin Park",
+  "apple": "https://music.apple.com/in/album/in-the-end/528436018?i=528437613",
+  "ms": 216294,
+  "singers": [
+   "LINKIN PARK"
+  ],
   "md": null,
-  "lyricist": "Linkin Park, except where noted",
+  "lyricist": null,
   "hero": null,
   "heroine": null,
   "director": null,
@@ -2700,10 +2472,10 @@
   "genre": null,
   "deity": null,
   "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/In_the_End",
-  "src2": null,
-  "check": "verified",
-  "notes": null
+  "src": "https://music.apple.com/in/album/in-the-end/528436018?i=528437613",
+  "src2": "https://en.wikipedia.org/wiki/Numb_(Linkin_Park_song)",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Hybrid Theory)."
  },
  {
   "title": "Numb",
@@ -2866,6 +2638,48 @@
   "notes": null
  },
  {
+  "title": "Rainy Day Women No. 12 & 35",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Rainy Day Women Nos. 12 & 35",
+  "year": 1966,
+  "apple": "https://music.apple.com/in/album/rainy-day-women-12-35/178049863?i=178049986",
+  "ms": 277383,
+  "singers": [
+   "Bob Dylan"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "house-party"
+  ],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner"
+  ],
+  "why": "Bob Dylan, widely read as drug reference with chorus line (Wikipedia)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/rainy-day-women-12-35/178049863?i=178049986",
+  "src2": "https://en.wikipedia.org/wiki/Rainy_Day_Women_Nos._12_%26_35",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Blonde On Blonde)."
+ },
+ {
   "title": "Hits from the Bong",
   "title_native": null,
   "lang": "English",
@@ -2944,47 +2758,6 @@
   "deity": null,
   "work_id": null,
   "src": "https://en.wikipedia.org/wiki/Insane_in_the_Brain",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
-  "title": "The Next Episode",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "The Next Episode",
-  "year": 2000,
-  "apple": null,
-  "ms": null,
-  "singers": "Dr. Dre featuring Snoop Dogg",
-  "md": null,
-  "lyricist": "Andre Young|Calvin Broadus|Brian Bailey|Melvin Bradford|David Axelrod",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "mass"
-  ],
-  "energy": 4,
-  "scenes": [
-   "drive-solo",
-   "drinks-peak"
-  ],
-  "sing": 5,
-  "familiar": 5,
-  "vocal": "male",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "stoner",
-   "rap"
-  ],
-  "why": "Dr. Dre and Snoop Dogg, chorus about smoking weed everyday (Wikipedia)",
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/The_Next_Episode",
   "src2": null,
   "check": "verified",
   "notes": null
@@ -3355,6 +3128,46 @@
   "notes": null
  },
  {
+  "title": "Juicy",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Juicy",
+  "year": 1994,
+  "apple": null,
+  "ms": null,
+  "singers": "Doja Cat",
+  "md": null,
+  "lyricist": "Amala Zandile Dlamini|Lukasz Gottwald|David Sprecher|Lydia Asrat",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "rap"
+  ],
+  "why": "Notorious B.I.G. debut, Rolling Stone 500 list (Wikipedia)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Juicy_(Doja_Cat_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
   "title": "Big Poppa",
   "title_native": null,
   "lang": "English",
@@ -3431,47 +3244,6 @@
   "deity": null,
   "work_id": null,
   "src": "https://en.wikipedia.org/wiki/Hypnotize_(The_Notorious_B.I.G._song)",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
-  "title": "Humble",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "Humble",
-  "year": 2017,
-  "apple": null,
-  "ms": null,
-  "singers": "Kendrick Lamar",
-  "md": null,
-  "lyricist": "Kendrick Duckworth|Michael Williams II|Asheton Hogan",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "mass"
-  ],
-  "energy": 4,
-  "scenes": [
-   "gym",
-   "drive-solo"
-  ],
-  "sing": 4,
-  "familiar": 5,
-  "vocal": "male",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "rap",
-   "chart"
-  ],
-  "why": "Kendrick Lamar Billboard number one and Grammy Record of the Year nominee 2017 (Wikipedia)",
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Humble_(song)",
   "src2": null,
   "check": "verified",
   "notes": null
@@ -3764,42 +3536,42 @@
   "notes": null
  },
  {
-  "title": "Empire State of Mind",
+  "title": "Gold Digger",
   "title_native": null,
   "lang": "English",
   "group": null,
-  "film": "Empire State of Mind",
-  "year": 2009,
+  "film": "Gold Digger",
+  "year": 2005,
   "apple": null,
   "ms": null,
-  "singers": "Jay-Z and Alicia Keys",
+  "singers": "Kanye West featuring Jamie Foxx",
   "md": null,
-  "lyricist": "Shawn Carter, Alexander Shuckburgh, Janet Sewell-Ulepic, Angela Hunte, Alicia Keys, Sylvia Robinson, Bert Keyes",
+  "lyricist": "Kanye West, Ray Charles, Renald Richard",
   "hero": null,
   "heroine": null,
   "director": null,
   "moods": [
-   "reflective"
+   "dance"
   ],
   "energy": 4,
   "scenes": [
-   "drive-group",
-   "morning"
+   "house-party",
+   "drinks-peak"
   ],
   "sing": 5,
   "familiar": 5,
-  "vocal": "duet",
+  "vocal": "male",
   "oneoff_type": null,
   "oneoff_reason": null,
   "tags": [
    "rap",
    "chart"
   ],
-  "why": "Jay-Z and Alicia Keys, Billboard number one 2009 (Wikipedia)",
+  "why": "Kanye West Billboard number one 2005 (Wikipedia)",
   "genre": null,
   "deity": null,
   "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Empire_State_of_Mind",
+  "src": "https://en.wikipedia.org/wiki/Gold_Digger_(Kanye_West_song)",
   "src2": null,
   "check": "verified",
   "notes": null
@@ -3925,46 +3697,6 @@
   "notes": null
  },
  {
-  "title": "Africa",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "Africa",
-  "year": 1982,
-  "apple": null,
-  "ms": null,
-  "singers": "Toto",
-  "md": "David Paich|Jeff Porcaro",
-  "lyricist": "David Paich|Jeff Porcaro",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "nostalgia"
-  ],
-  "energy": 3,
-  "scenes": [
-   "drive-group",
-   "rain"
-  ],
-  "sing": 5,
-  "familiar": 5,
-  "vocal": "group",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "cult"
-  ],
-  "why": "Toto US number one 1983 revived by meme culture (Wikipedia)",
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Africa_(song)",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
   "title": "Mr. Brightside",
   "title_native": null,
   "lang": "English",
@@ -4040,46 +3772,6 @@
   "deity": null,
   "work_id": null,
   "src": "https://en.wikipedia.org/wiki/Everybody_Wants_to_Rule_the_World",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
-  "title": "Never Gonna Give You Up",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "Never Gonna Give You Up",
-  "year": 1987,
-  "apple": null,
-  "ms": null,
-  "singers": "Rick Astley",
-  "md": null,
-  "lyricist": "Stock Aitken Waterman",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "happy"
-  ],
-  "energy": 3,
-  "scenes": [
-   "house-party",
-   "drive-group"
-  ],
-  "sing": 5,
-  "familiar": 5,
-  "vocal": "male",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "cult"
-  ],
-  "why": "Rick Astley UK number one 1987 and Rickroll meme (Wikipedia)",
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Never_Gonna_Give_You_Up",
   "src2": null,
   "check": "verified",
   "notes": null
@@ -4363,47 +4055,6 @@
   "deity": null,
   "work_id": null,
   "src": "https://en.wikipedia.org/wiki/As_It_Was",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
-  "title": "Anti-Hero",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "Anti-Hero",
-  "year": 2022,
-  "apple": null,
-  "ms": null,
-  "singers": "Taylor Swift",
-  "md": null,
-  "lyricist": "Taylor Swift, Jack Antonoff",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "reflective"
-  ],
-  "energy": 3,
-  "scenes": [
-   "drive-solo",
-   "house-party"
-  ],
-  "sing": 5,
-  "familiar": 5,
-  "vocal": "female",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "viral",
-   "chart"
-  ],
-  "why": "Taylor Swift Billboard number one 2022 (Wikipedia)",
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Anti-Hero_(song)",
   "src2": null,
   "check": "verified",
   "notes": null

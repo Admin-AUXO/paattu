@@ -7,7 +7,7 @@ const CUR = JSON.parse(fs.readFileSync('curation.json', 'utf8'));
 const BANDS = [...new Set(CUR.bands)].sort((a, b) => b.length - a.length);
 const alias = Object.fromEntries(Object.entries(aliases.people).flatMap(([c, vs]) => vs.map(v => [v.toLowerCase(), c])));
 
-const MOOD = { love: 'romance', party: 'dance', power: 'mass' };
+const MOOD = { love: 'romance', party: 'dance', power: 'mass', romantic: 'romance', peaceful: 'calm', pumped: 'mass', nostalgic: 'nostalgia', relaxed: 'calm', chill: 'calm' };
 const MOODS = ['romance', 'longing', 'heartbreak', 'happy', 'dance', 'mass', 'calm', 'nostalgia', 'night', 'reflective', 'family', 'friends', 'devotion', 'focus'];
 const OCC = { 'late night': ['drive-solo'], rain: ['rain'], drive: ['drive-solo', 'drive-group'], morning: ['morning'], cooking: ['morning'], workout: ['gym'], gathering: ['drinks-early', 'bonfire'], work: ['focus'] };
 const SCENES = ['drive-solo', 'drive-group', 'bike', 'train', 'gf-drive', 'gf-intimate', 'gf-missing', 'drinks-early', 'drinks-peak', 'drinks-late', 'bonfire', 'beach', 'house-party', 'rain', 'morning', 'parents', 'gym', 'focus', 'sleep', 'temple', 'meditation'];
@@ -38,11 +38,7 @@ function people(v, role, row) {
   return out;
 }
 
-const eraOf = (lang, y) => {
-  if (!y) return null;
-  if (lang === 'Tamil') return y < 1952 ? 'Before 1952' : y < 1976 ? 'MSV & KVM 1952–75' : y < 1992 ? 'Ilaiyaraaja 1976–91' : y < 2000 ? 'Rahman 90s' : y < 2010 ? '2000s' : y < 2020 ? '2010s' : '2020s';
-  return y < 1970 ? 'Before 1970' : `${Math.floor(y / 10) * 10 % 100 === 0 && y >= 2000 ? '2000' : Math.floor(y / 10) * 10}s`.replace(/^19/, '').replace(/^(\d0s)$/, '$1').replace(/^2000s$/, '2000s');
-};
+const eraOf = (lang, y) => y ? (y < 1950 ? 'Before 1950' : `${Math.floor(y / 10) * 10}s`) : null;
 const decade = y => y ? `${Math.floor(y / 10) * 10}s` : null;
 
 function langOf(s) {
@@ -230,6 +226,38 @@ for (const r of out) {
   shapeLog.scenesDropped += r.scenes.length - kept.length;
   r.scenes = kept.length ? kept : ['drinks-late', 'drive-solo', 'gf-missing', 'sleep', 'parents', 'rain', 'morning', 'temple', 'focus', 'drive-group', 'house-party'].filter(x => !r.avoid.includes(x) && FIT[x](r)).slice(0, 1);
   if (r.kind !== 'devotional' && ['peaceful', 'romantic', 'nostalgic', 'reflective', 'longing'].includes(r.mood) && ((r.energy ?? 3) <= 2 && ['melody', 'chill', 'jazz', 'indie', 'instrumental', 'classical', 'sufi', 'trippy', 'reggae', 'pop', 'folk'].includes(r.vibe) || (r.energy ?? 3) === 3 && ['chill', 'reggae', 'jazz', 'trippy'].includes(r.vibe))) r.scenes.push('river');
+}
+const CAP = { singers: 4, md: 2, lyricists: 3 };
+const JUNK = /^(except|all tracks|various|n\/a)|\bexcept\b|\ball tracks\b|, \d+ songs?|^\W|^\d/i;
+const tidyName = n => n.replace(/([a-z])([A-Z][a-z]+ [A-Z])/g, '$1|$2').split('|')[0].replace(/\s*\([^)]*\)\s*$/, '').replace(/\s+/g, ' ').trim();
+const tidyFilm = (r) => {
+  let f = (r.film || '').replace(/\s*\((?:[^()]*\b(?:album|composition|soundtrack|film|song|single)\b[^()]*)\)\s*$/i, '').trim();
+  if (!f) return null;
+  const kf = key(f);
+  if (kf === key(r.title)) return r.kind === 'film' ? f : null;
+  if (r.singers.some(x => kf === key(x) || (key(x).length > 3 && kf.includes(key(x))))) return null;
+  return f;
+};
+for (const r of out) {
+  r.more = {};
+  for (const role of ['singers', 'md', 'lyricists']) {
+    let a = (r[role] || []).map(tidyName).filter(n => n && !JUNK.test(n) && n.length <= 40);
+    a = a.filter((n, i) => a.indexOf(n) === i);
+    if (a.length > CAP[role]) { r.more[role] = a.slice(CAP[role]); a = a.slice(0, CAP[role]); }
+    r[role] = a;
+  }
+  if (r.director) r.director = tidyName(r.director);
+  r.film = tidyFilm(r);
+  if (!Object.keys(r.more).length) delete r.more;
+}
+for (const r of out) {
+  const t = new Set(r.tags || []);
+  if (((r.sing ?? 0) >= 5 && (r.familiar ?? 0) >= 4 || (r.sing ?? 0) >= 4 && (r.familiar ?? 0) >= 5) && r.kind !== 'instrumental' && r.kind !== 'devotional') t.add('singalong');
+  if ((r.familiar ?? 3) <= 2 && r.kind !== 'devotional') t.add('deep');
+  if (r.vocal === 'duet') t.add('duet');
+  if (r.year && r.year <= 1999 && (r.familiar ?? 0) >= 4 && ['film', 'pop'].includes(r.kind)) t.add('throwback');
+  if (r.year && r.year >= 2024) t.add('fresh');
+  r.tags = [...t];
 }
 const FROM = { Tamil: 1980, English: 1980, World: 1980, Hindi: 1990, Malayalam: 1990, Telugu: 1990, 'Urdu/Punjabi': 1990 };
 const fromFilm = r => r.kind === 'film' || (r.kind === 'devotional' && r.film && (r.director || (r.src || []).some(u => /_film\)|\(film\)|soundtrack/i.test(decodeURIComponent(u)))));

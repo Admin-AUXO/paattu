@@ -1,0 +1,145 @@
+Tamil|Om Shivoham|-|devotion,mass|4|temple,morning|4|4|male|||film=Naan Kadavul;artist=Vijay Prakash
+Tamil|Pitchai Paathiram|-|reflective,devotion|2|temple,meditation|3|4|male|||film=Naan Kadavul;artist=Ilaiyaraaja
+Tamil|Maa Gangai|-|devotion,calm|2|temple,meditation|3|3|female|||film=Naan Kadavul;artist=Ilaiyaraaja
+Tamil|Ammaiyappa|-|devotion,reflective|2|temple,parents|3|3|male|||film=Naan Kadavul;artist=Ilaiyaraaja
+Tamil|Veera Raja Veera|-|devotion,mass|4|temple,morning|3|4|male|||film=Ponniyin Selvan: II;artist=A. R. Rahman
+Tamil|Poovar Senni Mannan|-|devotion,calm|2|temple,meditation|2|3|male|||film=Thiruvasagam in Symphony;artist=Ilaiyaraaja
+Tamil|Sivapuranam|-|devotion,calm|2|temple,morning|2|3|male|||film=Thiruvasagam in Symphony;artist=Ilaiyaraaja
+Tamil|Kandhar Sashti Kavasam|-|devotion,calm|2|temple,morning|3|5|male|||artist=Soolamangalam Rajalakshmi;genre=devotional
+Tamil|Maruthamalai Maamaniye|-|devotion,calm|2|temple,morning|3|4|male|||artist=Veeramani Raju
+Tamil|Mundhinam Paarthene|-|nostalgia,romance|3|drive-solo,train|4|5|male|Suriya|Sameera Reddy|film=Vaaranam Aayiram
+Tamil|Ovvoru Pookalume|-|nostalgia,reflective|2|train,drive-solo|4|5|female|Cheran||film=Autograph;artist=Chitra
+Tamil|Nyabagam Varudhe|-|nostalgia,friends|3|bonfire,train|4|4|male|Cheran||film=Autograph;artist=Srinivas
+Tamil|Meendum Meendum Vaa|-|nostalgia,friends|3|bonfire,train|4|4|male|Cheran||film=Autograph;artist=Srinivas
+Tamil|Kaathalae Kaathalae|-|nostalgia,heartbreak|2|drive-solo,train|4|5|female|Vijay Sethupathi|Trisha|film=96;artist=Chinmayi
+Tamil|The Life of Ram|-|nostalgia,reflective|2|train,drive-solo|4|5|male|Vijay Sethupathi||film=96;artist=Pradeep Kumar
+Tamil|Vasantha Kaalangal|-|nostalgia,longing|2|train,parents|4|4|male|Vijay Sethupathi||film=96;artist=Ilaiyaraaja
+Tamil|Anthaathi|-|nostalgia,reflective|2|train,drive-solo|3|4|female|Vijay Sethupathi||film=96;artist=Govind Vasantha
+Tamil|Thabangale|-|nostalgia,longing|2|train,drive-solo|3|3|male|||film=96;artist=Govind Vasantha
+Tamil|Aaromale|-|heartbreak,longing|3|drive-solo,gf-missing|4|5|male|Silambarasan|Trisha|film=Vinnaithaandi Varuvaayaa;artist=Alphons Joseph
+Tamil|Mannipaaya|-|heartbreak,longing|2|gf-missing,drive-solo|4|5|female|Silambarasan|Trisha|film=Vinnaithaandi Varuvaayaa;artist=Shreya Ghoshal
+Tamil|Kannaana Kanney|-|family,calm|2|parents,sleep|4|5|male|Ajith Kumar|Nayanthara|film=Viswasam;artist=Sid Sriram
+Tamil|Yaar Azhaippadhu|-|heartbreak,longing|2|gf-missing,rain|3|4|male|Arya|Amy Jackson|film=Madrasapattinam;artist=Haricharan
+Tamil|Kanave Kanave|-|heartbreak,longing|2|gf-missing,drive-solo|4|4|male|Vikram||film=David;artist=Anirudh Ravichander
+Tamil|Oru Naalil|-|heartbreak,longing|2|drive-solo,drinks-late|3|4|male|Dhanush|Sonia Agarwal|film=Pudhupettai;artist=Yuvan Shankar Raja
+Tamil|Munbe Vaa|-|romance,longing|2|rain,gf-intimate|4|5|female|Suriya|Jyothika|film=Sillunu Oru Kaadhal;artist=Shreya Ghoshal
+Tamil|Unnai Kaanadhu Naan|-|reflective,longing|2|drive-solo,drinks-late|3|4|male|Kamal Haasan||film=Vishwaroopam;artist=Kamal Haasan
+Tamil|Yaaro Ivan|-|reflective,mass|3|drive-solo,gym|3|4|male|Kamal Haasan||film=Vishwaroopam;artist=Shankar Mahadevan
+Tamil|Enna Solla Pogirai|-|reflective,romance|2|drive-solo,train|4|4|male|Tabu|Aishwarya Rai|film=Kandukondain Kandukondain;artist=Hariharan
+Tamil|Pachai Nirame|-|reflective,romance|3|drive-solo,rain|4|5|male|Madhavan|Shalini|film=Alaipayuthey;artist=Hariharan
+Tamil|Snehidhane|-|romance,reflective|2|gf-intimate,rain|4|4|female|Madhavan|Shalini|film=Alaipayuthey;artist=Sadhana Sargam
+Tamil|Thaarame Thaarame|-|reflective,nostalgia|2|drive-solo,parents|3|4|male|||film=Kadaram Kondan;artist=Sid Sriram
+Tamil|Vaan Varuvaan|-|reflective,romance|2|drive-solo,gf-intimate|3|4|male|Karthi|Aditi Rao Hydari|film=Kaatru Veliyidai;artist=Kapil Kapilan
+Tamil|Azhagiye|-|romance,reflective|2|gf-intimate,drive-solo|3|4|female|Karthi|Aditi Rao Hydari|film=Kaatru Veliyidai;artist=Arjun Chandy
+Tamil|Neeyum Naanum|-|reflective,calm|2|beach,focus|3|3|male|||film=Naanum Rowdy Dhaan;artist=Anirudh Ravichander
+Tamil|Vaseegara|-|romance,happy|3|beach,drinks-early|4|5|female|Madhavan|Reema Sen|film=Minnale;artist=Bombay Jayashri;tags=jazz
+Tamil|Ennamo Yedho|-|calm,romance|2|beach,gf-intimate|4|4|male|Gautham Karthik|Rakul Preet Singh|film=Ko;artist=Harris Jayaraj;tags=lofi
+Tamil|Amali Thumali|-|dance,happy|4|drinks-early,beach|4|4|male|Vijay Sethupathi|Nayanthara|film=Naanum Rowdy Dhaan;artist=Anirudh Ravichander;tags=edm
+Tamil|Aalaporaan Thamizhan|-|mass,dance|5|gym,house-party|4|5|male|Vijay||film=Mersal;artist=A. R. Rahman;tags=edm
+Tamil|Kaavaalaa|-|dance,mass|5|house-party,drinks-peak|4|5|female|Rajinikanth|Tamannaah|film=Jailer;artist=Shilpa Rao;tags=edm
+Tamil|Hukum|-|mass,dance|5|gym,drive-group|4|5|male|Rajinikanth||film=Jailer;artist=Anirudh Ravichander;tags=edm
+Tamil|Vaathi Coming|-|mass,dance|5|gym,house-party|5|5|male|Vijay||film=Master;artist=Anirudh Ravichander;tags=edm
+Tamil|Why This Kolaveri Di|-|happy,friends|3|drinks-early,bonfire|5|5|male|Dhanush||film=3;artist=Dhanush;tags=viral
+Tamil|Nenjukkul Peidhidum|-|romance,calm|2|rain,gf-intimate|4|5|male|Suriya|Sameera Reddy|film=Vaaranam Aayiram;artist=Hariharan
+Tamil|Kannamma|-|romance,calm|2|gf-intimate,sleep|4|4|male|||film=Kaala;artist=Pradeep Kumar
+Tamil|Pookal Pookum|-|romance,calm|2|morning,gf-drive|4|5|male|Arya|Amy Jackson|film=Madrasapattinam;artist=Haricharan
+Tamil|Ponni Nadhi|-|calm,happy|2|beach,morning|3|4|male|Karthi||film=Ponniyin Selvan: I;artist=A. R. Rahman;tags=folk
+Tamil|Chola Chola|-|mass,happy|4|bonfire,drive-group|3|4|male|||film=Ponniyin Selvan: I;artist=A. R. Rahman;tags=folk
+Tamil|Poo Poovaai|-|calm,happy|2|morning,beach|3|3|female|||film=Naan Mahaan Alla;artist=Yuvan Shankar Raja;tags=folk
+Tamil|Dandanakka|-|dance,happy|4|bonfire,drive-group|4|4|male|Vijay|Trisha|film=Kuruvi;artist=Vidyasagar;tags=folk
+Tamil|Kothu Parotta|-|dance,happy|4|bonfire,drinks-early|4|4|male|||film=Aadukalam;artist=G. V. Prakash Kumar;tags=folk
+Tamil|Yatha Yatha|-|mass,dance|4|bonfire,drive-group|4|4|male|||film=Aadukalam;artist=G. V. Prakash Kumar;tags=folk
+Tamil|Oththa Sollaala|-|dance,happy|4|bonfire,drinks-early|4|4|male|Dhanush|Taapsee Pannu|film=Aadukalam;artist=Velmurugan;tags=folk
+Tamil|Kandaa Vara Sollunga|-|mass,dance|4|bonfire,drive-group|4|4|male|Dhanush||film=Karnan;artist=Dhee;tags=folk
+Tamil|Thattaan Thattaan|-|mass,dance|4|bonfire,drinks-early|4|3|male|||film=Karnan;artist=Dhee;tags=folk
+Tamil|Thalattum Poongaatru|-|family,calm|2|sleep,parents|4|3|female|||film=Naanum Rowdy Dhaan;artist=Anirudh Ravichander
+Tamil|How To Name It|-|calm,reflective|2|focus,sleep|1|4|none|||film=How to Name It?;artist=Ilaiyaraaja;genre=film score;tags=jazz
+Tamil|Nothing But Wind|-|calm,reflective|2|focus,sleep|1|4|none|||film=Nothing But Wind;artist=Ilaiyaraaja;genre=film score
+Tamil|Bombay Theme|-|reflective,romance|3|focus,drive-solo|1|5|none|||film=Bombay;artist=A. R. Rahman;genre=film score
+Tamil|Kaithi Theme|-|mass,reflective|4|focus,gym|1|4|none|||film=Kaithi;artist=Sam C. S.;genre=film score
+Tamil|Theri Theme|-|mass,reflective|4|focus,gym|1|4|none|||film=Theri;artist=G. V. Prakash Kumar;genre=film score
+Tamil|Vikram Vedha Theme|-|mass,reflective|4|focus,drive-solo|1|4|none|||film=Vikram Vedha;artist=Sam C. S.;genre=film score
+Tamil|Iravinil|-|calm,longing|2|sleep,drive-solo|3|4|male|Vijay Sethupathi|Trisha|film=96;artist=Govind Vasantha
+Tamil|Nenjame Nenjame|-|romance,calm|2|sleep,gf-intimate|3|4|male|||film=Aayirathil Oruvan;artist=G. V. Prakash Kumar
+Hindi|Kun Faya Kun|-|devotion,calm|2|temple,meditation|3|5|male|Ranbir Kapoor||film=Rockstar;artist=A. R. Rahman;genre=sufi
+Hindi|Khwaja Mere Khwaja|-|devotion,calm|2|temple,meditation|3|4|male|Hrithik Roshan|Aishwarya Rai|film=Jodhaa Akbar;artist=A. R. Rahman;genre=sufi
+Hindi|Arziyan|-|devotion,calm|2|temple,meditation|3|4|male|Abhishek Bachchan||film=Delhi-6;artist=Javed Ali;genre=sufi
+Hindi|Maula Mere Maula|-|devotion,reflective|2|temple,meditation|3|4|male|||film=Anwar;artist=Roop Kumar Rathod;genre=sufi
+Hindi|Piya Haji Ali|-|devotion,calm|3|temple,morning|3|4|male|||film=Fiza;artist=A. R. Rahman;genre=sufi
+Hindi|Tere Bin|-|longing,romance|2|drive-solo,gf-missing|4|4|male|||film=Bas Ek Pal;artist=Atif Aslam;genre=sufi
+Hindi|Kabira|-|reflective,calm|2|drive-solo,train|4|5|male|Ranbir Kapoor|Deepika Padukone|film=Yeh Jawaani Hai Deewani;artist=Tochi Raina;genre=sufi
+Hindi|Khuda Jaane|-|romance,longing|2|gf-intimate,drive-solo|4|5|male|||film=Bachna Ae Haseeno;artist=KK
+Hindi|Allah Ke Bande|-|reflective,calm|3|drive-solo,train|4|5|male|||film=Waisa Bhi Hota Hai Part II;artist=Kailash Kher;genre=sufi
+Hindi|Tere Naina|-|devotion,calm|2|temple,meditation|3|3|male|||film=My Name Is Khan;artist=Shafqat Amanat Ali;genre=sufi
+Hindi|Hanuman Chalisa|-|devotion,calm|2|temple,morning|4|5|male|||artist=Hariharan;genre=devotional
+Hindi|Shiv Tandav Stotram|-|devotion,mass|4|temple,morning|3|4|male|||artist=Shankar Mahadevan;genre=devotional
+Hindi|Om Jai Jagdish Hare|-|devotion,calm|2|temple,morning|5|5|male|||artist=Anuradha Paudwal;genre=devotional
+Hindi|Achyutam Keshavam|-|devotion,calm|2|temple,meditation|3|4|male|||artist=Vikram Hazra;genre=devotional
+Hindi|Maiyya Yashoda|-|devotion,family|2|temple,parents|4|4|female|||film=Hum Saath Saath Hain;artist=Alka Yagnik
+Hindi|Tum Hi Ho|-|romance,heartbreak|3|drive-solo,gf-missing|5|5|male|Aditya Roy Kapur|Shraddha Kapoor|film=Aashiqui 2;artist=Arijit Singh
+Hindi|Channa Mereya|-|heartbreak,longing|3|drinks-late,drive-solo|4|5|male|Ranbir Kapoor|Anushka Sharma|film=Ae Dil Hai Mushkil;artist=Arijit Singh
+Hindi|Agar Tum Saath Ho|-|heartbreak,reflective|2|drinks-late,gf-missing|4|5|duet|Ranbir Kapoor|Deepika Padukone|film=Tamasha;artist=Alka Yagnik
+Hindi|Tujhe Kitna Chahne Lage|-|heartbreak,longing|2|drive-solo,gf-missing|4|5|male|Shahid Kapoor|Kiara Advani|film=Kabir Singh;artist=Arijit Singh
+Hindi|Phir Le Aya Dil|-|heartbreak,longing|2|drinks-late,drive-solo|4|5|male|Ranbir Kapoor|Priyanka Chopra|film=Barfi!;artist=Arijit Singh
+Hindi|Ilahi|-|happy,calm|3|train,drive-solo|4|5|male|Ranbir Kapoor|Deepika Padukone|film=Yeh Jawaani Hai Deewani;artist=Arijit Singh
+Hindi|Safarnama|-|reflective,calm|2|train,drive-solo|3|4|male|Ranbir Kapoor||film=Tamasha;artist=Lucky Ali
+Hindi|O Re Piya|-|romance,calm|2|beach,drinks-early|4|5|male|Salman Khan|Rani Mukerji|film=Aaja Nachle;artist=Rahat Fateh Ali Khan
+Hindi|Ye Dooriyan|-|nostalgia,longing|2|train,drive-solo|4|4|male|Saif Ali Khan|Deepika Padukone|film=Love Aaj Kal;artist=Mohit Chauhan
+Hindi|Tum Se Hi|-|nostalgia,romance|3|train,gf-drive|4|5|male|Shahid Kapoor|Kareena Kapoor|film=Jab We Met;artist=Mohit Chauhan
+Hindi|Kar Har Maidaan Fateh|-|reflective,mass|3|gym,drive-solo|4|4|male|Ranbir Kapoor||film=Sanju;artist=Sukhwinder Singh
+Hindi|Dil Chahta Hai|-|nostalgia,friends|3|drive-group,beach|5|5|male|Aamir Khan|Saif Ali Khan|film=Dil Chahta Hai;artist=Shankar Mahadevan
+Hindi|Jaane Kyun|-|nostalgia,happy|3|beach,drive-group|4|4|male|Farhan Akhtar|Preity Zinta|film=Dil Chahta Hai;artist=Shaan
+Hindi|Dil Se Re|-|reflective,calm|2|drive-solo,sleep|3|3|male|Shah Rukh Khan|Manisha Koirala|film=Dil Se..;artist=A. R. Rahman
+Hindi|Chaiyya Chaiyya|-|dance,happy|4|train,drive-group|4|5|male|Shah Rukh Khan|Malaika Arora|film=Dil Se..;artist=Sukhwinder Singh
+English|So What|-|calm,reflective|2|focus,drinks-late|1|4|none|||artist=Miles Davis;film=Kind of Blue;tags=jazz
+English|Take Five|-|calm,reflective|2|focus,drinks-early|1|5|none|||artist=The Dave Brubeck Quartet;film=Time Out;tags=jazz
+English|Fly Me to the Moon|-|romance,calm|2|drinks-early,gf-intimate|4|5|male|||artist=Frank Sinatra;tags=jazz
+English|Summertime|-|calm,romance|2|drinks-late,sleep|4|5|duet|||artist=Ella Fitzgerald & Louis Armstrong;film=Ella and Louis Again;tags=jazz
+English|What a Wonderful World|-|calm,reflective|2|parents,morning|5|5|male|||artist=Louis Armstrong;tags=jazz
+English|My Funny Valentine|-|romance,calm|2|drinks-late,gf-intimate|3|4|male|||artist=Chet Baker;tags=jazz
+English|Feeling Good|-|mass,reflective|3|drinks-early,drive-solo|4|5|female|||artist=Nina Simone;film=I Put a Spell on You;tags=jazz
+English|The Girl from Ipanema|-|calm,happy|2|beach,drinks-early|4|5|duet|||artist=Stan Getz & Astrud Gilberto;film=Getz/Gilberto;tags=jazz
+English|Fragile|-|calm,reflective|2|drinks-late,focus|3|4|male|||artist=Sting;tags=jazz
+English|Don't Know Why|-|calm,reflective|2|rain,drinks-late|4|5|female|||artist=Norah Jones;film=Come Away with Me;tags=jazz
+English|Waiting in Vain|-|romance,longing|2|beach,gf-missing|4|4|male|||artist=Bob Marley & The Wailers;film=Exodus;tags=reggae
+English|Is This Love|-|romance,happy|2|beach,gf-intimate|5|5|male|||artist=Bob Marley & The Wailers;film=Kaya;tags=reggae
+English|One Love|-|happy,calm|2|beach,bonfire|5|5|male|||artist=Bob Marley & The Wailers;film=Exodus;tags=reggae
+English|Could You Be Loved|-|dance,happy|3|beach,drive-group|5|5|male|||artist=Bob Marley & The Wailers;film=Uprising;tags=reggae
+English|Red Red Wine|-|romance,happy|3|beach,drinks-early|5|5|male|||artist=UB40;tags=reggae
+English|Many Rivers to Cross|-|reflective,longing|2|drinks-late,beach|4|4|male|||artist=Jimmy Cliff;tags=reggae
+English|Chan Chan|-|calm,nostalgia|2|beach,drinks-early|3|4|male|||artist=Buena Vista Social Club;film=Buena Vista Social Club;tags=afro
+English|Redbone|-|calm,romance|2|drinks-late,drive-solo|4|5|male|||artist=Childish Gambino;film=Awaken, My Love!;tags=trippy
+English|Wish You Were Here|-|reflective,nostalgia|2|bonfire,drive-solo|5|5|male|||artist=Pink Floyd;film=Wish You Were Here;tags=trippy
+English|Breathe (In the Air)|-|calm,reflective|2|focus,sleep|3|5|male|||artist=Pink Floyd;film=The Dark Side of the Moon;tags=trippy
+English|Let It Happen|-|dance,reflective|4|drive-solo,drive-group|3|4|male|||artist=Tame Impala;film=Currents;tags=trippy
+English|The Less I Know the Better|-|dance,happy|3|drive-solo,drinks-early|4|5|male|||artist=Tame Impala;film=Currents;tags=trippy
+English|Weightless|-|calm,reflective|1|sleep,focus|1|4|none|||artist=Marconi Union;tags=lofi
+English|Experience|-|reflective,calm|3|focus,drive-solo|1|5|none|||artist=Ludovico Einaudi;film=In a Time Lapse;genre=film score
+English|Nuvole Bianche|-|calm,reflective|2|focus,sleep|1|5|none|||artist=Ludovico Einaudi;film=Una Mattina;genre=film score
+English|Strobe|-|dance,reflective|4|focus,drive-solo|1|4|none|||artist=deadmau5;film=For Lack of a Better Name;tags=edm
+English|Levels|-|dance,happy|5|gym,house-party|5|5|none|||artist=Avicii;tags=edm
+English|Wake Me Up|-|happy,reflective|4|drive-group,bonfire|5|5|male|||artist=Avicii;film=True;tags=edm
+English|Titanium|-|mass,reflective|4|gym,drive-solo|5|5|male|||artist=David Guetta;tags=edm
+English|Summer|-|dance,happy|4|beach,drive-group|5|5|male|||artist=Calvin Harris;tags=edm
+English|Sunset Lover|-|calm,romance|2|beach,sleep|1|4|none|||artist=Petit Biscuit;tags=lofi
+English|Riptide|-|happy,nostalgia|3|bonfire,drive-group|5|5|male|||artist=Vance Joy;film=Dream Your Life Away;tags=folk
+English|Banana Pancakes|-|calm,happy|2|beach,morning|5|5|male|||artist=Jack Johnson;film=In Between Dreams;tags=folk
+English|Better Together|-|romance,calm|2|beach,gf-intimate|5|5|male|||artist=Jack Johnson;film=In Between Dreams;tags=folk
+English|Take Me Home, Country Roads|-|nostalgia,family|3|bonfire,drive-group|5|5|male|||artist=John Denver;tags=folk
+English|Hallelujah|-|reflective,calm|2|drinks-late,parents|4|5|male|||artist=Jeff Buckley;film=Grace;tags=folk
+Malayalam|Jimikki Kammal|-|dance,happy|4|house-party,drive-group|5|5|male|Mohanlal||film=Velipadinte Pusthakam;artist=Vineeth Sreenivasan
+Malayalam|Aaro Nee Aaro|-|romance,calm|2|gf-intimate,rain|4|4|male|||film=Premam;artist=Vijay Yesudas
+Malayalam|Malare|-|romance,calm|2|gf-drive,drive-solo|5|5|male|Nivin Pauly|Sai Pallavi|film=Premam;artist=Vijay Yesudas
+Malayalam|Kaattu Mooliyo|-|calm,romance|2|rain,drive-solo|3|4|female|||film=Ennu Ninte Moideen;artist=Shreya Ghoshal
+Malayalam|Mukkathe Penne|-|romance,happy|3|drive-solo,gf-drive|4|4|male|Dulquer Salmaan|Parvathy|film=Ennu Ninte Moideen;artist=Vijay Yesudas
+Malayalam|Aararo|-|family,calm|2|sleep,parents|4|4|female|||film=Ennu Ninte Moideen;artist=Gopi Sundar
+Malayalam|Pularimazhayil|-|calm,nostalgia|2|rain,morning|3|4|male|||film=Ennu Ninte Moideen;artist=Gopi Sundar
+Malayalam|Kudukku Pattu|-|dance,happy|4|drive-group,bonfire|4|4|male|||film=Ustad Hotel;artist=Gopi Sundar;tags=folk
+Malayalam|Appangal Embadum|-|happy,family|3|train,drive-group|4|4|male|Dulquer Salmaan||film=Ustad Hotel;artist=Gopi Sundar
+Telugu|Samajavaragamana|-|romance,happy|3|gf-drive,drive-solo|5|5|male|Allu Arjun|Pooja Hegde|film=Ala Vaikunthapurramuloo;artist=Sid Sriram
+Telugu|Butta Bomma|-|romance,happy|3|gf-drive,drive-solo|5|5|male|Allu Arjun|Pooja Hegde|film=Ala Vaikunthapurramuloo;artist=Armaan Malik
+Telugu|Ramuloo Ramulaa|-|dance,happy|4|drinks-early,house-party|4|5|male|Allu Arjun|Pooja Hegde|film=Ala Vaikunthapurramuloo;artist=Anurag Kulkarni;tags=folk
+Telugu|Inkem Inkem Inkem Kaavaale|-|romance,happy|2|gf-drive,beach|5|5|male|Vijay Deverakonda|Rashmika Mandanna|film=Geetha Govindam;artist=Sid Sriram
+Telugu|Srivalli|-|romance,calm|2|gf-drive,drive-solo|5|5|male|Allu Arjun|Rashmika Mandanna|film=Pushpa: The Rise;artist=Sid Sriram
+Telugu|Naatu Naatu|-|dance,mass|5|house-party,drinks-peak|4|5|male|Ram Charan;N. T. Rama Rao Jr.||film=RRR;artist=Rahul Sipligunj;tags=award
+Telugu|Komuram Bheemudo|-|reflective,devotion|3|temple,meditation|3|4|male|N. T. Rama Rao Jr.||film=RRR;artist=Kaala Bhairava

@@ -38,6 +38,22 @@ const commands = {
     for (const [label, list, f] of [['mood', MO, (s, v) => s.mood === v || s.mood2 === v], ['sound', SO, (s, v) => s.vibe === v], ['setting', SC, (s, v) => s.scenes.includes(v)]])
       console.log(`${label}: ${cnt(list, f).sort((x, y) => x[1] - y[1]).map(([v, n]) => `${n < +min ? '!' : ''}${v} ${n}`).join(', ')}`);
   },
+  audit() {
+    const a = load(), out = [];
+    const rule = (name, f) => { const r = a.filter(f); out.push([name, r]); };
+    rule("heartbreak or longing at energy 4-5 with a melody sound", s => ['heartbreak', 'longing'].includes(s.mood) && s.energy >= 4 && ['melody', 'pop'].includes(s.vibe));
+    rule("peaceful at energy 4-5", s => s.mood === 'peaceful' && s.energy >= 4);
+    rule("party or pumped at energy 1-2", s => ['party', 'pumped'].includes(s.mood) && s.energy <= 2);
+    rule("mass anthem below energy 4", s => s.vibe === 'anthem' && s.energy < 4);
+    rule("devotional in party, gym or bonfire settings", s => s.kind === 'devotional' && s.scenes.some(x => ['drinks-peak', 'house-party', 'gym', 'bonfire'].includes(x)));
+    rule("gym setting below energy 4", s => s.scenes.includes('gym') && s.energy < 4);
+    rule("candle-lit or sleep above energy 2", s => s.scenes.some(x => ['gf-intimate', 'sleep'].includes(x)) && s.energy > 2);
+    rule("remix, lo-fi, live or cover versions", s => /\b(remix|mashup|live|cover|lofi|lo-fi|reprise|unplugged|flip)\b/i.test(s.title));
+    rule("film song with no music director", s => !s.md.length && s.kind === 'film' && ['Tamil', 'Telugu', 'Malayalam', 'Hindi'].includes(s.lang));
+    rule("no year", s => !s.year);
+    rule("credits only partly checked", s => s.check === 'partial' || s.check === 'unverified');
+    for (const [n, r] of out) console.log(String(r.length).padStart(4), n, r.length ? "| " + r.slice(0, 4).map(s => s.title).join(", ") : "");
+  },
   stats() {
     const a = load();
     console.log(`${a.length} songs`);
@@ -47,4 +63,4 @@ const commands = {
     console.log(`settings: ${sc.map(([v, n]) => `${v} ${n}`).join(', ')}`);
   }
 };
-(commands[cmd] || (() => console.log('usage: node songs.mjs add [list.txt|all] | build | check | stats | gaps [language] [from year] [min]')))();
+(commands[cmd] || (() => console.log('usage: node songs.mjs add [list.txt|all] | build | check | stats | gaps [language] [from year] [min] | audit')))();

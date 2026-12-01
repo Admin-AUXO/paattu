@@ -126,48 +126,6 @@
   "notes": null
  },
  {
-  "title": "Africa",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "Africa",
-  "year": 1982,
-  "apple": null,
-  "ms": null,
-  "singers": "Toto",
-  "md": "David Paich|Jeff Porcaro",
-  "lyricist": "David Paich|Jeff Porcaro",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "nostalgia",
-   "happy"
-  ],
-  "energy": 3,
-  "scenes": [
-   "drive-solo",
-   "drive-group",
-   "bonfire"
-  ],
-  "sing": 5,
-  "familiar": 5,
-  "vocal": "male",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [
-   "cult"
-  ],
-  "why": null,
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Africa_(song)",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
   "title": "Take On Me",
   "title_native": null,
   "lang": "English",
@@ -886,12 +844,14 @@
   "title_native": null,
   "lang": "English",
   "group": null,
-  "film": "Still Loving You",
+  "film": "Big City Nights",
   "year": 1984,
-  "apple": null,
-  "ms": null,
-  "singers": "Scorpions",
-  "md": "Rudolf Schenker",
+  "apple": "https://music.apple.com/in/album/still-loving-you-2015-remaster/1494043214?i=1494043223",
+  "ms": 388613,
+  "singers": [
+   "Scorpions"
+  ],
+  "md": null,
   "lyricist": null,
   "hero": null,
   "heroine": null,
@@ -915,10 +875,10 @@
   "genre": null,
   "deity": null,
   "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Still_Loving_You",
-  "src2": null,
-  "check": "verified",
-  "notes": null
+  "src": "https://music.apple.com/in/album/still-loving-you-2015-remaster/1494043214?i=1494043223",
+  "src2": "https://en.wikipedia.org/wiki/Big_City_Nights_(song)",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Love at First Sting)."
  },
  {
   "title": "Highway to Hell",
@@ -1113,6 +1073,45 @@
   "deity": null,
   "work_id": null,
   "src": "https://en.wikipedia.org/wiki/Zombie_(The_Cranberries_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Wind of Change",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Wind of Change",
+  "year": 1991,
+  "apple": null,
+  "ms": null,
+  "singers": "Scorpions",
+  "md": null,
+  "lyricist": "Klaus Meine",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "nostalgia"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "bonfire"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Wind_of_Change_(Scorpions_song)",
   "src2": null,
   "check": "verified",
   "notes": null

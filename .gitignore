@@ -10,3 +10,7 @@ app/dist/
 previews/
 data/*-log.txt
 data/add-all.log
+
+data/*.log
+data/*.done
+data/*-run.txt

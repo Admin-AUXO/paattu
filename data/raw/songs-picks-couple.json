@@ -262,11 +262,15 @@
   "title_native": null,
   "lang": "Hindi",
   "group": null,
-  "film": "Dilwale",
+  "film": null,
   "year": 2015,
-  "apple": null,
-  "ms": null,
-  "singers": "Arijit Singh, Antara Mitra",
+  "apple": "https://music.apple.com/in/album/gerua/1057567669?i=1057567670",
+  "ms": 345559,
+  "singers": [
+   "Pritam",
+   "Arijit Singh",
+   "Antara Mitra"
+  ],
   "md": null,
   "lyricist": null,
   "hero": [
@@ -275,7 +279,7 @@
   "heroine": [
    "Kajol"
   ],
-  "director": "Rohit Shetty",
+  "director": null,
   "moods": [
    "romantic"
   ],
@@ -294,21 +298,25 @@
   "genre": null,
   "deity": null,
   "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Dilwale_(2015_film)",
+  "src": "https://music.apple.com/in/album/gerua/1057567669?i=1057567670",
   "src2": null,
-  "check": "verified",
-  "notes": null
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Dilwale)."
  },
  {
   "title": "Janam Janam",
   "title_native": null,
   "lang": "Hindi",
   "group": null,
-  "film": "Dilwale",
+  "film": null,
   "year": 2015,
-  "apple": null,
-  "ms": null,
-  "singers": "Arijit Singh, Antara Mitra",
+  "apple": "https://music.apple.com/in/album/janam-janam/1057567669?i=1057567677",
+  "ms": 237897,
+  "singers": [
+   "Pritam",
+   "Antara Mitra",
+   "Arijit Singh"
+  ],
   "md": null,
   "lyricist": null,
   "hero": [
@@ -317,7 +325,7 @@
   "heroine": [
    "Kajol"
   ],
-  "director": "Rohit Shetty",
+  "director": null,
   "moods": [
    "romantic",
    "peaceful"
@@ -337,10 +345,10 @@
   "genre": null,
   "deity": null,
   "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Dilwale_(2015_film)",
+  "src": "https://music.apple.com/in/album/janam-janam/1057567669?i=1057567677",
   "src2": null,
-  "check": "verified",
-  "notes": null
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Dilwale)."
  },
  {
   "title": "Matargashti",
@@ -1467,45 +1475,6 @@
   "notes": null
  },
  {
-  "title": "Treasure",
-  "title_native": null,
-  "lang": "English",
-  "group": null,
-  "film": "Treasure",
-  "year": 2013,
-  "apple": null,
-  "ms": null,
-  "singers": "Bruno Mars",
-  "md": null,
-  "lyricist": "Bruno Mars, Philip Lawrence, Ari Levine, Phredley Brown, Thibaut Berland, Christopher Khan",
-  "hero": null,
-  "heroine": null,
-  "director": null,
-  "moods": [
-   "happy",
-   "party"
-  ],
-  "energy": 4,
-  "scenes": [
-   "gf-drive",
-   "house-party"
-  ],
-  "sing": 5,
-  "familiar": 5,
-  "vocal": "male",
-  "oneoff_type": null,
-  "oneoff_reason": null,
-  "tags": [],
-  "why": null,
-  "genre": null,
-  "deity": null,
-  "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Treasure_(song)",
-  "src2": null,
-  "check": "verified",
-  "notes": null
- },
- {
   "title": "Just the Way You Are",
   "title_native": null,
   "lang": "English",
@@ -1630,13 +1599,15 @@
   "title_native": null,
   "lang": "English",
   "group": null,
-  "film": "Heartbeats",
-  "year": 2006,
-  "apple": null,
-  "ms": null,
-  "singers": "the Knife",
+  "film": "You Take My Breath Away",
+  "year": 2003,
+  "apple": "https://music.apple.com/in/album/heartbeats/1711068751?i=1711068756",
+  "ms": 160240,
+  "singers": [
+   "José González"
+  ],
   "md": null,
-  "lyricist": "Karin Dreijer, Olof Dreijer",
+  "lyricist": null,
   "hero": null,
   "heroine": null,
   "director": null,
@@ -1661,48 +1632,45 @@
   "genre": null,
   "deity": null,
   "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Heartbeats_(song)",
-  "src2": null,
-  "check": "verified",
-  "notes": null
+  "src": "https://music.apple.com/in/album/heartbeats/1711068751?i=1711068756",
+  "src2": "https://en.wikipedia.org/wiki/You_Take_My_Breath_Away_(The_Knife_song)",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Veneer)."
  },
  {
-  "title": "La Bicicleta",
+  "title": "Riptide",
   "title_native": null,
-  "lang": "World",
+  "lang": "English",
   "group": null,
-  "film": "La Bicicleta",
-  "year": 2016,
+  "film": "Riptide",
+  "year": 2013,
   "apple": null,
   "ms": null,
-  "singers": "Carlos Vives and Shakira",
-  "md": "Carlos Vives, Andrés Castro",
-  "lyricist": null,
+  "singers": "Vance Joy",
+  "md": null,
+  "lyricist": "Vance Joy",
   "hero": null,
   "heroine": null,
   "director": null,
   "moods": [
    "happy"
   ],
-  "energy": 4,
+  "energy": 3,
   "scenes": [
    "gf-drive",
-   "beach",
-   "house-party"
+   "beach"
   ],
-  "sing": 4,
+  "sing": 5,
   "familiar": 5,
-  "vocal": "duet",
+  "vocal": "male",
   "oneoff_type": null,
   "oneoff_reason": null,
-  "tags": [
-   "latin"
-  ],
+  "tags": [],
   "why": null,
   "genre": null,
   "deity": null,
   "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/La_Bicicleta",
+  "src": "https://en.wikipedia.org/wiki/Riptide_(Vance_Joy_song)",
   "src2": null,
   "check": "verified",
   "notes": null
@@ -1794,13 +1762,15 @@
   "title_native": null,
   "lang": "World",
   "group": null,
-  "film": "Butter",
-  "year": 2021,
-  "apple": null,
-  "ms": null,
-  "singers": "BTS",
+  "film": "Dynamite",
+  "year": 2020,
+  "apple": "https://music.apple.com/in/album/butter/1627573936?i=1627575769",
+  "ms": 164952,
+  "singers": [
+   "BTS"
+  ],
   "md": null,
-  "lyricist": "Jenna Andrews, Rob Grimaldi, Stephen Kirk, RM, Alex Bilowitz, Sebastian Garcia, Ron Perry",
+  "lyricist": null,
   "hero": null,
   "heroine": null,
   "director": null,
@@ -1825,10 +1795,10 @@
   "genre": null,
   "deity": null,
   "work_id": null,
-  "src": "https://en.wikipedia.org/wiki/Butter_(song)",
-  "src2": null,
-  "check": "verified",
-  "notes": null
+  "src": "https://music.apple.com/in/album/butter/1627573936?i=1627575769",
+  "src2": "https://en.wikipedia.org/wiki/Dynamite_(BTS_song)",
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Proof)."
  },
  {
   "title": "Je te laisserai des mots",
@@ -1871,5 +1841,48 @@
   "src2": null,
   "check": "verified",
   "notes": null
+ },
+ {
+  "title": "Moliendo Café",
+  "title_native": null,
+  "lang": "World",
+  "group": null,
+  "film": null,
+  "year": 1989,
+  "apple": "https://music.apple.com/in/album/moliendo-caf%C3%A9/592663864?i=592663975",
+  "ms": 174000,
+  "singers": [
+   "Hugo Blanco"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "peaceful"
+  ],
+  "energy": 3,
+  "scenes": [
+   "morning",
+   "beach"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "latin"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/moliendo-caf%C3%A9/592663864?i=592663975",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: 40 Años 40 Éxitos de Hugo Blanco)."
  }
 ]

@@ -1,4 +1,4 @@
-in 1525 out 1203
+in 1584 out 1257
 
 ## merged duplicates
 Vaseegara (Minnale) ← tamil + seed
@@ -32,6 +32,7 @@ Kabira (Yeh Jawaani Hai Deewani) ← scenes + seed
 Phir Le Aya Dil (Barfi!) ← picks + seed
 Ek Ladki Ko Dekha (1942: A Love Story) ← seed + picks
 Hotel California (Hotel California) ← scenes + seed
+Blinding Lights (Blinding Lights) ← picks-party + seed
 Smells Like Teen Spirit (Smells Like Teen Spirit) ← picks-80s-rock + seed
 Hosanna (Vinnaithaandi Varuvaayaa) ← tamil + scenes
 Kannalane (Bombay) ← tamil + scenes
@@ -55,27 +56,31 @@ Perfect (÷) ← picks + hi-en
 Thinking Out Loud (x) ← hi-en + picks
 Uptown Funk (Uptown Special) ← picks + hi-en
 Dancing Queen (Arrival) ← picks + hi-en
+Riptide (God Loves You When You're Dancing) ← hi-en + picks-couple
 Let Her Go (All the Little Lights) ← hi-en + picks
 Yellow (Parachutes) ← picks + hi-en
-Africa (Africa) ← picks-english-charts + picks-80s-rock
 Take On Me (Take On Me) ← picks-english-charts + picks-80s-rock
 Every Breath You Take (Every Breath You Take) ← picks-english-charts + picks-80s-rock
 Another One Bites the Dust (Another One Bites the Dust) ← picks-english-charts + picks-80s-rock
 Under Pressure (Under Pressure) ← picks-english-charts + picks-80s-rock
 Zombie (Zombie) ← picks-genres + picks-80s-rock
+Neeye Oli (Sarpatta Parambarai) ← picks-tamil-charts + picks-tamil-eras + picks-albums
 Here Comes the Sun (Here Comes the Sun) ← picks-english-charts + picks-river-favs
 Comfortably Numb (Comfortably Numb) ← picks-english-charts + picks-genres
 No Woman, No Cry (No Woman, No Cry) ← picks-english-charts + picks-genres
-Redemption Song (Redemption Song) ← picks-english-charts + picks-genres
 Three Little Birds (Three Little Birds) ← picks-english-charts + picks-genres
 Is This Love (Is This Love) ← picks-english-charts + picks-genres
 Legalize It (Legalize It) ← picks-english-charts + picks-genres
 Lucy in the Sky with Diamonds (Lucy in the Sky with Diamonds) ← picks-english-charts + picks-genres
+Sicko Mode (Sicko Mode) ← picks-english-charts + picks-party
+Mr. Brightside (Mr. Brightside) ← picks-english-charts + picks-party
+Dreams (Dreams) ← picks-english-charts + picks-party
 Running Up That Hill (Running Up That Hill) ← picks-english-charts + picks-scores
 Aasa Kooda (null) ← picks-hits-2026 + picks-tamil-sounds
 Rathamaarey (Jailer) ← picks-hits-2026 + picks-tamil-discog
 Vaathi Raid (Master) ← picks-tamil-discog + picks-tamil-sounds + picks-hits-2026
 Vaa Vaathi (Vaathi) ← picks-tamil-discog + picks-hits-2026
+Sweater Weather (Sweater Weather) ← picks-hits-2026 + picks-party
 Idhu Varai (Goa) ← picks-river-favs + picks-tamil-sounds
 Kadhal Anukkal (Enthiran) ← picks-tamil-discog + picks-river-favs
 Muththa Mazhai (Thug Life) ← picks-tamil-discog + picks-river-favs
@@ -108,7 +113,6 @@ Karuthavanlaam Galeejaam (Velaikkaran) ← picks-tamil-charts + picks-tamil-eras
 Azhagiye (Kaatru Veliyidai) ← picks-tamil-charts + picks-tamil-gaps2
 Ullaallaa (Petta) ← picks-tamil-charts + picks-tamil-eras
 Kandaa Vara Sollunga (Karnan) ← picks-tamil-charts + picks-tamil-eras
-Neeye Oli (Sarpatta Parambarai) ← picks-tamil-charts + picks-tamil-eras
 Nenjam Marappathillai (Nenjam Marappathillai) ← picks-tamil-charts + picks-tamil-eras
 Ninaithale Inikkum (Ninaithale Inikkum) ← picks-tamil-charts + picks-tamil-eras
 Evan Di Unna Pethan (Vaanam) ← picks-tamil-discog + picks-tamil-gaps2
@@ -206,12 +210,12 @@ fixed machi-open-the-bottle-mankatha note
 
 ## curation
 removed Do They Know It's Christmas? (charity Christmas single)
-removed Candle in the Wind 1997 (funeral tribute)
+remove: no match Candle in the Wind 1997
 removed Macarena (Bayside Boys Mix) (novelty)
 removed Dragostea din tei (meme novelty)
 removed Gangnam Style (meme novelty)
-removed Never Gonna Give You Up (rickroll meme)
-removed Tik Tok (dated, cringe)
+remove: no match Never Gonna Give You Up
+remove: no match Tik Tok
 removed Low (dated, cringe)
 removed Believe (dated, cringe)
 removed How You Remind Me (cringe)

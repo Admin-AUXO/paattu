@@ -14,7 +14,7 @@ if (!env.PUBLIC_SUPABASE_URL && fs.existsSync(sec))
 const F = ['id', 'title', 'lang', 'kind', 'film', 'year', 'era', 'singers', 'md', 'lyricists', 'heroes', 'heroines', 'director', 'mood', 'mood2', 'vibe', 'energy', 'scenes', 'sing', 'familiar', 'vocal', 'tags', 'check'];
 const ARR = new Set(['singers', 'md', 'lyricists', 'heroes', 'heroines', 'scenes', 'tags']);
 const core = { f: F, r: songs.map(s => F.map(k => ARR.has(k) ? (s[k] || []) : (s[k] ?? null))) };
-const details = Object.fromEntries(songs.map(s => [s.id, Object.fromEntries(Object.entries({ src: (s.src || [])[0], why: s.why, note: s.note, langNote: s.langNote }).filter(([, v]) => v))]));
+const details = Object.fromEntries(songs.map(s => [s.id, Object.fromEntries(Object.entries({ src: (s.src || [])[0], why: s.why, note: s.note, langNote: s.langNote, more: s.more }).filter(([, v]) => v))]));
 const expand = `const __ex=d=>d.r.map(a=>{const o={};d.f.forEach((k,i)=>o[k]=a[i]);return o});`;
 
 const cut = src.lastIndexOf('<script>');
@@ -30,6 +30,10 @@ const h = s => crypto.createHash('sha1').update(s).digest('hex').slice(0, 10);
 const put = (name, body) => { fs.writeFileSync(new URL(name, dist), body); return name; };
 const coreTxt = JSON.stringify(core), detTxt = JSON.stringify(details);
 const coreF = put(`core.${h(coreTxt)}.json`, coreTxt);
+const artPath = new URL('../data/art.json', here);
+const artObj = fs.existsSync(artPath) ? JSON.parse(fs.readFileSync(artPath, 'utf8')) : {};
+const artTxt = JSON.stringify(Object.fromEntries(Object.entries(artObj).filter(([id]) => songs.some(s => s.id === id))));
+const artF = put(`art.${h(artTxt)}.json`, artTxt);
 const detF = put(`details.${h(detTxt)}.json`, detTxt);
 const appF = put(`app.${h(main)}.js`, main);
 const sb = env.PUBLIC_SUPABASE_URL && env.PUBLIC_SUPABASE_ANON_KEY ? { url: env.PUBLIC_SUPABASE_URL, key: env.PUBLIC_SUPABASE_ANON_KEY } : {};
@@ -39,7 +43,7 @@ put('manifest.webmanifest', JSON.stringify({ name: 'Paattu', short_name: 'Paattu
 const shell = head
   .replace('<meta name="claude:viewport-fit-sides" content="cover">', '<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg"><meta name="theme-color" content="#0d0f22"><link rel="apple-touch-icon" href="icon.svg">')
   + `<link rel="preload" href="${coreF}" as="fetch" crossorigin><link rel="preload" href="${appF}" as="script">
-<script>${expand}window.__SB=${js(sb)};window.__DETAILS_URL=${js(detF)};
+<script>${expand}window.__SB=${js(sb)};window.__DETAILS_URL=${js(detF)};window.__ART_URL=${js(artF)};
 fetch(${js(coreF)}).then(r=>r.json()).then(d=>{window.__SONGS=__ex(d);const s=document.createElement('script');s.src=${js(appF)};document.body.appendChild(s)}).catch(()=>{document.getElementById('app').textContent='Could not load the song list. Check your connection and reload.'});
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js'));</script>\n`;
 put('index.html', shell);

@@ -27,8 +27,10 @@ async function search(term) {
 const VERSION = /\b(cover|remix|version|live|reprise|lofi|lo-fi|instrumental|background|karaoke|unplugged|slowed|reverb|mashup|recreated|sad|female|male|bgm|theme|edit|acoustic|reprised)\b/i;
 const bare = s => (s || '').replace(/\s*[\[(].*?[\])]\s*/g, ' ').replace(/\s*-\s*(single|ep)$/i, '').trim();
 
+const GENRE = { Tamil: /tamil/i, Telugu: /telugu/i, Malayalam: /malayalam|regional/i, Hindi: /bollywood|hindi|punjabi/i, 'Urdu/Punjabi': /punjabi|bollywood|urdu/i };
+const lev = (a, b) => { let p = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] !== b[j - 1])); p = c; } return p[b.length]; };
 export async function findTrack({ title, film, lang, artist, year }) {
-  if (!film && !artist) return null;
+  if (!film && !artist && !GENRE[lang]) return null;
   const terms = [[title, film].filter(Boolean).join(' '), [title, artist].filter(Boolean).join(' '), title].filter((t, i, a) => t && a.indexOf(t) === i);
   const kt = key(bare(title)), kf = key(bare(film || ''));
   for (const term of terms) {
@@ -37,9 +39,11 @@ export async function findTrack({ title, film, lang, artist, year }) {
     for (const x of res) {
       if (VERSION.test(x.trackName) && !VERSION.test(title)) continue;
       const tk = key(bare(x.trackName));
-      if (!(tk === kt || (tk.startsWith(kt) && kt.length > 4) || (kt.startsWith(tk) && tk.length > 5))) continue;
+      const near = tk !== kt && Math.min(tk.length, kt.length) >= 6 && lev(tk, kt) <= (kt.length > 9 ? 2 : 1);
+      if (!(tk === kt || near || (tk.startsWith(kt) && kt.length > 4) || (kt.startsWith(tk) && tk.length > 5))) continue;
       const album = x.collectionName || '';
       let s = tk === kt ? 3 : 2;
+      if (GENRE[lang] && GENRE[lang].test(x.primaryGenreName || '')) s += 3;
       if (kf && key(bare(album)).includes(kf)) s += 3;
       if (kf && key(album).includes(kf)) s += 1;
       if (/original motion picture soundtrack|from "/i.test(album)) s += 1;
@@ -54,7 +58,7 @@ export async function findTrack({ title, film, lang, artist, year }) {
       singers: best.artistName.split(/\s*(?:,|&)\s*/).filter(Boolean),
       album: bare(best.collectionName), year: best.releaseDate ? +best.releaseDate.slice(0, 4) : null,
       ms: best.trackTimeMillis || null, apple: best.trackViewUrl ? best.trackViewUrl.split('?')[0] + '?i=' + best.trackId : null,
-      genre: best.primaryGenreName || null, score: bs
+      genre: best.primaryGenreName || null, art: best.artworkUrl100 || null, score: bs
     };
   }
   return null;
