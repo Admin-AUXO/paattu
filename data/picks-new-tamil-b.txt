@@ -1,0 +1,51 @@
+Tamil|Hayyoh Hayyoh|-|romance,nostalgia|3|drive-solo,train|4|4|male|Suriya|Asin|film=Ghajini;artist=Harris Jayaraj
+Tamil|Anjala|-|romance,happy|4|drive-group,morning|3|4|male|Suriya|Sameera Reddy|film=Vaaranam Aayiram;artist=Harris Jayaraj
+Tamil|Nenjil Nenjil|-|romance,calm|3|drive-solo,train|3|4|male|Suriya|Tamannaah|film=Ayan;artist=Harris Jayaraj
+Tamil|Kadhal Vandhaal|-|romance,happy|3|drive-solo,morning|3|4|male|Suriya|Anushka|film=Singam;artist=Devi Sri Prasad
+Tamil|Maara Theme|-|mass,reflective|4|focus,morning|4|4|male|Suriya||film=Soorarai Pottru;artist=G. V. Prakash Kumar
+Tamil|Vethalaiya Pottukkitten|-|mass,friends|4|bonfire,drinks-peak|4|4|male|Ajith Kumar|Nayanthara|film=Billa;artist=Yuvan Shankar Raja
+Tamil|Gangstaa|-|mass|4|drinks-peak,bonfire|4|3|male|Ajith Kumar||film=Thunivu;artist=Ghibran
+Tamil|OG Sambavam|-|mass,friends|5|bonfire,drinks-peak|4|3|male|Ajith Kumar||film=Good Bad Ugly;artist=G. V. Prakash Kumar
+Tamil|Jingunamani|-|happy,romance|4|drive-group,morning|3|4|male|Ajith Kumar|Tamannaah|film=Veeram;artist=Devi Sri Prasad
+Tamil|Solla Solla Inikkum|-|romance,nostalgia|3|drive-solo,train|4|4|male|Ajith Kumar|Laila|film=Dheena;artist=Yuvan Shankar Raja
+Tamil|Antartica|-|romance,happy|3|drive-solo,morning|3|4|male|Vijay|Kajal Aggarwal|film=Thuppakki;artist=Harris Jayaraj
+Tamil|Aathi|-|mass,friends|4|bonfire,drive-group|4|3|male|Vijay|Samantha|film=Kaththi;artist=Anirudh Ravichander
+Tamil|Eena Meena Deeka|-|happy,friends|4|drive-group,bonfire|3|3|male|Vijay|Samantha|film=Theri;artist=G. V. Prakash Kumar
+Tamil|Unakaaga|-|romance,calm|2|drive-solo,train|3|4|male|Vijay|Nayanthara|film=Bigil;artist=A. R. Rahman
+Tamil|Andha Kanna Paathaakaa|-|mass,happy|4|drinks-peak,drive-group|4|3|male|Vijay||film=Master;artist=Anirudh Ravichander
+Tamil|Megam Karukuthu|-|romance,happy|4|drive-group,morning|4|4|male|Vijay|Jyothika|film=Kushi;artist=Deva
+Tamil|Nenjae Ezhu|-|reflective,mass|3|drive-solo,focus|3|4|male|Dhanush|Parvathy Thiruvothu|film=Maryan;artist=A. R. Rahman
+Tamil|Thaai Kizhavi|-|happy,mass|4|drive-group,bonfire|4|3|male|Dhanush|Nithya Menen|film=Thiruchitrambalam;artist=Dhanush
+Tamil|Killer Killer|-|mass|5|focus,drinks-peak|4|3|male|Dhanush||film=Captain Miller;artist=G. V. Prakash Kumar
+Tamil|Devathayai Kandein|-|romance,nostalgia|3|train,drive-solo|4|4|male|Dhanush|Sonia Agarwal|film=Kadhal Kondaen;artist=Yuvan Shankar Raja
+Tamil|Thumbi Thullal|-|romance,calm|2|drive-solo,train|3|4|female|Vikram|Srinidhi Shetty|film=Cobra;artist=Shreya Ghoshal
+Tamil|Alaikadal|-|reflective,calm|2|train,focus|3|4|female|Vikram||film=Ponniyin Selvan: I;artist=Antara Nandy
+Tamil|Loosu Penne|-|romance,happy|4|drive-group,morning|4|4|male|Simbu|Sandhya|film=Vallavan;artist=Yuvan Shankar Raja
+Tamil|Kaalathukkum Nee Venum|-|romance,reflective|2|drive-solo,train|3|4|male|Simbu|Siddhi Idnani|film=Vendhu Thanindhathu Kaadu;artist=A. R. Rahman
+Tamil|Open the Tasmac|-|friends,mass|5|bonfire,drinks-peak|4|3|male|Sivakarthikeyan||film=Maan Karate;artist=Anirudh Ravichander
+Tamil|Scene Ah Scene Ah|-|happy,friends|4|drive-group,bonfire|3|3|male|Sivakarthikeyan||film=Maaveeran;artist=Bharath Sankar
+Tamil|Un Mela Oru Kannu|-|romance,happy|3|drive-group,morning|3|4|male|Sivakarthikeyan|Keerthy Suresh|film=Rajini Murugan;artist=D. Imman
+Tamil|Konja Neram|-|romance,calm|3|train,drive-solo|4|4|male|Rajinikanth|Nayanthara|film=Chandramukhi;artist=Vidyasagar
+Tamil|Vetri Nichayam|-|mass,happy|4|bonfire,morning|4|4|male|Rajinikanth||film=Annamalai;artist=S. P. Balasubrahmanyam
+Tamil|Akkada Naanga|-|mass,friends|4|drive-group,bonfire|4|3|male|Kamal Haasan||film=Indian;artist=A. R. Rahman
+Tamil|Uppu Karuvadu|-|romance,nostalgia|3|train,drive-solo|4|4|male||Manisha Koirala|film=Mudhalvan;artist=A. R. Rahman
+Tamil|Karuppi|-|friends,reflective|3|bonfire,train|3|3|male|||film=Pariyerum Perumal;artist=Santhosh Narayanan
+Tamil|Vanganna Vanakkanga|-|friends,nostalgia|3|bonfire,train|3|3|male|||film=Pariyerum Perumal;artist=Santhosh Narayanan
+Tamil|Nenjame Nenjame|-|reflective,calm|2|train,focus|3|4|male|||film=Maamannan;artist=A. R. Rahman
+Tamil|Yaaradi Nee Mohini|-|romance,happy|3|drive-solo,train|3|4|male|Dhanush|Nayanthara|film=Yaaradi Nee Mohini;artist=Yuvan Shankar Raja
+Tamil|Nee Naan|-|romance,calm|3|train,drive-solo|3|4|male|Ajith Kumar|Anjali|film=Mankatha;artist=Yuvan Shankar Raja
+Tamil|Nangaai|-|romance,happy|4|drive-group,morning|3|4|male|Siddharth|Trisha|film=Engeyum Kadhal;artist=Harris Jayaraj
+Tamil|Senthoora|-|romance,calm|3|train,drive-solo|3|4|male|Jayam Ravi|Hansika|film=Bogan;artist=D. Imman
+Tamil|Kanja Poovu Kannala|-|happy,romance|4|drive-group,morning|3|4|male|Karthi|Aditi Shankar|film=Viruman;artist=Yuvan Shankar Raja
+Tamil|Jana Gana Mana|-|mass,friends|4|drive-group,bonfire|4|3|male|Suriya||film=Aayutha Ezhuthu;artist=A. R. Rahman
+Tamil|Endrendrum Punnagai|-|happy,nostalgia|3|drive-group,morning|4|4|male|Madhavan|Shalini|film=Alaipayuthey;artist=A. R. Rahman
+Tamil|Vetri Kodi Kattu|-|mass,happy|4|bonfire,morning|4|4|male|Rajinikanth||film=Padayappa;artist=A. R. Rahman
+Tamil|Meendum Meendum Vaa|-|romance,nostalgia|3|train,drive-solo|4|5|male|Kamal Haasan|Ambika|film=Vikram;artist=Ilaiyaraaja
+Tamil|Kadavul Paadhi Mirugam Paadhi|-|mass,reflective|4|focus,drinks-peak|4|3|male|Kamal Haasan||film=Aalavandhan;artist=Kamal Haasan
+Tamil|Onna Vida|-|reflective,nostalgia|3|train,bonfire|3|4|male|Kamal Haasan||film=Virumaandi;artist=Ilaiyaraaja
+Tamil|Konjum Mainakkale|-|romance,nostalgia|3|train,drive-solo|4|5|male|Ajith Kumar|Suvalakshmi|film=Aasai;artist=Deva
+Tamil|Veyilodu Vilaiyaadi|-|reflective,nostalgia|2|train,focus|3|4|male|||film=Veyil;artist=G. V. Prakash Kumar
+Tamil|Mayam Seidhayo|-|romance,happy|3|drive-solo,morning|3|4|male|Vijay|Genelia|film=Velayudham;artist=Vijay Antony
+Tamil|Anbendra Mazhaiyile|-|romance,calm|2|drive-solo,train|4|4|male|Prabhu Deva|Kajol|film=Minsara Kanavu;artist=A. R. Rahman
+Tamil|Chandralekha|-|mass,happy|4|drive-group,bonfire|4|4|male|||film=Thiruda Thiruda;artist=A. R. Rahman
+Tamil|Ennamo Edho|-|friends,nostalgia|3|bonfire,train|4|5|male|||film=Kadhal Desam;artist=A. R. Rahman

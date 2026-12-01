@@ -1,0 +1,33 @@
+Tamil|Yenga Pona Raasa|-|heartbreak,reflective|2|train,drive-solo|3|3|male|||film=Maryan
+Tamil|Saarattu Vandiyila|-|happy,romance|3|drive-group,morning|3|3|female|||film=Kaatru Veliyidai
+Tamil|Nallai Allai|-|heartbreak,reflective|2|focus,train|3|3|male|||film=Kaatru Veliyidai
+Tamil|Idhayathai Yedho Ondru|-|romance,calm|2|drive-solo,sleep|3|3|male|||film=Yennai Arindhaal
+Tamil|Aagasam|-|reflective,calm|2|focus,morning|3|3|male|||film=Soorarai Pottru
+Tamil|Mannurunda|-|nostalgia,reflective|2|train,parents|3|3|male|||film=Soorarai Pottru
+Tamil|Oru Koodai Sunlight|-|romance,happy|3|drive-solo,morning|4|4|duet|Rajinikanth|Shriya Saran|film=Sivaji
+Tamil|Kaathodu Kaathanen|-|romance,calm|2|drive-solo,sleep|3|3|male|||film=Vinnaithaandi Varuvaayaa
+Tamil|Thaai Kelavi|-|friends,happy|4|bonfire,drive-group|3|3|male|Dhanush||film=Thiruchitrambalam
+Tamil|Pogatha Yennavittu|-|reflective,heartbreak|2|focus,train|3|3|male|||film=Vikram Vedha
+Tamil|Un Mela Aasaidhan|-|romance,reflective|2|drive-solo,train|3|3|female|||film=Aayirathil Oruvan
+Tamil|Thaai Thindra Mannae|-|reflective,devotion|2|meditation,train|3|3|male|||film=Aayirathil Oruvan
+Tamil|Pemmane|-|devotion,calm|2|temple,meditation|3|3|female|||film=Aayirathil Oruvan
+Tamil|Ayyayo Nenju Alaiyudhey|-|romance,nostalgia|3|train,drive-solo|3|3|male|Dhanush|Taapsee Pannu|film=Aadukalam
+Tamil|Urugudhey Marugudhey|-|heartbreak,reflective|2|train,drive-solo|3|3|male|||film=Veyil
+Tamil|Nan Yaar|-|reflective,mass|3|focus,train|3|3|male|||film=Pariyerum Perumal
+Tamil|Vanganna Vanakkamnga|-|happy,friends|3|bonfire,drive-group|3|3|male|||film=Pariyerum Perumal;genre=folk
+Tamil|Semma Weightu|-|mass,friends|4|bonfire,drinks-peak|3|3|male|Rajinikanth||film=Kaala;genre=gaana
+Tamil|Pandi Naattu Kodi|-|mass,dance|4|bonfire,drive-group|3|3|male|Siddharth||film=Jigarthanda;genre=folk
+Tamil|Veera Thurandhara|-|mass,reflective|3|drive-solo,focus|3|3|male|Rajinikanth||film=Kabali
+Tamil|Vaanam Paarthen|-|nostalgia,reflective|2|train,parents|3|3|male|Rajinikanth||film=Kabali
+Tamil|Irukkanaa Illaiyaa|-|friends,reflective|3|bonfire,train|3|3|male|Vijay||film=Nanban
+Tamil|Verasa Pogayile|-|romance,happy|3|drive-group,morning|3|3|male|Vijay||film=Jilla
+Tamil|Mersalaayitten|-|romance,happy|3|drive-group,morning|3|3|male|Vijay||film=Mersal
+Tamil|Vaama Duraiyamma|-|nostalgia,dance|3|train,parents|3|3|female|Arya|Amy Jackson|film=Madrasapattinam
+Tamil|Jujubee|-|dance,romance|3|drive-solo,drinks-peak|3|3|female|Rajinikanth||film=Jailer
+Tamil|Venpaniye|-|romance,calm|2|sleep,drive-solo|3|3|male|Jiiva|Karthika Nair|film=Ko
+Tamil|Naani Koni|-|romance,happy|3|drive-solo,morning|3|3|duet|Suriya|Kajal Aggarwal|film=Maattrraan
+Tamil|Kaal Mulaitha Poove|-|romance,calm|2|drive-solo,sleep|3|3|duet|Suriya|Kajal Aggarwal|film=Maattrraan
+Tamil|Top Tucker|-|dance,mass|4|drinks-peak,house-party|3|3|group|Vijay||film=Sarkar
+Tamil|Private Party|-|dance,friends|4|house-party,drinks-peak|3|3|male|Sivakarthikeyan||film=Don
+Tamil|Paal Dabba|-|dance,friends|4|house-party,drinks-peak|3|3|male|Sivakarthikeyan||film=Don
+Tamil|Pathikichu|-|dance,mass|4|house-party,gym|3|3|male|Ajith Kumar||film=Vidaamuyarchi
