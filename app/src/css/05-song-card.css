@@ -38,4 +38,5 @@
 .tag i{width:6px;height:6px;border-radius:2px;background:hsl(var(--h) 85% 62%);transform:rotate(45deg)}
 .sc-facts dt{font-size:10.5px}
 .k{font-size:10.5px}
-.link{padding-block:6px}
+.cr .v{line-height:1.6}
+@media(max-width:420px){.sc .players{margin:12px 0 0;justify-content:flex-start}}
