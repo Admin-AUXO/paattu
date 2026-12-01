@@ -3,6 +3,7 @@ import fs from 'fs';
 const OUT = new URL('./art.json', import.meta.url);
 const songs = JSON.parse(fs.readFileSync(new URL('./songs.json', import.meta.url), 'utf8'));
 const art = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : {};
+const saveArt = () => { const cur = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : {}; for (const k of Object.keys(cur)) if (!(k in art)) art[k] = cur[k]; for (const k of Object.keys(art)) if (!(k in cur)) cur[k] = art[k]; fs.writeFileSync(OUT, JSON.stringify(cur)); };
 const limit = +(process.argv.find(a => a.startsWith('--limit='))?.slice(8) || 100000);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const norm = s => (s || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\(.*?\)|\[.*?\]/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim();
@@ -36,11 +37,12 @@ const score = (s, v) => {
 };const MISS = new URL('./art-yt-miss.json', import.meta.url);
 const missed = new Set(fs.existsSync(MISS) ? JSON.parse(fs.readFileSync(MISS, 'utf8')) : []);
 const workers = +(process.argv.find(a => a.startsWith('--workers='))?.slice(10) || 6);
-const todo = songs.filter(s => !art[s.id] && !missed.has(s.id)).slice(0, limit);
+const loose = process.argv.includes("--loose");
+const todo = songs.filter(s => !art[s.id] && (loose || !missed.has(s.id))).slice(0, limit);
 console.log('songs without art', todo.length, 'workers', workers);
 let ok = 0, miss = 0, done = 0, next = 0, errs = 0;
 const flush = () => {
-  fs.writeFileSync(OUT, JSON.stringify(art));
+  saveArt();
   fs.writeFileSync(MISS, JSON.stringify([...missed]));
   console.log(done, 'ok', ok, 'miss', miss, 'err', errs);
 };
@@ -49,7 +51,7 @@ async function worker() {
     const s = todo[next++];
     try {
       const q = [s.title, s.singers[0] || s.md[0] || '', s.film && s.kind === 'film' ? s.film : ''].join(' ').replace(/\s+/g, ' ').trim();
-      const vs = (await search(q)).slice(0, 8).map(v => [score(s, v), v]).filter(x => x[0] >= 5).sort((a, b) => b[0] - a[0]);
+      const vs = (await search(q)).slice(0, 8).map(v => [score(s, v), v]).filter(x => x[0] >= (loose ? 4 : 5)).sort((a, b) => b[0] - a[0]);
       if (vs[0]) {
         art[s.id] = 'y:' + vs[0][1].id;
         ok++;

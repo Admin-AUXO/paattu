@@ -7,6 +7,7 @@ const net = process.argv.includes('--net');
 const OUT = new URL('./art.json', import.meta.url);
 const songs = JSON.parse(fs.readFileSync(new URL('./songs.json', import.meta.url), 'utf8'));
 const art = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : {};
+const saveArt = () => { const cur = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : {}; for (const k of Object.keys(cur)) if (!(k in art)) art[k] = cur[k]; for (const k of Object.keys(art)) if (!(k in cur)) cur[k] = art[k]; fs.writeFileSync(OUT, JSON.stringify(cur)); };
 const bare = s => (s || '').replace(/\s*[\[(].*?[\])]\s*/g, ' ').trim();
 const slim = u => u && u.replace(/^https:\/\/is\d-ssl\.mzstatic\.com\/image\/thumb\//, '').replace(/\/\d+x\d+bb\.jpg$/, '');
 
@@ -25,7 +26,7 @@ for (const s of songs) {
   const m = c.find(x => (kf && key(bare(x.collectionName)).includes(kf)) || (sk && key(x.artistName).includes(sk)));
   if (m) { art[s.id] = slim(m.artworkUrl100); fromCache++; }
 }
-fs.writeFileSync(OUT, JSON.stringify(art));
+saveArt();
 console.log(`art from cache ${fromCache}, total ${Object.keys(art).length} of ${songs.length}`);
 
 if (net) {
@@ -35,8 +36,8 @@ if (net) {
   for (const s of todo) {
     const r = await findTrack({ title: s.title, film: s.kind === 'film' ? s.film : null, lang: s.lang, artist: s.singers[0] || null, year: s.year });
     if (r && r.art) art[s.id] = slim(r.art);
-    if (++n % 20 === 0) { fs.writeFileSync(OUT, JSON.stringify(art)); console.log(n, 'of', todo.length, 'art', Object.keys(art).length); }
+    if (++n % 20 === 0) { saveArt(); console.log(n, 'of', todo.length, 'art', Object.keys(art).length); }
   }
-  fs.writeFileSync(OUT, JSON.stringify(art));
+  saveArt();
   console.log('done', Object.keys(art).length);
 }
