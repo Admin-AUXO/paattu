@@ -1,0 +1,931 @@
+[
+ {
+  "title": "Raja Raja Chozhan",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Rettai Vaal Kuruvi",
+  "year": 1987,
+  "apple": null,
+  "ms": null,
+  "singers": "K. J. Yesudas",
+  "md": "Ilaiyaraaja",
+  "lyricist": "Mu. Metha",
+  "hero": [
+   "Mohan"
+  ],
+  "heroine": [
+   "Archana"
+  ],
+  "director": "Balu Mahendra",
+  "moods": [
+   "romantic",
+   "peaceful"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Rettai_Vaal_Kuruvi",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kaatril Varum Geethame",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Oru Naal Oru Kanavu",
+  "year": 2005,
+  "apple": null,
+  "ms": null,
+  "singers": "Bhavatharini, Shreya Ghoshal, Sadhana Sargam, Hariharan",
+  "md": "Ilaiyaraaja",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": "Fazil",
+  "moods": [
+   "peaceful",
+   "romantic"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "train",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Oru_Naal_Oru_Kanavu",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Idhu Varai",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Goa",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Ajesh, Andrea Jeremiah",
+  "md": "Yuvan Shankar Raja, Additional",
+  "lyricist": "Gangai Amaran",
+  "hero": null,
+  "heroine": null,
+  "director": "Venkat Prabhu",
+  "moods": [
+   "nostalgic",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Goa_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Goa_(2010_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Oru Kal Oru Kannadi",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Siva Manasula Sakthi",
+  "year": 2009,
+  "apple": null,
+  "ms": null,
+  "singers": "Yuvan Shankar Raja",
+  "md": "Yuvan Shankar Raja",
+  "lyricist": null,
+  "hero": [
+   "Jiiva"
+  ],
+  "heroine": [
+   "Anuya Bhagvath"
+  ],
+  "director": "M. Rajesh",
+  "moods": [
+   "romantic",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Siva_Manasula_Sakthi",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Mazhai Kuruvi",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Chekka Chivantha Vaanam",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "A. R. Rahman",
+  "md": null,
+  "lyricist": "Vairamuthu",
+  "hero": null,
+  "heroine": null,
+  "director": "Mani Ratnam",
+  "moods": [
+   "peaceful",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "rain",
+   "morning",
+   "train"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Chekka_Chivantha_Vaanam_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Chekka_Chivantha_Vaanam",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kaadhal Anukkal",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Enthiran",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Vijay Prakash, Shreya Ghoshal",
+  "md": "A. R. Rahman",
+  "lyricist": "Vairamuthu",
+  "hero": [
+   "Rajinikanth"
+  ],
+  "heroine": [
+   "Aishwarya Rai"
+  ],
+  "director": "Shankar",
+  "moods": [
+   "romantic"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "gf-intimate"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Enthiran_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Enthiran",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Muththa Mazhai",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Thug Life",
+  "year": 2025,
+  "apple": null,
+  "ms": null,
+  "singers": "Dhee",
+  "md": "A. R. Rahman",
+  "lyricist": "Siva Ananth",
+  "hero": null,
+  "heroine": null,
+  "director": "Mani Ratnam",
+  "moods": [
+   "longing",
+   "peaceful"
+  ],
+  "energy": 2,
+  "scenes": [
+   "rain",
+   "drive-solo",
+   "gf-intimate"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Thug_Life_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Thug_Life_(2025_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ennai Maatrum Kadhale",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Naanum Rowdy Dhaan",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Sid Sriram, Anirudh Ravichander",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Vignesh Shivan",
+  "hero": [
+   "Vijay Sethupathi"
+  ],
+  "heroine": [
+   "Nayanthara"
+  ],
+  "director": "Vignesh Shivan",
+  "moods": [
+   "romantic",
+   "peaceful"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Naanum_Rowdy_Dhaan_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Naanum_Rowdy_Dhaan",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Oh Penne",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Vanakkam Chennai",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Vishal Dadlani, Anirudh Ravichander, Arjun",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Na. Muthukumar",
+  "hero": [
+   "Shiva"
+  ],
+  "heroine": [
+   "Priya Anand"
+  ],
+  "director": "Kiruthiga Udhayanidhi",
+  "moods": [
+   "romantic",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vanakkam_Chennai",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Unakkenna Venum Sollu",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Yennai Arindhaal",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Benny Dayal, Mahathi",
+  "md": "Harris Jayaraj",
+  "lyricist": "Thamarai",
+  "hero": [
+   "Ajith Kumar"
+  ],
+  "heroine": null,
+  "director": "Gautham Vasudev Menon",
+  "moods": [
+   "family",
+   "peaceful"
+  ],
+  "energy": 2,
+  "scenes": [
+   "sleep",
+   "parents",
+   "gf-intimate"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Yennai_Arindhaal_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Yennai_Arindhaal",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kannazhaga",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "3",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Dhanush, Shruti Haasan",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Dhanush, except \"Idhazhin Oram\" was written by Aishwarya Dhanush",
+  "hero": [
+   "Dhanush"
+  ],
+  "heroine": [
+   "Shruti Haasan"
+  ],
+  "director": "Aishwarya Rajinikanth",
+  "moods": [
+   "romantic",
+   "peaceful"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "artist-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/3_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/3_(2012_Indian_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Better Together",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Better Together",
+  "year": 2006,
+  "apple": null,
+  "ms": null,
+  "singers": "Jack Johnson",
+  "md": null,
+  "lyricist": "Jack Johnson",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romantic",
+   "peaceful"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "morning",
+   "beach"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "lofi"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Better_Together_(Jack_Johnson_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Moon River",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Moon River",
+  "year": 1961,
+  "apple": null,
+  "ms": null,
+  "singers": "Henry Mancini & Orchestra",
+  "md": "Henry Mancini",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romantic",
+   "nostalgic"
+  ],
+  "energy": 1,
+  "scenes": [
+   "gf-intimate",
+   "sleep"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "jazz"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Moon_River",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Pink + White",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Pink + White",
+  "year": 2016,
+  "apple": null,
+  "ms": null,
+  "singers": "Frank Ocean",
+  "md": null,
+  "lyricist": "Christopher Breaux, Pharrell Williams",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "peaceful",
+   "romantic"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "gf-drive",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "trippy"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Pink_%2B_White",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Sunflower",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Sunflower",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Post Malone and Swae Lee",
+  "md": null,
+  "lyricist": "Austin Post, Khalif Brown, Carl Rosen, Carter Lang, Louis Bell, William Walsh",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "romantic"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-group"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "chart"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Sunflower_(Post_Malone_and_Swae_Lee_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Put Your Records On",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Put Your Records On",
+  "year": 2006,
+  "apple": null,
+  "ms": null,
+  "singers": "Corinne Bailey Rae",
+  "md": null,
+  "lyricist": "Corinne Bailey Rae, John Beck, Steve Chrisanthou",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "peaceful"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "gf-drive",
+   "beach"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "lofi"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Put_Your_Records_On",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Bloom",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Bloom",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "The Paper Kites",
+  "md": null,
+  "lyricist": "Samuel Bentley|Christina Lacy",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romantic",
+   "peaceful"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "sleep"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "indie-world"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bloom_(The_Paper_Kites_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Sunday Morning",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Sunday Morning",
+  "year": 2004,
+  "apple": null,
+  "ms": null,
+  "singers": "Maroon 5",
+  "md": null,
+  "lyricist": "Jesse Carmichael, Adam Levine",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romantic",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "morning",
+   "gf-drive"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Sunday_Morning_(Maroon_5_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Tadow",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Lady Lady",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Masego|FKJ",
+  "md": null,
+  "lyricist": "Davis|Vincent Fenton",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "peaceful",
+   "romantic"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "gf-intimate"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "jazz"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Lady_Lady_(album)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Gravity",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Gravity",
+  "year": 2006,
+  "apple": null,
+  "ms": null,
+  "singers": "John Mayer",
+  "md": null,
+  "lyricist": "Steven Price",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Gravity_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Gravity_(John_Mayer_song)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Here Comes the Sun",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Here Comes the Sun",
+  "year": 1969,
+  "apple": null,
+  "ms": null,
+  "singers": "the Beatles",
+  "md": null,
+  "lyricist": "George Harrison",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "peaceful"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "bonfire"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "cult"
+  ],
+  "why": "Kept as a timeless riverside morning song.",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Here_Comes_the_Sun",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Location",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Location",
+  "year": 2016,
+  "apple": null,
+  "ms": null,
+  "singers": "Khalid",
+  "md": null,
+  "lyricist": "Khalid Robinson|Joshua Scruggs|Austin Mensales|Chris McClenney|Samuel Jimenez|Olatunji Ige|Alfredo Gonzalez|Barjam Kurti",
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romantic",
+   "peaceful"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "drinks-early"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "lofi"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Location_(Khalid_song)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ }
+]

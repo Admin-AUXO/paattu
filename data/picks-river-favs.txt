@@ -1,0 +1,28 @@
+Tamil|Raja Raja Chozhan|Rettai Vaal Kuruvi|romantic,peaceful|2|gf-intimate,drive-solo,rain|4|5|male|Mohan|Archana|tags=artist-best
+Tamil|Ennulle Ennulle|Valli (1993 film)|romantic,longing|2|gf-intimate,drive-solo|4|4|female|||tags=artist-best
+Tamil|Kaatril Varum Geethame|Oru Naal Oru Kanavu|peaceful,romantic|2|morning,train,drive-solo|4|4|duet|||tags=artist-best
+Tamil|Idhu Varai|Goa (2010 film)|nostalgic,longing|2|drive-solo,drinks-late|4|5|duet|||tags=artist-best
+Tamil|Pogathe Pogathe|Deepavali (film)|heartbreak,longing|2|drinks-late,drive-solo|4|5|male|Jayam Ravi|Bhavana|tags=artist-best
+Tamil|Oru Kal Oru Kannadi|Siva Manasula Sakthi|romantic,happy|3|gf-drive,drive-solo|4|5|male|Jiiva|Anuya Bhagvath|tags=artist-best
+Tamil|Kadhal Valarthen|Manmadhan|romantic,longing|2|gf-missing,drive-solo|4|5|male|Silambarasan|Jyothika|tags=artist-best
+Tamil|Mazhai Kuruvi|Chekka Chivantha Vaanam|peaceful,reflective|2|rain,morning,train|3|4|male|||tags=artist-best
+Tamil|Sandhana Thendralai|Kandukondain Kandukondain|romantic,longing|2|gf-intimate,rain|4|4|male|Mammootty|Tabu|tags=artist-best
+Tamil|Kaadhal Anukkal|Enthiran|romantic|3|gf-drive,gf-intimate|4|5|duet|Rajinikanth|Aishwarya Rai|tags=artist-best
+Tamil|Muththa Mazhai|Thug Life (2025 film)|longing,peaceful|2|rain,drive-solo,gf-intimate|4|5|female|||tags=artist-best
+Tamil|Ennai Maatrum Kadhale|Naanum Rowdy Dhaan|romantic,peaceful|2|gf-intimate,drive-solo|4|5|male|Vijay Sethupathi|Nayanthara|tags=artist-best
+Tamil|Oh Penne|Vanakkam Chennai|romantic,happy|3|gf-drive,drive-solo|4|4|male|Shiva|Priya Anand|tags=artist-best
+Tamil|Unakkenna Venum Sollu|Yennai Arindhaal|family,peaceful|2|sleep,parents,gf-intimate|4|5|male|Ajith Kumar|
+Tamil|Kannazhaga|3 (2012 Tamil film)|romantic,peaceful|2|gf-intimate,drive-solo|4|5|duet|Dhanush|Shruti Haasan|tags=artist-best
+English|Banana Pancakes|Banana Pancakes|peaceful,romantic|2|morning,gf-intimate,beach|4|4|male|||tags=lofi
+English|Better Together|Better Together (Jack Johnson song)|romantic,peaceful|2|gf-intimate,morning,beach|4|4|male|||tags=lofi
+English|Moon River|Moon River|romantic,nostalgic|1|gf-intimate,sleep|4|5|male|||tags=jazz
+English|Pink + White|Pink + White|peaceful,romantic|2|drive-solo,gf-drive,drinks-late|4|4|male|||tags=trippy
+English|Sunflower|Sunflower (Post Malone and Swae Lee song)|happy,romantic|3|gf-drive,drive-group|5|5|duet|||tags=chart
+English|Put Your Records On|Put Your Records On|happy,peaceful|2|morning,gf-drive,beach|4|4|female|||tags=lofi
+English|Bloom|Bloom (The Paper Kites song)|romantic,peaceful|2|gf-intimate,sleep|4|4|male|||tags=indie-world
+English|Sunday Morning|Sunday Morning (Maroon 5 song)|romantic,happy|3|morning,gf-drive|5|5|male|||
+English|Tadow|Tadow|peaceful,romantic|2|drinks-late,gf-intimate|3|4|male|||tags=jazz
+English|Gravity|Gravity (John Mayer song)|reflective,longing|2|drinks-late,drive-solo|4|4|male|||
+English|Here Comes the Sun|Here Comes the Sun|happy,peaceful|2|morning,bonfire|5|5|male|||tags=cult;why=Kept as a timeless riverside morning song.
+English|Ocean Eyes|Ocean Eyes|longing,peaceful|2|drive-solo,gf-missing|4|4|female|||tags=lofi
+English|Location|Location (Khalid song)|romantic,peaceful|2|gf-drive,drinks-early|4|4|male|||tags=lofi

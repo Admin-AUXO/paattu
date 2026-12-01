@@ -229,6 +229,7 @@ for (const r of out) {
   const kept = r.scenes.filter(x => !r.avoid.includes(x) && (FIT[x] ? FIT[x](r) : true)).slice(0, 3);
   shapeLog.scenesDropped += r.scenes.length - kept.length;
   r.scenes = kept.length ? kept : ['drinks-late', 'drive-solo', 'gf-missing', 'sleep', 'parents', 'rain', 'morning', 'temple', 'focus', 'drive-group', 'house-party'].filter(x => !r.avoid.includes(x) && FIT[x](r)).slice(0, 1);
+  if (r.kind !== 'devotional' && ['peaceful', 'romantic', 'nostalgic', 'reflective', 'longing'].includes(r.mood) && ((r.energy ?? 3) <= 2 && ['melody', 'chill', 'jazz', 'indie', 'instrumental', 'classical', 'sufi', 'trippy', 'reggae', 'pop', 'folk'].includes(r.vibe) || (r.energy ?? 3) === 3 && ['chill', 'reggae', 'jazz', 'trippy'].includes(r.vibe))) r.scenes.push('river');
 }
 const FROM = { Tamil: 1980, English: 1980, World: 1980, Hindi: 1990, Malayalam: 1990, Telugu: 1990, 'Urdu/Punjabi': 1990 };
 const fromFilm = r => r.kind === 'film' || (r.kind === 'devotional' && r.film && (r.director || (r.src || []).some(u => /_film\)|\(film\)|soundtrack/i.test(decodeURIComponent(u)))));

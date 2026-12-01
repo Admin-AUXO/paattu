@@ -324,6 +324,7 @@ body.paused .hero .wave i,body.paused .mini-eq i{animation-play-state:paused}
   <symbol id="s-gym" viewBox="0 0 24 24"><path d="M3 12h18M6 7v10M9 8.5v7M18 7v10M15 8.5v7"/></symbol>
   <symbol id="s-focus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".8"/></symbol>
   <symbol id="s-sleep" viewBox="0 0 24 24"><path d="M14 3.5a8 8 0 1 0 6.5 11.4A6.5 6.5 0 0 1 14 3.5z"/><path d="M17 4h3l-3 3h3"/></symbol>
+  <symbol id="s-river" viewBox="0 0 24 24"><path d="M3 17c2 0 2-1.4 4.5-1.4S9.5 17 12 17s2.5-1.4 4.5-1.4S19 17 21 17M3 21c2 0 2-1.4 4.5-1.4S9.5 21 12 21s2.5-1.4 4.5-1.4S19 21 21 21M6 13V8l3-3 3 3v5M15 13l3-5 3 5z"/></symbol>
   <symbol id="s-beach" viewBox="0 0 24 24"><path d="M3 18c2 0 2-1.5 4-1.5S9 18 11 18s2-1.5 4-1.5S17 18 19 18s2-1 2-1M8 14l4-9M4 9.5A8.5 8.5 0 0 1 17 7z"/></symbol>
 </svg>
 
@@ -388,9 +389,10 @@ const OCC = [
   {who:['me'],id:'gym',n:'Gym',sc:['gym'],e:[4,5],arc:[4,5,5,4]},
   {who:['me'],id:'focus',n:'Focus',sc:['focus'],e:[1,4],arc:[2,2,2]},
   {who:['me','her'],id:'sleep',n:'Sleep',sc:['sleep','meditation'],e:[1,2],arc:[2,1,1]},
-  {who:['her'],id:'beach',n:'Beach',sc:['beach'],e:[2,4],arc:[2,3,3]}
+  {who:['her'],id:'beach',n:'Beach',sc:['beach'],e:[2,4],arc:[2,3,3]},
+  {who:['me','her'],id:'river',n:'Riverside resort',sc:['river'],e:[1,3],arc:[2,2,3,2]}
 ];
-const SACRED = ['drinks-early','drinks-peak','drinks-late','party','bonfire','gf-intimate','gym','beach'];
+const SACRED = ['river','drinks-early','drinks-peak','drinks-late','party','bonfire','gf-intimate','gym','beach'];
 const PLAYERS = {
   spotify:{n:'Spotify',c:'sp',u:q=>'https://open.spotify.com/search/'+encodeURIComponent(q)},
   ytm:{n:'YouTube Music',c:'yt',u:q=>'https://music.youtube.com/search?q='+encodeURIComponent(q)}
@@ -399,7 +401,8 @@ const PLAYERS = {
 const store = {get(k,d){try{const v=localStorage.getItem('paattu.'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('paattu.'+k,JSON.stringify(v))}catch(e){}}};
 const YEARS = SONGS.map(s=>s.year).filter(Boolean);
 const YMIN = Math.max(1950, Math.min(...YEARS)), YMAX = Math.max(...YEARS);
-const DEFAULTS = {langs:[],kinds:[],vibes:[],eras:[],people:[],songs:[],yearMin:YMIN,yearMax:YMAX,keepUndated:true,hideUnverified:false,sacred:true,player:'spotify',oneoffTag:true};
+const LOVE0 = ['K. J. Yesudas','Ilaiyaraaja','Yuvan Shankar Raja','A. R. Rahman','Anirudh Ravichander'];
+const DEFAULTS = {loves:LOVE0,langs:[],kinds:[],vibes:[],eras:[],people:[],songs:[],yearMin:YMIN,yearMax:YMAX,keepUndated:true,hideUnverified:false,sacred:true,player:'spotify',oneoffTag:true};
 let S = Object.assign({},DEFAULTS,store.get('settings',{}));
 if(!PLAYERS[S.player])S.player='spotify';
 if(S.yearMin<YMIN)S.yearMin=YMIN;
@@ -446,10 +449,12 @@ function score(s,o){
   if(o.sing)sc+=.12*((s.sing??3)/5);
   if(o.fam)sc+=.1*((s.familiar??3)/5);
   if(s.tags.includes('chart')||s.tags.includes('award'))sc+=.04;
+  if(loved(s))sc+=.12;
   sc+=.14*jit(s.id);
   if(played.has(s.id))sc-=.4;
   return sc;
 }
+const loved = s=>(S.loves||[]).some(n=>s.singers.includes(n)||s.md.includes(n));
 const ranked = o=>filtered(o).map(s=>({s,sc:score(s,o)})).sort((a,b)=>b.sc-a.sc);
 const count = (arr,f)=>{const m=new Map();for(const x of arr)for(const v of [].concat(f(x)??[]))if(v)m.set(v,(m.get(v)||0)+1);return [...m].sort((a,b)=>b[1]-a[1])};
 
@@ -532,6 +537,7 @@ function homeView(){
   ${rec.length?`<div class="chips" style="margin-top:9px">${rec.map(o=>`<button class="chip press" data-occ="${o.id}">${ic('s-'+o.id)}${o.n}</button>`).join('')}</div>`:''}
   <div class="lbl">Pick a setting</div>
   <div class="grid">${occs.map(o=>{const n=base(o).length;return `<button class="tile press${n?'':' dim'}" data-occ="${o.id}" style="--h:${WHOHUE[st.who]}"><span class="ic">${ic('s-'+o.id)}</span><b>${o.n}</b><span class="meta">${arcSvg(o.arc)}<span class="num">${n}</span></span></button>`}).join('')}</div>
+  ${(S.loves||[]).length?`<div class="lbl">Your artists</div><div class="shelf">${S.loves.map(n=>{const ss=visible().filter(s=>s.singers.includes(n)||s.md.includes(n));if(!ss.length)return '';const four=ss.slice().sort((a,b)=>jit(a.id)-jit(b.id)).slice(0,4);const r=ss.some(s=>s.md.includes(n))?'md':'singers';return `<button class="coll press" data-facet="${r}" data-fv="${esc(n)}"><span class="mosaic sm" aria-hidden="true">${four.map(s=>cover(s)).join('')}</span><b>${esc(n)}</b><span class="muted num">${ss.length} songs</span></button>`}).join('')}</div>`:''}
   <div class="lbl">Start from a mood</div>
   <div class="chips wrap">${count(visible(),s=>s.mood).map(([m,n])=>`<button class="chip press" data-facet="mood" data-fv="${m}" style="--h:${MOODS[m][1]}"><span class="dot"></span>${MOODS[m][0]}<span class="n">${n}</span></button>`).join('')}</div>
   <div class="lbl">Collections</div>
@@ -688,10 +694,11 @@ function settingsView(){
     ${togg('data-hera',eras.map(([e,n])=>[e,esc(e),n]),S.eras)}`)}
   ${sec('sounds','Sounds',`${Object.keys(VIBES).filter(k=>SONGS.some(s=>s.vibe===k)&&!S.vibes.includes(k)).length} on`,togg('data-hvibe',Object.entries(VIBES).map(([k,l])=>[k,l,SONGS.filter(s=>s.vibe===k).length]),S.vibes))}
   ${sec('kinds','Collections',`${Object.keys(KINDS).length-S.kinds.length} on`,togg('data-hkind',Object.entries(KINDS).map(([k,l])=>[k,l,SONGS.filter(s=>s.kind===k).length]),S.kinds)+opt('sacred','Keep devotional out of parties',S.sacred,'Drinks, house party, bonfire, beach, gym and candle-lit'))}
-  ${sec('people','Artists and people',S.people.length?`${S.people.length} hidden`:'None hidden',`
+  ${sec('people','Artists and people',`${(S.loves||[]).length} loved · ${S.people.length} hidden`,`
     <label class="search">${ic('i-search')}<input id="pq" placeholder="Find a singer, composer or actor" value="${esc(st.pq)}" autocomplete="off" aria-label="Find a person"></label>
-    ${ph.map(p=>`<div class="person-hit"><span>${esc(p.n)}<small>${[...p.roles].map(r=>ROLES[r]).join(', ')} · ${p.c} songs</small></span><button class="btn press" data-hidep="any" data-hv="${esc(p.n)}">Hide</button></div>`).join('')}
-    ${S.people.length?`<div class="chips wrap">${S.people.map((p,i)=>`<button class="chip press" data-unp="${i}" aria-label="Show ${esc(p.n)} again">${esc(p.n)}${ic('i-x')}</button>`).join('')}</div>`:''}`)}
+    ${ph.map(p=>`<div class="person-hit"><span>${esc(p.n)}<small>${[...p.roles].map(r=>ROLES[r]).join(', ')} · ${p.c} songs</small></span><span style="display:flex;gap:6px"><button class="btn press" data-love="${esc(p.n)}" aria-pressed="${(S.loves||[]).includes(p.n)}">${(S.loves||[]).includes(p.n)?'Loved':'Love'}</button><button class="btn press" data-hidep="any" data-hv="${esc(p.n)}">Hide</button></span></div>`).join('')}
+    ${(S.loves||[]).length?`<div class="lbl" style="margin:4px 0 0">Artists you love, ranked higher</div><div class="chips wrap">${S.loves.map(n=>`<button class="chip press" aria-pressed="true" data-love="${esc(n)}" style="--h:36">${esc(n)}${ic('i-x')}</button>`).join('')}</div>`:''}
+    ${S.people.length?`<div class="lbl" style="margin:4px 0 0">Hidden</div><div class="chips wrap">${S.people.map((p,i)=>`<button class="chip press" data-unp="${i}" aria-label="Show ${esc(p.n)} again">${esc(p.n)}${ic('i-x')}</button>`).join('')}</div>`:''}`)}
   ${sec('hidden','Hidden songs',S.songs.length?`${S.songs.length} hidden`:'None',S.songs.length?`<div class="chips wrap">${S.songs.map(id=>SONGS.find(s=>s.id===id)).filter(Boolean).map(s=>`<button class="chip press" data-unsong="${s.id}">${esc(s.title)}${ic('i-x')}</button>`).join('')}</div>`:'<p class="muted" style="margin:0;font-size:13px">Use Hide song on any song card.</p>')}
   </div>
   <div class="panel">
@@ -748,6 +755,7 @@ document.addEventListener('click',e=>{
   if(d.opt){const m={undated:'keepUndated',sacred:'sacred',unver:'hideUnverified',oneofftag:'oneoffTag'};S[m[d.opt]]=!S[m[d.opt]];save();render();return}
   if(d.unp!=null){S.people.splice(+d.unp,1);save();render();return}
   if(d.unsong){S.songs=S.songs.filter(x=>x!==d.unsong);save();render();return}
+  if(d.love){S.loves=toggleIn(S.loves||[],d.love);save();render();return}
   if(d.player){S.player=d.player;save();render();return}
   if(t.id==='reset'){const p=S.player;S=Object.assign({},DEFAULTS,{player:p});save();render();return}
   if(t.id==='clearplayed'){played=new Set();store.set('played',[]);render();toast('Play history cleared');return}
