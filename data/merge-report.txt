@@ -1,4 +1,4 @@
-in 1336 out 1047
+in 1422 out 1102
 
 ## merged duplicates
 Vaseegara (Minnale) ← tamil + seed
@@ -62,6 +62,7 @@ Every Breath You Take (Every Breath You Take) ← picks-english-charts + picks-8
 Another One Bites the Dust (Another One Bites the Dust) ← picks-english-charts + picks-80s-rock
 Under Pressure (Under Pressure) ← picks-english-charts + picks-80s-rock
 Zombie (Zombie) ← picks-genres + picks-80s-rock
+Here Comes the Sun (Here Comes the Sun) ← picks-english-charts + picks-river-favs
 Comfortably Numb (Comfortably Numb) ← picks-english-charts + picks-genres
 No Woman, No Cry (No Woman, No Cry) ← picks-english-charts + picks-genres
 Redemption Song (Redemption Song) ← picks-english-charts + picks-genres
@@ -73,32 +74,58 @@ Aasa Kooda (null) ← picks-hits-2026 + picks-tamil-sounds
 Rathamaarey (Jailer) ← picks-hits-2026 + picks-tamil-discog
 Vaathi Raid (Master) ← picks-tamil-discog + picks-tamil-sounds + picks-hits-2026
 Vaa Vaathi (Vaathi) ← picks-tamil-discog + picks-hits-2026
+Idhu Varai (Goa) ← picks-river-favs + picks-tamil-sounds
+Kadhal Anukkal (Enthiran) ← picks-tamil-discog + picks-river-favs
+Muththa Mazhai (Thug Life) ← picks-tamil-discog + picks-river-favs
+Oh Penne (Vanakkam Chennai) ← picks-tamil-discog + picks-river-favs
+Unakkenna Venum Sollu (Yennai Arindhaal) ← picks-river-favs + picks
+Kannazhaga (3) ← picks-river-favs + picks
 Vandhenda Paalkaaran (Annaamalai) ← picks-tamil-charts + picks-tamil-eras
 Kanmani Anbodu Kaadhalan (Gunaa) ← picks-tamil-charts + picks-tamil-eras
 Poraale Ponnuthayi (Karuthamma) ← picks-tamil-charts + picks-tamil-eras
 Naan Autokaaran (Baashha) ← picks-tamil-charts + picks-tamil-eras
 Narumugaye (Iruvar) ← picks-tamil-charts + picks-tamil-eras
 Poovukkul Olinthirukkum (Jeans) ← picks-tamil-charts + picks-tamil-eras
+O Podu (Gemini) ← picks-tamil-charts + picks-tamil-gaps2
 Arjunaru Villu (Ghilli) ← picks-tamil-eras + picks-tamil-charts
 Raa Raa (Chandramukhi) ← picks-tamil-charts + picks-tamil-eras
 My Name Is Billa (Billa) ← picks-tamil-charts + picks-tamil-eras
 Anal Mele Panithuli (Vaaranam Aayiram) ← picks-tamil-charts + picks-tamil-eras
-Omana Penne (Vinnaithaandi Varuvaayaa) ← picks-tamil-charts + picks-tamil-eras
+Vizhi Moodi Yosithaal (Ayan) ← picks-tamil-charts + picks-tamil-gaps2
+Kilimanjaro (Enthiran) ← picks-tamil-charts + picks-tamil-gaps2
+Omana Penne (Vinnaithaandi Varuvaayaa) ← picks-tamil-charts + picks-tamil-gaps2 + picks-tamil-eras
+Pookal Pookum Tharunam (Madrasapattinam) ← picks-tamil-charts + picks-tamil-gaps2
 Yathe Yathe (Aadukalam) ← picks-tamil-charts + picks-tamil-eras
-Pirai Thedum (Mayakkam Enna) ← picks-tamil-charts + picks-tamil-eras
-Google Google (Thuppakki) ← picks-tamil-charts + picks-tamil-eras
+Pirai Thedum (Mayakkam Enna) ← picks-tamil-charts + picks-tamil-gaps2 + picks-tamil-eras
+Google Google (Thuppakki) ← picks-tamil-charts + picks-tamil-eras + picks-tamil-gaps2
+Saayndhu Saayndhu (Neethaane En Ponvasantham) ← picks-tamil-charts + picks-tamil-gaps2
+Kaasu Panam Thuttu (Soodhu Kavvum) ← picks-tamil-charts + picks-tamil-gaps2
 Maari Thara Local (Maari) ← picks-tamil-charts + picks-tamil-eras
-Tasakku Tasakku (Vikram Vedha) ← picks-tamil-charts + picks-tamil-eras
+Tasakku Tasakku (Vikram Vedha) ← picks-tamil-charts + picks-tamil-eras + picks-tamil-gaps2
 Karuthavanlaam Galeejaam (Velaikkaran) ← picks-tamil-charts + picks-tamil-eras
+Azhagiye (Kaatru Veliyidai) ← picks-tamil-charts + picks-tamil-gaps2
 Ullaallaa (Petta) ← picks-tamil-charts + picks-tamil-eras
 Kandaa Vara Sollunga (Karnan) ← picks-tamil-charts + picks-tamil-eras
 Neeye Oli (Sarpatta Parambarai) ← picks-tamil-charts + picks-tamil-eras
 Nenjam Marappathillai (Nenjam Marappathillai) ← picks-tamil-charts + picks-tamil-eras
 Ninaithale Inikkum (Ninaithale Inikkum) ← picks-tamil-charts + picks-tamil-eras
+Evan Di Unna Pethan (Vaanam) ← picks-tamil-discog + picks-tamil-gaps2
+Iragai Pole (Naan Mahaan Alla) ← picks-tamil-discog + picks-tamil-gaps2
+Amali Thumali (Ko) ← picks-tamil-discog + picks-tamil-gaps2
+Onnum Puriyala (Kumki) ← picks-tamil-discog + picks-tamil-gaps2
+Elay Keechan (Kadal) ← picks-tamil-gaps2 + picks-tamil-discog
+Pookkalae Sattru Oyivedungal (I) ← picks-tamil-discog + picks-tamil-gaps2
+Enna Solla Pogirai (Kandukondain Kandukondain) ← picks-tamil-discog + picks-tamil-gaps2
+Kallai Mattum Kandal (Dasavathaaram) ← picks-tamil-discog + picks-tamil-gaps2
 Powerhouse (Coolie) ← picks-tamil-discog + picks-tamil-sounds
 Onnoda Nadandhaa (Viduthalai Part 1) ← picks-tamil-discog + picks-tamil-sounds
 Kaattumalli (Viduthalai Part 1) ← picks-tamil-discog + picks-tamil-sounds
 Hunter Vantaar (Vettaiyan) ← picks-tamil-discog + picks-tamil-sounds
+Anbin Vaasale (Kadal) ← picks-tamil-gaps2 + picks-tamil-discog
+Vaarayo Vaarayo (Aadhavan) ← picks-tamil-eras + picks-tamil-gaps2
+Ninaithu Ninaithu Paarthen (7/G Rainbow Colony) ← picks-tamil-eras + picks-tamil-gaps2
+Anthaathi ('96) ← picks-tamil-gaps2 + picks-tamil-eras
+Arima Arima (Enthiran) ← picks-tamil-eras + picks-tamil-gaps2
 Pillaa Raa (RX 100) ← picks-te-ml-charts + picks
 Jeevamshamayi (Theevandi) ← picks-te-ml-charts + picks
 Thuli Thuli (Paiyaa) ← tamil-gaps + picks
