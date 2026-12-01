@@ -168,3 +168,13 @@ Preview locally with `node app/serve.mjs`, then open http://localhost:5178.
 - **Still missing:** Mohammed Abdu (no song pages on either Wikipedia), Ravi Shankar's and Zakir Hussain's individual tracks, veena and nadaswaram solo pieces, Ayyappan songs, Malayalam devotional songs, and Tamil stoner songs (no evidence found).
 - **Dropped picks.** Some film pages keep track lists in a layout the reader can't parse yet, so those picks were dropped. The `*-log.txt` files list them.
 - **Feedback** (thumbs per setting, skip tracking) is designed in `research/occasions.md` but not built.
+
+## Source layout
+
+`app/src/` holds the app in small files that `app/build.mjs` joins in filename order into one script and one stylesheet, so every file shares the same scope and nothing needs a module loader.
+
+- `head.html`, `sprite.svg`, `body.html`: page head, icon sprite, fixed markup.
+- `css/01-tokens-base` to `05-song-card`: tokens and base, components, shell (nav, sheets), controls and settings, song card.
+- `js/01-data` to `08-events`: constants and lists, state and ranking, rendering helpers, home and setting views, song card, browse and table, settings and presets, event handlers.
+
+Add a file by choosing the next number. Data files in `data/` are never read by the app directly; the build writes them into `app/dist`.

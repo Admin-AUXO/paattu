@@ -4,7 +4,16 @@ import zlib from 'zlib';
 
 const here = new URL('.', import.meta.url);
 const songs = JSON.parse(fs.readFileSync(new URL('../data/songs.json', here), 'utf8'));
-const src = fs.readFileSync(new URL('paattu.src.html', here), 'utf8');
+const part = p => fs.readFileSync(new URL('src/' + p, here), 'utf8');
+const bundle = dir => fs.readdirSync(new URL(`src/${dir}/`, here)).sort().map(f => part(`${dir}/${f}`)).join('');
+const src = `${part('head.html')}<style>
+${bundle('css')}</style>
+
+${part('sprite.svg')}
+${part('body.html')}
+<script>
+${bundle('js')}</script>
+`;
 
 const env = { ...process.env };
 const sec = new URL('../.secrets.env', here);

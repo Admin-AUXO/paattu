@@ -10,7 +10,7 @@ let last = 0;
 async function search(term) {
   const f = new URL(crypto.createHash('md5').update(term).digest('hex') + '.json', DIR);
   if (fs.existsSync(f)) return JSON.parse(fs.readFileSync(f, 'utf8'));
-  const wait = 3100 - (Date.now() - last);
+  const wait = 3500 - (Date.now() - last);
   if (wait > 0) await sleep(wait);
   last = Date.now();
   const u = 'https://itunes.apple.com/search?country=IN&media=music&entity=song&limit=15&term=' + encodeURIComponent(term);
