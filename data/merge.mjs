@@ -234,7 +234,7 @@ for (const r of out) {
 const FROM = { Tamil: 1980, English: 1980, World: 1980, Hindi: 1990, Malayalam: 1990, Telugu: 1990, 'Urdu/Punjabi': 1990 };
 const fromFilm = r => r.kind === 'film' || (r.kind === 'devotional' && r.film && (r.director || (r.src || []).some(u => /_film\)|\(film\)|soundtrack/i.test(decodeURIComponent(u)))));
 const tooOld = r => {
-  if (!r.year || r.tags.some(x => ['jazz', 'reggae', 'trippy', 'fifa12'].includes(x))) return false;
+  if (!r.year || r.tags.some(x => ['jazz', 'reggae', 'trippy', 'fifa12', 'score'].includes(x))) return false;
   if (['English', 'World'].includes(r.lang)) return r.year < FROM[r.lang];
   if (fromFilm(r)) return r.year < (r.lang === 'Tamil' ? 1980 : 1990);
   return !['devotional', 'arabic', 'instrumental'].includes(r.kind) && FROM[r.lang] && r.year < FROM[r.lang];

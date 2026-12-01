@@ -11,7 +11,7 @@ const sec = new URL('../.secrets.env', here);
 if (!env.PUBLIC_SUPABASE_URL && fs.existsSync(sec))
   for (const l of fs.readFileSync(sec, 'utf8').split('\n')) { const i = l.indexOf('='); if (i > 0 && l.startsWith('PUBLIC_')) env[l.slice(0, i)] = l.slice(i + 1).trim(); }
 
-const F = ['id', 'title', 'lang', 'kind', 'film', 'year', 'era', 'singers', 'md', 'lyricists', 'heroes', 'heroines', 'director', 'mood', 'mood2', 'vibe', 'energy', 'scenes', 'sing', 'familiar', 'vocal', 'tags', 'theme', 'check', 'apple'];
+const F = ['id', 'title', 'lang', 'kind', 'film', 'year', 'era', 'singers', 'md', 'lyricists', 'heroes', 'heroines', 'director', 'mood', 'mood2', 'vibe', 'energy', 'scenes', 'sing', 'familiar', 'vocal', 'tags', 'check'];
 const ARR = new Set(['singers', 'md', 'lyricists', 'heroes', 'heroines', 'scenes', 'tags']);
 const core = { f: F, r: songs.map(s => F.map(k => ARR.has(k) ? (s[k] || []) : (s[k] ?? null))) };
 const details = Object.fromEntries(songs.map(s => [s.id, Object.fromEntries(Object.entries({ src: (s.src || [])[0], why: s.why, note: s.note, langNote: s.langNote }).filter(([, v]) => v))]));
@@ -38,7 +38,8 @@ put('icon.svg', icon);
 put('manifest.webmanifest', JSON.stringify({ name: 'Paattu', short_name: 'Paattu', start_url: './', scope: './', display: 'standalone', background_color: '#0d0f22', theme_color: '#0d0f22', icons: [{ src: 'icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any maskable' }] }));
 const shell = head
   .replace('<meta name="claude:viewport-fit-sides" content="cover">', '<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg"><meta name="theme-color" content="#0d0f22"><link rel="apple-touch-icon" href="icon.svg">')
-  + `<script>${expand}window.__SB=${js(sb)};window.__DETAILS_URL=${js(detF)};
+  + `<link rel="preload" href="${coreF}" as="fetch" crossorigin><link rel="preload" href="${appF}" as="script">
+<script>${expand}window.__SB=${js(sb)};window.__DETAILS_URL=${js(detF)};
 fetch(${js(coreF)}).then(r=>r.json()).then(d=>{window.__SONGS=__ex(d);const s=document.createElement('script');s.src=${js(appF)};document.body.appendChild(s)}).catch(()=>{document.getElementById('app').textContent='Could not load the song list. Check your connection and reload.'});
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js'));</script>\n`;
 put('index.html', shell);

@@ -1,0 +1,39 @@
+Hindi|Lover|-|romantic,happy|3|gf-drive,drive-solo|5|5|male|||artist=Diljit Dosanjh;film=G.O.A.T.;tags=indie
+Hindi|Do You Know|-|happy,party|4|drive-group,drinks-early|5|5|male|||artist=Diljit Dosanjh;film=G.O.A.T.;tags=indie
+Hindi|Born to Shine|-|pumped,happy|4|drive-group,gym|4|5|male|||artist=Diljit Dosanjh;film=G.O.A.T.;tags=indie
+Hindi|Lemonade|-|happy,party|4|drive-group,drinks-early|4|5|male|||artist=Diljit Dosanjh;tags=indie
+Hindi|Softly|-|romantic,peaceful|2|gf-drive,gf-intimate,river|4|5|male|||artist=Karan Aujla;film=It Was All a Dream;tags=indie,viral
+Hindi|52 Bars|-|pumped|4|drive-group,gym|4|5|male|||artist=Karan Aujla;tags=indie
+Hindi|Winning Speech|-|pumped,reflective|4|drive-solo,gym|4|5|male|||artist=Karan Aujla;tags=indie
+Hindi|With You|-|romantic,happy|3|gf-drive,drive-solo|4|5|male|||artist=AP Dhillon;film=Hidden Gems;tags=indie
+Hindi|Insane|-|romantic,longing|3|drive-solo,gf-drive|4|5|male|||artist=AP Dhillon;tags=indie
+Hindi|Summer High|-|happy,romantic|3|gf-drive,drive-group|4|5|male|||artist=AP Dhillon;tags=indie
+Hindi|Lahore|-|romantic,happy|3|gf-drive,drive-solo|5|5|male|||artist=Guru Randhawa;tags=indie
+Hindi|High Rated Gabru|-|party,happy|4|drive-group,house-party|5|5|male|||artist=Guru Randhawa;tags=indie
+Hindi|Suit Suit|-|party,romantic|3|gf-drive,drive-group|5|5|male|||artist=Guru Randhawa;tags=indie
+Hindi|Obsessed|-|romantic,party|3|gf-drive,drinks-early|4|5|male|||artist=Riar Saab;tags=indie,viral
+Hindi|Safar|-|romantic,peaceful|2|gf-intimate,river,drive-solo|4|4|male|||artist=Arijit Singh;tags=indie
+Hindi|Pal|-|romantic,longing|2|gf-intimate,drive-solo|4|5|male|||artist=Arijit Singh;film=Jalebi;tags=indie
+Hindi|Raataan Lambiyan Lofi|-|romantic,peaceful|2|gf-intimate,river,sleep|4|4|male|||artist=Jubin Nautiyal;tags=lofi
+Hindi|Kahani Suno 2.0|-|heartbreak,longing|2|drinks-late,drive-solo|5|5|male|||artist=Kaifi Khalil;tags=indie,viral
+Hindi|Tu Hai Kahan|-|longing,romantic|2|drive-solo,gf-missing|5|5|male|||artist=AUR;tags=indie,viral
+Hindi|Joona|-|longing,peaceful|2|drive-solo,river|4|4|male|||artist=AUR;tags=indie
+Hindi|Pasoori Nu|-|romantic,happy|3|gf-drive,drive-group|4|4|male|||artist=Arijit Singh;tags=remix
+Hindi|Tera Mera Rishta|-|romantic,peaceful|2|gf-intimate,river|4|4|male|||artist=Awarapan;film=Awarapan
+Tamil|Neeye Oli|-|romantic,longing|2|gf-intimate,drive-solo|4|5|male|||artist=Sid Sriram;film=Sarpatta Parambarai;tags=indie
+Tamil|Kadhal Cricket|-|romantic,happy|3|gf-drive,drive-solo|4|5|male|||artist=Hiphop Tamizha;tags=indie
+Tamil|Thalli Pogathey Unplugged|-|longing,romantic|2|gf-missing,drive-solo|4|4|male|||artist=Sid Sriram;tags=indie
+Tamil|Naa Ready Lofi|-|peaceful,happy|2|river,drive-solo|3|4|male|||artist=Anirudh Ravichander;tags=lofi
+Tamil|Kalloori Saalai|-|nostalgic,friends|3|bonfire,drive-group|5|5|group|||artist=Hiphop Tamizha;film=Kalloori Saalai;tags=indie
+Tamil|Vaa Vaathi Vaa|-|romantic,happy|3|gf-drive,drive-solo|4|4|male|||artist=Hiphop Tamizha;tags=indie
+Tamil|Sandakaari|-|party,happy|4|drinks-peak,drive-group|5|5|male|||artist=Hiphop Tamizha;tags=indie
+Tamil|Tamizhi|-|pumped,reflective|4|drive-solo,gym|4|4|male|||artist=Hiphop Tamizha;tags=rap
+Tamil|Kuthu Fire|-|party,pumped|5|drinks-peak,house-party|4|5|male|||artist=Santhosh Narayanan;tags=indie
+Tamil|Maangalyam|-|romantic,nostalgic|2|gf-intimate,morning|4|4|female|||artist=Chinmayi;tags=indie
+Tamil|Poi Vaazhthu|-|longing,reflective|2|drive-solo,drinks-late,river|4|4|male|||artist=Sean Roldan;tags=indie
+Tamil|Maayavi|-|romantic,peaceful|2|gf-intimate,river,drive-solo|4|4|female|||artist=Sanjith Hegde;tags=indie
+Tamil|Idhazhin Oram|-|romantic,longing|2|gf-intimate,drive-solo|4|4|male|||artist=Sid Sriram;tags=indie
+English|Calm Down Remix|-|party,happy|4|drinks-peak,house-party|5|5|duet|||artist=Rema;tags=remix,afro
+English|Tum Hi Ho Mashup|-|romantic,longing|3|gf-drive,drive-solo|5|5|male|||artist=Arijit Singh;tags=remix
+Hindi|Arijit Singh Love Mashup|-|romantic,longing|3|gf-drive,drive-solo,drinks-late|5|5|male|||artist=Kiran Kamath;tags=remix
+Hindi|Bollywood Retro Mashup|-|nostalgic,happy|3|drive-group,drinks-early|5|5|group|||artist=Kiran Kamath;tags=remix

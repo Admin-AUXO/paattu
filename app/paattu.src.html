@@ -3,7 +3,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wdth,wght@100..125,500..800&family=Hind+Madurai:wght@400;500;600&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wdth,wght@100..125,500..800&family=Hind+Madurai:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
 <style>
 :root{
   color-scheme:dark;
@@ -338,7 +339,6 @@ body.paused .hero .wave i,body.paused .mini-eq i{animation-play-state:paused}
   <button data-tab="settings" class="press"><svg class="i"><use href="#i-sliders"/></svg>Settings</button>
 </div></nav>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/7.0.0/fuse.min.js"></script>
 <script>
 const SONGS = window.__SONGS;
 const DET = s=>(window.__DETAILS||{})[s.id]||{};
@@ -365,7 +365,7 @@ const PAT = {
   jazz:'repeating-radial-gradient(circle at 10% 90%,#fff 0 1px,transparent 1px 5px)',
   chill:'radial-gradient(#fff 1px,transparent 1.2px) 0 0/9px 9px'
 };
-const TAGS = {fifa12:'FIFA 12',chart:'Chart toppers',hit:'Big hits',award:'Award winners','hero-best':"Heroes' best",'artist-best':"Artists' best",cult:'Cult hits',stoner:'Stoner',rap:'Rap',viral:'Viral','one-off':'One-off hits',indie:'Indie',edm:'EDM',trippy:'Trippy',reggae:'Reggae',jazz:'Jazz',afro:'Afrobeats'};
+const TAGS = {remix:'Remixes and mashups',drinking:'Drinking songs',score:'Film, TV & game scores',tv:'TV themes',game:'Game music',anime:'Anime',fifa12:'FIFA 12',chart:'Chart toppers',hit:'Big hits',award:'Award winners','hero-best':"Heroes' best",'artist-best':"Artists' best",cult:'Cult hits',stoner:'Stoner',rap:'Rap',viral:'Viral','one-off':'One-off hits',indie:'Indie',edm:'EDM',trippy:'Trippy',reggae:'Reggae',jazz:'Jazz',afro:'Afrobeats'};
 const ROLES = {singers:'Singer',md:'Music director',lyricists:'Lyricist',heroes:'Hero',heroines:'Heroine',director:'Director'};
 const WHO = {me:'Just me',her:'With her',friends:'Friends',family:'Family'};
 const WHOHUE = {me:212,her:345,friends:32,family:150};
@@ -496,7 +496,7 @@ const linkFor = (k,s)=>PLAYERS[k].u(q4(s));
 const openUrl = s=>linkFor(S.player,s);
 function badges(s){
   const b=[];
-  for(const [t,l,hot] of [['fifa12','FIFA 12',1],['chart','Chart #1',1],['award','Award',1],['cult','Cult',1],['viral','Viral',1],['stoner','Stoner',0],['hero-best','Hero best',0],['artist-best','Artist best',0],['one-off','One-off',0],['hit','Hit',0]])
+  for(const [t,l,hot] of [['fifa12','FIFA 12',1],['score','Score',1],['chart','Chart #1',1],['award','Award',1],['cult','Cult',1],['viral','Viral',1],['stoner','Stoner',0],['hero-best','Hero best',0],['artist-best','Artist best',0],['one-off','One-off',0],['hit','Hit',0]])
     if(s.tags.includes(t)&&(t!=='one-off'||S.oneoffTag))b.push([l,hot]);
   return b.slice(0,1).map(([l,h])=>`<span class="bd${h?' hot':''}">${l}</span>`).join('');
 }
@@ -760,10 +760,12 @@ document.addEventListener('click',e=>{
   if(t.id==='reset'){const p=S.player;S=Object.assign({},DEFAULTS,{player:p});save();render();return}
   if(t.id==='clearplayed'){played=new Set();store.set('played',[]);render();toast('Play history cleared');return}
 });
+function ensureFuse(){if(window.Fuse||window.__fuseP)return;window.__fuseP=1;const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/fuse.js/7.0.0/fuse.min.js';s.async=true;s.onload=()=>{if(st.q)render(),refocus('q')};document.head.appendChild(s)}
+document.addEventListener('focusin',e=>{if(e.target.id==='q')ensureFuse()});
 function refocus(id){const n=document.getElementById(id);if(n){const v=n.value.length;n.focus();n.setSelectionRange(v,v)}}
 document.addEventListener('input',e=>{
   const t=e.target;
-  if(t.id==='q'){st.q=t.value;render();refocus('q');return}
+  if(t.id==='q'){ensureFuse();st.q=t.value;render();refocus('q');return}
   if(t.id==='pq'){st.pq=t.value;render();refocus('pq');return}
   if(t.id==='ymin'||t.id==='ymax'){
     const a0=document.getElementById('ymin'),b0=document.getElementById('ymax');

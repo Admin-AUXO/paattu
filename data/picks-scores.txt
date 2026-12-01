@@ -1,0 +1,62 @@
+English|Cornfield Chase|-|reflective,longing|3|focus,drive-solo,train|1|5|none|||film=Interstellar;artist=Hans Zimmer;tags=score;why=From Hans Zimmer's Interstellar score (2014).
+English|No Time for Caution|-|pumped,reflective|4|drive-solo,focus,gym|1|5|none|||film=Interstellar;artist=Hans Zimmer;tags=score
+English|Day One|-|peaceful,reflective|2|focus,sleep,train|1|4|none|||film=Interstellar;artist=Hans Zimmer;tags=score
+English|S.T.A.Y.|-|longing,reflective|2|focus,sleep,drive-solo|1|4|none|||film=Interstellar;artist=Hans Zimmer;tags=score
+English|Discombobulate|-|happy,pumped|4|drive-solo,focus,bike|1|5|none|||film=Sherlock Holmes;artist=Hans Zimmer;tags=score;why=Main theme of Sherlock Holmes (2009), Hans Zimmer.
+English|Dream Is Collapsing|-|pumped|4|focus,gym,drive-solo|1|4|none|||film=Inception;artist=Hans Zimmer;tags=score
+English|Why So Serious?|-|pumped,reflective|4|gym,drive-solo|1|4|none|||film=The Dark Knight;artist=Hans Zimmer;tags=score
+English|He's a Pirate|-|pumped,happy|5|gym,drive-group,bike|1|5|none|||film=Pirates of the Caribbean;artist=Klaus Badelt;tags=score
+English|Now We Are Free|-|reflective,peaceful|2|focus,sleep,drive-solo|1|5|none|||film=Gladiator;artist=Hans Zimmer;tags=score
+English|Can You Hear the Music|-|reflective,longing|3|focus,drive-solo|1|4|none|||film=Oppenheimer;artist=Ludwig Göransson;tags=score
+English|Hedwig's Theme|-|nostalgic,peaceful|2|focus,sleep|1|5|none|||film=Harry Potter and the Sorcerer's Stone;artist=John Williams;tags=score
+English|Main Title|-|pumped,nostalgic|4|drive-group,gym|1|5|none|||film=Star Wars;artist=John Williams;tags=score;track=Main Title
+English|The Imperial March|-|pumped|4|gym,drive-solo|1|5|none|||film=Star Wars: The Empire Strikes Back;artist=John Williams;tags=score
+English|Theme from Jurassic Park|-|nostalgic,peaceful|3|drive-solo,focus|1|5|none|||film=Jurassic Park;artist=John Williams;tags=score
+English|Concerning Hobbits|-|peaceful,happy|2|morning,focus,train|1|4|none|||film=The Lord of the Rings: The Fellowship of the Ring;artist=Howard Shore;tags=score
+English|Mia & Sebastian's Theme|-|romantic,longing|2|gf-intimate,rain,sleep|1|4|none|||film=La La Land;artist=Justin Hurwitz;tags=score
+English|City of Stars|-|romantic,longing|2|gf-intimate,drive-solo|4|5|duet|||film=La La Land;artist=Ryan Gosling;tags=score
+English|Hand Covers Bruise|-|reflective|2|focus,drive-solo|1|3|none|||film=The Social Network;artist=Trent Reznor;tags=score
+English|Derezzed|-|pumped|5|gym,bike,focus|1|4|none|||film=Tron: Legacy;artist=Daft Punk;tags=score,edm
+English|Nightcall|-|reflective,longing|3|drive-solo,drinks-late|3|4|male|||film=Drive;artist=Kavinsky;tags=score,synthwave
+English|Lux Aeterna|-|pumped,reflective|4|gym,focus|1|4|none|||film=Requiem for a Dream;artist=Clint Mansell;tags=score
+English|Married Life|-|nostalgic,longing|2|gf-intimate,sleep,rain|1|4|none|||film=Up;artist=Michael Giacchino;tags=score
+English|Test Drive|-|happy,pumped|4|drive-solo,bike|1|4|none|||film=How to Train Your Dragon;artist=John Powell;tags=score
+English|The Avengers|-|pumped|5|gym,drive-group|1|5|none|||film=The Avengers;artist=Alan Silvestri;tags=score
+English|Main Title Theme|-|pumped,reflective|4|gym,drive-solo|1|5|none|||film=Game of Thrones;artist=Ramin Djawadi;tags=score,tv;why=Opening theme of Game of Thrones.
+English|Stranger Things|-|reflective,nostalgic|3|drive-solo,focus|1|4|none|||film=Stranger Things;artist=Kyle Dixon & Michael Stein;tags=score,tv
+English|Succession (Main Title Theme)|-|pumped|4|drive-solo,focus|1|4|none|||film=Succession;artist=Nicholas Britell;tags=score,tv
+English|Red Right Hand|-|reflective,pumped|3|drive-solo,drinks-late|3|4|male|||film=Peaky Blinders;artist=Nick Cave & The Bad Seeds;tags=tv,cult
+English|The Last of Us|-|longing,reflective|2|focus,drive-solo,sleep|1|4|none|||film=The Last of Us;artist=Gustavo Santaolalla;tags=score,game
+English|Sweden|-|peaceful,nostalgic|1|sleep,focus|1|4|none|||film=Minecraft;artist=C418;tags=score,game
+English|Wet Hands|-|peaceful,nostalgic|1|sleep,focus|1|4|none|||film=Minecraft;artist=C418;tags=score,game
+English|Dragonborn|-|pumped|5|gym,drive-solo|1|4|none|||film=The Elder Scrolls V: Skyrim;artist=Jeremy Soule;tags=score,game
+English|Ezio's Family|-|longing,reflective|2|focus,drive-solo|1|4|none|||film=Assassin's Creed II;artist=Jesper Kyd;tags=score,game
+English|Sadness and Sorrow|-|longing,peaceful|2|sleep,rain,focus|1|4|none|||film=Naruto;artist=Toshio Masuda;tags=score,anime
+English|Way Back Then|-|reflective,nostalgic|2|focus,drive-solo|1|4|none|||film=Squid Game;artist=Jung Jae-il;tags=score,tv
+English|Comptine d'un autre été, l'après-midi|-|peaceful,longing|2|rain,sleep,focus|1|5|none|||film=Amélie;artist=Yann Tiersen;tags=score
+English|Mission: Impossible Theme|-|pumped|4|gym,drive-solo|1|5|none|||film=Mission: Impossible;artist=Lalo Schifrin;tags=score
+English|James Bond Theme|-|pumped|4|drive-solo,gym|1|5|none|||film=Dr. No;artist=Monty Norman;tags=score
+English|The Pink Panther Theme|-|happy|3|drinks-early,drive-solo|1|5|none|||film=The Pink Panther;artist=Henry Mancini;tags=score,cult
+English|Forrest Gump Suite|-|peaceful,nostalgic|2|focus,sleep,train|1|4|none|||film=Forrest Gump;artist=Alan Silvestri;tags=score
+English|Gonna Fly Now|-|pumped|5|gym,bike|1|5|none|||film=Rocky;artist=Bill Conti;tags=score
+English|The Godfather Waltz|-|reflective,nostalgic|2|focus,drinks-late|1|4|none|||film=The Godfather;artist=Nino Rota;tags=score
+English|Tears in Rain|-|reflective,longing|2|focus,sleep,rain|1|3|none|||film=Blade Runner;artist=Vangelis;tags=score
+English|Time|-|longing,reflective|3|focus,drive-solo|1|5|none|||film=Inception;artist=Hans Zimmer;tags=score
+English|My Heart Will Go On|-|romantic,longing|3|gf-intimate,gf-drive|5|5|female|||film=Titanic;artist=Céline Dion;tags=score,chart
+English|Skyfall|-|reflective,longing|3|drive-solo,drinks-late|4|5|female|||film=Skyfall;artist=Adele;tags=score,award
+English|See You Again|-|nostalgic,longing|3|drive-group,drinks-late,bonfire|5|5|duet|||film=Furious 7;artist=Wiz Khalifa;tags=chart
+English|Danger Zone|-|pumped|5|bike,gym,drive-group|4|5|male|||film=Top Gun;artist=Kenny Loggins
+English|Take My Breath Away|-|romantic|2|gf-intimate,drive-solo|4|5|female|||film=Top Gun;artist=Berlin
+English|(I've Had) The Time of My Life|-|happy,romantic|4|house-party,drinks-peak|5|5|duet|||film=Dirty Dancing;artist=Bill Medley;tags=cult
+English|Ghostbusters|-|happy,party|4|house-party,drive-group|5|5|male|||film=Ghostbusters;artist=Ray Parker Jr.;tags=cult
+English|Don't You (Forget About Me)|-|nostalgic,happy|4|drive-group,bonfire|5|5|male|||film=The Breakfast Club;artist=Simple Minds;tags=cult
+English|Kiss from a Rose|-|romantic,longing|2|gf-intimate,drive-solo|4|5|male|||film=Batman Forever;artist=Seal
+English|I Don't Want to Miss a Thing|-|romantic|3|gf-drive,gf-intimate|5|5|male|||film=Armageddon;artist=Aerosmith;tags=chart
+English|All Star|-|happy,party|4|drive-group,house-party|5|5|male|||film=Shrek;artist=Smash Mouth;tags=cult
+English|Circle of Life|-|happy,nostalgic|3|morning,drive-group|5|5|group|||film=The Lion King;artist=Elton John;tags=score
+English|Remember Me|-|longing,family|2|parents,sleep,gf-missing|4|4|male|||film=Coco;artist=Miguel
+English|How Far I'll Go|-|happy,pumped|3|morning,drive-solo|4|5|female|||film=Moana;artist=Auliʻi Cravalho
+English|Let It Go|-|pumped,happy|4|drive-group,house-party|5|5|female|||film=Frozen;artist=Idina Menzel;tags=chart
+English|Hold My Hand|-|longing,romantic|3|gf-drive,drive-solo|4|4|female|||film=Top Gun: Maverick;artist=Lady Gaga
+English|Running Up That Hill|-|reflective|3|drive-solo,drinks-late|4|5|female|||film=Stranger Things;artist=Kate Bush;tags=tv,viral
+English|Bella Ciao|-|pumped,happy|4|drive-group,drinks-peak|5|5|group|||film=La Casa de Papel;artist=Manu Pilas;tags=tv,viral

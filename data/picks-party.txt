@@ -1,0 +1,52 @@
+English|Apocalypse|Apocalypse (Cigarettes After Sex song)|romantic,longing|2|gf-intimate,drinks-late,river|4|5|male|||tags=trippy,cult;artist=Cigarettes After Sex
+English|K.|K. (song)|romantic,longing|2|gf-intimate,drinks-late|4|4|male|||tags=trippy;artist=Cigarettes After Sex
+English|Sunsetz|Sunsetz|romantic,peaceful|2|gf-intimate,river,sleep|4|4|male|||tags=trippy;artist=Cigarettes After Sex
+English|Nothing's Gonna Hurt You Baby|Nothing's Gonna Hurt You Baby|romantic,longing|2|gf-intimate,drinks-late|4|4|male|||tags=trippy;artist=Cigarettes After Sex
+English|Cry|Cry (Cigarettes After Sex song)|longing,romantic|2|drinks-late,gf-missing|4|4|male|||tags=trippy;artist=Cigarettes After Sex
+English|Heavenly|Heavenly (Cigarettes After Sex song)|romantic|2|gf-intimate,river|4|4|male|||tags=trippy;artist=Cigarettes After Sex
+English|Space Song|Space Song|longing,peaceful|2|drive-solo,drinks-late,gf-intimate|5|5|male|||tags=trippy,viral
+English|Dreams|Dreams (Fleetwood Mac song)|reflective,peaceful|3|drive-solo,drinks-late|5|5|female|||tags=cult
+English|Sweater Weather|Sweater Weather|romantic,nostalgic|3|drive-solo,bonfire|5|5|male|||tags=cult
+English|Pink Moon|Pink Moon (song)|peaceful,reflective|1|river,sleep,drinks-late|3|3|male|||tags=trippy
+English|Blue Jeans|Blue Jeans (Lana Del Rey song)|longing,romantic|3|drinks-late,drive-solo|4|4|female|||tags=trippy
+English|Video Games|Video Games (Lana Del Rey song)|longing,romantic|2|drinks-late,gf-intimate|4|5|female|||tags=trippy,cult
+English|Summertime Sadness|Summertime Sadness|longing,reflective|3|drive-solo,drinks-late|5|5|female|||tags=trippy
+English|Cigarette Daydreams|Cigarette Daydreams|nostalgic,longing|3|drive-solo,drinks-late,bonfire|5|5|male|||tags=stoner
+English|Smoke on the Water|Smoke on the Water|pumped,nostalgic|4|bike,drive-group,drinks-peak|5|5|male|||tags=stoner,cult
+English|Smoke Two Joints|Smoke Two Joints|happy|3|drinks-early,bonfire|4|3|male|||tags=stoner,reggae
+English|Mary Jane|Mary Jane (Rick James song)|happy,romantic|3|drinks-early,gf-drive|4|4|male|||tags=stoner
+English|Kush|Kush (Dr. Dre song)|pumped|4|drinks-peak,drive-group|3|3|male|||tags=stoner,rap
+English|Weed Song|Weed (song)|happy|3|drinks-early|3|2|male|||artist=Cypress Hill;tags=stoner,rap
+English|Sensual Seduction|Sensual Seduction|party,romantic|3|drinks-early,gf-intimate|3|4|male|||tags=stoner
+English|Rolling Stoned|Rolling Stoned|happy|3|bonfire,drinks-early|3|2|male|||tags=stoner
+English|Cigarette|Cigarette (song)|longing|3|drinks-late|3|3|male|||tags=stoner
+English|Tequila|Tequila (The Champs song)|party,happy|4|drinks-peak,house-party|4|5|group|||tags=drinking,cult
+English|Tequila Makes Her Clothes Fall Off|Tequila Makes Her Clothes Fall Off|party,happy|4|drinks-peak|5|4|male|||tags=drinking,cult
+English|Cheap Thrills|Cheap Thrills (Sia song)|party,happy|4|drinks-peak,house-party|5|5|female|||tags=drinking
+English|Drunk in Love|Drunk in Love|party,romantic|3|drinks-peak,gf-intimate|4|5|duet|||tags=drinking,chart
+English|Tipsy|Tipsy (J-Kwon song)|party|4|drinks-peak|4|4|male|||tags=drinking,rap
+English|Shots|Shots (LMFAO song)|party|5|drinks-peak,house-party|5|5|male|||tags=drinking
+English|Last Friday Night (T.G.I.F.)|Last Friday Night (T.G.I.F.)|party,happy|4|drinks-peak,house-party|5|5|female|||tags=drinking
+English|Cheers (Drink to That)|Cheers (Drink to That)|party,happy|4|drinks-peak,house-party|5|5|female|||tags=drinking
+English|Wasted|Wasted (Gucci Mane song)|party|4|drinks-peak|4|4|male|||tags=drinking,rap
+English|Mr. Brightside|Mr. Brightside|mass,heartbreak|4|drinks-peak,drinks-late|5|5|male|||tags=drinking,cult
+English|Blinding Lights|Blinding Lights|party,pumped|4|drive-solo,house-party|5|5|male|||
+English|Party Rock Anthem|Party Rock Anthem|party|5|house-party,drinks-peak,gym|5|5|group|||tags=edm
+English|Turn Down for What|Turn Down for What|party|5|house-party,drinks-peak|4|5|male|||tags=edm
+English|Pour It Up|Pour It Up|party|4|drinks-peak|4|4|female|||tags=drinking,rap
+English|Gold Digger|Gold Digger (song)|party,happy|4|drinks-peak,house-party|5|5|male|||tags=rap
+English|In da Club|In da Club|party|4|drinks-peak|5|5|male|||tags=rap
+English|Sicko Mode|Sicko Mode|party|4|drinks-peak|4|5|male|||tags=rap
+Hindi|Dum Maro Dum|Dum Maro Dum (song)|party,mass|4|drinks-peak,drinks-late|4|5|female|||tags=stoner,cult
+Hindi|Jai Jai Shivshankar|Jai Jai Shivshankar|party,happy|4|drinks-peak,house-party|5|5|duet|Hrithik Roshan|Tiger Shroff|tags=stoner
+Hindi|Sheher Ki Ladki|Sheher Ki Ladki|party|4|house-party,drinks-peak|5|5|female|||tags=viral
+Hindi|Kar Gayi Chull|Kar Gayi Chull|party|5|house-party,drinks-peak|5|5|group|||
+Hindi|Baby Ko Bass Pasand Hai|Sultan (2016 film)|party|4|drinks-peak,house-party|5|5|male|||
+Hindi|Abhi Toh Party Shuru Hui Hai|Khoobsurat (2014 film)|party|5|drinks-peak,house-party|5|5|female|||
+Hindi|Cutie Pie|Ae Dil Hai Mushkil|party|4|drinks-peak|4|4|male|||
+Hindi|DJ Wale Babu|-|party|5|house-party,drinks-peak|5|5|male|||artist=Badshah;tags=viral
+Hindi|Genda Phool|-|party,happy|4|drinks-peak,house-party|5|5|male|||artist=Badshah;tags=viral
+Hindi|Mercy|-|party|4|drinks-peak,drive-group|4|5|male|||artist=Badshah;tags=rap
+Hindi|Brown Munde|-|party,pumped|4|drinks-peak,drive-group|4|5|male|||artist=AP Dhillon;tags=viral,indie
+Hindi|Excuses|-|romantic,party|3|drinks-early,gf-drive|4|5|male|||artist=AP Dhillon;tags=indie
+Hindi|Kaali Raat|-|party,longing|3|drive-solo,drinks-late|3|4|male|||artist=Seedhe Maut;tags=rap

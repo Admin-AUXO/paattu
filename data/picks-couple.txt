@@ -1,0 +1,47 @@
+Hindi|Tum Mile|Tum Mile|romantic,longing|3|gf-drive,drive-solo,rain|5|5|male|Emraan Hashmi|Soha Ali Khan
+Hindi|Raabta|Agent Vinod (2012 film)|romantic|3|gf-drive,gf-intimate|5|5|male|Saif Ali Khan|Kareena Kapoor
+Hindi|Jeene Laga Hoon|Ramaiya Vastavaiya|romantic,happy|3|gf-drive,drive-solo|5|5|duet|Girish Kumar|Shruti Haasan
+Hindi|Tera Ban Jaunga|Kabir Singh|romantic|3|gf-drive,gf-intimate|5|5|duet|Shahid Kapoor|Kiara Advani
+Hindi|Hawayein|Jab Harry Met Sejal|romantic,longing|2|gf-intimate,drive-solo,river|5|5|male|Shah Rukh Khan|Anushka Sharma
+Hindi|Ik Vaari Aa|Raabta (film)|romantic,happy|3|gf-drive,drive-solo|4|4|male|Sushant Singh Rajput|Kriti Sanon
+Hindi|Gerua|Dilwale (2015 film)|romantic|3|gf-drive,gf-intimate|5|5|duet|Shah Rukh Khan|Kajol
+Hindi|Janam Janam|Dilwale (2015 film)|romantic,peaceful|2|gf-intimate,river|5|5|male|Shah Rukh Khan|Kajol
+Hindi|Matargashti|Tamasha (2015 film)|happy|4|gf-drive,drive-group|5|5|male|Ranbir Kapoor|Deepika Padukone
+Hindi|Khairiyat|Chhichhore|longing,romantic|2|gf-missing,drive-solo|5|5|male|Sushant Singh Rajput|Shraddha Kapoor
+Hindi|Iktara|Wake Up Sid|peaceful,longing|2|river,rain,drive-solo|4|5|female|Ranbir Kapoor|Konkona Sen Sharma
+Hindi|Kho Gaye Hum Kahan|Baar Baar Dekho|peaceful,romantic|2|gf-intimate,river,drive-solo|4|4|duet|Sidharth Malhotra|Katrina Kaif
+Hindi|Mast Magan|2 States (2014 film)|romantic,peaceful|2|gf-intimate,gf-drive|5|5|male|Arjun Kapoor|Alia Bhatt
+Hindi|Galliyan|Ek Villain|romantic,longing|3|gf-drive,drive-solo|5|5|male|Sidharth Malhotra|Shraddha Kapoor
+Hindi|Tum Jo Aaye|Once Upon a Time in Mumbaai|romantic|3|gf-drive,gf-intimate|5|5|duet|Ajay Devgn|Prachi Desai
+Hindi|Pehli Nazar Mein|Race (2008 film)|romantic|3|gf-drive,gf-intimate|5|5|male|Akshaye Khanna|Bipasha Basu
+Hindi|Zehnaseeb|Hasee Toh Phasee|romantic,happy|2|gf-intimate,gf-drive|4|4|duet|Sidharth Malhotra|Parineeti Chopra
+Hindi|Saibo|Shor in the City|romantic,peaceful|2|gf-intimate,river|4|4|duet|Tusshar Kapoor|Radhika Apte
+Hindi|Main Rang Sharbaton Ka|Phata Poster Nikhla Hero|romantic,happy|3|gf-drive,morning|5|5|duet|Shahid Kapoor|Ileana D'Cruz
+Hindi|Alag Aasmaan|-|longing,peaceful|2|river,drive-solo,gf-missing|4|4|male|||artist=Anuv Jain;tags=indie
+Hindi|Maan Meri Jaan|-|romantic|3|gf-drive,drinks-early|5|5|male|||artist=King;tags=viral,indie;why=Independent single by King that topped Indian streaming charts in 2022.
+Hindi|Tu Aake Dekhle|-|happy,romantic|3|gf-drive,drive-group|4|4|male|||artist=King;tags=indie
+English|Lover|Lover (Taylor Swift song)|romantic|2|gf-intimate,river|4|5|female|||
+English|Until I Found You|Until I Found You|romantic|2|gf-intimate,gf-drive,river|5|5|male|||tags=viral
+English|Electric Love|Electric Love (Børns song)|romantic,happy|4|gf-drive,drive-solo|4|4|male|||tags=cult
+English|Adore You|Adore You (Harry Styles song)|romantic,happy|3|gf-drive,morning|5|5|male|||
+English|Watermelon Sugar|Watermelon Sugar|happy|3|gf-drive,beach,drinks-early|5|5|male|||tags=chart
+English|Dandelions|Dandelions (Ruth B. song)|romantic,peaceful|2|gf-intimate,river,sleep|4|4|female|||tags=viral
+English|I'm Yours|I'm Yours (Jason Mraz song)|happy,romantic|3|gf-drive,beach,bonfire|5|5|male|||
+English|Lucky|Lucky (Jason Mraz and Colbie Caillat song)|romantic,happy|2|gf-intimate,river|5|5|duet|||
+English|Make You Feel My Love|Make You Feel My Love|romantic|2|gf-intimate,sleep|4|5|female|||artist=Adele
+English|Best Part|Best Part (song)|romantic,peaceful|2|gf-intimate,river|4|4|duet|||tags=lofi
+English|Get You|Get You (Daniel Caesar song)|romantic|2|gf-intimate,drinks-late|4|4|male|||tags=lofi
+English|Peaches|Peaches (Justin Bieber song)|happy,romantic|3|gf-drive,beach|4|4|male|||
+English|Sunday Best|Sunday Best (Surfaces song)|happy|3|morning,gf-drive,beach|4|4|male|||tags=viral
+English|Treasure|Treasure (Bruno Mars song)|happy,party|4|gf-drive,house-party|5|5|male|||
+English|Just the Way You Are|Just the Way You Are (Bruno Mars song)|romantic,happy|3|gf-drive,gf-intimate|5|5|male|||tags=chart
+English|Kiss Me|Kiss Me (Sixpence None the Richer song)|romantic,happy|3|gf-drive,morning|5|5|female|||tags=cult
+English|Let's Fall in Love for the Night|Let's Fall in Love for the Night|romantic|2|gf-intimate,drinks-late|4|4|male|||
+English|Heartbeats|Heartbeats (The Knife song)|peaceful,longing|2|river,drive-solo|3|4|male|||artist=José González;tags=indie-world
+English|Riptide|Riptide (song)|happy|3|gf-drive,beach|5|5|male|||
+World|La Bicicleta|La Bicicleta|happy|4|gf-drive,beach,house-party|4|5|duet|||tags=latin
+World|Love Nwantiti|Love Nwantiti|romantic,happy|3|gf-drive,drinks-early|4|5|male|||tags=afro,viral
+World|Dynamite|Dynamite (BTS song)|happy|4|gf-drive,house-party|5|5|group|||tags=chart
+World|Butter|Butter (song)|happy,party|4|gf-drive,house-party|5|5|group|||tags=chart
+World|Je te laisserai des mots|Je te laisserai des mots|romantic,peaceful|2|gf-intimate,river,sleep|3|4|male|||tags=viral;why=Patrick Watson piano song that went viral on TikTok in 2021.
+World|Moliendo Café|-|happy,peaceful|3|morning,beach|3|4|male|||artist=Hugo Blanco;tags=latin

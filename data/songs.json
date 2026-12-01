@@ -42738,6 +42738,62 @@
   "vibe": "melody"
  },
  {
+  "id": "pehli-nazar-mein-race",
+  "title": "Pehli Nazar Mein",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Race",
+  "year": 2008,
+  "singers": [
+   "Atif Aslam"
+  ],
+  "md": [
+   "Pritam"
+  ],
+  "lyricists": [],
+  "heroes": [
+   "Akshaye Khanna"
+  ],
+  "heroines": [
+   "Bipasha Basu"
+  ],
+  "director": "Abbas–Mustan",
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/pehli-nazar-mein/1537030727?i=1537031094",
+  "ms": 312893,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/pehli-nazar-mein/1537030727?i=1537031094",
+   "https://en.wikipedia.org/wiki/Race_(2008_film)"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Race).",
+  "era": "2000s",
+  "decade": "2000s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
   "id": "jashn-e-bahaara-jodhaa-akbar",
   "title": "Jashn-E-Bahaara",
   "native": null,
@@ -43055,6 +43111,122 @@
   "vibe": "melody"
  },
  {
+  "id": "tum-mile-tum-mile",
+  "title": "Tum Mile",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Tum Mile",
+  "year": 2009,
+  "singers": [
+   "Kumaar"
+  ],
+  "md": [
+   "Pritam"
+  ],
+  "lyricists": [],
+  "heroes": [
+   "Emraan Hashmi"
+  ],
+  "heroines": [
+   "Soha Ali Khan"
+  ],
+  "director": "Kunal Deshmukh",
+  "moods": [
+   "longing"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "drive-solo",
+   "rain"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tum_Mile"
+  ],
+  "note": null,
+  "era": "2000s",
+  "decade": "2000s",
+  "theme": null,
+  "mood": "longing",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
+  "id": "iktara-wake-up-sid",
+  "title": "Iktara",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Wake Up Sid",
+  "year": 2009,
+  "singers": [
+   "Kavita Seth"
+  ],
+  "md": [
+   "Amit Trivedi"
+  ],
+  "lyricists": [
+   "Javed Akhtar"
+  ],
+  "heroes": [
+   "Ranbir Kapoor"
+  ],
+  "heroines": [
+   "Konkona Sen Sharma"
+  ],
+  "director": "Ayan Mukerji",
+  "moods": [
+   "longing"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "rain",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Wake_Up_Sid_(soundtrack)",
+   "https://en.wikipedia.org/wiki/Wake_Up_Sid"
+  ],
+  "note": null,
+  "era": "2000s",
+  "decade": "2000s",
+  "theme": null,
+  "mood": "longing",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
   "id": "tera-hone-laga-hoon-ajab-prem-ki-ghazab-kahani",
   "title": "Tera Hone Laga Hoon",
   "native": null,
@@ -43177,6 +43349,125 @@
   "theme": null,
   "mood": "longing",
   "mood2": "heartbreak",
+  "vibe": "melody"
+ },
+ {
+  "id": "tum-jo-aaye-once-upon-a-time-in-mumbaai",
+  "title": "Tum Jo Aaye",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Once Upon a Time in Mumbaai",
+  "year": 2010,
+  "singers": [
+   "Rahat Fateh Ali Khan",
+   "Tulsi Kumar"
+  ],
+  "md": [
+   "Pritam"
+  ],
+  "lyricists": [
+   "Irshad Kamil"
+  ],
+  "heroes": [
+   "Ajay Devgn"
+  ],
+  "heroines": [
+   "Prachi Desai"
+  ],
+  "director": "Milan Luthria",
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Mumbaai_(soundtrack)",
+   "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Mumbaai"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
+  "id": "saibo-shor-in-the-city",
+  "title": "Saibo",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Shor in the City",
+  "year": 2010,
+  "singers": [
+   "Shreya Ghoshal",
+   "Tochi Raina"
+  ],
+  "md": [
+   "Sachin–Jigar"
+  ],
+  "lyricists": [
+   "Sameer",
+   "additional lyrics: Priya Panchal"
+  ],
+  "heroes": [
+   "Tusshar Kapoor"
+  ],
+  "heroines": [
+   "Radhika Apte"
+  ],
+  "director": "Raj Nidimoru",
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Shor_in_the_City"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
   "vibe": "melody"
  },
  {
@@ -43767,6 +44058,66 @@
   "vibe": "melody"
  },
  {
+  "id": "raabta-agent-vinod",
+  "title": "Raabta",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Agent Vinod",
+  "year": 2012,
+  "singers": [
+   "Hamsika Iyer",
+   "Arijit Singh",
+   "Joi Barua"
+  ],
+  "md": [
+   "Pritam"
+  ],
+  "lyricists": [
+   "Amitabh Bhattacharya"
+  ],
+  "heroes": [
+   "Saif Ali Khan"
+  ],
+  "heroines": [
+   "Kareena Kapoor"
+  ],
+  "director": "Sriram Raghavan",
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Agent_Vinod_(soundtrack)",
+   "https://en.wikipedia.org/wiki/Agent_Vinod_(2012_film)"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
   "id": "abhi-mujh-mein-kahin-agneepath",
   "title": "Abhi Mujh Mein Kahin",
   "native": null,
@@ -44086,6 +44437,120 @@
   "vibe": "melody"
  },
  {
+  "id": "jeene-laga-hoon-ramaiya-vastavaiya",
+  "title": "Jeene Laga Hoon",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Ramaiya Vastavaiya",
+  "year": 2013,
+  "singers": [
+   "Atif Aslam",
+   "Shreya Ghoshal"
+  ],
+  "md": [
+   "Sachin–Jigar"
+  ],
+  "lyricists": [],
+  "heroes": [
+   "Girish Kumar"
+  ],
+  "heroines": [
+   "Shruti Haasan"
+  ],
+  "director": "Prabhu Deva",
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ramaiya_Vastavaiya"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
+  "id": "main-rang-sharbaton-ka-phata-poster-nikhla-hero",
+  "title": "Main Rang Sharbaton Ka",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Phata Poster Nikhla Hero",
+  "year": 2013,
+  "singers": [
+   "Atif Aslam",
+   "Chinmayi Sripada"
+  ],
+  "md": [
+   "Pritam"
+  ],
+  "lyricists": [],
+  "heroes": [
+   "Shahid Kapoor"
+  ],
+  "heroines": [
+   "Ileana D'Cruz"
+  ],
+  "director": "Rajkumar Santoshi",
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Phata_Poster_Nikhla_Hero"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
   "id": "sun-raha-hai-na-tu-aashiqui-2",
   "title": "Sun Raha Hai Na Tu",
   "native": null,
@@ -44401,6 +44866,177 @@
   "vibe": "anthem"
  },
  {
+  "id": "mast-magan-2-states",
+  "title": "Mast Magan",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "2 States",
+  "year": 2014,
+  "singers": [
+   "Arijit Singh",
+   "Chinmayi"
+  ],
+  "md": [
+   "Shankar–Ehsaan–Loy"
+  ],
+  "lyricists": [],
+  "heroes": [
+   "Arjun Kapoor"
+  ],
+  "heroines": [
+   "Alia Bhatt"
+  ],
+  "director": "Abhishek Varman",
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "gf-drive",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/2_States_(soundtrack)",
+   "https://en.wikipedia.org/wiki/2_States_(2014_film)"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
+  "id": "galliyan-ek-villain",
+  "title": "Galliyan",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Ek Villain",
+  "year": 2014,
+  "singers": [
+   "Ankit Tiwari"
+  ],
+  "md": [
+   "Ankit Tiwari"
+  ],
+  "lyricists": [
+   "Manoj Muntashir"
+  ],
+  "heroes": [
+   "Sidharth Malhotra"
+  ],
+  "heroines": [
+   "Shraddha Kapoor"
+  ],
+  "director": "Mohit Suri",
+  "moods": [
+   "longing"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ek_Villain_(soundtrack)",
+   "https://en.wikipedia.org/wiki/Ek_Villain"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "longing",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
+  "id": "zehnaseeb-hasee-toh-phasee",
+  "title": "Zehnaseeb",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Hasee Toh Phasee",
+  "year": 2014,
+  "singers": [
+   "Chinmayi",
+   "Shekhar Ravjiani"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Sidharth Malhotra"
+  ],
+  "heroines": [
+   "Parineeti Chopra"
+  ],
+  "director": "Vinil Mathew",
+  "moods": [
+   "happy"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-drive"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hasee_Toh_Phasee"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
   "id": "safarnama-tamasha",
   "title": "Safarnama",
   "native": null,
@@ -44459,6 +45095,177 @@
   "theme": null,
   "mood": "peaceful",
   "mood2": "longing",
+  "vibe": "melody"
+ },
+ {
+  "id": "gerua-dilwale",
+  "title": "Gerua",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Dilwale",
+  "year": 2015,
+  "singers": [
+   "Arijit Singh",
+   "Antara Mitra"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Shah Rukh Khan"
+  ],
+  "heroines": [
+   "Kajol"
+  ],
+  "director": "Rohit Shetty",
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dilwale_(2015_film)"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
+  "id": "janam-janam-dilwale",
+  "title": "Janam Janam",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Dilwale",
+  "year": 2015,
+  "singers": [
+   "Arijit Singh",
+   "Antara Mitra"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Shah Rukh Khan"
+  ],
+  "heroines": [
+   "Kajol"
+  ],
+  "director": "Rohit Shetty",
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dilwale_(2015_film)"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
+  "id": "matargashti-tamasha",
+  "title": "Matargashti",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Tamasha",
+  "year": 2015,
+  "singers": [
+   "Mohit Chauhan"
+  ],
+  "md": [
+   "A. R. Rahman"
+  ],
+  "lyricists": [],
+  "heroes": [
+   "Ranbir Kapoor"
+  ],
+  "heroines": [
+   "Deepika Padukone"
+  ],
+  "director": "Imtiaz Ali",
+  "moods": [
+   "happy"
+  ],
+  "energy": 4,
+  "tempo": "fast",
+  "scenes": [
+   "gf-drive",
+   "drive-group"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Tamasha_(soundtrack)",
+   "https://en.wikipedia.org/wiki/Tamasha_(2015_film)"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": null,
   "vibe": "melody"
  },
  {
@@ -44911,6 +45718,66 @@
   "vibe": "dance"
  },
  {
+  "id": "kho-gaye-hum-kahan-baar-baar-dekho",
+  "title": "Kho Gaye Hum Kahan",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Baar Baar Dekho",
+  "year": 2016,
+  "singers": [
+   "Jasleen Royal",
+   "Prateek Kuhad"
+  ],
+  "md": [
+   "Jasleen Royal"
+  ],
+  "lyricists": [
+   "Prateek Kuhad"
+  ],
+  "heroes": [
+   "Sidharth Malhotra"
+  ],
+  "heroines": [
+   "Katrina Kaif"
+  ],
+  "director": "Nitya Mehra",
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Baar_Baar_Dekho"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
   "id": "soch-na-sake-airlift",
   "title": "Soch Na Sake",
   "native": null,
@@ -45163,6 +46030,120 @@
   "decade": "2010s",
   "theme": null,
   "mood": "heartbreak",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
+  "id": "hawayein-jab-harry-met-sejal",
+  "title": "Hawayein",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Jab Harry Met Sejal",
+  "year": 2017,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [
+   "Shah Rukh Khan"
+  ],
+  "heroines": [
+   "Anushka Sharma"
+  ],
+  "director": "Imtiaz Ali",
+  "moods": [
+   "longing"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Jab_Harry_Met_Sejal_(soundtrack)",
+   "https://en.wikipedia.org/wiki/Jab_Harry_Met_Sejal"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "longing",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
+  "id": "ik-vaari-aa-raabta",
+  "title": "Ik Vaari Aa",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Raabta",
+  "year": 2017,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": [
+   "Pritam"
+  ],
+  "lyricists": [
+   "Amitabh Bhattacharya"
+  ],
+  "heroes": [
+   "Sushant Singh Rajput"
+  ],
+  "heroines": [
+   "Kriti Sanon"
+  ],
+  "director": "Dinesh Vijan",
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Raabta_(film)"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "happy",
   "mood2": null,
   "vibe": "melody"
  },
@@ -45597,6 +46578,122 @@
   "vibe": "melody"
  },
  {
+  "id": "tera-ban-jaunga-kabir-singh",
+  "title": "Tera Ban Jaunga",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Kabir Singh",
+  "year": 2019,
+  "singers": [
+   "Akhil Sachdeva",
+   "Tulsi Kumar"
+  ],
+  "md": [
+   "Akhil Sachdeva"
+  ],
+  "lyricists": [
+   "Kumaar"
+  ],
+  "heroes": [
+   "Shahid Kapoor"
+  ],
+  "heroines": [
+   "Kiara Advani"
+  ],
+  "director": "Sandeep Reddy Vanga",
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kabir_Singh_(soundtrack)",
+   "https://en.wikipedia.org/wiki/Kabir_Singh"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
+  "id": "khairiyat-chhichhore",
+  "title": "Khairiyat",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "film",
+  "film": "Chhichhore",
+  "year": 2019,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": [
+   "Pritam"
+  ],
+  "lyricists": [],
+  "heroes": [
+   "Sushant Singh Rajput"
+  ],
+  "heroines": [
+   "Shraddha Kapoor"
+  ],
+  "director": "Nitesh Tiwari",
+  "moods": [
+   "longing"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-missing",
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Chhichhore"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "longing",
+  "mood2": null,
+  "vibe": "melody"
+ },
+ {
   "id": "ghungroo-war",
   "title": "Ghungroo",
   "native": null,
@@ -45801,6 +46898,111 @@
   "vibe": "rap"
  },
  {
+  "id": "alag-aasmaan-anuv-jain",
+  "title": "Alag Aasmaan",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "indie",
+  "film": null,
+  "year": 2020,
+  "singers": [
+   "Anuv Jain"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "longing"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "drive-solo",
+   "gf-missing",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/alag-aasmaan/1710154596?i=1710154601",
+  "ms": 212750,
+  "work": null,
+  "tags": [
+   "indie"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/alag-aasmaan/1710154596?i=1710154601"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Alag Aasmaan).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "longing",
+  "mood2": null,
+  "vibe": "indie"
+ },
+ {
+  "id": "tu-aake-dekhle-king",
+  "title": "Tu Aake Dekhle",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "indie",
+  "film": null,
+  "year": 2020,
+  "singers": [
+   "King"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drive-group"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/tu-aake-dekhle/1692684883?i=1692685146",
+  "ms": 270000,
+  "work": null,
+  "tags": [
+   "indie"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/tu-aake-dekhle/1692684883?i=1692685146"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: The Carnival).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": null,
+  "vibe": "indie"
+ },
+ {
   "id": "raataan-lambiyan-shershaah",
   "title": "Raataan Lambiyan",
   "native": null,
@@ -45927,6 +47129,59 @@
   "mood": "romantic",
   "mood2": "peaceful",
   "vibe": "melody"
+ },
+ {
+  "id": "maan-meri-jaan-king",
+  "title": "Maan Meri Jaan",
+  "native": null,
+  "lang": "Hindi",
+  "langNote": null,
+  "kind": "indie",
+  "film": null,
+  "year": 2022,
+  "singers": [
+   "King"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drinks-early"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": "https://music.apple.com/in/album/maan-meri-jaan/1649039960?i=1649039974",
+  "ms": 194654,
+  "work": null,
+  "tags": [
+   "viral",
+   "indie"
+  ],
+  "why": "Independent single by King that topped Indian streaming charts in 2022.",
+  "deity": null,
+  "genre": null,
+  "check": "catalogue",
+  "src": [
+   "https://music.apple.com/in/album/maan-meri-jaan/1649039960?i=1649039974"
+  ],
+  "note": "Singers and year from the Apple Music catalogue (album: Champagne Talk).",
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
+  "vibe": "indie"
  },
  {
   "id": "apna-bana-le-bhediya",
@@ -51689,6 +52944,59 @@
   "vibe": "rap"
  },
  {
+  "id": "make-you-feel-my-love-make-you-feel-my-love",
+  "title": "Make You Feel My Love",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Make You Feel My Love",
+  "year": 1997,
+  "singers": [
+   "Bob Dylan"
+  ],
+  "md": [],
+  "lyricists": [
+   "Bob Dylan"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "sleep",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Make_You_Feel_My_Love"
+  ],
+  "note": null,
+  "era": "90s",
+  "decade": "1990s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
+  "vibe": "pop"
+ },
+ {
   "id": "hypnotize-hypnotize",
   "title": "Hypnotize",
   "native": null,
@@ -51752,6 +53060,60 @@
   "mood": "party",
   "mood2": null,
   "vibe": "rap"
+ },
+ {
+  "id": "kiss-me-kiss-me",
+  "title": "Kiss Me",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Kiss Me",
+  "year": 1998,
+  "singers": [
+   "Sixpence None the Richer"
+  ],
+  "md": [],
+  "lyricists": [
+   "Matt Slocum"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [
+   "cult"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kiss_Me_(Sixpence_None_the_Richer_song)"
+  ],
+  "note": null,
+  "era": "90s",
+  "decade": "1990s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": null,
+  "vibe": "pop"
  },
  {
   "id": "changes-changes",
@@ -53366,6 +54728,61 @@
   "vibe": "latin"
  },
  {
+  "id": "heartbeats-heartbeats",
+  "title": "Heartbeats",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Heartbeats",
+  "year": 2006,
+  "singers": [
+   "the Knife"
+  ],
+  "md": [],
+  "lyricists": [
+   "Karin Dreijer",
+   "Olof Dreijer"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "longing"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "drive-solo",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [
+   "indie-world"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Heartbeats_(song)"
+  ],
+  "note": null,
+  "era": "2000s",
+  "decade": "2000s",
+  "theme": null,
+  "mood": "longing",
+  "mood2": null,
+  "vibe": "pop"
+ },
+ {
   "id": "better-together-better-together",
   "title": "Better Together",
   "native": null,
@@ -53718,6 +55135,59 @@
   "mood": "pumped",
   "mood2": null,
   "vibe": "rap"
+ },
+ {
+  "id": "i-m-yours-i-m-yours",
+  "title": "I'm Yours",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "I'm Yours",
+  "year": 2008,
+  "singers": [
+   "Jason Mraz"
+  ],
+  "md": [],
+  "lyricists": [
+   "Jason Mraz"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "beach",
+   "bonfire"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/I'm_Yours_(Jason_Mraz_song)"
+  ],
+  "note": null,
+  "era": "2000s",
+  "decade": "2000s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": null,
+  "vibe": "pop"
  },
  {
   "id": "love-story-love-story",
@@ -54139,6 +55609,60 @@
   "vibe": "anthem"
  },
  {
+  "id": "lucky-lucky",
+  "title": "Lucky",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Lucky",
+  "year": 2009,
+  "singers": [
+   "Jason Mraz",
+   "Colbie Caillat"
+  ],
+  "md": [],
+  "lyricists": [
+   "Jason Mraz",
+   "Colbie Caillat",
+   "Timothy Fagan"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "drive-solo"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Lucky_(Jason_Mraz_and_Colbie_Caillat_song)"
+  ],
+  "note": null,
+  "era": "2000s",
+  "decade": "2000s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": null,
+  "vibe": "pop"
+ },
+ {
   "id": "pursuit-of-happiness-pursuit-of-happiness",
   "title": "Pursuit of Happiness",
   "native": null,
@@ -54434,6 +55958,63 @@
   "theme": "friendship",
   "mood": "happy",
   "mood2": "party",
+  "vibe": "pop"
+ },
+ {
+  "id": "just-the-way-you-are-just-the-way-you-are",
+  "title": "Just the Way You Are",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Just the Way You Are",
+  "year": 2010,
+  "singers": [
+   "Bruno Mars"
+  ],
+  "md": [],
+  "lyricists": [
+   "Bruno Mars",
+   "Philip Lawrence",
+   "Ari Levine",
+   "Khalil Walton",
+   "Khari Cain"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [
+   "chart"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Just_the_Way_You_Are_(Bruno_Mars_song)"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": null,
   "vibe": "pop"
  },
  {
@@ -57670,6 +59251,69 @@
   "vibe": "pop"
  },
  {
+  "id": "treasure-treasure",
+  "title": "Treasure",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Treasure",
+  "year": 2013,
+  "singers": [
+   "Bruno Mars"
+  ],
+  "md": [],
+  "lyricists": [
+   "Bruno Mars",
+   "Philip Lawrence",
+   "Ari Levine",
+   "Phredley Brown",
+   "Thibaut Berland",
+   "Christopher Khan"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "happy",
+   "party"
+  ],
+  "energy": 4,
+  "tempo": "fast",
+  "scenes": [
+   "gf-drive",
+   "house-party"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Treasure_(song)"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": "party",
+  "vibe": "dance"
+ },
+ {
   "id": "thrift-shop-thrift-shop",
   "title": "Thrift Shop",
   "native": null,
@@ -58159,6 +59803,68 @@
   "theme": null,
   "mood": "party",
   "mood2": "happy",
+  "vibe": "dance"
+ },
+ {
+  "id": "electric-love-electric-love",
+  "title": "Electric Love",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Electric Love",
+  "year": 2014,
+  "singers": [
+   "Børns"
+  ],
+  "md": [],
+  "lyricists": [
+   "Garrett Borns",
+   "Tommy English",
+   "Nick Long",
+   "Josh Moran"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 4,
+  "tempo": "fast",
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [
+   "cult"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Electric_Love_(song)"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": null,
   "vibe": "dance"
  },
  {
@@ -59364,6 +61070,60 @@
   "vibe": "pop"
  },
  {
+  "id": "get-you-get-you",
+  "title": "Get You",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Get You",
+  "year": 2016,
+  "singers": [
+   "Jordan Evans",
+   "Matthew Burnett",
+   "BADBADNOTGOOD"
+  ],
+  "md": [],
+  "lyricists": [],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [
+   "lofi"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Get_You_(Daniel_Caesar_song)"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
+  "vibe": "chill"
+ },
+ {
   "id": "starboy-starboy",
   "title": "Starboy",
   "native": null,
@@ -59989,6 +61749,117 @@
   "vibe": "pop"
  },
  {
+  "id": "dandelions-dandelions",
+  "title": "Dandelions",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Dandelions",
+  "year": 2017,
+  "singers": [
+   "Ruth B."
+  ],
+  "md": [],
+  "lyricists": [
+   "Ruth Berhe"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "sleep",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [
+   "viral"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dandelions_(song)"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
+  "vibe": "pop"
+ },
+ {
+  "id": "best-part-best-part",
+  "title": "Best Part",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Best Part",
+  "year": 2017,
+  "singers": [
+   "Daniel Caesar",
+   "H.E.R."
+  ],
+  "md": [],
+  "lyricists": [
+   "Daniel Caesar",
+   "Gabi Wilson Teddy Genius"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [
+   "lofi"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Best_Part_(song)"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
+  "vibe": "chill"
+ },
+ {
   "id": "humble-humble",
   "title": "Humble",
   "native": null,
@@ -60168,6 +62039,58 @@
   "mood": "happy",
   "mood2": "romantic",
   "vibe": "edm"
+ },
+ {
+  "id": "let-s-fall-in-love-for-the-night-let-s-fall-in-l",
+  "title": "Let's Fall in Love for the Night",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Let's Fall in Love for the Night",
+  "year": 2018,
+  "singers": [
+   "Finneas"
+  ],
+  "md": [],
+  "lyricists": [
+   "Finneas O'Connell"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Let's_Fall_in_Love_for_the_Night"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
+  "vibe": "pop"
  },
  {
   "id": "sicko-mode-sicko-mode",
@@ -60734,6 +62657,227 @@
   "vibe": "dance"
  },
  {
+  "id": "lover-lover",
+  "title": "Lover",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Lover",
+  "year": 2019,
+  "singers": [
+   "Taylor Swift"
+  ],
+  "md": [],
+  "lyricists": [
+   "Taylor Swift"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Lover_(Taylor_Swift_song)"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
+  "vibe": "pop"
+ },
+ {
+  "id": "adore-you-adore-you",
+  "title": "Adore You",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Adore You",
+  "year": 2019,
+  "singers": [
+   "Harry Styles"
+  ],
+  "md": [],
+  "lyricists": [
+   "Harry Styles",
+   "Amy Allen",
+   "Tyler Johnson",
+   "Tom Hull"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Adore_You_(Harry_Styles_song)"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": null,
+  "vibe": "pop"
+ },
+ {
+  "id": "watermelon-sugar-watermelon-sugar",
+  "title": "Watermelon Sugar",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Watermelon Sugar",
+  "year": 2019,
+  "singers": [
+   "Harry Styles"
+  ],
+  "md": [],
+  "lyricists": [
+   "Harry Styles",
+   "Mitch Rowland",
+   "Tyler Johnson",
+   "Thomas Hull"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "beach",
+   "drinks-early"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [
+   "chart"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Watermelon_Sugar"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": null,
+  "vibe": "pop"
+ },
+ {
+  "id": "sunday-best-sunday-best",
+  "title": "Sunday Best",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Sunday Best",
+  "year": 2019,
+  "singers": [
+   "Surfaces"
+  ],
+  "md": [],
+  "lyricists": [
+   "Forrest Frank",
+   "Colin Padalecki"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "morning",
+   "gf-drive",
+   "beach"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [
+   "viral"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Sunday_Best_(Surfaces_song)"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": null,
+  "vibe": "pop"
+ },
+ {
   "id": "old-town-road-old-town-road",
   "title": "Old Town Road",
   "native": null,
@@ -61151,6 +63295,126 @@
   "mood": "romantic",
   "mood2": "party",
   "vibe": "afro"
+ },
+ {
+  "id": "until-i-found-you-until-i-found-you",
+  "title": "Until I Found You",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Until I Found You",
+  "year": 2021,
+  "singers": [
+   "Stephen Sanchez"
+  ],
+  "md": [],
+  "lyricists": [
+   "Stephen Sanchez"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "gf-drive",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [
+   "viral"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Until_I_Found_You"
+  ],
+  "note": null,
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
+  "vibe": "pop"
+ },
+ {
+  "id": "peaches-peaches",
+  "title": "Peaches",
+  "native": null,
+  "lang": "English",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Peaches",
+  "year": 2021,
+  "singers": [
+   "Justin Bieber",
+   "Daniel Caesar",
+   "Giveon"
+  ],
+  "md": [],
+  "lyricists": [
+   "Justin Bieber",
+   "Ashton Simmonds",
+   "Giveon Evans",
+   "Bernard Harvey",
+   "Luis Martinez",
+   "Jr.",
+   "Andrew Wotman",
+   "Louis Bell",
+   "Matthew Sean Leon",
+   "Felisha King-Harvey",
+   "Aaron Simmonds",
+   "Keavan Yazdani"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "beach"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Peaches_(Justin_Bieber_song)"
+  ],
+  "note": null,
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": null,
+  "vibe": "pop"
  },
  {
   "id": "drivers-license-drivers-license",
@@ -64237,6 +66501,61 @@
   "vibe": "dance"
  },
  {
+  "id": "je-te-laisserai-des-mots-je-te-laisserai-des-mot",
+  "title": "Je te laisserai des mots",
+  "native": null,
+  "lang": "World",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Je te laisserai des mots",
+  "year": 2010,
+  "singers": [
+   "Patrick Watson"
+  ],
+  "md": [],
+  "lyricists": [
+   "Patrick Watson"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "peaceful"
+  ],
+  "energy": 2,
+  "tempo": "slow",
+  "scenes": [
+   "gf-intimate",
+   "sleep",
+   "river"
+  ],
+  "avoid": [],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [
+   "viral"
+  ],
+  "why": "Patrick Watson piano song that went viral on TikTok in 2021.",
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Je_te_laisserai_des_mots"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "peaceful",
+  "mood2": null,
+  "vibe": "pop"
+ },
+ {
   "id": "so-tem-jogador-fifa-12-ea-trax",
   "title": "So Tem Jogador",
   "native": null,
@@ -64879,6 +67198,68 @@
   "vibe": "dance"
  },
  {
+  "id": "la-bicicleta-la-bicicleta",
+  "title": "La Bicicleta",
+  "native": null,
+  "lang": "World",
+  "langNote": null,
+  "kind": "pop",
+  "film": "La Bicicleta",
+  "year": 2016,
+  "singers": [
+   "Carlos Vives",
+   "Shakira"
+  ],
+  "md": [
+   "Carlos Vives",
+   "Andrés Castro"
+  ],
+  "lyricists": [],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 4,
+  "tempo": "fast",
+  "scenes": [
+   "gf-drive",
+   "beach",
+   "house-party"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [
+   "latin"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/La_Bicicleta"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": null,
+  "vibe": "latin"
+ },
+ {
   "id": "despacito-vida",
   "title": "Despacito",
   "native": null,
@@ -65003,6 +67384,63 @@
   "vibe": "pop"
  },
  {
+  "id": "love-nwantiti-love-nwantiti",
+  "title": "Love Nwantiti",
+  "native": null,
+  "lang": "World",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Love Nwantiti",
+  "year": 2019,
+  "singers": [
+   "CKay",
+   "Joeboy",
+   "Kuami Eugene"
+  ],
+  "md": [],
+  "lyricists": [
+   "Chukwuka Ekweani"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "tempo": "mid",
+  "scenes": [
+   "gf-drive",
+   "drinks-early"
+  ],
+  "avoid": [],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [
+   "afro",
+   "viral"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Love_Nwantiti"
+  ],
+  "note": null,
+  "era": "2010s",
+  "decade": "2010s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": null,
+  "vibe": "afro"
+ },
+ {
   "id": "manike-mage-hithe-yohani",
   "title": "Manike Mage Hithe",
   "native": null,
@@ -65063,6 +67501,132 @@
   "mood": "romantic",
   "mood2": "happy",
   "vibe": "pop"
+ },
+ {
+  "id": "dynamite-dynamite",
+  "title": "Dynamite",
+  "native": null,
+  "lang": "World",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Dynamite",
+  "year": 2020,
+  "singers": [
+   "BTS"
+  ],
+  "md": [],
+  "lyricists": [
+   "David Stewart",
+   "Jessica Agombar"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 4,
+  "tempo": "fast",
+  "scenes": [
+   "gf-drive",
+   "house-party"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "group",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [
+   "chart"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Dynamite_(BTS_song)"
+  ],
+  "note": null,
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": null,
+  "vibe": "dance"
+ },
+ {
+  "id": "butter-butter",
+  "title": "Butter",
+  "native": null,
+  "lang": "World",
+  "langNote": null,
+  "kind": "pop",
+  "film": "Butter",
+  "year": 2021,
+  "singers": [
+   "BTS"
+  ],
+  "md": [],
+  "lyricists": [
+   "Jenna Andrews",
+   "Rob Grimaldi",
+   "Stephen Kirk",
+   "RM",
+   "Alex Bilowitz",
+   "Sebastian Garcia",
+   "Ron Perry"
+  ],
+  "heroes": [],
+  "heroines": [],
+  "director": null,
+  "moods": [
+   "happy",
+   "party"
+  ],
+  "energy": 4,
+  "tempo": "fast",
+  "scenes": [
+   "gf-drive",
+   "house-party"
+  ],
+  "avoid": [
+   "sleep",
+   "gf-intimate",
+   "meditation",
+   "focus"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "group",
+  "oneoff": null,
+  "apple": null,
+  "ms": null,
+  "work": null,
+  "tags": [
+   "chart"
+  ],
+  "why": null,
+  "deity": null,
+  "genre": null,
+  "check": "verified",
+  "src": [
+   "https://en.wikipedia.org/wiki/Butter_(song)"
+  ],
+  "note": null,
+  "era": "2020s",
+  "decade": "2020s",
+  "theme": null,
+  "mood": "happy",
+  "mood2": "party",
+  "vibe": "dance"
  },
  {
   "id": "calm-down-calm-down",
