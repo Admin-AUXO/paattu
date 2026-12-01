@@ -11,6 +11,7 @@ function homeView(){
     <div class="nowacts"><button class="btn main press" data-occ="${so.id}">Start</button><a class="ib go press" href="${openUrl(top[0])}" target="_blank" rel="noopener" data-open="${top[0].id}" aria-label="Play ${esc(top[0].title)} now">${ic('i-play')}</a></div>
   </section>`:''}
   ${(()=>{const ids=[...played].slice(-8).reverse().map(id=>SONGS.find(s=>s.id===id)).filter(s=>s&&!hideReason(s));return ids.length?`<div class="lbl">Played recently</div><div class="shelf rec">${ids.map(s=>`<button class="coll press" data-quick="${s.id}" aria-label="Play ${esc(s.title)} again">${cover(s,'cv big')}<b>${esc(s.title)}</b><span class="muted">${esc(s.singers[0]||'')}</span></button>`).join('')}</div>`:''})()}
+  ${packsRow()}
   <div class="lbl">Pick a setting</div>
   <div class="grid">${occs.map(o=>{const n=base(o).length;return `<button class="tile press${n?'':' dim'}" data-occ="${o.id}" style="--h:${WHOHUE[st.who]}"><span class="ic">${ic('s-'+o.id)}</span><b>${o.n}</b><span class="meta">${arcSvg(o.arc)}<span class="num">${n}</span></span></button>`}).join('')}</div>
   ${(S.loves||[]).length?`<div class="lbl">Your artists</div><div class="shelf">${S.loves.map(n=>{const ss=visible().filter(s=>s.singers.includes(n)||s.md.includes(n));if(!ss.length)return '';const four=pick4(ss,new Set());const r=ss.some(s=>s.md.includes(n))?'md':'singers';return `<button class="coll press" data-facet="${r}" data-fv="${esc(n)}">${ART['@'+n]?`<span class="mosaic sm solo" aria-hidden="true">${avi(n,'solo')}</span>`:`<span class="mosaic sm" aria-hidden="true">${four.map(s=>cover(s)).join('')}</span>`}<b>${esc(n)}</b><span class="muted num">${ss.length} songs</span></button>`}).join('')}</div>`:''}
@@ -95,3 +96,5 @@ function tuneSheet(){
   <div class="foot"><button class="btn press" data-resetf>Reset</button><button class="btn main press" data-close>Show ${n} songs</button></div>`;
 }
 
+
+function packsRow(){const vis=visible();return '<div class="packs">'+Object.entries(PACKS).map(([k,p])=>{const l=vis.filter(p.test);if(l.length<12)return '';const four=pick4(l,new Set());return `<button class="pack press" style="--h:${p.h}" data-facet="pack" data-fv="${k}"><span class="pcov" aria-hidden="true">${four.slice(0,3).map(s=>cover(s)).join('')}</span><b>${p.n}</b><span>${p.sub}</span><em class="num">${l.length}</em></button>`}).join('')+'</div>'}

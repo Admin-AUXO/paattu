@@ -9,6 +9,7 @@ function facetMatch(s,r,v){
   if(r==='film')return s.film===v;
   if(r==='combo'){const [m,x]=v.split('|');return (s.mood===m||s.mood2===m)&&s.vibe===x}
   if(r==='langera'){const [l,e]=v.split('|');return s.lang===l&&s.era===e}
+  if(r==='pack')return PACKS[v].test(s);
   if(r==='dial'){const [m,l,e]=v.split('|');return (!m||s.mood===m||s.mood2===m)&&(!l||s.lang===l)&&(!e||s.era===e)}
   return (s[r]||[]).includes(v);
 }

@@ -1,0 +1,3738 @@
+[
+ {
+  "title": "Elephant",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Tame Impala"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Borderline",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Tame Impala"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "The Moment",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Tame Impala"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romantic"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Why Won't You Make Up Your Mind?",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Tame Impala"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Eventually",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Tame Impala"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "New Person, Same Old Mistakes",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Tame Impala"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Lost in Yesterday",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Tame Impala"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "nostalgia"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Solitude Is Bliss",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Tame Impala"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Time (You and I)",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Khruangbin"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic-funk",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Maria También",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Khruangbin"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "river"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic-funk",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "White Gloves",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Khruangbin"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic-funk",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Evan Finds the Third Room",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Khruangbin"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic-funk",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "People Everywhere (Still Alive)",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Khruangbin"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "river"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic-funk",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "August 10",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Khruangbin"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "river"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic-funk",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Natural Mystic",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Bob Marley"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "bonfire",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "reggae",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Stir It Up",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Bob Marley"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romantic"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "reggae",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Sun Is Shining",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Bob Marley"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "river"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "reggae",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Exodus",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Bob Marley"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "bonfire"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "reggae",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Redemption Song",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Bob Marley"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "bonfire",
+   "river"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "reggae",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Easy Skanking",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Bob Marley"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "river"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "reggae",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Jamming",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Bob Marley"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "bonfire",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "reggae",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "One Love",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Bob Marley"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drive-group"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "reggae",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Kaya",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Bob Marley"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "reggae",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Teardrop",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 1998,
+  "apple": "https://music.apple.com/in/album/teardrop/724466069?i=724466700",
+  "ms": 330773,
+  "singers": [
+   "Massive Attack"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "focus"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "trip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/teardrop/724466069?i=724466700",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Mezzanine)."
+ },
+ {
+  "title": "Angel",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Massive Attack"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "trip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Unfinished Sympathy",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Massive Attack"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "trip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Safe from Harm",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Massive Attack"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "trip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Paradise Circus",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Massive Attack"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romantic"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "gf-intimate"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "trip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Sour Times",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Portishead"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "trip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Roads",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 1994,
+  "apple": "https://music.apple.com/in/album/roads/1440653096?i=1440653203",
+  "ms": 303973,
+  "singers": [
+   "Portishead"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "sleep"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "trip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/roads/1440653096?i=1440653203",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Dummy)."
+ },
+ {
+  "title": "All Mine",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Portishead"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "trip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Numb",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Portishead"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "trip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Breathe",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Pink Floyd"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Us and Them",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Pink Floyd"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Wish You Were Here",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Pink Floyd"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "bonfire",
+   "drinks-late"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Money",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Pink Floyd"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Echoes",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Pink Floyd"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Drop It Like It's Hot",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Snoop Dogg"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Beautiful",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Snoop Dogg"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romantic"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "The Next Episode",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 1999,
+  "apple": "https://music.apple.com/in/album/the-next-episode-feat-snoop-dogg/1444156266?i=1444157225",
+  "ms": 161547,
+  "singers": [
+   "Dr. Dre"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "gym"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/the-next-episode-feat-snoop-dogg/1444156266?i=1444157225",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: 2001)."
+ },
+ {
+  "title": "Still D.R.E.",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Dr. Dre"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Black and Yellow",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Wiz Khalifa"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Roll Up",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Wiz Khalifa"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Work Hard Play Hard",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Wiz Khalifa"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Hand on the Pump",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Cypress Hill"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "I Wanna Get High",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Cypress Hill"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "drive-group"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Dr. Greenthumb",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Cypress Hill"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "house-party"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Soundtrack 2 My Life",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Kid Cudi"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Mr. Rager",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Kid Cudi"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Cudi Zone",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Kid Cudi"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Highest in the Room",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Travis Scott"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Stargazing",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Travis Scott"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Butterfly Effect",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Travis Scott"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Never Catch Me",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Flying Lotus"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "electronica",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Zodiac Shit",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Flying Lotus"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "focus"
+  ],
+  "sing": 2,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "electronica",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Kerala",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Bonobo"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "downtempo",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Cirrus",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Bonobo"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "focus"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "downtempo",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Kiara",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Bonobo"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "river"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "downtempo",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Black Sands",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Bonobo"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "focus"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "downtempo",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "A Walk",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Tycho"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "focus"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "ambient",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Awake",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Tycho"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "river"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "ambient",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Dive",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Tycho"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "ambient",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Roygbiv",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Boards of Canada"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "focus"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "ambient",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Dayvan Cowboy",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Boards of Canada"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "ambient",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Gooey",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Glass Animals"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romantic"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic-pop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Pork Soda",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Glass Animals"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic-pop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Black Mambo",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Glass Animals"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic-pop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Self Care",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Mac Miller"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Dang!",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Mac Miller"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Good News",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Mac Miller"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Indian Summer",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Jai Wolf"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "electronica",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Lebanese Blonde",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Thievery Corporation"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "downtempo",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "The Sea",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Morcheeba"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drinks-late",
+   "river"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "trip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Feather",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Nujabes"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "river"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "lo-fi",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Aruarian Dance",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Nujabes"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "lo-fi",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Time: The Donut of the Heart",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "J Dilla"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "focus",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "lo-fi",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Santeria",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sublime"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "reggae",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Nights",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Frank Ocean"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hazy-rnb",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Pyramids",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Frank Ocean"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hazy-rnb",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "White Rabbit",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": 1967,
+  "apple": "https://music.apple.com/in/album/white-rabbit/281811707?i=281811771",
+  "ms": 150640,
+  "singers": [
+   "Jefferson Airplane"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drinks-late",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic",
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/white-rabbit/281811707?i=281811771",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Surrealistic Pillow)."
+ },
+ {
+  "title": "Tomorrow Never Knows",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "The Beatles"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "psychedelic",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Breezeblocks",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Alt-J"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "dream-pop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Say My Name",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Odesza"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "electronica",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Come Down",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Anderson .Paak"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "hazy-rnb",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Udd Gaye",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Ritviz"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "indie-electronic",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Tum Tak",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "A. R. Rahman"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "ambient",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Kandisa",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Indian Ocean"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "stoner",
+   "trippy"
+  ],
+  "why": null,
+  "genre": "indian-fusion",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ }
+]

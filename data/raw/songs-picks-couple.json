@@ -1475,6 +1475,45 @@
   "notes": null
  },
  {
+  "title": "Treasure",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "That's What I Like",
+  "year": 2017,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "party"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gf-drive",
+   "house-party"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/That's_What_I_Like_(Bruno_Mars_song)",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
   "title": "Just the Way You Are",
   "title_native": null,
   "lang": "English",
@@ -1674,6 +1713,47 @@
   "src2": null,
   "check": "verified",
   "notes": null
+ },
+ {
+  "title": "La Bicicleta",
+  "title_native": null,
+  "lang": "World",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gf-drive",
+   "beach",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "latin"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
  },
  {
   "title": "Love Nwantiti",

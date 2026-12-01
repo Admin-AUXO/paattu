@@ -44,7 +44,8 @@ for (const it of items) {
   let singers = it.o.singers || tr?.singers || null, cat = null;
   if (!singers && (it.vocal !== 'none' || it.o.artist)) { const western = ['English', 'World'].includes(it.lang); cat = await findTrack({ title: it.o.track || it.title, film: it.o.film || (!western && base && !base.missing ? filmName(base.title) : null), lang: it.lang, artist: it.o.artist || (western ? (ib.artist || '').split(/[,&]| and | feat/)[0].trim() || null : null), year: +it.o.year || ib.year || null }); if (cat) singers = cat.singers; }
   const verified = !!(tr && tr.singers && !it.o.singers);
-  if (!singers && it.vocal !== 'none') { log.push(`DROP ${it.lang} ${it.title} (${base ? (base.missing ? 'page missing' : 'no track') : 'no page'})`); continue; }
+  let unver = false;
+  if (!singers && it.vocal !== 'none') { singers = it.o.artist ? it.o.artist.split(/[;,]/).map(x => x.trim()).filter(Boolean) : []; unver = true; log.push(`UNVER ${it.lang} ${it.title} (${base ? (base.missing ? 'page missing' : 'no track') : 'no page'})`); }
   const md = it.o.md || tr?.music || (ib.music || ib.composer || '').replace(/^Original songs:,?\s*|Songs:\s*|,?\s*(Score|Background score):.*$/gi, '') || null;
   if (cat && Array.isArray(singers) && md && it.vocal !== 'none') { const mk = key(md); const kept = singers.filter(n => !mk.includes(key(n)) && !key(it.o.lyricist || '').includes(key(n))); if (kept.length) singers = kept; }
   rows.push({
@@ -55,7 +56,7 @@ for (const it of items) {
     director: it.o.director || (ib.director || '').replace(/\{\{.*$|<.*$/, '').trim() || null,
     moods: it.moods.split(','), energy: +it.energy, scenes: it.scenes.split(','), sing: +it.sing, familiar: +it.fam, vocal: it.vocal,
     oneoff_type: it.o.oneoff || null, oneoff_reason: it.o.oneoff ? (it.o.why || null) : null, tags: it.o.tags ? it.o.tags.split(',').map(x => x.trim()).filter(Boolean) : [], why: it.o.why || null, genre: it.o.genre || null, deity: it.o.deity || null, work_id: it.o.work || null,
-    src: cat ? cat.apple : src, src2: cat ? src : src2, check: it.o.check || (verified ? 'verified' : cat ? 'catalogue' : 'partial'), notes: it.o.note || (verified ? null : cat ? `Singers and year from the Apple Music catalogue (album: ${cat.album}).` : 'Some credits not found on the fetched page.')
+    src: cat ? cat.apple : src, src2: cat ? src : src2, check: it.o.check || (unver ? 'unverified' : verified ? 'verified' : cat ? 'catalogue' : 'partial'), notes: it.o.note || (unver ? 'Not matched on Wikipedia or Apple Music; credits come from the pick list.' : verified ? null : cat ? `Singers and year from the Apple Music catalogue (album: ${cat.album}).` : 'Some credits not found on the fetched page.')
   });
   log.push(`${verified ? 'ok  ' : cat ? 'cat ' : 'part'} ${it.lang} ${it.title} :: ${singers}${tr ? '' : ' (no track row)'}`);
 }
@@ -63,4 +64,4 @@ const base = IN.replace(/\.txt$/, '');
 fs.writeFileSync(`raw/songs-${base}.json`, JSON.stringify(rows, null, 1));
 fs.writeFileSync(`raw/fixes-${base}.json`, JSON.stringify(fixes, null, 1));
 fs.writeFileSync(`${base}-log.txt`, log.join('\n'));
-console.log(`rows ${rows.length} verified ${rows.filter(r => r.check === 'verified').length} fixes ${fixes.length} dropped ${log.filter(l => l.startsWith('DROP')).length}`);
+console.log(`rows ${rows.length} verified ${rows.filter(r => r.check === 'verified').length} fixes ${fixes.length} unchecked ${log.filter(l => l.startsWith('UNVER')).length}`);

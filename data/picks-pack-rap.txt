@@ -1,0 +1,80 @@
+English|HUMBLE.|-|mass,dance|5|gym,drive-group|4|5|male|||artist=Kendrick Lamar;genre=rap;tags=rap
+English|DNA.|-|mass|5|gym,drive-solo|3|4|male|||artist=Kendrick Lamar;genre=rap;tags=rap
+English|Swimming Pools (Drank)|-|friends,reflective|3|drinks-peak,drive-group|4|5|male|||artist=Kendrick Lamar;genre=rap;tags=rap
+English|Money Trees|-|reflective,nostalgia|3|drive-solo,drinks-early|4|5|male|||artist=Kendrick Lamar;genre=rap;tags=rap
+English|King Kunta|-|mass,dance|4|drive-group,house-party|4|4|male|||artist=Kendrick Lamar;genre=rap;tags=rap
+English|Poetic Justice|-|romance,calm|3|drive-solo,gf-intimate|4|4|male|||artist=Kendrick Lamar;genre=rap;tags=rap
+English|LOVE.|-|romance,happy|3|drive-solo,gf-intimate|4|4|male|||artist=Kendrick Lamar;genre=rap;tags=rap
+English|All the Stars|-|reflective,mass|3|drive-solo,focus|4|4|male|||artist=Kendrick Lamar;genre=rap;tags=rap
+English|Passionfruit|-|romance,calm|3|drive-solo,gf-intimate|4|5|male|||artist=Drake;genre=rap;tags=rap
+English|Nice for What|-|dance,happy|4|house-party,drive-group|4|5|female|||artist=Drake;genre=rap;tags=rap
+English|Started from the Bottom|-|mass,happy|4|gym,drive-group|5|5|male|||artist=Drake;genre=rap;tags=rap
+English|In My Feelings|-|dance,happy|4|drive-group,house-party|5|5|male|||artist=Drake;genre=rap;tags=rap
+English|Heartless|-|heartbreak,reflective|3|drive-solo,drinks-early|4|5|male|||artist=Kanye West;genre=rap;tags=rap
+English|Power|-|mass|5|gym,drive-group|4|5|male|||artist=Kanye West;genre=rap;tags=rap
+English|Runaway|-|heartbreak,reflective|3|drive-solo,focus|3|5|male|||artist=Kanye West;genre=rap;tags=rap
+English|Flashing Lights|-|longing,reflective|3|drive-solo,drinks-early|4|4|male|||artist=Kanye West;genre=rap;tags=rap
+English|Jesus Walks|-|mass,devotion|4|gym,drive-solo|4|4|male|||artist=Kanye West;genre=rap;tags=rap
+English|All of the Lights|-|mass,dance|5|house-party,drive-group|3|4|male|||artist=Kanye West;genre=rap;tags=rap
+English|Good Life|-|happy,friends|4|drive-group,drinks-peak|5|4|male|||artist=Kanye West;genre=rap;tags=rap
+English|No Role Modelz|-|reflective,mass|3|drive-solo,drinks-early|4|5|male|||artist=J. Cole;genre=rap;tags=rap
+English|Middle Child|-|reflective,mass|4|drive-solo,gym|4|4|male|||artist=J. Cole;genre=rap;tags=rap
+English|Love Yourz|-|reflective,calm|2|drive-solo,focus|4|4|male|||artist=J. Cole;genre=rap;tags=rap
+English|Without Me|-|happy,mass|4|drive-group,house-party|5|5|male|||artist=Eminem;genre=rap;tags=rap
+English|Mockingbird|-|family,reflective|2|drive-solo,focus|4|5|male|||artist=Eminem;genre=rap;tags=rap
+English|Not Afraid|-|mass,reflective|5|gym,drive-solo|5|5|male|||artist=Eminem;genre=rap;tags=rap
+English|Till I Collapse|-|mass|5|gym|4|5|male|||artist=Eminem;genre=rap;tags=rap
+English|Empire State of Mind|-|mass,happy|4|drive-group,drinks-peak|5|5|male|||artist=Jay-Z;genre=rap;tags=rap
+English|Dirt Off Your Shoulder|-|dance,mass|4|house-party,drive-group|4|4|male|||artist=Jay-Z;genre=rap;tags=rap
+English|Run This Town|-|mass|4|gym,drive-group|4|4|male|||artist=Jay-Z;genre=rap;tags=rap
+English|Highest in the Room|-|reflective,calm|3|drive-solo,drinks-early|4|4|male|||artist=Travis Scott;genre=rap;tags=rap
+English|Butterfly Effect|-|reflective,calm|3|drive-solo,drinks-early|4|4|male|||artist=Travis Scott;genre=rap;tags=rap
+English|EARFQUAKE|-|romance,longing|3|drive-solo,gf-intimate|4|4|male|||artist=Tyler, the Creator;genre=rap;tags=rap
+English|NEW MAGIC WAND|-|mass|4|gym,drive-solo|3|3|male|||artist=Tyler, the Creator;genre=rap;tags=rap
+English|rockstar|-|mass,dance|4|drive-group,gym|5|5|male|||artist=Post Malone;genre=rap;tags=rap
+English|White Iverson|-|calm,reflective|3|drive-solo,drinks-early|4|4|male|||artist=Post Malone;genre=rap;tags=rap
+English|Congratulations|-|happy,mass|3|drive-group,drinks-peak|5|4|male|||artist=Post Malone;genre=rap;tags=rap
+English|This Is America|-|mass,reflective|4|drive-solo,focus|3|5|male|||artist=Childish Gambino;genre=rap;tags=rap
+English|Redbone|-|romance,calm|2|gf-intimate,drive-solo|4|5|male|||artist=Childish Gambino;genre=funk;tags=rap
+English|3005|-|longing,reflective|3|drive-solo,drinks-early|4|3|male|||artist=Childish Gambino;genre=rap;tags=rap
+English|Ms. Jackson|-|heartbreak,reflective|3|drive-solo,drinks-early|5|5|male|||artist=Outkast;genre=rap;tags=rap
+English|Hey Ya!|-|happy,dance|5|house-party,drive-group|5|5|male|||artist=Outkast;genre=rap;tags=rap
+English|Roses|-|dance,happy|4|house-party,drinks-peak|5|4|female|||artist=Outkast;genre=rap;tags=rap
+English|The Way You Move|-|dance,romance|4|house-party,drinks-peak|4|4|male|||artist=Outkast;genre=rap;tags=rap
+English|N.Y. State of Mind|-|mass,reflective|4|drive-solo,focus|3|4|male|||artist=Nas;genre=rap;tags=rap
+English|If I Ruled the World|-|happy,mass|3|drive-solo,drinks-early|4|4|male|||artist=Nas;genre=rap;tags=rap
+English|Candy Shop|-|dance|4|house-party,drinks-peak|5|5|male|||artist=50 Cent;genre=rap;tags=rap
+English|21 Questions|-|romance,happy|3|drive-solo,gf-intimate|5|5|male|||artist=50 Cent;genre=rap;tags=rap
+English|Many Men|-|reflective,mass|3|drive-solo,gym|4|4|male|||artist=50 Cent;genre=rap;tags=rap
+English|Industry Baby|-|mass,dance|5|gym,drive-group|4|5|male|||artist=Lil Nas X;genre=rap;tags=rap
+English|Montero (Call Me by Your Name)|-|dance,longing|4|house-party,drive-solo|4|5|male|||artist=Lil Nas X;genre=rap;tags=rap
+English|Say So|-|dance,happy|4|house-party,drive-group|5|5|female|||artist=Doja Cat;genre=rap;tags=rap
+English|Kiss Me More|-|romance,dance|4|house-party,drinks-peak|5|5|female|||artist=Doja Cat;genre=rap;tags=rap
+Hindi|Kohinoor|-|mass,dance|4|gym,drive-group|4|4|male|||artist=Divine;genre=rap;tags=rap
+Hindi|Jungli Sher|-|mass|5|gym,drive-group|3|4|male|||artist=Divine;genre=rap;tags=rap
+Hindi|Mantoiyat|-|mass,reflective|4|gym,drive-solo|3|4|male|||artist=Raftaar;genre=rap;tags=rap
+Hindi|Swag Mera Desi|-|mass,dance|4|drive-group,gym|4|4|male|||artist=Raftaar;genre=rap;tags=rap
+Hindi|Paagal|-|dance,happy|5|house-party,drinks-peak|5|5|male|||artist=Badshah;genre=rap;tags=rap
+Hindi|Kar Gayi Chull|-|dance,happy|5|house-party,drinks-peak|5|5|male|Sidharth Malhotra|Alia Bhatt|film=Kapoor & Sons;artist=Badshah;genre=rap;tags=rap
+Hindi|Proper Patola|-|dance,happy|5|house-party,drinks-peak|5|5|male|||artist=Badshah;genre=rap;tags=rap
+Hindi|Machayenge|-|mass,dance|4|gym,drive-group|4|5|male|||artist=Emiway Bantai;genre=rap;tags=rap
+Hindi|Samajh Mein Aaya Kya|-|mass,friends|4|drive-group,gym|4|4|male|||artist=Emiway Bantai;genre=rap;tags=rap
+Hindi|Aafat!|-|mass,reflective|4|drive-solo,gym|4|4|male|||artist=Naezy;genre=rap;tags=rap
+Hindi|Joota Phad Ke|-|mass,friends|4|gym,drive-group|4|4|male|||artist=KR$NA;genre=rap;tags=rap
+Hindi|Basti Ka Hasti|-|mass|5|gym,drive-group|4|4|male|||artist=MC Stan;genre=rap;tags=rap
+Hindi|Nanchaku|-|mass|5|gym,drive-solo|3|4|male|||artist=Seedhe Maut;genre=rap;tags=rap
+Hindi|Namastute|-|mass,reflective|4|drive-solo,gym|3|4|male|||artist=Seedhe Maut;genre=rap;tags=rap
+Hindi|Class-Sikh|-|reflective,mass|3|drive-solo,focus|3|3|male|||artist=Prabh Deep;genre=rap;tags=rap
+Hindi|Brown Rang|-|mass,dance|4|drive-group,house-party|5|5|male|||artist=Yo Yo Honey Singh;genre=rap;tags=rap
+Hindi|Blue Eyes|-|dance,happy|4|house-party,drinks-peak|5|5|male|||artist=Yo Yo Honey Singh;genre=rap;tags=rap
+Hindi|Love Dose|-|dance|4|house-party,drinks-peak|5|5|male|||artist=Yo Yo Honey Singh;genre=rap;tags=rap
+Hindi|Angreji Beat|-|dance,happy|5|house-party,drinks-peak|5|5|male|||artist=Yo Yo Honey Singh;genre=rap;tags=rap
+Hindi|Lungi Dance|-|dance,happy|5|house-party,drive-group|5|5|male|Shah Rukh Khan|Deepika Padukone|film=Chennai Express;artist=Yo Yo Honey Singh;genre=rap;tags=rap
+Hindi|Desi Kalakaar|-|dance,mass|4|house-party,drinks-peak|5|4|male|||artist=Yo Yo Honey Singh;genre=rap;tags=rap
+Hindi|Asli Hip Hop|-|mass|4|gym,drive-group|4|4|male|Ranveer Singh||film=Gully Boy;artist=Divine;genre=rap;tags=rap
+Tamil|Takkaru Takkaru|-|mass,dance|4|gym,drive-group|4|4|male|||film=Kaththi Sandai;artist=Hiphop Tamizha;genre=rap;tags=rap
+Tamil|Madras Central|-|mass,dance|4|drive-group,gym|4|4|male|||artist=Yogi B;genre=rap;tags=rap
+Tamil|Maari Gethu|-|mass,dance|5|gym,drive-group|4|4|male|Dhanush||film=Maari 2;artist=Dhanush;genre=rap;tags=rap
+Malayalam|Vaa|-|mass,reflective|4|drive-solo,gym|3|3|male|||artist=Vedan;genre=rap;tags=rap
+Malayalam|Big Dawgs|-|mass|5|gym,drive-group|4|5|male|||artist=Hanumankind;genre=rap;tags=rap
+Malayalam|Run It Up|-|mass|5|gym,drive-group|3|4|male|||artist=Hanumankind;genre=rap;tags=rap

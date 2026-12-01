@@ -1,0 +1,3601 @@
+[
+ {
+  "title": "Samjhawan",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Humpty Sharma Ki Dulhania",
+  "year": 2014,
+  "apple": "https://music.apple.com/in/album/samjhawan/887456898?i=887456975",
+  "ms": 269185,
+  "singers": [
+   "Jawad Ahmed",
+   "Sharib Toshi",
+   "Arijit Singh",
+   "Shreya Ghoshal"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Varun Dhawan"
+  ],
+  "heroine": [
+   "Alia Bhatt"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/samjhawan/887456898?i=887456975",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Humpty Sharma Ki Dulhania)."
+ },
+ {
+  "title": "Muskurane",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "CityLights",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Rajkummar Rao"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Phir Bhi Tumko Chaahunga",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Half Girlfriend",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Arjun Kapoor"
+  ],
+  "heroine": [
+   "Shraddha Kapoor"
+  ],
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Humdard",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Ek Villain",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Sidharth Malhotra"
+  ],
+  "heroine": [
+   "Shraddha Kapoor"
+  ],
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Sanam Re",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Sanam Re",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Pulkit Samrat"
+  ],
+  "heroine": [
+   "Yami Gautam"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Ve Maahi",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kesari",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Akshay Kumar"
+  ],
+  "heroine": [
+   "Parineeti Chopra"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Tera Fitoor",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Genius",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Sharman Joshi"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Phir Mohabbat",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Murder 2",
+  "year": 2011,
+  "apple": "https://music.apple.com/in/album/phir-mohabbat/1116333409?i=1116333469",
+  "ms": 329851,
+  "singers": [
+   "Mohammed Irfan",
+   "Arijit",
+   "Saim Bhat"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Emraan Hashmi"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "heartbreak"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/phir-mohabbat/1116333409?i=1116333469",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Murder 2)."
+ },
+ {
+  "title": "Laal Ishq",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Goliyon Ki Raasleela Ram-Leela",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Ranveer Singh"
+  ],
+  "heroine": [
+   "Deepika Padukone"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "pumped"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Enna Sona",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "OK Jaanu",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Aditya Roy Kapur"
+  ],
+  "heroine": [
+   "Shraddha Kapoor"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Bolna",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kapoor & Sons",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Sidharth Malhotra"
+  ],
+  "heroine": [
+   "Alia Bhatt"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Kaise Hua",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kabir Singh",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Vishal Mishra"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Shahid Kapoor"
+  ],
+  "heroine": [
+   "Kiara Advani"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Tera Yaar Hoon Main",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Sonu Ke Titu Ki Sweety",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Kartik Aaryan"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "friends",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-group",
+   "bonfire"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Manwa Laage",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Happy New Year",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Deepika Padukone"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Naina",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Dangal",
+  "year": 2016,
+  "apple": "https://music.apple.com/in/album/naina/1531115973?i=1531116192",
+  "ms": 225750,
+  "singers": [
+   "Pritam",
+   "Arijit Singh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Aamir Khan"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "train"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/naina/1531115973?i=1531116192",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Dangal)."
+ },
+ {
+  "title": "Phir Kabhi",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "M.S. Dhoni: The Untold Story",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Sushant Singh Rajput"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "nostalgia",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "train",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Woh Lamhe",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Zeher",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Atif Aslam"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Tere Sang Yaara",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Rustom",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Atif Aslam"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Akshay Kumar"
+  ],
+  "heroine": [
+   "Ileana D'Cruz"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Aadat",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kalyug",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Atif Aslam"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing",
+   "heartbreak"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Bakhuda Tumhi Ho",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kismat Konnection",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Atif Aslam"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Shahid Kapoor"
+  ],
+  "heroine": [
+   "Kareena Kapoor"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Lut Gaye",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Jubin Nautiyal"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Emraan Hashmi"
+  ],
+  "heroine": [
+   "Yukti Thareja"
+  ],
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Tum Hi Aana",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Marjaavaan",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Jubin Nautiyal"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Sidharth Malhotra"
+  ],
+  "heroine": [
+   "Tara Sutaria"
+  ],
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Humnava Mere",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Jubin Nautiyal"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing",
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Wafa Na Raas Aayee",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Jubin Nautiyal"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Barsaat Ki Dhun",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Jubin Nautiyal"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "rain",
+   "gf-drive"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Teri Meri",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Bodyguard",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Rahat Fateh Ali Khan"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Salman Khan"
+  ],
+  "heroine": [
+   "Kareena Kapoor"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Barso Re",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Guru",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Shreya Ghoshal"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Aishwarya Rai"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "romance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "rain",
+   "morning"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Nagada Sang Dhol",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Goliyon Ki Raasleela Ram-Leela",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Shreya Ghoshal"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Ranveer Singh"
+  ],
+  "heroine": [
+   "Deepika Padukone"
+  ],
+  "director": null,
+  "moods": [
+   "pumped",
+   "party"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Piyu Bole",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Parineeta",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sonu Nigam"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Saif Ali Khan"
+  ],
+  "heroine": [
+   "Vidya Balan"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Tadap Tadap",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Hum Dil De Chuke Sanam",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "KK"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Salman Khan"
+  ],
+  "heroine": [
+   "Aishwarya Rai"
+  ],
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Alvida",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Life in a Metro",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "KK"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "train",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Tu Hi Meri Shab Hai",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Gangster",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "KK"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Emraan Hashmi"
+  ],
+  "heroine": [
+   "Kangana Ranaut"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Awarapan Banjarapan",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Jism",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "KK"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Emraan Hashmi"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "train"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Piya Aaye Na",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Aashiqui 2",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "KK"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Aditya Roy Kapur"
+  ],
+  "heroine": [
+   "Shraddha Kapoor"
+  ],
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Aashayein",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Iqbal",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "KK"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "John Abraham"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "pumped"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Kya Mujhe Pyar Hai",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Woh Lamhe",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "KK"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Shiny Ahuja"
+  ],
+  "heroine": [
+   "Kangana Ranaut"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Main Agar Kahoon",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Om Shanti Om",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sonu Nigam"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Deepika Padukone"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Tumse Milke Dil Ka",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Main Hoon Na",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sonu Nigam"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Sushmita Sen"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Give Me Some Sunshine",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "3 Idiots",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Suraj Jagan"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Aamir Khan"
+  ],
+  "heroine": [
+   "Kareena Kapoor"
+  ],
+  "director": null,
+  "moods": [
+   "reflective",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "bonfire",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Zoobi Doobi",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "3 Idiots",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sonu Nigam"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Aamir Khan"
+  ],
+  "heroine": [
+   "Kareena Kapoor"
+  ],
+  "director": null,
+  "moods": [
+   "happy",
+   "friends"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Jag Ghoomeya",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Sultan",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Rahat Fateh Ali Khan"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Salman Khan"
+  ],
+  "heroine": [
+   "Anushka Sharma"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Afreen Afreen",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Coke Studio Pakistan Season 9",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Rahat Fateh Ali Khan"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": "sufi",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Aaj Din Chadheya",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Love Aaj Kal",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Rahat Fateh Ali Khan"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Saif Ali Khan"
+  ],
+  "heroine": [
+   "Deepika Padukone"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Zaroori Tha",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Rahat Fateh Ali Khan"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Ik Junoon",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Zindagi Na Milegi Dobara",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Farhan Akhtar"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Hrithik Roshan"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "friends",
+   "pumped"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "bike"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Khwabon Ke Parindey",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Zindagi Na Milegi Dobara",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Mohit Chauhan"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Hrithik Roshan"
+  ],
+  "heroine": [
+   "Katrina Kaif"
+  ],
+  "director": null,
+  "moods": [
+   "happy",
+   "friends"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "beach"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Aaj Kal Zindagi",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Wake Up Sid",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Kavita Seth"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Ranbir Kapoor"
+  ],
+  "heroine": [
+   "Konkona Sen Sharma"
+  ],
+  "director": null,
+  "moods": [
+   "friends",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "morning"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Maahi Ve",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Highway",
+  "year": 2014,
+  "apple": "https://music.apple.com/in/album/maahi-ve/1116181230?i=1116181297",
+  "ms": 240785,
+  "singers": [
+   "A.R. Rahman"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Alia Bhatt"
+  ],
+  "heroine": [
+   "Randeep Hooda"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/maahi-ve/1116181230?i=1116181297",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Highway)."
+ },
+ {
+  "title": "Patakha Guddi",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Highway",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Jyoti Nooran"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Alia Bhatt"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "pumped",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Dhoom Machale",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Dhoom 2",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sunidhi Chauhan"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Hrithik Roshan"
+  ],
+  "heroine": [
+   "Katrina Kaif"
+  ],
+  "director": null,
+  "moods": [
+   "pumped",
+   "party"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "house-party"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Nashe Si Chadh Gayi",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Befikre",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Ranveer Singh"
+  ],
+  "heroine": [
+   "Vaani Kapoor"
+  ],
+  "director": null,
+  "moods": [
+   "party",
+   "pumped"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drinks-peak",
+   "house-party"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Aankh Marey",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Simmba",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Neha Kakkar"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Ranveer Singh"
+  ],
+  "heroine": [
+   "Sara Ali Khan"
+  ],
+  "director": null,
+  "moods": [
+   "party",
+   "pumped"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Bom Diggy Diggy",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Sonu Ke Titu Ki Sweety",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Zack Knight"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Kartik Aaryan"
+  ],
+  "heroine": [
+   "Nushrat Bharucha"
+  ],
+  "director": null,
+  "moods": [
+   "party",
+   "pumped"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Dilliwaali Girlfriend",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Yeh Jawaani Hai Deewani",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Ranbir Kapoor"
+  ],
+  "heroine": [
+   "Deepika Padukone"
+  ],
+  "director": null,
+  "moods": [
+   "party",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Swag Se Swagat",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Tiger Zinda Hai",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Vishal Dadlani"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Salman Khan"
+  ],
+  "heroine": [
+   "Katrina Kaif"
+  ],
+  "director": null,
+  "moods": [
+   "party",
+   "pumped"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Tamma Tamma Again",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Badrinath Ki Dulhania",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Bappi Lahiri"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Varun Dhawan"
+  ],
+  "heroine": [
+   "Alia Bhatt"
+  ],
+  "director": null,
+  "moods": [
+   "party",
+   "pumped"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "G.O.A.T.",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Diljit Dosanjh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "pumped",
+   "party"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "gym"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Case",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Diljit Dosanjh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "pumped",
+   "party"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Hass Hass",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Diljit Dosanjh"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "party",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Majhail",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "AP Dhillon"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "party",
+   "pumped"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "drinks-peak"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Hills",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "AP Dhillon"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Dil Nu",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "AP Dhillon"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Fake",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "AP Dhillon"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Softly",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": 2023,
+  "apple": "https://music.apple.com/in/album/softly/1697533643?i=1697533818",
+  "ms": 155161,
+  "singers": [
+   "Karan Aujla",
+   "Ikky"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "party",
+   "romance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drinks-early",
+   "gf-drive"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/softly/1697533643?i=1697533818",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Making Memories)."
+ },
+ {
+  "title": "Players",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Karan Aujla"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "party",
+   "pumped"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Jee Ni Lagda",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Karan Aujla"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing",
+   "heartbreak"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "So High",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sidhu Moose Wala"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "party",
+   "pumped"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "drinks-peak"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "295",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sidhu Moose Wala"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "pumped",
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "gym"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "The Last Ride",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sidhu Moose Wala"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "heartbreak"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Legend",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sidhu Moose Wala"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "pumped",
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "gym"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Just Listen",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sidhu Moose Wala"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "pumped",
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Old Skool",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sidhu Moose Wala"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "pumped",
+   "nostalgia"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Dollar",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sidhu Moose Wala"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "pumped",
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "gym"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Class-Sikh",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Prabh Deep"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "pumped",
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "gym"
+  ],
+  "sing": 2,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Kal",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Prabh Deep"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "train"
+  ],
+  "sing": 2,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": "hip-hop",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Moh Moh Ke Dhaage",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Dum Laga Ke Haisha",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Papon"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Ayushmann Khurrana"
+  ],
+  "heroine": [
+   "Bhumi Pednekar"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Chaudhary",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Coke Studio at MTV Season 2",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Mame Khan"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "party",
+   "pumped"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "bonfire"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": "folk",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Madari",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Coke Studio at MTV Season 2",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Vijay Prakash"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "bonfire",
+   "train"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Bulleya",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Ae Dil Hai Mushkil",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Amit Mishra"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Ranbir Kapoor"
+  ],
+  "heroine": [
+   "Aishwarya Rai"
+  ],
+  "director": null,
+  "moods": [
+   "longing",
+   "heartbreak"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Ranjha",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Shershaah",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "B Praak"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Sidharth Malhotra"
+  ],
+  "heroine": [
+   "Kiara Advani"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Sadda Haq",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Rockstar",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Mohit Chauhan"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Ranbir Kapoor"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "pumped",
+   "reflective"
+  ],
+  "energy": 4,
+  "scenes": [
+   "bike",
+   "gym"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Pehli Pehli Baar Mohabbat Ki Hai",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Sirf Tum",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Kumar Sanu"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "train"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Tere Naam",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Tere Naam",
+  "year": 2003,
+  "apple": "https://music.apple.com/in/album/tere-naam/1115786101?i=1115786629",
+  "ms": 393707,
+  "singers": [
+   "Udit Narayan",
+   "Alka Yagnik"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Salman Khan"
+  ],
+  "heroine": [
+   "Bhumika Chawla"
+  ],
+  "director": null,
+  "moods": [
+   "heartbreak",
+   "nostalgia"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/tere-naam/1115786101?i=1115786629",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Tere Naam)."
+ }
+]

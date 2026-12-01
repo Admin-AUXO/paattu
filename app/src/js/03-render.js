@@ -22,12 +22,17 @@ function songRow(s,i=0){
   return `<div class="sw" data-r="Play next" style="--i:${i}"><button class="song${played.has(s.id)?' played':''}" data-song="${s.id}">${cover(s)}<span class="t">${esc(s.title)}</span><span class="r"><span class="lang" title="${esc(s.lang)}">${LSHORT[s.lang]||esc(s.lang)}</span>${badges(s)||ebar(s.energy)}</span><span class="s">${subHtml(s)}</span></button><button class="qp press" data-quick="${s.id}" aria-label="Play ${esc(s.title)} on ${PLAYERS[S.player].n}">${ic('i-play')}</button></div>`;
 }
 
+let lastView='';
+const SCROLLERS='.shelf,.pseg,.prow,.chips';
 function render(){
   visCache=null;
   document.querySelectorAll('nav.tabs button').forEach(b=>b.setAttribute('aria-current',b.dataset.tab===st.tab?'page':'false'));
   const inOcc=st.tab==='pick'&&st.occ;
   const app=document.getElementById('app');
+  const vk=[st.tab,st.occ,st.facet,st.table].join('|'),ui=vk===lastView?{d:[...app.querySelectorAll('details')].map(x=>x.open),s:[...app.querySelectorAll(SCROLLERS)].map(x=>x.scrollLeft)}:null;
+  lastView=vk;
   app.innerHTML = st.tab==='pick'?(st.occ?occView():homeView()):st.tab==='browse'?browseView():settingsView();
+  if(ui){app.querySelectorAll('details').forEach((x,i)=>{if(!x.dataset.sec&&ui.d[i]!==undefined)x.open=ui.d[i]});app.querySelectorAll(SCROLLERS).forEach((x,i)=>{if(ui.s[i])x.scrollLeft=ui.s[i]})}
   const dk=document.getElementById('dock');
   dk.hidden=!inOcc;dk.innerHTML=inOcc?dockView():'';
   app.style.paddingBottom=inOcc?'calc(160px + env(safe-area-inset-bottom,0px))':'';

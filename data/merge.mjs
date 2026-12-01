@@ -229,7 +229,11 @@ for (const r of out) {
 }
 const CAP = { singers: 4, md: 2, lyricists: 3 };
 const JUNK = /^(except|all tracks|various|n\/a)|\bexcept\b|\ball tracks\b|, \d+ songs?|^\W|^\d/i;
-const tidyName = n => n.replace(/([a-z])([A-Z][a-z]+ [A-Z])/g, '$1|$2').split('|')[0].replace(/\s*\([^)]*\)\s*$/, '').replace(/\s+/g, ' ').trim();
+const NAMEFIX = { 'M. M. Keeravani.': 'M. M. Keeravani', 'Hema chandra': 'Hemachandra', 'SIMHA': 'Simha', 'DIVINE': 'Divine', 'the Wailers': 'The Wailers', 'Shankar Ehsaan Loy': 'Shankar-Ehsaan-Loy', 'Roop Kumar Rathod': 'Roopkumar Rathod', 'Vijaynarain': 'Vijay Narain', 'Sam C S': 'Sam C. S.', 'OfRo': 'ofRO' };
+const tidyName = n => {
+  const c = n.replace(/([a-z])([A-Z][a-z]+ [A-Z])/g, '$1|$2').split('|')[0].replace(/\s*\([^)]*\)\s*$/, '').replace(/[\u2013\u2014]/g, '-').replace(/[\u2018\u2019"]/g, "'").replace(/\b([A-Z])\.\s*(?=[A-Z])/g, '$1. ').replace(/\s+/g, ' ').trim();
+  return NAMEFIX[c] || c;
+};
 const tidyFilm = (r) => {
   let f = (r.film || '').replace(/\s*\((?:[^()]*\b(?:album|composition|soundtrack|film|song|single)\b[^()]*)\)\s*$/i, '').trim();
   if (!f) return null;
@@ -272,6 +276,7 @@ for (const r of oldDropped) out.splice(out.indexOf(r), 1);
 console.log('dropped as older than the cut-off', oldDropped.length);
 const LORD =['Tamil', 'Telugu', 'Malayalam', 'Hindi', 'Urdu/Punjabi', 'English', 'Arabic', 'World', 'Sanskrit', 'Instrumental'];
 out.sort((a, b) => LORD.indexOf(a.lang) - LORD.indexOf(b.lang) || (a.year || 0) - (b.year || 0));
+{ const seen = new Set(); for (let i = out.length - 1; i >= 0; i--) { const k = key(out[i].title) + '|' + key(out[i].singers[0] || ''); if (seen.has(k)) out.splice(i, 1); else seen.add(k); } }
 fs.writeFileSync('songs.json', JSON.stringify(out, null, 1));
 fs.writeFileSync('merge-report.txt', [`in ${rows.length} out ${out.length}`, '', '## merged duplicates', ...merged, '', '## fixes', ...fixLog, '', '## curation', ...curLog].join('\n'));
 const by = k => Object.entries(out.reduce((m, r) => ([].concat(r[k] ?? 'none').forEach(v => m[v] = (m[v] || 0) + 1), m), {})).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(', ');

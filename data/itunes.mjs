@@ -10,6 +10,7 @@ let last = 0;
 async function search(term) {
   const f = new URL(crypto.createHash('md5').update(term).digest('hex') + '.json', DIR);
   if (fs.existsSync(f)) return JSON.parse(fs.readFileSync(f, 'utf8'));
+  if (process.env.NOITUNES) return [];
   const wait = 3500 - (Date.now() - last);
   if (wait > 0) await sleep(wait);
   last = Date.now();

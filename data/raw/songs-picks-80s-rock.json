@@ -126,6 +126,48 @@
   "notes": null
  },
  {
+  "title": "Africa",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": null,
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "nostalgia",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "drive-group",
+   "bonfire"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "cult"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
   "title": "Take On Me",
   "title_native": null,
   "lang": "English",

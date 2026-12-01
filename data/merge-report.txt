@@ -1,4 +1,4 @@
-in 1646 out 1308
+in 2228 out 1838
 
 ## merged duplicates
 Vaseegara (Minnale) ← tamil + seed
@@ -11,6 +11,7 @@ Kannae Kalaimaane (Moondram Pirai) ← tamil + seed
 Pathala Pathala (Vikram) ← tamil + seed
 Vaathi Coming (Master) ← tamil + seed
 Neruppu Da (Kabali) ← tamil + seed
+Naan Yaar (Pariyerum Perumal) ← seed + picks-new-tamil-a
 Veyyon Silli (Soorarai Pottru) ← tamil + seed
 Kanaa Kaanum Kaalangal (7/G Rainbow Colony) ← tamil + seed
 Appadi Podu (Ghilli) ← tamil + seed
@@ -50,6 +51,7 @@ Kesariya (Brahmastra: Part One - Shiva) ← hi-en + picks
 Senorita (Zindagi Na Milegi Dobara) ← picks + hi-en
 Apna Time Aayega (Gully Boy) ← picks + hi-en
 Hey Jude (Hey Jude (single)) ← hi-en + picks
+Wish You Were Here (Wish You Were Here) ← hi-en + picks-pack-stoner
 Sweet Child o' Mine (Sweet Child o' Mine) ← picks-80s-rock + picks + hi-en
 Don't Stop Believin' (Don't Stop Believin') ← picks-80s-rock + hi-en
 Stand by Me (Don't Play That Song!) ← picks + hi-en
@@ -66,11 +68,15 @@ Another One Bites the Dust (Another One Bites the Dust) ← picks-english-charts
 Under Pressure (Under Pressure) ← picks-english-charts + picks-80s-rock
 Zombie (Zombie) ← picks-genres + picks-80s-rock
 Neeye Oli (Sarpatta Parambarai) ← picks-tamil-charts + picks-tamil-eras + picks-albums
+Low (Low) ← picks-english-charts + picks-pack-rap
 Here Comes the Sun (Here Comes the Sun) ← picks-english-charts + picks-river-favs
 Comfortably Numb (Comfortably Numb) ← picks-english-charts + picks-genres
+Time (Time) ← picks-english-charts + picks-new-english + picks-pack-stoner
 No Woman, No Cry (No Woman, No Cry) ← picks-english-charts + picks-genres
 Three Little Birds (Three Little Birds) ← picks-english-charts + picks-genres
+One Love/People Get Ready (One Love/People Get Ready) ← picks-english-charts + picks-new-english
 Is This Love (Is This Love) ← picks-english-charts + picks-genres
+Numb (Numb) ← picks-english-charts + picks-pack-stoner
 Legalize It (Legalize It) ← picks-english-charts + picks-genres
 Lucy in the Sky with Diamonds (Lucy in the Sky with Diamonds) ← picks-english-charts + picks-genres
 Sicko Mode (Sicko Mode) ← picks-english-charts + picks-party
@@ -78,20 +84,59 @@ Mr. Brightside (Mr. Brightside) ← picks-english-charts + picks-party
 Dreams (Dreams) ← picks-english-charts + picks-party
 Running Up That Hill (Running Up That Hill) ← picks-english-charts + picks-scores
 Kasethan Kadavulada (Thunivu) ← picks-tamil-discog + picks-heroes
+Gangsta (Thunivu) ← picks-heroes + picks-new-tamil-b
 En Jeevan (Theri) ← picks-tamil-discog + picks-heroes
 Verithanam (Bigil) ← picks-tamil-discog + picks-heroes
 Soul of Varisu (Varisu) ← picks-tamil-discog + picks-heroes
 Badass (Leo) ← picks-tamil-discog + picks-heroes
 Chinna Chinna Kangal (The Greatest of All Time) ← picks-tamil-discog + picks-heroes
 Devuda Devuda (Chandramukhi) ← picks-tamil-discog + picks-heroes
+Semma Weight (Kaala) ← picks-heroes + picks-new-tamil-a
+Kadhal Vandhaal (Singam) ← picks-new-tamil-b + picks-heroes
 Adangaatha Asuran (Raayan) ← picks-tamil-discog + picks-heroes
 Water Packet (Raayan) ← picks-tamil-discog + picks-heroes
 Kadhal Sadugudu (Alaipayuthey) ← picks + picks-heroes
+Phir Mohabbat (Murder 2) ← picks-new-hindi + picks-heroes
+Naina (Dangal) ← picks-new-hindi + picks-heroes
+Maahi Ve (Highway) ← picks-new-hindi + picks-heroes
+Tere Naam (Tere Naam) ← picks-new-hindi + picks-heroes
+Hamdard (Ek Villain) ← picks-heroes + picks-new-hindi
+Lungi Dance (Chennai Express) ← picks-hindi-charts + picks-pack-rap
 Aasa Kooda (null) ← picks-hits-2026 + picks-tamil-sounds
 Rathamaarey (Jailer) ← picks-hits-2026 + picks-tamil-discog
 Vaathi Raid (Master) ← picks-tamil-discog + picks-tamil-sounds + picks-hits-2026
 Vaa Vaathi (Vaathi) ← picks-tamil-discog + picks-hits-2026
 Sweater Weather (Sweater Weather) ← picks-hits-2026 + picks-party
+Redemption Song (Uprising) ← picks-new-english + picks-pack-stoner
+Sun Is Shining (Kaya) ← picks-new-english + picks-pack-stoner
+Stir It Up (Catch a Fire) ← picks-new-english + picks-pack-stoner
+Nights (Blonde) ← picks-new-english + picks-pack-stoner
+Pyramids (Channel Orange) ← picks-new-english + picks-pack-stoner
+Eventually (Currents) ← picks-new-english + picks-pack-stoner
+New Person, Same Old Mistakes (Currents) ← picks-pack-stoner + picks-new-english
+Borderline (The Slow Rush) ← picks-new-english + picks-pack-stoner
+Lost in Yesterday (The Slow Rush) ← picks-new-english + picks-pack-stoner
+Lut Gaye (null) ← picks-pack-reels + picks-new-hindi
+Barsaat Ki Dhun (null) ← picks-pack-reels + picks-new-hindi
+Case (null) ← picks-pack-reels + picks-new-hindi
+Softly (null) ← picks-pack-reels + picks-new-hindi
+295 (null) ← picks-pack-reels + picks-new-hindi
+The Last Ride (null) ← picks-pack-reels + picks-new-hindi
+Class-Sikh (null) ← picks-pack-rap + picks-new-hindi
+Aaromale (Vinnaithaandi Varuvaayaa) ← picks-new-south + tamil-gaps
+Thumbi Vaa (Olangal) ← picks + picks-new-south
+Peelings (Pushpa 2: The Rule) ← picks-te-ml-charts + picks-new-south
+Thaai Kizhavi (Thiruchitrambalam) ← picks-new-tamil-b + picks-new-tamil-a
+Vanganna Vanakkamnga (Pariyerum Perumal) ← picks-new-tamil-a + picks-new-tamil-b
+Nenjae Ezhu (Maryan) ← picks-new-tamil-b + picks-new-tamil
+Loosu Penne (Vallavan) ← picks-tamil-charts + picks-new-tamil-b
+Senthoora Poove (16 Vayathinile) ← tamil + picks-new-tamil
+Nenjukkule (Kadal) ← tamil + picks-new-tamil
+Ninaivo Oru Paravai (Sigappu Rojakkal) ← tamil + picks-new-tamil
+Highest in the Room (null) ← picks-pack-rap + picks-pack-stoner
+Butterfly Effect (null) ← picks-pack-rap + picks-pack-stoner
+Industry Baby (null) ← picks-pack-reels + picks-pack-rap
+Say So (null) ← picks-pack-reels + picks-pack-rap
 Idhu Varai (Goa) ← picks-river-favs + picks-tamil-sounds
 Kadhal Anukkal (Enthiran) ← picks-tamil-discog + picks-river-favs
 Muththa Mazhai (Thug Life) ← picks-tamil-discog + picks-river-favs

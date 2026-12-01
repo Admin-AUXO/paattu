@@ -84,3 +84,12 @@
 body.paused .hero .wave i,body.paused .mini-eq i{animation-play-state:paused}
 .sc{position:relative;isolation:isolate}
 .sc::before{content:"";position:absolute;inset:-8px -16px auto -16px;height:190px;z-index:-1;background:radial-gradient(90% 100% at 12% 0%,hsl(var(--h) 75% 55% / .30),transparent 70%),radial-gradient(70% 90% at 100% 0%,hsl(var(--h2) 70% 50% / .16),transparent 70%)}
+.ptbl{max-height:none}.ptbl .tbl{min-width:0;font-size:12.5px}.ptbl td{max-width:none;padding:6px 8px}.ptbl th button{padding:9px 8px;font-size:10px}.ptbl td.t{max-width:138px;padding-left:8px}.ptbl td.num{font-family:var(--body);font-variant-numeric:tabular-nums}
+.pn{display:flex;align-items:center;gap:8px}.pn .av{width:26px;height:26px;font-size:12px;flex:none;border:0;margin:0}.pn span:last-child{overflow:hidden;text-overflow:ellipsis}
+.ptbl th:first-child,.ptbl td:first-child{position:sticky;left:0;background:var(--s1);z-index:1}.ptbl th:first-child{background:var(--s2);z-index:2}
+.sbar{display:block;width:44px;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--amber) calc(var(--v)*100%),var(--s3) 0)}
+.ptbl td:nth-child(3) .tl{max-width:104px}
+.ptbl td.t{max-width:120px}
+.ptbl td.t .pn{max-width:120px}
+.ptbl td:nth-child(3) .tl{max-width:92px}
+.ptbl .sbar{width:36px}

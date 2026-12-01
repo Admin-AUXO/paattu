@@ -31,6 +31,18 @@ const TAGS = {singalong:'Singalong',deep:'Deep cuts',duet:'Duets',throwback:'Thr
 const ROLES = {singers:'Singer',md:'Music director',lyricists:'Lyricist',heroes:'Hero',heroines:'Heroine',director:'Director'};
 const WHO = {me:'Just me',her:'With her',friends:'Friends',family:'Family'};
 const WHOHUE = {me:212,her:345,friends:32,family:150};
+const NOW=new Date().getFullYear();
+const PACKS = {
+  stoner:{n:'Stoner and trippy',sub:'Hazy grooves, good beats',h:140,test:s=>s.tags.includes('stoner')||s.tags.includes('trippy')||s.vibe==='trippy'},
+  rap:{n:'Rap, good music',sub:'Beats with real melody',h:8,test:s=>s.vibe==='rap'||s.tags.includes('rap')},
+  throwback:{n:'Throwback singalongs',sub:'Everyone knows the words',h:30,test:s=>s.tags.includes('singalong')&&s.tags.includes('throwback')},
+  heartbreak:{n:'Heartbreak hours',sub:'Familiar and sad',h:215,test:s=>(s.mood==='heartbreak'||s.mood2==='heartbreak')&&(s.familiar||0)>=3},
+  workout:{n:'Gym and run',sub:'High energy, driving beats',h:8,test:s=>s.scenes.includes('gym')||(s.energy>=5&&['dance','anthem','edm','rap'].includes(s.vibe))},
+  couple:{n:'Duets for two',sub:'Romantic, sung together',h:345,test:s=>s.vocal==='duet'&&(s.mood==='romantic'||s.mood2==='romantic')},
+  chill:{n:'Slow and chill',sub:'Calm, nothing to prove',h:190,test:s=>s.energy<=2&&['chill','jazz','instrumental','classical','indie'].includes(s.vibe)},
+  fresh:{n:'Fresh this year',sub:'2024 and later',h:160,test:s=>s.tags.includes('fresh')},
+  reels:{n:'Reels and TikTok',sub:'Viral, last five years',h:330,test:s=>(s.tags.includes('viral')||s.tags.includes('reels'))&&s.year>=NOW-5}
+};
 const OCC = [
   {who:['me'],id:'night-drive',n:'Solo night drive',sc:['drive-solo'],e:[2,3],arc:[2,3,3,2]},
   {who:['friends'],id:'highway',n:'Highway with friends',sc:['drive-group'],e:[3,5],arc:[3,4,4,3],sing:4,fam:4},

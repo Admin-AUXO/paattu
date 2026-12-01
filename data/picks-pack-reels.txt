@@ -1,0 +1,103 @@
+English|Levitating|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|female|||artist=Dua Lipa;year=2020;tags=viral,reels
+English|Good 4 U|-|pumped,party|5|gym,drive-group,bike|4|4|female|||artist=Olivia Rodrigo;year=2021;tags=viral,reels
+English|Cupid|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|female|||artist=Fifty Fifty;year=2023;tags=viral,reels
+English|Sunroof|-|happy,peaceful|3|drive-solo,drinks-early|4|4|male|||artist=Nicky Youre and dazy;year=2021;tags=viral,reels
+English|Snowman|-|happy,peaceful|3|drive-solo,drinks-early|4|4|female|||artist=Sia;year=2021;tags=viral,reels
+English|Pink Pony Club|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Chappell Roan;year=2020;tags=viral,reels
+English|Good Luck, Babe!|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Chappell Roan;year=2024;tags=viral,reels
+English|Hot To Go!|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Chappell Roan;year=2023;tags=viral,reels
+English|Vampire|-|heartbreak,longing|2|drinks-late,drive-solo,gf-missing|4|5|female|||artist=Olivia Rodrigo;year=2023;tags=viral,reels
+English|Deja Vu|-|heartbreak,longing|2|drinks-late,drive-solo,gf-missing|4|5|female|||artist=Olivia Rodrigo;year=2021;tags=viral,reels
+English|Bad Idea Right?|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Olivia Rodrigo;year=2023;tags=viral,reels
+English|Say So|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Doja Cat;year=2020;tags=viral,reels
+English|Woman|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|female|||artist=Doja Cat;year=2021;tags=viral,reels
+English|Savage Love (Laxed - Siren Beat)|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=Jawsh 685 and Jason Derulo;year=2020;tags=viral,reels
+English|Mood|-|pumped,party|5|gym,drive-group,bike|4|4|male|||artist=24kGoldn;year=2020;tags=viral,reels
+English|Astronaut in the Ocean|-|pumped,party|5|gym,drive-group,bike|4|4|male|||artist=Masked Wolf;year=2021;tags=viral,reels
+English|Industry Baby|-|pumped,party|5|gym,drive-group,bike|4|4|male|||artist=Lil Nas X;year=2021;tags=viral,reels
+English|Bad Habits|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=Ed Sheeran;year=2021;tags=viral,reels
+English|Cold Heart (Pnau Remix)|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|duet|||artist=Elton John and Dua Lipa;year=2021;tags=viral,reels
+English|Beggin'|-|pumped,party|5|gym,drive-group,bike|4|4|male|||artist=Maneskin;year=2021;tags=viral,reels
+English|Unholy|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|duet|||artist=Sam Smith and Kim Petras;year=2022;tags=viral,reels
+English|Escapism|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Raye;year=2022;tags=viral,reels
+English|Made You Look|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Meghan Trainor;year=2022;tags=viral,reels
+English|Boys a liar Pt. 2|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=PinkPantheress and Ice Spice;year=2022;tags=viral,reels
+English|Under the Influence|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|male|||artist=Chris Brown;year=2022;tags=viral,reels
+English|Creepin'|-|heartbreak,longing|2|drinks-late,drive-solo,gf-missing|4|5|male|||artist=Metro Boomin, The Weeknd and 21 Savage;year=2022;tags=viral,reels
+English|Snooze|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|female|||artist=SZA;year=2022;tags=viral,reels
+English|Lovin on Me|-|pumped,party|5|gym,drive-group,bike|4|4|male|||artist=Jack Harlow;year=2023;tags=viral,reels
+English|Greedy|-|pumped,party|5|gym,drive-group,bike|4|4|female|||artist=Tate McRae;year=2023;tags=viral,reels
+English|Houdini|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Dua Lipa;year=2023;tags=viral,reels
+English|Texas Hold 'Em|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Beyonce;year=2024;tags=viral,reels
+English|Please Please Please|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|female|||artist=Sabrina Carpenter;year=2024;tags=viral,reels
+English|Taste|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Sabrina Carpenter;year=2024;tags=viral,reels
+English|Manchild|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Sabrina Carpenter;year=2025;tags=viral,reels
+English|A Bar Song (Tipsy)|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=Shaboozey;year=2024;tags=viral,reels
+English|I Had Some Help|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=Post Malone and Morgan Wallen;year=2024;tags=viral,reels
+English|Million Dollar Baby|-|pumped,party|5|gym,drive-group,bike|4|4|male|||artist=Tommy Richman;year=2024;tags=viral,reels
+English|Lunch|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|female|||artist=Billie Eilish;year=2024;tags=viral,reels
+English|Abracadabra|-|pumped,party|5|gym,drive-group,bike|4|4|female|||artist=Lady Gaga;year=2025;tags=viral,reels
+English|Messy|-|heartbreak,longing|2|drinks-late,drive-solo,gf-missing|4|5|female|||artist=Lola Young;year=2024;tags=viral,reels
+English|Luther|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|duet|||artist=Kendrick Lamar and SZA;year=2024;tags=viral,reels
+English|That's So True|-|heartbreak,longing|2|drinks-late,drive-solo,gf-missing|4|5|female|||artist=Gracie Abrams;year=2024;tags=viral,reels
+English|Sailor Song|-|heartbreak,longing|2|drinks-late,drive-solo,gf-missing|4|5|female|||artist=Gigi Perez;year=2024;tags=viral,reels
+English|Seven|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=Jung Kook and Latto;year=2023;tags=viral,reels
+English|Soda Pop|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=Saja Boys;year=2025;tags=viral,reels
+English|Your Idol|-|pumped,party|5|gym,drive-group,bike|4|4|male|||artist=Saja Boys;year=2025;tags=viral,reels
+World|Pepas|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=Farruko;year=2021;tags=viral,reels
+World|Titi Me Pregunto|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=Bad Bunny;year=2022;tags=viral,reels
+World|Me Porto Bonito|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=Bad Bunny and Chencho Corleone;year=2022;tags=viral,reels
+World|Ojitos Lindos|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|male|||artist=Bad Bunny and Bomba Estereo;year=2022;tags=viral,reels
+World|Yonaguni|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|male|||artist=Bad Bunny;year=2021;tags=viral,reels
+World|Dakiti|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|male|||artist=Bad Bunny and Jhay Cortez;year=2020;tags=viral,reels
+World|Bzrp Music Sessions, Vol. 52|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=Bizarrap and Quevedo;year=2022;tags=viral,reels
+World|Bzrp Music Sessions, Vol. 53|-|pumped,party|5|gym,drive-group,bike|4|4|female|||artist=Bizarrap and Shakira;year=2023;tags=viral,reels
+World|TQG|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Karol G and Shakira;year=2023;tags=viral,reels
+World|Provenza|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Karol G;year=2022;tags=viral,reels
+World|Tusa|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Karol G and Nicki Minaj;year=2019;tags=viral,reels
+World|Gata Only|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=FloyyMenor and Cris Mj;year=2024;tags=viral,reels
+World|La Bachata|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|male|||artist=Manuel Turizo;year=2022;tags=viral,reels
+World|Hawai|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|male|||artist=Maluma;year=2020;tags=viral,reels
+World|Super Shy|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=NewJeans;year=2023;tags=viral,reels
+World|Ditto|-|happy,peaceful|3|drive-solo,drinks-early|4|4|female|||artist=NewJeans;year=2022;tags=viral,reels
+World|Hype Boy|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=NewJeans;year=2022;tags=viral,reels
+World|How You Like That|-|pumped,party|5|gym,drive-group,bike|4|4|female|||artist=BLACKPINK;year=2020;tags=viral,reels
+World|Pink Venom|-|pumped,party|5|gym,drive-group,bike|4|4|female|||artist=BLACKPINK;year=2022;tags=viral,reels
+World|Lalisa|-|pumped,party|5|gym,drive-group,bike|4|4|female|||artist=Lisa;year=2021;tags=viral,reels
+World|Love Dive|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=IVE;year=2022;tags=viral,reels
+World|Eleven|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=IVE;year=2021;tags=viral,reels
+World|Antifragile|-|pumped,party|5|gym,drive-group,bike|4|4|female|||artist=LE SSERAFIM;year=2022;tags=viral,reels
+World|Permission to Dance|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=BTS;year=2021;tags=viral,reels
+Tamil|Pachaikili|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|male|||artist=Anirudh Ravichander;year=2022;tags=viral,reels
+Tamil|Raawadi|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=Anirudh Ravichander;year=2023;tags=viral,reels
+Tamil|Private Party|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=Anirudh Ravichander;year=2022;tags=viral,reels
+Tamil|Nenjame Nenjame|-|heartbreak,longing|2|drinks-late,drive-solo,gf-missing|4|5|male|||artist=A. R. Rahman;year=2023;tags=viral,reels
+Tamil|Oo Solriya|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Andrea Jeremiah;year=2021;tags=viral,reels
+Hindi|Tere Vaaste|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|duet|||artist=Varun Jain and Sachin-Jigar;year=2023;tags=viral,reels
+Hindi|Lut Gaye|-|heartbreak,longing|2|drinks-late,drive-solo,gf-missing|4|5|male|||artist=Jubin Nautiyal;year=2021;tags=viral,reels
+Hindi|Barsaat Ki Dhun|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|male|||artist=Jubin Nautiyal;year=2022;tags=viral,reels
+Hindi|Mahiye Jinna Sohna|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|male|||artist=Darshan Raval;year=2020;tags=viral,reels
+Hindi|Jo Tum Mere Ho|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|male|||artist=Anuv Jain;year=2022;tags=viral,reels
+Hindi|Gul|-|heartbreak,longing|2|drinks-late,drive-solo,gf-missing|4|5|male|||artist=Anuv Jain;year=2023;tags=viral,reels
+Hindi|Illegal Weapon 2.0|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Jasmine Sandlas and Tanishk Bagchi;year=2019;tags=viral,reels
+Hindi|Bhool Bhulaiyaa 2 (Title Track)|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=Neeraj Shridhar;year=2022;tags=viral,reels
+Hindi|Paani Paani|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|duet|||artist=Badshah and Aastha Gill;year=2021;tags=viral,reels
+Hindi|Chaand Baaliyan|-|heartbreak,longing|2|drinks-late,drive-solo,gf-missing|4|5|male|||artist=Aditya A;year=2022;tags=viral,reels
+Hindi|Zinda Banda|-|pumped,party|5|gym,drive-group,bike|4|4|male|||artist=Anirudh Ravichander;year=2023;tags=viral,reels
+Hindi|Deva Deva|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|male|||artist=Arijit Singh;year=2022;tags=viral,reels
+Hindi|Param Sundari|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Sachin-Jigar and Shreya Ghoshal;year=2025;tags=viral,reels
+Urdu/Punjabi|Softly|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|male|||artist=Karan Aujla;year=2023;tags=viral,reels
+Urdu/Punjabi|Admirin' You|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|male|||artist=Karan Aujla;year=2024;tags=viral,reels
+Urdu/Punjabi|Don't Look|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=Karan Aujla;year=2023;tags=viral,reels
+Urdu/Punjabi|Elevated|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|male|||artist=Shubh;year=2023;tags=viral,reels
+Urdu/Punjabi|Cheques|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=Shubh;year=2022;tags=viral,reels
+Urdu/Punjabi|Still Rollin|-|pumped,party|5|gym,drive-group,bike|4|4|male|||artist=Shubh;year=2023;tags=viral,reels
+Urdu/Punjabi|295|-|pumped,party|5|gym,drive-group,bike|4|4|male|||artist=Sidhu Moose Wala;year=2021;tags=viral,reels
+Urdu/Punjabi|The Last Ride|-|pumped,party|5|gym,drive-group,bike|4|4|male|||artist=Sidhu Moose Wala;year=2022;tags=viral,reels
+Urdu/Punjabi|Case|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=Diljit Dosanjh;year=2021;tags=viral,reels
+Telugu|Peelings|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|duet|||artist=Devi Sri Prasad;year=2024;tags=viral,reels
+Telugu|Sooseki|-|romance,happy|3|gf-drive,drive-solo,drinks-early|4|5|female|||artist=Devi Sri Prasad;year=2024;tags=viral,reels
+Telugu|Daakko Daakko Meka|-|pumped,party|5|gym,drive-group,bike|4|4|male|||artist=Devi Sri Prasad;year=2021;tags=viral,reels
+Telugu|Ma Ma Mahesha|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|female|||artist=Thaman S;year=2022;tags=viral,reels
+Telugu|Daavudi|-|pumped,party|5|gym,drive-group,bike|4|4|male|||artist=Anirudh Ravichander;year=2024;tags=viral,reels
+Telugu|Ticket Eh Konakunda|-|party,happy|5|house-party,drinks-peak,drive-group|4|5|male|||artist=Ram Miriyala;year=2024;tags=viral,reels

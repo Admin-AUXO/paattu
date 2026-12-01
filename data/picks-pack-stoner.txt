@@ -1,0 +1,87 @@
+English|Elephant|-|reflective|4|drive-solo,drinks-late|4|5|male|||tags=stoner,trippy;genre=psychedelic;artist=Tame Impala
+English|Borderline|-|longing|3|drive-solo,drinks-late|4|4|male|||tags=stoner,trippy;genre=psychedelic;artist=Tame Impala
+English|The Moment|-|romantic|3|drive-solo,drinks-late|3|4|male|||tags=stoner,trippy;genre=psychedelic;artist=Tame Impala
+English|Why Won't You Make Up Your Mind?|-|calm|3|drinks-late,focus|3|4|male|||tags=stoner,trippy;genre=psychedelic;artist=Tame Impala
+English|Eventually|-|longing|3|drive-solo|4|4|male|||tags=stoner,trippy;genre=psychedelic;artist=Tame Impala
+English|New Person, Same Old Mistakes|-|reflective|4|drive-solo,drinks-late|4|5|male|||tags=stoner,trippy;genre=psychedelic;artist=Tame Impala
+English|Lost in Yesterday|-|nostalgia|3|drive-solo,drinks-late|4|4|male|||tags=stoner,trippy;genre=psychedelic;artist=Tame Impala
+English|Solitude Is Bliss|-|happy|4|drive-solo,drinks-late|3|4|male|||tags=stoner,trippy;genre=psychedelic;artist=Tame Impala
+English|Time (You and I)|-|calm|3|drive-solo,drinks-late|3|4|male|||tags=stoner,trippy;genre=psychedelic-funk;artist=Khruangbin
+English|Maria También|-|calm|3|drive-solo,river|3|4|male|||tags=stoner,trippy;genre=psychedelic-funk;artist=Khruangbin
+English|White Gloves|-|calm|3|drinks-late,focus|3|4|male|||tags=stoner,trippy;genre=psychedelic-funk;artist=Khruangbin
+English|Evan Finds the Third Room|-|calm|3|drive-solo,drinks-late|3|4|male|||tags=stoner,trippy;genre=psychedelic-funk;artist=Khruangbin
+English|People Everywhere (Still Alive)|-|calm|3|drive-solo,river|3|4|male|||tags=stoner,trippy;genre=psychedelic-funk;artist=Khruangbin
+English|August 10|-|calm|2|drinks-late,river|3|4|male|||tags=stoner,trippy;genre=psychedelic-funk;artist=Khruangbin
+English|Natural Mystic|-|calm|2|bonfire,drinks-late|4|5|male|||tags=stoner,trippy;genre=reggae;artist=Bob Marley
+English|Stir It Up|-|romantic|3|bonfire,drinks-late|4|5|male|||tags=stoner,trippy;genre=reggae;artist=Bob Marley
+English|Sun Is Shining|-|happy|3|bonfire,river|4|4|male|||tags=stoner,trippy;genre=reggae;artist=Bob Marley
+English|Exodus|-|happy|4|drive-group,bonfire|4|5|male|||tags=stoner,trippy;genre=reggae;artist=Bob Marley
+English|Redemption Song|-|reflective|2|bonfire,river|5|5|male|||tags=stoner,trippy;genre=reggae;artist=Bob Marley
+English|Easy Skanking|-|calm|3|bonfire,river|3|4|male|||tags=stoner,trippy;genre=reggae;artist=Bob Marley
+English|Jamming|-|happy|4|bonfire,house-party|4|5|male|||tags=stoner,trippy;genre=reggae;artist=Bob Marley
+English|One Love|-|happy|3|bonfire,drive-group|5|5|male|||tags=stoner,trippy;genre=reggae;artist=Bob Marley
+English|Kaya|-|calm|3|bonfire,drinks-late|3|4|male|||tags=stoner,trippy;genre=reggae;artist=Bob Marley
+English|Teardrop|-|reflective|2|drinks-late,focus|5|5|male|||tags=stoner,trippy;genre=trip-hop;artist=Massive Attack
+English|Angel|-|reflective|3|drinks-late,drive-solo|4|5|male|||tags=stoner,trippy;genre=trip-hop;artist=Massive Attack
+English|Unfinished Sympathy|-|longing|3|drinks-late,drive-solo|4|5|male|||tags=stoner,trippy;genre=trip-hop;artist=Massive Attack
+English|Safe from Harm|-|calm|3|drinks-late,drive-solo|3|4|male|||tags=stoner,trippy;genre=trip-hop;artist=Massive Attack
+English|Paradise Circus|-|romantic|2|drinks-late,gf-intimate|3|4|male|||tags=stoner,trippy;genre=trip-hop;artist=Massive Attack
+English|Sour Times|-|longing|3|drinks-late,drive-solo|4|5|female|||tags=stoner,trippy;genre=trip-hop;artist=Portishead
+English|Roads|-|longing|2|drinks-late,sleep|3|5|female|||tags=stoner,trippy;genre=trip-hop;artist=Portishead
+English|All Mine|-|longing|3|drinks-late|3|4|female|||tags=stoner,trippy;genre=trip-hop;artist=Portishead
+English|Numb|-|reflective|3|drinks-late|3|4|female|||tags=stoner,trippy;genre=trip-hop;artist=Portishead
+English|Breathe|-|calm|2|drinks-late,drive-solo|4|5|male|||tags=stoner,trippy;genre=psychedelic;artist=Pink Floyd
+English|Us and Them|-|calm|2|drinks-late,focus|3|5|male|||tags=stoner,trippy;genre=psychedelic;artist=Pink Floyd
+English|Wish You Were Here|-|longing|2|bonfire,drinks-late|5|5|male|||tags=stoner,trippy;genre=psychedelic;artist=Pink Floyd
+English|Money|-|dance|4|drive-solo,drinks-late|4|5|male|||tags=stoner,trippy;genre=psychedelic;artist=Pink Floyd
+English|Echoes|-|reflective|2|drinks-late,focus|3|5|male|||tags=stoner,trippy;genre=psychedelic;artist=Pink Floyd
+English|Drop It Like It's Hot|-|dance|4|house-party,drive-group|5|4|male|||tags=stoner,trippy;genre=hip-hop;artist=Snoop Dogg
+English|Beautiful|-|romantic|3|drive-solo,drinks-late|4|4|male|||tags=stoner,trippy;genre=hip-hop;artist=Snoop Dogg
+English|The Next Episode|-|dance|4|drive-group,gym|5|5|male|||tags=stoner,trippy;genre=hip-hop;artist=Dr. Dre
+English|Still D.R.E.|-|dance|4|drive-group,house-party|5|5|male|||tags=stoner,trippy;genre=hip-hop;artist=Dr. Dre
+English|Black and Yellow|-|dance|4|drive-group,house-party|5|4|male|||tags=stoner,trippy;genre=hip-hop;artist=Wiz Khalifa
+English|Roll Up|-|dance|3|drive-solo,drinks-late|4|4|male|||tags=stoner,trippy;genre=hip-hop;artist=Wiz Khalifa
+English|Work Hard Play Hard|-|dance|4|drive-group,house-party|4|4|male|||tags=stoner,trippy;genre=hip-hop;artist=Wiz Khalifa
+English|Hand on the Pump|-|dance|4|house-party,drive-group|3|4|male|||tags=stoner,trippy;genre=hip-hop;artist=Cypress Hill
+English|I Wanna Get High|-|dance|3|drinks-late,drive-group|3|4|male|||tags=stoner,trippy;genre=hip-hop;artist=Cypress Hill
+English|Dr. Greenthumb|-|dance|3|drinks-late,house-party|3|4|male|||tags=stoner,trippy;genre=hip-hop;artist=Cypress Hill
+English|Soundtrack 2 My Life|-|reflective|3|drive-solo,drinks-late|4|4|male|||tags=stoner,trippy;genre=hip-hop;artist=Kid Cudi
+English|Mr. Rager|-|reflective|3|drive-solo,drinks-late|4|4|male|||tags=stoner,trippy;genre=hip-hop;artist=Kid Cudi
+English|Cudi Zone|-|dance|3|drive-solo,drinks-late|3|4|male|||tags=stoner,trippy;genre=hip-hop;artist=Kid Cudi
+English|Highest in the Room|-|dance|3|drive-solo,drinks-late|4|4|male|||tags=stoner,trippy;genre=hip-hop;artist=Travis Scott
+English|Stargazing|-|dance|4|drive-solo,drinks-late|4|4|male|||tags=stoner,trippy;genre=hip-hop;artist=Travis Scott
+English|Butterfly Effect|-|dance|3|drive-solo,drinks-late|4|4|male|||tags=stoner,trippy;genre=hip-hop;artist=Travis Scott
+English|Never Catch Me|-|dance|4|drinks-late,drive-solo|3|4|male|||tags=stoner,trippy;genre=electronica;artist=Flying Lotus
+English|Zodiac Shit|-|calm|3|drinks-late,focus|2|4|male|||tags=stoner,trippy;genre=electronica;artist=Flying Lotus
+English|Kerala|-|calm|3|drive-solo,drinks-late|4|5|male|||tags=stoner,trippy;genre=downtempo;artist=Bonobo
+English|Cirrus|-|calm|3|drive-solo,focus|4|5|male|||tags=stoner,trippy;genre=downtempo;artist=Bonobo
+English|Kiara|-|calm|3|drinks-late,river|3|4|male|||tags=stoner,trippy;genre=downtempo;artist=Bonobo
+English|Black Sands|-|calm|2|drinks-late,focus|4|4|male|||tags=stoner,trippy;genre=downtempo;artist=Bonobo
+English|A Walk|-|calm|3|drive-solo,focus|4|5|male|||tags=stoner,trippy;genre=ambient;artist=Tycho
+English|Awake|-|calm|3|drive-solo,river|4|4|male|||tags=stoner,trippy;genre=ambient;artist=Tycho
+English|Dive|-|calm|3|drive-solo,focus|3|4|male|||tags=stoner,trippy;genre=ambient;artist=Tycho
+English|Roygbiv|-|calm|2|drinks-late,focus|3|4|male|||tags=stoner,trippy;genre=ambient;artist=Boards of Canada
+English|Dayvan Cowboy|-|reflective|3|drive-solo,drinks-late|3|5|male|||tags=stoner,trippy;genre=ambient;artist=Boards of Canada
+English|Gooey|-|romantic|3|drinks-late,drive-solo|4|4|male|||tags=stoner,trippy;genre=psychedelic-pop;artist=Glass Animals
+English|Pork Soda|-|dance|3|drinks-late,drive-solo|3|4|male|||tags=stoner,trippy;genre=psychedelic-pop;artist=Glass Animals
+English|Black Mambo|-|dance|3|drinks-late,drive-solo|3|4|male|||tags=stoner,trippy;genre=psychedelic-pop;artist=Glass Animals
+English|Self Care|-|reflective|3|drive-solo,drinks-late|4|5|male|||tags=stoner,trippy;genre=hip-hop;artist=Mac Miller
+English|Dang!|-|dance|4|drive-group,drinks-late|4|4|male|||tags=stoner,trippy;genre=hip-hop;artist=Mac Miller
+English|Good News|-|reflective|2|drive-solo,drinks-late|4|4|male|||tags=stoner,trippy;genre=hip-hop;artist=Mac Miller
+English|Indian Summer|-|dance|4|drive-solo,drinks-late|3|4|male|||tags=stoner,trippy;genre=electronica;artist=Jai Wolf
+English|Lebanese Blonde|-|calm|3|drinks-late,drive-solo|3|4|male|||tags=stoner,trippy;genre=downtempo;artist=Thievery Corporation
+English|The Sea|-|calm|2|drinks-late,river|3|4|female|||tags=stoner,trippy;genre=trip-hop;artist=Morcheeba
+English|Feather|-|calm|2|focus,river|3|4|male|||tags=stoner,trippy;genre=lo-fi;artist=Nujabes
+English|Aruarian Dance|-|calm|2|focus,drinks-late|3|4|male|||tags=stoner,trippy;genre=lo-fi;artist=Nujabes
+English|Time: The Donut of the Heart|-|calm|3|focus,drinks-late|3|4|male|||tags=stoner,trippy;genre=lo-fi;artist=J Dilla
+English|Santeria|-|calm|3|bonfire,drinks-late|4|5|male|||tags=stoner,trippy;genre=reggae;artist=Sublime
+English|Nights|-|reflective|3|drive-solo,drinks-late|4|5|male|||tags=stoner,trippy;genre=hazy-rnb;artist=Frank Ocean
+English|Pyramids|-|dance|3|drinks-late|3|5|male|||tags=stoner,trippy;genre=hazy-rnb;artist=Frank Ocean
+English|White Rabbit|-|reflective|4|drinks-late,drive-solo|3|5|female|||tags=stoner,trippy;genre=psychedelic;artist=Jefferson Airplane
+English|Tomorrow Never Knows|-|reflective|3|drinks-late|3|5|male|||tags=stoner,trippy;genre=psychedelic;artist=The Beatles
+English|Breezeblocks|-|dance|3|drive-solo,drinks-late|4|4|male|||tags=stoner,trippy;genre=dream-pop;artist=Alt-J
+English|Say My Name|-|dance|4|drive-solo,drinks-late|4|4|male|||tags=stoner,trippy;genre=electronica;artist=Odesza
+English|Come Down|-|dance|4|drive-group,drinks-late|3|4|male|||tags=stoner,trippy;genre=hazy-rnb;artist=Anderson .Paak
+Hindi|Udd Gaye|-|happy|4|drive-group,drinks-late|4|4|male|||tags=stoner,trippy;genre=indie-electronic;artist=Ritviz
+Hindi|Tum Tak|-|dance|4|drive-solo,drinks-late|4|4|male|||tags=stoner,trippy;genre=ambient;artist=A. R. Rahman
+Hindi|Kandisa|-|reflective|3|bonfire,drinks-late|3|4|male|||tags=stoner,trippy;genre=indian-fusion;artist=Indian Ocean

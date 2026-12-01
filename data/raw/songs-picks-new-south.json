@@ -1,0 +1,2288 @@
+[
+ {
+  "title": "Chundari Penne",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Charlie",
+  "year": 2015,
+  "apple": "https://music.apple.com/in/album/chundari-penne-from-charlie/1071508138?i=1071508141",
+  "ms": 238393,
+  "singers": [
+   "Gopi Sundar",
+   "Dulquer Salmaan"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Dulquer Salmaan"
+  ],
+  "heroine": [
+   "Parvathy Thiruvothu"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/chundari-penne-from-charlie/1071508138?i=1071508141",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Chundari Penne)."
+ },
+ {
+  "title": "Aaromale",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Vinnaithaandi Varuvaayaa",
+  "year": 2010,
+  "apple": "https://music.apple.com/in/album/aaromale/349285431?i=349285479",
+  "ms": 346157,
+  "singers": [
+   "A.R. Rahman",
+   "Alphons Joseph"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Silambarasan"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "longing",
+   "romance"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-missing",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "cult"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/aaromale/349285431?i=349285479",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Vinnaithaandi Varuvaayaa)."
+ },
+ {
+  "title": "Poomuthole",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Joseph",
+  "year": 2018,
+  "apple": "https://music.apple.com/in/album/poomuthole/1443462783?i=1443463395",
+  "ms": 290810,
+  "singers": [
+   "Vijay Yesudas"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Joju George"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "family"
+  ],
+  "energy": 2,
+  "scenes": [
+   "parents",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/poomuthole/1443462783?i=1443463395",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Joseph)."
+ },
+ {
+  "title": "Thumbi Vaa",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Olangal",
+  "year": 1960,
+  "apple": "https://music.apple.com/in/album/thumbi-vaa/1328330536?i=1328330554",
+  "ms": 267493,
+  "singers": [
+   "S. Janaki"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Mohanlal"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "nostalgia",
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "rain",
+   "gf-missing"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "cult"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/thumbi-vaa/1328330536?i=1328330554",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Olangal)."
+ },
+ {
+  "title": "Moovanthi Thaazhvarayil",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Charlie",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Dulquer Salmaan"
+  ],
+  "heroine": [
+   "Parvathy Thiruvothu"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Kannadi Koodum",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Pattalam",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Daakko Daakko Meka",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Pushpa: The Rise",
+  "year": 2021,
+  "apple": "https://music.apple.com/in/album/daakko-daakko-meka/1602184415?i=1602184663",
+  "ms": 295625,
+  "singers": [
+   "Sivam"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Allu Arjun"
+  ],
+  "heroine": [
+   "Rashmika Mandanna"
+  ],
+  "director": null,
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/daakko-daakko-meka/1602184415?i=1602184663",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Pushpa - The Rise, Part. 01)."
+ },
+ {
+  "title": "Eyy Bidda Idhi Naa Adda",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Pushpa: The Rise",
+  "year": 2021,
+  "apple": "https://music.apple.com/in/album/eyy-bidda-idhi-naa-adda/1602184415?i=1602184676",
+  "ms": 234323,
+  "singers": [
+   "Nakash Aziz"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Allu Arjun"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/eyy-bidda-idhi-naa-adda/1602184415?i=1602184676",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Pushpa - The Rise, Part. 01)."
+ },
+ {
+  "title": "Peelings",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Pushpa 2: The Rule",
+  "year": 2024,
+  "apple": "https://music.apple.com/in/album/peelings-telugu/1783634238?i=1783634302",
+  "ms": 247138,
+  "singers": [
+   "Shankarr Babu Kandukoori",
+   "Laxmi Dasa"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Allu Arjun"
+  ],
+  "heroine": [
+   "Rashmika Mandanna"
+  ],
+  "director": null,
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/peelings-telugu/1783634238?i=1783634302",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Pushpa 2 The Rule - TELUGU)."
+ },
+ {
+  "title": "Sittharala Sirapadu",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Ala Vaikunthapurramuloo",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sid Sriram"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Allu Arjun"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "mass"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "bonfire"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Ma Ma Mahesha",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Sarkaru Vaari Paata",
+  "year": 2022,
+  "apple": "https://music.apple.com/in/album/ma-ma-mahesha/1630189616?i=1630189620",
+  "ms": 246865,
+  "singers": [
+   "Sri Krishna",
+   "Jonita Gandhi"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Mahesh Babu"
+  ],
+  "heroine": [
+   "Keerthy Suresh"
+  ],
+  "director": null,
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/ma-ma-mahesha/1630189616?i=1630189620",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Sarkaru Vaari Paata)."
+ },
+ {
+  "title": "Adavi Thalli Maata",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Bheemla Nayak",
+  "year": 2022,
+  "apple": "https://music.apple.com/in/album/adavi-thalli-maata-essence-of-bheemla-nayak/1614305546?i=1614305709",
+  "ms": 141575,
+  "singers": [
+   "Kummari Durgavva",
+   "Sahiti Chaganti"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Pawan Kalyan"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "devotion",
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "morning"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/adavi-thalli-maata-essence-of-bheemla-nayak/1614305546?i=1614305709",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Bheemla Nayak)."
+ },
+ {
+  "title": "Rangamma Mangamma",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Rangasthalam",
+  "year": 2017,
+  "apple": "https://music.apple.com/in/album/rangamma-mangamma/1836157976?i=1836157980",
+  "ms": 251625,
+  "singers": [
+   "M.M. Manasi"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Ram Charan"
+  ],
+  "heroine": [
+   "Samantha"
+  ],
+  "director": null,
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/rangamma-mangamma/1836157976?i=1836157980",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Rangasthalam)."
+ },
+ {
+  "title": "Jigelu Rani",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Rangasthalam",
+  "year": 2017,
+  "apple": "https://music.apple.com/in/album/jigelu-rani/1836157976?i=1836157982",
+  "ms": 304710,
+  "singers": [
+   "Rela Kumar",
+   "Ganta Venkata Lakshmi"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Ram Charan"
+  ],
+  "heroine": [
+   "Pooja Hegde"
+  ],
+  "director": null,
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/jigelu-rani/1836157976?i=1836157982",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Rangasthalam)."
+ },
+ {
+  "title": "Ye Chota Nuvvunna",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Saaho",
+  "year": 2019,
+  "apple": "https://music.apple.com/in/album/ye-chota-nuvvunna-feat-tulsi-kumar-haricharan-seshadri/1478088592?i=1478088594",
+  "ms": 194552,
+  "singers": [
+   "Guru Randhawa"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Prabhas"
+  ],
+  "heroine": [
+   "Shraddha Kapoor"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://music.apple.com/in/album/ye-chota-nuvvunna-feat-tulsi-kumar-haricharan-seshadri/1478088592?i=1478088594",
+  "src2": null,
+  "check": "catalogue",
+  "notes": "Singers and year from the Apple Music catalogue (album: Saaho)."
+ },
+ {
+  "title": "Kanna Nidurinchara",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Baahubali: The Beginning",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "M. M. Keeravani"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Prabhas"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm",
+   "family"
+  ],
+  "energy": 1,
+  "scenes": [
+   "sleep",
+   "parents"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Hamsa Naava",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Baahubali 2: The Conclusion",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Prabhas"
+  ],
+  "heroine": [
+   "Anushka Shetty"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "gf-drive"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Inthandham",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Sita Ramam",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Dulquer Salmaan"
+  ],
+  "heroine": [
+   "Mrunal Thakur"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "morning"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Kaanunna Kalyanam",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Sita Ramam",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Dulquer Salmaan"
+  ],
+  "heroine": [
+   "Mrunal Thakur"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "parents"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Gaaju Bomma",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Hi Nanna",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Nani"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "family",
+   "calm"
+  ],
+  "energy": 1,
+  "scenes": [
+   "sleep",
+   "parents"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Odiyamma",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Hi Nanna",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Nani"
+  ],
+  "heroine": [
+   "Mrunal Thakur"
+  ],
+  "director": null,
+  "moods": [
+   "family",
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "parents",
+   "gf-drive"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Chamkeela Angeelesi",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Dasara",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Nani"
+  ],
+  "heroine": [
+   "Keerthy Suresh"
+  ],
+  "director": null,
+  "moods": [
+   "dance",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Aradhya",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Kushi",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sid Sriram"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Vijay Deverakonda"
+  ],
+  "heroine": [
+   "Samantha"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "gf-drive"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Mooga Manasulu",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Mahanati",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Dulquer Salmaan"
+  ],
+  "heroine": [
+   "Keerthy Suresh"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-missing",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Nee Neeli Kannullo",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Dear Comrade",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Vijay Deverakonda"
+  ],
+  "heroine": [
+   "Rashmika Mandanna"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Gaali Vaaluga",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Agnyaathavaasi",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Anirudh Ravichander"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Pawan Kalyan"
+  ],
+  "heroine": [
+   "Keerthy Suresh"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Bapu Gari Bomma",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Attarintiki Daredi",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Pawan Kalyan"
+  ],
+  "heroine": [
+   "Samantha"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "hero-best"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Panchadara Bomma",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Magadheera",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Ram Charan"
+  ],
+  "heroine": [
+   "Kajal Aggarwal"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "gf-drive"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Kalavaramaye Madilo",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Gudumba Shankar",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Pawan Kalyan"
+  ],
+  "heroine": [
+   "Shruti Haasan"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-missing",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Okey Oka Lokam",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Sashi",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sid Sriram"
+  ],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "family",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "parents",
+   "sleep"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Choosi Chudangane",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Chalo",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Light of the Seven",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Game of Thrones",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "focus",
+   "drive-solo"
+  ],
+  "sing": 1,
+  "familiar": 5,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score",
+   "tv"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "The Rains of Castamere",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Game of Thrones",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass",
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "focus",
+   "drive-solo"
+  ],
+  "sing": 1,
+  "familiar": 5,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score",
+   "tv"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "Go Big or Go Extinct",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Pacific Rim",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass",
+   "pumped"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "drive-solo"
+  ],
+  "sing": 1,
+  "familiar": 4,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "Supermarine",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Dunkirk",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "focus",
+   "drive-solo"
+  ],
+  "sing": 1,
+  "familiar": 4,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "Paul's Dream",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Dune",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "drive-solo"
+  ],
+  "sing": 1,
+  "familiar": 4,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "This Land",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "The Lion King",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "mass"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "morning"
+  ],
+  "sing": 1,
+  "familiar": 5,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "Rise",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "The Dark Knight Rises",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass",
+   "pumped"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "drive-solo"
+  ],
+  "sing": 1,
+  "familiar": 4,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "Experience",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "In a Time Lapse",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "calm"
+  ],
+  "energy": 3,
+  "scenes": [
+   "focus",
+   "drive-solo",
+   "train"
+  ],
+  "sing": 1,
+  "familiar": 5,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "Una Mattina",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Intouchables",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "morning"
+  ],
+  "sing": 1,
+  "familiar": 5,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "Primavera",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Divenire",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "morning"
+  ],
+  "sing": 1,
+  "familiar": 4,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "I Giorni",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Les Italiens",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "sleep"
+  ],
+  "sing": 1,
+  "familiar": 4,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "One Summer's Day",
+  "title_native": null,
+  "lang": "World",
+  "group": null,
+  "film": "Spirited Away",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "nostalgia",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "rain"
+  ],
+  "sing": 1,
+  "familiar": 5,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score",
+   "ghibli"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "Merry-Go-Round of Life",
+  "title_native": null,
+  "lang": "World",
+  "group": null,
+  "film": "Howl's Moving Castle",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "nostalgia",
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "focus",
+   "train"
+  ],
+  "sing": 1,
+  "familiar": 5,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score",
+   "ghibli"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "Path of the Wind",
+  "title_native": null,
+  "lang": "World",
+  "group": null,
+  "film": "My Neighbor Totoro",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "morning"
+  ],
+  "sing": 1,
+  "familiar": 5,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score",
+   "ghibli"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "Princess Mononoke Theme",
+  "title_native": null,
+  "lang": "World",
+  "group": null,
+  "film": "Princess Mononoke",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "reflective",
+   "mass"
+  ],
+  "energy": 3,
+  "scenes": [
+   "focus",
+   "drive-solo"
+  ],
+  "sing": 1,
+  "familiar": 4,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score",
+   "ghibli"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "Super Mario Bros. Theme",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Super Mario Bros.",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "happy",
+   "pumped"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gym",
+   "drive-group"
+  ],
+  "sing": 1,
+  "familiar": 5,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score",
+   "game"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "Gerudo Valley",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "The Legend of Zelda: Ocarina of Time",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "pumped",
+   "reflective"
+  ],
+  "energy": 4,
+  "scenes": [
+   "focus",
+   "drive-solo"
+  ],
+  "sing": 1,
+  "familiar": 4,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score",
+   "game"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "Aerith's Theme",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Final Fantasy VII",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "calm",
+   "reflective"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "sleep"
+  ],
+  "sing": 1,
+  "familiar": 4,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score",
+   "game"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "Megalovania",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Undertale",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "pumped",
+   "mass"
+  ],
+  "energy": 5,
+  "scenes": [
+   "gym",
+   "drive-solo"
+  ],
+  "sing": 1,
+  "familiar": 5,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score",
+   "game"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "Halo Theme",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "Halo: Combat Evolved",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass",
+   "reflective"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gym",
+   "focus"
+  ],
+  "sing": 1,
+  "familiar": 4,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score",
+   "game"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "The Mandalorian",
+  "title_native": null,
+  "lang": "English",
+  "group": null,
+  "film": "The Mandalorian",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass",
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "focus",
+   "drive-solo"
+  ],
+  "sing": 1,
+  "familiar": 5,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "score",
+   "tv"
+  ],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ },
+ {
+  "title": "Roja Theme",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Roja",
+  "year": null,
+  "apple": null,
+  "ms": null,
+  "singers": null,
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "focus",
+   "train"
+  ],
+  "sing": 1,
+  "familiar": 4,
+  "vocal": "none",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": "film score",
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "partial",
+  "notes": "Some credits not found on the fetched page."
+ }
+]

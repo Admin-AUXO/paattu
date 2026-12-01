@@ -53,6 +53,7 @@ document.addEventListener('click',e=>{
   if(d.secreset){e.preventDefault();resetKeys(SEC[d.secreset].keys,SEC[d.secreset].label);return}
   if(d.fclear){e.preventDefault();st.f[d.fclear]=null;st.queue=[];render();return}
   if(d.table!==undefined){st.table=d.table==='1';st.tall=0;render();window.scrollTo(0,0);return}
+  if(d.psort){if((st.ps||'n')===d.psort)st.pd=-(st.pd||(d.psort==='n'?-1:1));else{st.ps=d.psort;st.pd=d.psort==='n'||d.psort==='peak'?-1:1}render();return}
   if(d.tsort){if(st.ts===d.tsort)st.td=-(st.td===undefined?-1:st.td);else{st.ts=d.tsort;st.td=d.tsort==='year'||d.tsort==='energy'?-1:1}render();return}
   if(d.tall){st.tall=1;render();return}
   if(d.dl){const [k,v]=d.dl.split('|');DL_set(k,v);render();return}
