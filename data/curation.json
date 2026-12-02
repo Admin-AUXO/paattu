@@ -3496,6 +3496,12 @@
    "title": "Uyirey",
    "why": "verify: duplicate of uyire-amaran",
    "src": "verify"
+  },
+  {
+   "id": "kabhii-tumhhe-shaadi-mein-zaroor-aana",
+   "title": "Kabhii Tumhhe",
+   "why": "duplicate of Kabhi Tumhein (Shershaah); not from Shaadi Mein Zaroor Aana",
+   "src": "covers"
   }
  ],
  "fix": [
