@@ -1,11 +1,12 @@
-in 3625 out 2368
+in 3753 out 2494
 
 ## merged duplicates
 Vaseegara (Minnale) ← tamil + seed
 Uyirin Uyire (Kaakha Kaakha) ← tamil + seed
+Pachai Nirame (Alaipayuthey) ← picks-ytm-favs + seed
 Chinna Chinna Aasai (Roja) ← tamil + seed
 Mandram Vantha Thendralukku (Mouna Ragam) ← tamil + seed
-Rakkamma Kaiyaththattu (Thalapathi) ← tamil + seed
+Rakkamma Kaiya Thattu (Thalapathi) ← picks-ytm-favs + tamil + seed
 Thenpandi Seemayile (Nayakan) ← tamil + seed
 Kannae Kalaimaane (Moondram Pirai) ← tamil + seed + picks-dec-yesudas-raja
 Pathala Pathala (Vikram) ← tamil + seed + picks-newgen-ta
@@ -81,6 +82,7 @@ Kahani Suno 2.0 (null) ← picks-albums + picks-trend
 Neeye Oli (Sarpatta Parambarai) ← picks-tamil-charts + picks-tamil-eras + picks-albums
 Sandakaari (null) ← picks-albums + picks-newgen-ta
 Mounam Pesiyadhe (Mounam Pesiyadhe) ← picks-suriya + picks-comp-ta
+Ivan Yaaro (Minnale) ← picks-ytm-favs + picks-comp-ta
 Oru Ooril Azhagae (Kaakha Kaakha) ← picks-suriya + picks-comp-ta
 Honey Honey (Ayan) ← picks-comp-ta + picks-suriya
 Oh Ringa Ringa (7aum Arivu) ← picks-comp-ta + picks-suriya
@@ -99,7 +101,7 @@ Anti-Hero (Anti-Hero) ← picks-dec-fixes + picks-english-charts
 Kutti Story (Master) ← picks-dec-hi-ta-hits + tamil + picks-newgen-ta
 Pramadavanam (His Highness Abdullah) ← picks + picks-dec-ml-te
 In da Club (In da Club) ← picks-party + picks-english-charts
-Low (Low) ← picks-english-charts + picks-pack-rap
+Low (Low) ← picks-english-charts + picks-ytm-favs + picks-pack-rap
 Lose Control (Lose Control) ← picks-english-charts + picks-trend
 Here Comes the Sun (Here Comes the Sun) ← picks-english-charts + picks-river-favs
 Comfortably Numb (Comfortably Numb) ← picks-english-charts + picks-genres
@@ -249,6 +251,7 @@ Kaattu Payale (Soorarai Pottru) ← tamil + picks-newgen-ta
 Kannamma (Kaala) ← picks-tamil-gaps2 + picks-newgen-ta
 Katravai Patravai (Kaala) ← picks-tamil-sounds + picks-newgen-ta
 Kandaa Vara Sollunga (Karnan) ← picks-tamil-charts + picks-tamil-eras + picks-newgen-ta
+Rise of Dragon (Dragon) ← picks-ytm-favs + picks-newgen-ta
 Hey Minnale (Amaran) ← tamil + picks-trend + picks-newgen-ta
 Vennilavu Saaral (Amaran) ← picks-trend + picks-newgen-ta
 Kaathalae Kaathalae (96) ← tamil + picks-newgen-ta
@@ -256,6 +259,7 @@ Anthaathi ('96) ← picks-tamil-gaps2 + picks-tamil-eras + picks-newgen-ta
 The Life of Ram (96) ← tamil + picks-newgen-ta
 Naan Pizhai (Kaathuvaakula Rendu Kaadhal) ← picks + picks-newgen-ta
 Two Two Two (Kaathuvaakula Rendu Kaadhal) ← picks + picks-newgen-ta
+Naan Kudikka Poren (null) ← picks-ytm-favs + picks-newgen-ta
 Highest in the Room (null) ← picks-pack-rap + picks-pack-stoner
 Butterfly Effect (null) ← picks-pack-rap + picks-pack-stoner
 Industry Baby (null) ← picks-pack-reels + picks-pack-rap
@@ -287,6 +291,7 @@ Sreeragamo (Pavithram) ← picks-te-ml-charts + picks-pop-teml
 Idhu Varai (Goa) ← picks-river-favs + picks-tamil-sounds
 Kadhal Anukkal (Enthiran) ← picks-tamil-discog + picks-river-favs
 Muththa Mazhai (Thug Life) ← picks-tamil-discog + picks-river-favs + picks-trend
+Ennai Maatrum Kadhale (Naanum Rowdy Dhaan) ← picks-river-favs + picks-ytm-favs
 Oh Penne (Vanakkam Chennai) ← picks-tamil-discog + picks-river-favs
 Unakkenna Venum Sollu (Yennai Arindhaal) ← picks-river-favs + picks
 Kannazhaga (3) ← picks-river-favs + picks
@@ -423,7 +428,6 @@ removed Dragostea din tei (meme novelty)
 removed Gangnam Style (meme novelty)
 removed Never Gonna Give You Up (rickroll meme)
 removed Tik Tok (dated, cringe)
-removed Low (dated, cringe)
 removed Believe (dated, cringe)
 removed How You Remind Me (cringe)
 removed Lungi Dance (cringe)
@@ -595,7 +599,7 @@ removed Neelorpam (rebalance: tamil over target)
 removed Kalyana Kacheri (rebalance: tamil over target)
 removed Vizhi Veekura (rebalance: tamil over target)
 removed Minsara Kanna (rebalance: tamil over target)
-removed Pachchai Nirame (rebalance: tamil over target)
+remove: no match Pachchai Nirame
 removed Swasame (rebalance: tamil over target)
 removed Olli Kuchi (rebalance: tamil over target)
 removed Thottu Thottu Pesum Sultana (rebalance: tamil over target)
@@ -782,7 +786,6 @@ removed Kaadhal Kaanguthu (rebalance: tamil over target)
 removed Poongodi (rebalance: tamil over target)
 removed Oru Vaanavil (rebalance: tamil over target)
 removed Maruthani (rebalance: tamil over target)
-removed Rise of Dragon (rebalance: tamil over target)
 removed Ji Ji (rebalance: tamil over target)
 removed Chi Pae Thu (rebalance: tamil over target)
 removed Chandralekha (rebalance: tamil over target)
@@ -807,7 +810,6 @@ removed Kaala Karikaalan (rebalance: tamil over target)
 removed Vanganna Vanakkamnga (rebalance: tamil over target)
 removed Yekka Sakka (rebalance: tamil over target)
 removed Kaadhal Sudoku (rebalance: tamil over target)
-removed Naan Kudikka Poren (rebalance: tamil over target)
 removed Jingrudha Dhanga (rebalance: tamil over target)
 removed Killer Killer (rebalance: tamil over target)
 removed Kadhal Fail (rebalance: tamil over target)
@@ -815,7 +817,6 @@ removed Devathayai Kandein (rebalance: tamil over target)
 removed Dhinam Dhinam (rebalance: tamil over target)
 removed Akkada Naanga (rebalance: tamil over target)
 removed Innisai Paadi Varum (rebalance: tamil over target)
-removed Ivan Yaaro (rebalance: tamil over target)
 removed Oru Poiyavadhu (rebalance: tamil over target)
 removed Oru Ooril Azhagae (rebalance: tamil over target)
 removed Thanimaye Thanimaye (rebalance: tamil over target)
@@ -1287,7 +1288,7 @@ fixed Chilla Chillaa
 fixed Yaaro Yaaro
 fix: no match Yaedho Maayam
 fix: no match Oru Vaanavil
-fix: no match Rise of Dragon
+fixed Rise of Dragon
 fix: no match Ji Ji
 fix: no match Yenda Vittu Ponae
 fix: no match Kadhal Fail
@@ -2663,7 +2664,7 @@ fixed Madura Marikkozhunthu
 fixed Maanguyile Poonguyile
 fixed Kalyana Maalai
 fixed Kalyana Thaen Nila
-fixed Rakkamma Kaiyaththattu
+fix: no match Rakkamma Kaiyaththattu
 fixed Kaattukuyile
 fixed Chinna Thayaval
 fixed Sundari Kannal Oru Sethi
@@ -2980,3 +2981,120 @@ fixed jailer-theme-instrumental-jailer
 fixed vaazhvin-ragasiyam-super-deluxe
 fixed Tum Ho Toh
 fixed Janam Janam
+fixed Yethi Yethi
+fixed Aathangara Orathil
+fixed Mazhai Vara Pogudhae
+fixed Hasili Fisiliye
+fixed Theeye Theeye
+fixed Aga Naga
+fixed Mun Andhi
+fixed Azhagiya Theeye
+fixed Don't You Worry Child
+fixed Lean On
+fixed Let Me Love You
+fixed Something Just Like This
+fixed Starboy
+fixed Bailando
+fixed Despacito
+fixed Mi Gente
+fixed Believer
+fixed Taki Taki
+fixed Havana
+fixed Pump It
+fixed Baila Baila Baila
+fixed Con Calma
+fixed He's a Pirate
+fixed Vachindamma
+fixed Inkem Inkem Inkem Kaavaale
+fixed Ruby Ruby
+fixed Appadi Podu
+fixed Love the Way You Lie
+fixed In da Club
+fixed The Real Slim Shady
+fixed Beautiful
+fixed Mockingbird
+fixed Just the Way You Are
+fixed Still D.R.E.
+fixed Gangsta's Paradise
+fixed Sunflower
+fixed Stan
+fixed Aigiri Nandini
+fixed Young, Wild & Free
+fixed Black and Yellow
+fixed Young Dumb & Broke
+fixed rockstar
+fixed Happy
+fixed Counting Stars
+fixed See You Again
+fixed Let Her Go
+fixed Wake Me Up
+fixed Pompeii
+fixed Paradise
+fixed Kar Gayi Chull
+fixed Kala Chashma
+fixed Dilbar
+fixed Aankh Marey
+fixed Bom Diggy Diggy
+fixed Swag Se Swagat
+fixed Badtameez Dil
+fixed Nashe Si Chadh Gayi
+fixed Ude Dil Befikre
+fixed Chammak Challo
+fixed Kannamma
+fixed The Life of Ram
+fixed Orasaadha
+fixed Marana Mass
+fixed Kannala Kannala
+fixed Ei Suzhali
+fixed Senjitaley
+fixed June Ponal
+fixed Yaanji
+fixed Unnaale Unnaale
+fixed Entammede Jimikki Kammal
+fixed Yaakkai Thiri
+fixed Ethir Neechal
+fixed Theemai Dhaan Vellum
+fixed Mental Manadhil
+fixed Aalaporan Thamizhan
+fixed Omana Penne
+fixed Mazhai Kuruvi
+fixed Vennilave Vennilave
+fixed Munbe Vaa
+fixed Hosanna
+fixed Usure Pogudhey
+fixed Iragai Pole
+fixed Rowdy Baby
+fixed Machi Open the Bottle
+fixed Arabic Kuthu
+fixed Aaluma Doluma
+fixed Uptown Funk
+fixed Hotline Bling
+fixed God's Plan
+fixed Señorita
+fixed Stereo Hearts
+fixed One Love
+fixed Smack That
+fixed In the End
+fixed Hips Don't Lie
+fixed Billie Jean
+fixed Bad Day
+fixed Beat It
+fixed Take On Me
+fixed Every Breath You Take
+fixed Girls Just Want to Have Fun
+fixed Hua Main
+fixed Walk This Way
+fixed Maate Vinadhuga
+fixed High on Love
+fixed Ennadi Maayavi Nee
+fixed Neelothi
+fixed Veliche Poove
+fixed Samajavaragamana
+fixed Pavazha Malli
+fixed Neeyum Naanum Anbe
+fixed Dheema
+fixed Maruvaarthai
+fixed Neruppu Da
+fixed Dil Bechara
+fixed Jesus Walks
+fixed Laavan

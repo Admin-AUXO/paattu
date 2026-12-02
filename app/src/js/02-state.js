@@ -2,8 +2,8 @@ const SCHEMA=2;
 const DAYMS=864e5;
 function sanitize(o){
   const r=Object.assign({},DEFAULTS,o&&typeof o==='object'?o:{});
-  for(const k of ['langs','kinds','vibes','eras','people','songs','loves'])if(!Array.isArray(r[k]))r[k]=JSON.parse(JSON.stringify(DEFAULTS[k]));
-  r.people=r.people.filter(p=>p&&typeof p.n==='string');r.eras=r.eras.filter(e=>/^(\d{4}s|Before 1950)$/.test(e));
+  for(const k of ['langs','kinds','vibes','eras','people','songs','loves','faiths'])if(!Array.isArray(r[k]))r[k]=JSON.parse(JSON.stringify(DEFAULTS[k]));
+  r.people=r.people.filter(p=>p&&typeof p.n==='string');r.faiths=r.faiths.filter(k=>FAITHS[k]);r.eras=r.eras.filter(e=>/^(\d{4}s|Before 1950)$/.test(e));
   for(const k of ['keepUndated','hideUnverified','sacred','oneoffTag'])r[k]=!!r[k];
   r.yearMin=Math.min(YMAX,Math.max(YMIN,+r.yearMin||YMIN));r.yearMax=Math.max(r.yearMin,Math.min(YMAX,+r.yearMax||YMAX));
   if(!PLAYERS[r.player])r.player='spotify';
@@ -45,6 +45,7 @@ function hideReason(s){
   if(S.vibes.includes(s.vibe))return 'sound';
   if(s.era&&S.eras.includes(s.era))return 'era';
   if(s.year?((s.year<S.yearMin&&!(S.yearMin<=YMIN&&s.year<YMIN))||s.year>S.yearMax):!S.keepUndated)return 'year';
+  if(s.faith&&S.faiths.includes(s.faith))return 'faith';
   if(S.hideUnverified&&s.check==='unverified')return 'unchecked';
   if(people(s).some(([r,n])=>S.people.some(p=>p.n===n&&(p.r==='any'||p.r===r))))return 'person';
   return null;
@@ -59,7 +60,7 @@ const lev1=(a,b)=>{if(Math.abs(a.length-b.length)>1)return false;let i=0;while(i
 const nameHit=(n,k)=>key(n).includes(k)||(k.length>=4&&n.split(/[ .-]+/).some(w=>lev1(key(w),k)));
 const memoStore={};
 const artReady=()=>{for(const k in ART)return 1;return 0};
-const memoKey=()=>visible().length+'|'+artReady()+'|'+JSON.stringify([S.langs,S.kinds,S.vibes,S.eras,S.yearMin,S.yearMax,S.songs,S.people,S.sacred,S.hideUnverified,S.keepUndated,S.oneoffTag]);
+const memoKey=()=>visible().length+'|'+artReady()+'|'+JSON.stringify([S.langs,S.kinds,S.vibes,S.eras,S.yearMin,S.yearMax,S.songs,S.people,S.faiths,S.sacred,S.hideUnverified,S.keepUndated,S.oneoffTag]);
 const memo=(k,fn)=>{const mk=memoKey(),m=memoStore[k];if(m&&m.k===mk)return m.v;const v=fn();memoStore[k]={k:mk,v};return v};
 const hash = s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
 const jitC = new Map();
@@ -75,7 +76,8 @@ function filtered(o,f=st.f){
     (!f.mood||s.mood===f.mood||s.mood2===f.mood)&&(!f.vibe||!f.vibe.length||f.vibe.includes(s.vibe))&&
     (!f.langs||!f.langs.length||f.langs.includes(s.lang))&&
     (!f.era||s.era===f.era)&&(!f.md||s.md.includes(f.md))&&(!f.singers||s.singers.includes(f.singers))&&(!f.heroes||s.heroes.includes(f.heroes))&&
-    (!f.vocal||s.vocal===f.vocal)&&(!f.tag||s.tags.includes(f.tag))&&(!f.deep||(s.familiar??3)<=3)});
+    (!f.vocal||s.vocal===f.vocal)&&(!f.tag||s.tags.includes(f.tag))&&(!f.deep||(s.familiar??3)<=3)&&
+    (!f.faith||!f.faith.length||f.faith.includes(s.faith))&&(!f.qf||!f.qf.length||f.qf.every(id=>QF[id]&&QF[id][1](s)))});
 }
 function score(s,o,f=st.f){
   const [lo,hi]=winOf(o,f), e=s.energy??3, eFit=e<lo?1-(lo-e)/3:e>hi?1-(e-hi)/3:1;

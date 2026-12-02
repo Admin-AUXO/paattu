@@ -1,0 +1,128 @@
+Tamil|Damakku Damakku|-|dance,happy|5|house-party,drinks-peak|4|4|group|Suriya|Nayanthara|year=2009;artist=Harris Jayaraj;film=Aadhavan;md=Harris Jayaraj;tags=fav
+Tamil|Kani Mozhiyae|-|romance,longing|3|gf-drive,rain|3|3|duet|Arya|Anushka Shetty|year=2013;artist=Harris Jayaraj;film=Irandaam Ulagam;md=Harris Jayaraj;tags=fav
+Tamil|Nenjai Poopol|Minnale|romance,longing|3|gf-missing,drive-solo|4|3|male|Madhavan|Reema Sen|year=2001;artist=Harish Raghavendra;film=Minnale;md=Harris Jayaraj;tags=fav
+Tamil|Ivan Yaaro|Minnale|romance,happy|3|gf-drive,morning|4|3|male|Madhavan|Reema Sen|year=2001;artist=P. Unnikrishnan;film=Minnale;md=Harris Jayaraj;tags=fav
+Tamil|Venmathiye|Minnale|romance,longing|3|gf-drive,gf-intimate|5|5|male|Madhavan|Reema Sen|year=2001;artist=Tippu;film=Minnale;md=Harris Jayaraj;tags=fav,artist-best
+English|Lovers on the Sun|-|happy,dance|4|drive-group,house-party|4|3|male|||year=2014;artist=David Guetta, Sam Martin;tags=fav,edm
+English|Shot Me Down|-|dance,happy|4|house-party,drive-group|4|3|female|||year=2014;artist=David Guetta, Skylar Grey;tags=fav,edm
+English|This Is What You Came For|This Is What You Came For|dance,happy|4|house-party,drive-group|4|4|female|||year=2016;artist=Calvin Harris, Rihanna;tags=fav,edm
+English|Rockabye|Rockabye (Clean Bandit song)|reflective,dance|4|drive-group,house-party|5|5|group|||year=2016;artist=Clean Bandit, Sean Paul, Anne-Marie;tags=fav,edm
+English|Hey Mama|Hey Mama (David Guetta song)|dance,happy|5|house-party,drinks-peak|4|4|female|||year=2015;artist=David Guetta, Nicki Minaj, Bebe Rexha, Afrojack;tags=fav,edm
+English|Don't Let Me Down|Don't Let Me Down (The Chainsmokers song)|longing,dance|4|drive-solo,drinks-late|4|4|duet|||year=2016;artist=The Chainsmokers, Daya;tags=fav,edm
+English|Solo|Solo (Clean Bandit song)|dance,happy|4|house-party,drive-group|4|4|female|||year=2018;artist=Clean Bandit, Demi Lovato;tags=fav,edm
+English|Rain Over Me|Rain Over Me|dance,happy|5|house-party,drinks-peak|4|3|duet|||year=2011;artist=Pitbull, Marc Anthony;tags=fav,edm,latin
+English|I'm an Albatraoz|I'm an Albatraoz|dance,happy|5|house-party,drinks-peak|5|4|male|||year=2014;artist=AronChupa;tags=fav,edm
+English|It Ain't Me|It Ain't Me|longing,reflective|3|drive-solo,drinks-late|4|4|duet|||year=2017;artist=Kygo, Selena Gomez;tags=fav,edm
+English|Side to Side|Side to Side (song)|dance,happy|4|house-party,gym|4|4|female|||year=2016;artist=Ariana Grande, Nicki Minaj;tags=fav
+English|Swalla|Swalla|dance,happy|5|house-party,drinks-peak|4|4|group|||year=2017;artist=Jason Derulo, Nicki Minaj, Ty Dolla Sign;tags=fav
+English|Thunder|Thunder (Imagine Dragons song)|mass,happy|4|gym,drive-group|5|5|male|||year=2017;artist=Imagine Dragons;tags=fav
+English|24K Magic|24K Magic (song)|dance,happy|5|house-party,drinks-peak|5|4|male|||year=2016;artist=Bruno Mars;tags=fav
+English|New Rules|New Rules|dance,reflective|4|house-party,drive-group|5|5|female|||year=2017;artist=Dua Lipa;tags=fav
+English|I Don't Care|I Don't Care (Ed Sheeran and Justin Bieber song)|happy,friends|4|house-party,drive-group|5|4|duet|||year=2019;artist=Ed Sheeran, Justin Bieber;tags=fav
+English|Mammoth|-|dance,mass|5|gym,house-party|3|3|none|||year=2012;artist=Dimitri Vegas & MOGUAI;tags=fav,edm
+Hindi|Twist|Love Aaj Kal (2009 film)|dance,happy|5|house-party,drinks-peak|4|4|male|Saif Ali Khan|Deepika Padukone|year=2009;artist=Neeraj Shridhar;film=Love Aaj Kal;md=Pritam;tags=fav
+Telugu|Rechipodham|F2: Fun and Frustration|dance,happy|5|house-party,drive-group|4|3|male|Venkatesh;Varun Tej|Tamannaah;Mehreen Pirzada|year=2019;artist=David Simon;film=F2: Fun and Frustration;md=Devi Sri Prasad;tags=fav
+Telugu|Uppenantha|Aarya 2|romance,happy|4|drive-solo,gf-drive|4|4|male|Allu Arjun|Kajal Aggarwal|year=2009;artist=KK;film=Aarya 2;md=Devi Sri Prasad;tags=fav
+Telugu|Violin Song|-|romance,happy|3|gf-drive,morning|3|3|female|Ravi Teja|Kamna Jethmalani|year=2013;artist=Anitha;film=Iddarammayilatho;md=Devi Sri Prasad;tags=fav
+Telugu|Ek Baar|Vinaya Vidheya Rama|dance,mass|5|house-party,drinks-peak|4|3|male|Ram Charan|Kiara Advani|year=2019;artist=Devi Sri Prasad;film=Vinaya Vidheya Rama;md=Devi Sri Prasad;tags=fav
+Telugu|I Wanna Fly|Krishnarjuna Yudham|happy,dance|4|drive-group,house-party|4|3|male|Nani|Anupama Parameswaran|year=2018;artist=L. V. Revanth;film=Krishnarjuna Yudham;md=Hiphop Tamizha;tags=fav
+Telugu|Entho Fun|F2: Fun and Frustration|happy,dance|4|house-party,drive-group|4|3|male|Venkatesh;Varun Tej|Tamannaah;Mehreen Pirzada|year=2019;artist=Devi Sri Prasad;film=F2: Fun and Frustration;md=Devi Sri Prasad;tags=fav
+Urdu/Punjabi|Bairan|-|heartbreak,longing|3|drive-solo,drinks-late|4|3|male|||year=2021;artist=Banjaare;tags=fav,indie
+Urdu/Punjabi|Laavan|-|romance,devotion|2|gf-intimate,meditation|3|2|female|||year=2020;artist=Jasmine Sandlas;tags=fav
+English|Nothin' on You|Nothin' on You|romance,happy|3|gf-drive,drive-solo|5|5|duet|||year=2010;artist=B.o.B, Bruno Mars;tags=fav,rap
+English|Sucker for Pain|Sucker for Pain|mass,reflective|4|gym,drive-group|3|3|group|||year=2016;artist=Lil Wayne, Wiz Khalifa, Imagine Dragons, Logic, Ty Dolla Sign, X Ambassadors;tags=fav,rap
+English|Just a Lil Bit|Just a Lil Bit|dance,mass|4|house-party,drinks-peak|4|4|male|||year=2005;artist=50 Cent;tags=fav,rap
+English|Remember the Name|Remember the Name (Fort Minor song)|mass,reflective|4|gym,drive-solo|4|4|male|||year=2005;artist=Fort Minor;tags=fav,rap
+English|Rocketeer|Rocketeer (song)|dance,happy|4|house-party,drive-group|4|3|group|||year=2011;artist=Far East Movement, Ryan Tedder;tags=fav
+English|I Mean It|-|mass,dance|4|drinks-peak,drive-group|4|3|male|||year=2015;artist=G-Eazy, Remo;tags=fav,rap
+English|Eenie Meenie|Eenie Meenie|dance,happy|4|house-party,drive-group|4|4|duet|||year=2010;artist=Sean Kingston, Justin Bieber;tags=fav
+English|Mind of a Stoner|-|calm,reflective|3|drive-solo,drinks-late|3|2|male|||year=2012;artist=mgk;tags=fav,stoner,rap
+Tamil|Aathma Raama|-|reflective,devotion|3|drive-solo,meditation|3|2|male|||year=2014;artist=Brodha V;genre=gaana;tags=fav,stoner,rap
+English|Let 'Em Talk|-|mass,reflective|4|drive-solo,gym|3|2|male|||year=2015;artist=Brodha V;tags=fav,stoner,rap,indie
+English|We Dem Boyz|We Dem Boyz|mass,friends|4|drive-group,drinks-peak|4|3|male|||year=2014;artist=Wiz Khalifa;tags=fav,stoner,rap
+English|Hymn for the Weekend|Hymn for the Weekend|happy,dance|4|drive-group,house-party|5|5|duet|||year=2016;artist=Coldplay, Beyonce;tags=fav,stoner
+English|Adventure of a Lifetime|Adventure of a Lifetime|happy,dance|4|drive-group,morning|5|5|male|||year=2015;artist=Coldplay;tags=fav,stoner
+English|Up&Up|Up&Up|happy,reflective|3|drive-solo,morning|4|4|male|||year=2016;artist=Coldplay;tags=fav,stoner
+Hindi|Manali Trance|The Shaukeens|dance,happy|5|house-party,drinks-peak|4|4|male|Akshay Kumar|Lisa Haydon|year=2014;artist=Yo Yo Honey Singh, Neha Kakkar;film=The Shaukeens;md=Yo Yo Honey Singh;tags=fav,stoner
+English|Strange Clouds|Strange Clouds|mass,happy|4|drive-group,drinks-peak|4|3|male|||year=2012;artist=B.o.B, Lil Wayne;tags=fav,stoner,rap
+English|Hall of Fame|Hall of Fame (song)|mass,reflective|4|gym,drive-solo|5|4|duet|||year=2012;artist=The Script, will.i.am;tags=fav
+English|Billionaire|Billionaire (Travie McCoy song)|happy,reflective|3|drive-group,drinks-early|5|5|duet|||year=2010;artist=Travie McCoy, Bruno Mars;tags=fav
+English|The Child in Us|-|calm,reflective|2|meditation,sleep|2|2|female|||year=1990;artist=Enigma;tags=fav,stoner,trippy
+English|If You Could See Me Now|If You Could See Me Now (The Script song)|longing,reflective|3|drive-solo,drinks-late|4|3|male|||year=2012;artist=The Script;tags=fav
+Hindi|The Humma Song|OK Jaanu|dance,romance|4|house-party,gf-drive|4|5|duet|Aditya Roy Kapur|Shraddha Kapoor|year=2017;artist=Jubin Nautiyal, Shashaa Tirupati;film=OK Jaanu;md=A. R. Rahman;tags=fav
+Hindi|Urvashi|-|dance,happy|5|house-party,drinks-peak|5|4|male|||year=2012;artist=Yo Yo Honey Singh;tags=fav
+Hindi|Most Wanted Munda|Ki & Ka|dance,happy|5|house-party,drinks-peak|4|3|male|Arjun Kapoor|Kareena Kapoor|year=2016;artist=Meet Bros, Palak Muchhal;film=Ki & Ka;md=Meet Bros;tags=fav
+Hindi|Sheila Ki Jawani|Tees Maar Khan|dance,mass|5|house-party,drinks-peak|5|5|female||Katrina Kaif|year=2010;artist=Sunidhi Chauhan, Vishal Dadlani;film=Tees Maar Khan;md=Vishal-Shekhar;tags=fav
+Hindi|Baby Doll|Ragini MMS 2|dance,mass|5|house-party,drinks-peak|5|5|female||Sunny Leone|year=2014;artist=Kanika Kapoor;film=Ragini MMS 2;md=Meet Bros;tags=fav
+Hindi|Tum Hi Ho Bandhu|Cocktail (2012 film)|dance,happy|4|house-party,drive-group|5|5|group|Saif Ali Khan|Deepika Padukone;Diana Penty|year=2012;artist=Neeraj Shridhar, Kavita Seth;film=Cocktail;md=Pritam;tags=fav
+Hindi|Daru Desi|Cocktail (2012 film)|dance,mass|5|house-party,drinks-peak|5|4|male|Saif Ali Khan|Deepika Padukone|year=2012;artist=Benny Dayal;film=Cocktail;md=Pritam;tags=fav,drinking
+Tamil|Hi Sonna Pothum|Comali|happy,dance|4|house-party,drive-group|4|3|male|Jayam Ravi|Kajal Aggarwal|year=2019;artist=Hiphop Tamizha;film=Comali;md=Hiphop Tamizha;tags=fav
+Tamil|Yaaradiyo|-|romance,longing|3|gf-drive,drive-solo|3|3|male|Yogi Babu||year=2019;artist=Sid Sriram;film=Gorilla;md=Sam C. S.;tags=fav
+Tamil|Malai Mangum Neram|-|romance,calm|2|rain,gf-intimate|3|2|male|||year=2017;artist=Rowthiram;film=Rowthiram;md=Rowthiram;tags=fav
+Tamil|Un Kadhal Irundhal Podhum|-|romance,longing|3|gf-drive,drive-solo|3|3|male|Jiiva|Kajal Aggarwal|year=2016;artist=Armaan Malik;film=Kavalai Vendam;md=Leon James;tags=fav
+Tamil|Vilambara Idaiveli|Imaikkaa Nodigal|happy,romance|3|drive-group,morning|4|3|male|Atharvaa|Raashii Khanna|year=2018;artist=Hiphop Tamizha;film=Imaikkaa Nodigal;md=Hiphop Tamizha;tags=fav
+Tamil|Saayaali|-|romance,happy|3|gf-drive,morning|3|3|male|Jayam Ravi|Raashii Khanna|year=2018;artist=Sathya Prakash;film=Adanga Maru;md=Sam C. S.;tags=fav
+Tamil|Gun-in Kadhal|Kolamaavu Kokila|romance,happy|3|gf-drive,drive-solo|4|3|male|Yogi Babu|Nayanthara|year=2018;artist=Vijay Yesudas;film=Kolamaavu Kokila;md=Anirudh Ravichander;tags=fav
+Tamil|Dandanakka|-|dance,happy|5|house-party,drive-group|4|3|male|Jayam Ravi|Hansika Motwani|year=2015;artist=Anirudh Ravichander;film=Romeo Juliet;md=D. Imman;tags=fav
+Tamil|Ro Ro Roshini|-|romance,happy|3|gf-drive,morning|3|2|male|||year=2019;artist=Nivas K Prasanna;film=Chennai 2 Singapore;md=Ghibran;tags=fav
+Tamil|Vizhigalil Vizhigalil|-|romance,longing|3|gf-drive,drive-solo|3|2|male|||year=2017;artist=Harish Raghavendra;film=Thiruvilaiyaadal Aarambam;md=D. Imman;tags=fav
+Hindi|Psycho Saiyaan|Saaho|dance,mass|5|house-party,gym|4|3|female|Prabhas|Shraddha Kapoor|year=2019;artist=Dhvani Bhanushali, Sachet Tandon;film=Saaho;md=Tanishk Bagchi;tags=fav
+Tamil|Un Vizhigalil|Maan Karate|romance,longing|3|gf-drive,drive-solo|4|3|male|Sivakarthikeyan|Hansika Motwani|year=2014;artist=Anirudh Ravichander;film=Maan Karate;md=Anirudh Ravichander;tags=fav
+Tamil|Shoot the Kuruvi|Jil Jung Juk|dance,happy|4|house-party,drinks-peak|4|3|male|Siddharth||year=2016;artist=Anirudh Ravichander;film=Jil Jung Juk;md=Vishal Chandrasekhar;tags=fav
+Tamil|Come On Girls|3 (2012 Indian film)|dance,happy|4|house-party,drinks-early|4|4|female|Dhanush|Shruti Haasan|year=2012;artist=Anirudh Ravichander, Shruti Haasan;film=3;md=Anirudh Ravichander;tags=fav
+Tamil|Maya Visai|Irudhi Suttru|romance,calm|2|gf-intimate,drive-solo|3|3|female|Madhavan|Ritika Singh|year=2016;artist=Santhosh Narayanan;film=Irudhi Suttru;md=Santhosh Narayanan;tags=fav
+Tamil|Endi Ippadi|-|romance,happy|3|gf-drive,drive-solo|3|3|male|Siddharth|Shraddha Srinath|year=2015;artist=Santhosh Narayanan;film=Enakkul Oruvan;md=Santhosh Narayanan;tags=fav
+Tamil|Porkkalam|Aadukalam|mass,dance|4|gym,drinks-peak|4|3|male|Dhanush|Taapsee Pannu|year=2011;artist=Yogi B;film=Aadukalam;md=G. V. Prakash Kumar;tags=fav,rap
+Tamil|Naduvan|-|mass,reflective|4|drive-solo,gym|3|2|male|||year=2019;artist=Dr Burn;tags=fav,rap
+Tamil|Rathiri|Pizza (2012 film)|reflective,mass|3|drive-solo,drinks-late|3|3|male|Vijay Sethupathi|Remya Nambeesan|year=2012;artist=Santhosh Narayanan;film=Pizza;md=Santhosh Narayanan;tags=fav,rap
+Tamil|Jalsa|Chennai 600028|dance,happy|5|drinks-peak,house-party|5|4|group|Jai;Shiva||year=2007;artist=Yuvan Shankar Raja;film=Chennai 600028;md=Yuvan Shankar Raja;tags=fav,rap,drinking
+Hindi|Superman|-|mass,dance|4|gym,drive-group|4|3|male|||year=2014;artist=Yo Yo Honey Singh;tags=fav,rap
+Tamil|Indha Ponnungalae|-|dance,friends|4|drinks-peak,house-party|4|3|male|Sivakarthikeyan|Sri Divya|year=2013;artist=D. Imman;film=Varuthapadatha Vaalibar Sangam;md=D. Imman;tags=fav,rap
+Tamil|Naan Kudikka Poren|-|mass,dance|4|drinks-peak,house-party|4|2|male|||year=2019;artist=Ratty Adhiththan;tags=fav,rap,drinking
+Tamil|Nahna Na Nah|Biriyani (film)|dance,mass|5|house-party,drinks-peak|4|3|male|Karthi|Hansika Motwani|year=2013;artist=Yuvan Shankar Raja;film=Biriyani;md=Yuvan Shankar Raja;tags=fav,rap
+Hindi|Alcoholic|The Shaukeens|dance,mass|5|house-party,drinks-peak|4|4|male|Akshay Kumar|Lisa Haydon|year=2014;artist=Yo Yo Honey Singh;film=The Shaukeens;md=Yo Yo Honey Singh;tags=fav,rap,drinking
+Tamil|Pachai Nirame|Alaipayuthey|romance,happy|3|gf-drive,morning|4|5|male|Madhavan|Shalini|year=2000;artist=Hariharan;film=Alaipayuthey;md=A. R. Rahman;tags=fav
+Tamil|Kannukkul Kannai|Vinnaithaandi Varuvaayaa|romance,longing|3|gf-intimate,drive-solo|4|4|male|Silambarasan|Trisha Krishnan|year=2010;artist=A. R. Rahman;film=Vinnaithaandi Varuvaayaa;md=A. R. Rahman;tags=fav
+Tamil|Magudi Magudi|Kadal (film)|devotion,reflective|2|temple,meditation|2|2|male|||year=2013;artist=A. R. Rahman;film=Kadal;md=A. R. Rahman;tags=fav
+Tamil|Andha Arabi Kadaloram|Bombay (film)|romance,calm|3|beach,gf-drive|4|4|male|Arvind Swamy|Manisha Koirala|year=1995;artist=A. R. Rahman;film=Bombay;md=A. R. Rahman;tags=fav
+Tamil|Hayati|Chekka Chivantha Vaanam|romance,calm|3|gf-intimate,drive-solo|3|3|male|Arvind Swamy|Jyothika|year=2018;artist=A. R. Rahman;film=Chekka Chivantha Vaanam;md=A. R. Rahman;tags=fav
+Tamil|Aye Sinamika|O Kadhal Kanmani|romance,happy|3|gf-drive,morning|4|4|male|Dulquer Salmaan|Nithya Menen|year=2015;artist=A. R. Rahman, Haricharan;film=O Kadhal Kanmani;md=A. R. Rahman;tags=fav
+Tamil|Newyork Nagaram|Sillunu Oru Kaadhal|calm,reflective|2|drive-solo,morning|3|4|male|Suriya|Jyothika|year=2006;artist=A. R. Rahman;film=Sillunu Oru Kaadhal;md=A. R. Rahman;tags=fav
+Tamil|Taxi Taxi|-|dance,happy|4|drive-group,house-party|4|3|male|||year=2009;artist=A. R. Rahman;film=Sakkarakatti;md=A. R. Rahman;tags=fav
+Tamil|Poongatre Poongatre|Paiya|romance,happy|3|bike,gf-drive|4|4|male|Karthi|Tamannaah|year=2010;artist=Benny Dayal;film=Paiya;md=Yuvan Shankar Raja;tags=fav
+Tamil|Suthudhe Suthudhe|Paiya|romance,happy|4|bike,gf-drive|5|5|male|Karthi|Tamannaah|year=2010;artist=Karthik;film=Paiya;md=Yuvan Shankar Raja;tags=fav
+Tamil|Pachchai Vanna|-|romance,happy|3|gf-drive,morning|3|3|male|||year=2014;artist=Yuvan Shankar Raja;film=Vai Raja Vai;md=Yuvan Shankar Raja;tags=fav
+Tamil|Thaakkuthe Kan Thaakkuthe|-|romance,longing|3|gf-drive,drive-solo|3|3|male|Atharvaa|Amala Paul|year=2010;artist=Yuvan Shankar Raja;film=Baana Kaathadi;md=Yuvan Shankar Raja;tags=fav
+Tamil|Va Va Nilava|-|romance,longing|3|gf-drive,drive-solo|3|3|male|||year=2010;artist=Haricharan;film=Naan Mahaan Alla;md=Yuvan Shankar Raja;tags=fav
+Tamil|Mellasirithal|-|romance,happy|3|gf-drive,morning|4|4|male|||year=2008;artist=Yuvan Shankar Raja;film=Aadhalal Kadhal Seiveer;md=Yuvan Shankar Raja;tags=fav
+Tamil|Un Paarvai|Chennai 600028|romance,longing|3|gf-drive,drive-solo|4|3|male|Jai|Vijayalakshmi|year=2007;artist=Yuvan Shankar Raja;film=Chennai 600028;md=Yuvan Shankar Raja;tags=fav
+Tamil|Kaadhal Endral|-|longing,reflective|3|drive-solo,drinks-late|3|3|male|||year=2010;artist=Yuvan Shankar Raja;film=Goa;md=Yuvan Shankar Raja;tags=fav
+Tamil|Edhirthu Nill|Biriyani (film)|mass,dance|4|gym,drive-group|3|3|male|Karthi|Hansika Motwani|year=2013;artist=Yuvan Shankar Raja;film=Biriyani;md=Yuvan Shankar Raja;tags=fav
+Tamil|Thavani Pootta|-|romance,happy|3|gf-drive,morning|4|3|male|Vishal|Meera Jasmine|year=2005;artist=Vijay Yesudas;film=Sandakozhi;md=Yuvan Shankar Raja;tags=fav
+Tamil|Arabu Naadu|-|romance,calm|3|gf-drive,drive-solo|3|3|male|||year=2007;artist=Haricharan;film=Thottal Poo Malarum;md=Yuvan Shankar Raja;tags=fav
+Tamil|Pottu Thakku|-|dance,mass|5|house-party,drinks-peak|4|4|male|Silambarasan||year=2004;artist=Srikanth Deva;film=Kuthu;md=Srikanth Deva;tags=fav
+Tamil|Mutta Kalakki|-|dance,happy|5|house-party,drinks-peak|4|3|male|||year=2002;artist=G. V. Prakash Kumar;film=Youth;md=Mani Sharma;tags=fav
+Tamil|Meyyana Inbam|-|dance,mass|4|drinks-peak,house-party|3|3|male|||year=2010;artist=Sukhwinder Singh;film=Easan;md=James Vasanthan;tags=fav
+English|Black Beatles|Black Beatles|mass,dance|4|drinks-peak,drive-group|5|5|group|||year=2016;artist=Rae Sremmurd, Gucci Mane;tags=fav,rap,viral
+English|Sugar|Sugar (Maroon 5 song)|happy,romance|4|house-party,drive-group|5|5|male|||year=2015;artist=Maroon 5;tags=fav
+English|Moves like Jagger|Moves like Jagger|dance,happy|5|house-party,drinks-peak|5|5|duet|||year=2011;artist=Maroon 5, Christina Aguilera;tags=fav
+English|Sucker|Sucker (song)|dance,happy|4|house-party,drive-group|5|5|group|||year=2019;artist=Jonas Brothers;tags=fav
+English|Slave to the Rhythm|Slave to the Rhythm (Michael Jackson song)|dance,mass|4|house-party,gym|3|3|male|||year=2014;artist=Michael Jackson;tags=fav
+English|Low|Low (Flo Rida song)|dance,mass|5|house-party,drinks-peak|5|5|duet|||year=2007;artist=Flo Rida, T-Pain;tags=fav,rap
+English|They Don't Care About Us|They Don't Care About Us|mass,reflective|4|drive-solo,gym|4|4|male|||year=1995;artist=Michael Jackson;tags=fav
+English|Everybody (Backstreet's Back)|Everybody (Backstreet's Back)|dance,nostalgia|4|house-party,drinks-peak|5|5|group|||year=1997;artist=Backstreet Boys;tags=fav
+English|The Way You Make Me Feel|The Way You Make Me Feel|dance,happy|4|house-party,morning|5|5|male|||year=1987;artist=Michael Jackson;tags=fav
+World|Dai Dai|Dai Dai|dance,happy|5|house-party,beach|4|3|female|||year=2014;artist=Shakira;tags=fav,latin
+English|Human Nature|Human Nature (Michael Jackson song)|calm,nostalgia|2|drive-solo,drinks-late|4|4|male|||year=1983;artist=Michael Jackson;tags=fav
+Tamil|Vaa Vaa Penne|-|romance,longing|3|gf-drive,drive-solo|3|3|male|||year=2019;artist=Sid Sriram;film=Uriyadi 2;md=Govind Vasantha;tags=fav
+Tamil|Anthimaalai Neram|Monster (2019 film)|romance,happy|3|gf-drive,morning|3|3|male|S. J. Suryah|Priya Bhavani Shankar|year=2019;artist=Sid Sriram;film=Monster;md=Justin Prabhakaran;tags=fav
+Tamil|Yennai Maatrum Kadhale|Naanum Rowdy Dhaan|romance,longing|3|gf-drive,gf-missing|4|4|male|Vijay Sethupathi|Nayanthara|year=2015;artist=Sid Sriram;film=Naanum Rowdy Dhaan;md=Anirudh Ravichander;tags=fav
+Tamil|Inayae|Thadam (film)|romance,longing|3|gf-drive,gf-intimate|4|4|male|Arun Vijay|Smruthi Venkat|year=2019;artist=Sid Sriram;film=Thadam;md=Arun Raj;tags=fav
+Tamil|Sachin Sachin|Sachin: A Billion Dreams|happy,mass|4|gym,drive-group|4|3|group|||year=2017;artist=Sid Sriram;film=Sachin: A Billion Dreams;md=A. R. Rahman;tags=fav
+Tamil|Nee Kavithaigala|Maragatha Naanayam|romance,longing|3|gf-drive,drive-solo|3|3|male|Aadhi Pinisetty|Nikki Galrani|year=2017;artist=Pradeep Kumar;film=Maragatha Naanayam;md=Dibu Ninan Thomas;tags=fav
+English|Oh Super Nova|-|dance,happy|4|house-party,drive-group|3|2|male|||year=2019;artist=Krish;tags=fav,indie
+Tamil|Kaaka Kadha|-|reflective,calm|2|drive-solo,focus|2|2|male|||year=2020;artist=Vaisagh;tags=fav,indie
+Tamil|Rise of Dragon|Dragon (2025 film)|mass,dance|4|gym,drive-group|3|3|male|Pradeep Ranganathan|Anupama Parameswaran;Kayadu Lohar|year=2025;artist=Leon James;film=Dragon;md=Leon James;tags=fav
+Tamil|Rakkamma Kaiya Thattu|Thalapathi|dance,mass|5|house-party,drive-group|5|5|male|Rajinikanth|Shobana|year=1991;artist=S. P. Balasubrahmanyam, Swarnalatha;film=Thalapathi;md=Ilaiyaraaja;tags=fav,cult
+Tamil|En Iniya Pon Nilave|-|romance,longing|2|gf-intimate,drive-solo|4|4|male|||year=1980;artist=Ilaiyaraaja;film=Moodu Pani;md=Ilaiyaraaja;tags=fav,artist-best
+World|Namah Shivaya|-|devotion,calm|2|meditation,temple|3|2|male|||year=1999;artist=Krishna Das;tags=fav

@@ -38,15 +38,24 @@ function suggest(){
   return {id,why:`${day} ${part.toLowerCase()}`};
 }
 
-const FLABEL = {mood:'Mood',vibe:'Sound',langs:'Language',energy:'Energy',era:'Era',md:'Music director',singers:'Singer',heroes:'Hero',vocal:'Voice',tag:'Collection',deep:'Deep cuts'};
+const FLABEL = {mood:'Mood',vibe:'Sound',langs:'Language',energy:'Energy',era:'Era',md:'Music director',singers:'Singer',heroes:'Hero',vocal:'Voice',tag:'Collection',deep:'Deep cuts',faith:'Faith',qf:'Quick filter'};
 const VOCAL = {male:'Male',female:'Female',duet:'Duet',group:'Group',none:'No vocals'};
-function fval(k,v){return k==='mood'?MOODS[v][0]:k==='vibe'?VIBES[v]:k==='tag'?TAGS[v]:k==='vocal'?VOCAL[v]:k==='deep'?'Deep cuts':k==='energy'?(v==='calmer'?'Calmer':'Livelier'):v}
+function fval(k,v){return k==='mood'?MOODS[v][0]:k==='vibe'?VIBES[v]:k==='tag'?TAGS[v]:k==='vocal'?VOCAL[v]:k==='deep'?'Deep cuts':k==='faith'?flab(v):k==='qf'?QF[v][0]:k==='energy'?(v==='calmer'?'Calmer':'Livelier'):v}
 function activeList(){const out=[];for(const [k,v] of Object.entries(st.f)){if(!v||(Array.isArray(v)&&!v.length))continue;for(const x of [].concat(v))out.push([k,x])}return out}
 function countsFor(o,k,f){const save=st.f[k];st.f[k]=null;const n=filtered(o);st.f[k]=save;return new Map(count(n,f))}
 function chips(o,k,all,f,lab,multi){
   const c=countsFor(o,k,f),cur=st.f[k];
   return all.map(v=>{const n=c.get(v)||0,on=multi?(cur||[]).includes(v):cur===v;
     return `<button class="chip press" aria-pressed="${on}" ${!n&&!on?'disabled':''} data-fk="${k}" data-fv="${esc(v)}"${multi?' data-multi="1"':''}${k==='mood'?` style="--h:${MOODS[v][1]}"`:''}>${on?ic('i-check','i ck'):k==='mood'?'<span class="dot"></span>':''}${lab(v)}<span class="n">${n}</span></button>`}).join('');
+}
+const qfFor=o=>(QFSET[o.id]||[]).filter(id=>id!=='soft'||(o.e[0]<=2&&o.e[1]>2));
+function qfCount(o,id){const save=st.f.qf,cur=save||[];st.f.qf=cur.includes(id)?cur:[...cur,id];const n=filtered(o).length;st.f.qf=save;return n}
+const faithsIn=o=>{const b=base(o);return Object.keys(FAITHS).filter(k=>b.some(s=>s.faith===k))};
+function quickRow(o){
+  const fk=o.id==='temple'?faithsIn(o):[],ids=qfFor(o),cur=st.f.qf||[];
+  const fc=fk.length>1?chips(o,'faith',fk,s=>s.faith,flab,true):'';
+  const qc=ids.map(id=>{const on=cur.includes(id),n=qfCount(o,id);return `<button class="chip press" aria-pressed="${on}" ${!n&&!on?'disabled':''} data-fk="qf" data-fv="${id}" data-multi="1">${on?ic('i-check','i ck'):''}${QF[id][0]}<span class="n">${n}</span></button>`}).join('');
+  return fc||qc?`<div class="chips qrow" role="group" aria-label="Quick filters">${fc}${qc}</div>`:'';
 }
 function blocking(o){let best=null;for(const [k,v] of activeList()){const save=st.f[k];st.f[k]=Array.isArray(save)?save.filter(x=>x!==v):null;const n=filtered(o).length;st.f[k]=save;if(!best||n>best[2])best=[k,v,n]}return best}
 function wave(o,fl){
@@ -75,8 +84,9 @@ function occView(){
 }
 function dockView(){
   const o=OCC.find(x=>x.id===st.occ);
-  const n=activeList().filter(([k])=>k!=='mood'&&k!=='energy').length;
+  const n=activeList().filter(([k])=>k!=='mood'&&k!=='energy'&&k!=='qf'&&!(o.id==='temple'&&k==='faith')).length;
   return `<div><div class="chips" role="group" aria-label="Mood">${chips(o,'mood',Object.keys(MOODS).filter(m=>base(o).some(s=>s.mood===m||s.mood2===m)),s=>[s.mood,s.mood2],v=>MOODS[v][0],false)}</div>
+  ${quickRow(o)}
   <div class="line"><button class="fbtn press" data-tune>${ic('i-filter')}Filters${n?`<span class="c">${n}</span>`:''}</button><div class="seg" role="group" aria-label="Energy">${[['calmer','Calmer'],['','As set'],['livelier','Livelier']].map(([k,v])=>`<button class="press" aria-pressed="${(st.f.energy||'')===k}" data-energy="${k}">${v}</button>`).join('')}</div></div></div>`;
 }
 function tuneSheet(){
@@ -90,6 +100,7 @@ function tuneSheet(){
   ${sec('Sound','vibe',Object.keys(VIBES).filter(v=>!S.vibes.includes(v)&&b0.some(s=>s.vibe===v)),s=>s.vibe,v=>VIBES[v],true,true)}
   ${sec('Language','langs',LANGS.filter(l=>!S.langs.includes(l)&&b0.some(s=>s.lang===l)),s=>s.lang,v=>v,true,true)}
   ${sec('Collection','tag',Object.keys(TAGS).filter(v=>b0.some(s=>s.tags.includes(v))),s=>s.tags,v=>TAGS[v],false,false)}
+  ${faithsIn(o).length>1?sec('Faith','faith',faithsIn(o),s=>s.faith,flab,true,o.id==='temple'):''}
   ${sec('Voice','vocal',Object.keys(VOCAL).filter(v=>b0.some(s=>s.vocal===v)),s=>s.vocal,v=>VOCAL[v],false)}
   ${sec('Era','era',top('era',s=>s.era,20),s=>s.era,v=>esc(v),false)}
   ${sec('Music director','md',top('md',s=>s.md),s=>s.md,v=>esc(v),false)}

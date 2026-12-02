@@ -20,7 +20,7 @@ const sec = new URL('../.secrets.env', here);
 if (!env.PUBLIC_SUPABASE_URL && fs.existsSync(sec))
   for (const l of fs.readFileSync(sec, 'utf8').split('\n')) { const i = l.indexOf('='); if (i > 0 && l.startsWith('PUBLIC_')) env[l.slice(0, i)] = l.slice(i + 1).trim(); }
 
-const F = ['id', 'title', 'lang', 'kind', 'film', 'year', 'era', 'singers', 'md', 'lyricists', 'heroes', 'heroines', 'director', 'mood', 'mood2', 'vibe', 'energy', 'scenes', 'sing', 'familiar', 'vocal', 'tags', 'check'];
+const F = ['id', 'title', 'lang', 'kind', 'film', 'year', 'era', 'singers', 'md', 'lyricists', 'heroes', 'heroines', 'director', 'mood', 'mood2', 'vibe', 'energy', 'scenes', 'sing', 'familiar', 'vocal', 'tags', 'faith', 'check'];
 const ARR = new Set(['singers', 'md', 'lyricists', 'heroes', 'heroines', 'scenes', 'tags']);
 const core = { f: F, r: songs.map(s => F.map(k => ARR.has(k) ? (s[k] || []) : (s[k] ?? null))) };
 const details = Object.fromEntries(songs.map(s => [s.id, Object.fromEntries(Object.entries({ src: (s.src || [])[0], why: s.why, note: s.note, langNote: s.langNote, more: s.more }).filter(([, v]) => v))]));

@@ -245,6 +245,21 @@ for (const r of out) {
   shapeLog.scenesDropped += r.scenes.length - kept.filter(x => r.scenes.includes(x)).length;
   r.scenes = kept;
 }
+const FAITH = [
+  ['sikh', /guru nanak|waheguru|gurbani|shabad|gurudwara|mool mantar|ik onkar|ek onkar|\blaavan\b|\bsikh/i],
+  ['buddhist', /\bbuddh|dhamma|\bbodhi/i],
+  ['jain', /\bjain|navkar|namokar/i],
+  ['christian', /jesus|yeshu|\bchrist\b|\bhymn|worship|hallelujah|halleluyah|gospel|\bchurch/i],
+  ['muslim', /allah|prophet|nasheed|\bnaat\b|qawwali|tala'?a al-?badru|\bmaula|\bmawla|khwaja|tajdar|nizamuddin|ya rasul|salawat|\bsallim|\bsufi\b|\bnabi\b/i],
+  ['hindu', /murugan|ayyappa|\bshiva|\bsiva\b|sivoham|krishna|\brama\b|raama|ganesh|ganapati|vinayag|\bdevi\b|amman|lakshmi|durga|vishnu|venkatesw|perumal|hanuman|sai baba|mookambika|\bsurya\b|stotr|mantra|bhajan|suprabhatam|chalisa|kavasam|aarti|sahasranama|sabarimal|saranam|\bnamah|guruvayur|govinda|narayana|\bom\b|\bram\b|\bsiya\b|janani|\bhari|pooja|\bpuja\b|nadanam|thalli maata/i]
+];
+const faithOf = r => {
+  if (r.kind !== 'devotional' && r.mood !== 'devotional' && r.mood2 !== 'devotional') return null;
+  const hit = t => { const m = FAITH.find(([, re]) => re.test(t)); return m ? m[0] : null; };
+  return hit(String(r.deity || '')) || hit([r.title, r.genre, r.note].filter(Boolean).join(' '));
+};
+for (const r of out) r.faith = faithOf(r);
+for (const r of out) if (r.faith && !r.scenes.includes('temple') && !r.avoid.includes('temple')) r.scenes = [...r.scenes.slice(0, 2), 'temple'];
 const CAP = { singers: 4, md: 2, lyricists: 3 };
 const JUNK = /^(except|all tracks|various|n\/a)|\bexcept\b|\ball tracks\b|, \d+ songs?|^\W|^\d+$/i;
 const NAMEFIX = { 'M. M. Keeravani.': 'M. M. Keeravani', 'Hema chandra': 'Hemachandra', 'SIMHA': 'Simha', 'DIVINE': 'Divine', 'the Wailers': 'The Wailers', 'Shankar Ehsaan Loy': 'Shankar-Ehsaan-Loy', 'Roop Kumar Rathod': 'Roopkumar Rathod', 'Vijaynarain': 'Vijay Narain', 'Sam C S': 'Sam C. S.', 'OfRo': 'ofRO' };

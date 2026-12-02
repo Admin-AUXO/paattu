@@ -59,3 +59,5 @@ h2{font-size:21px;font-weight:780;}
 .seg button[aria-pressed="true"]{color:var(--ink);background:var(--s3);box-shadow:var(--lift)}
 
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+body:has(#dock .qrow){--dock-h:148px}
+.qrow{padding-block:5px;margin-block:-4px}

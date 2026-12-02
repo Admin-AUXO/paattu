@@ -22,7 +22,7 @@ const score = s => {
   return v;
 };
 const rm = [], why = {};
-const prot = s => has(s, 'Ilaiyaraaja') || s.singers.includes('K. J. Yesudas') || (['calm', 'unique'].includes(B(s)) && ['A. R. Rahman', 'Yuvan Shankar Raja', 'Anirudh Ravichander'].some(n => has(s, n)));
+const prot = s => s.tags.includes('fav') || has(s, 'Ilaiyaraaja') || s.singers.includes('K. J. Yesudas') || (['calm', 'unique'].includes(B(s)) && ['A. R. Rahman', 'Yuvan Shankar Raja', 'Anirudh Ravichander'].some(n => has(s, n)));
 const drop = (s, r) => { if (prot(s)) return; rm.push({ id: s.id, title: s.title, why: 'rebalance: ' + r }); why[r] = (why[r] || 0) + 1; };
 const by = {};
 for (const s of a) (by[B(s)] ||= []).push(s);

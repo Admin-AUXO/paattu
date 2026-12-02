@@ -66,6 +66,29 @@ const OCC = [
   {who:['her'],id:'beach',n:'Beach',sc:['beach'],e:[2,4],arc:[2,3,3]},
   {who:['me','her'],id:'river',n:'Getaway',sc:['river'],e:[1,3],arc:[2,2,3,2]}
 ];
+const FAITHS = {hindu:['ॐ','Hindu'],muslim:['☪︎','Islam'],christian:['✝︎','Christian'],sikh:['☬','Sikh'],buddhist:['☸','Buddhist'],jain:['','Jain']};
+const flab = k=>(FAITHS[k][0]?FAITHS[k][0]+' ':'')+FAITHS[k][1];
+const QF = {
+  novoc:['No vocals',s=>s.vocal==='none'||s.kind==='instrumental'],
+  duet:['Duets',s=>s.vocal==='duet'],
+  soft:['Soft',s=>(s.energy??3)<=2],
+  known:['Everyone knows it',s=>(s.familiar??0)>=4],
+  sing:['Singalongs',s=>s.tags.includes('singalong')],
+  fresh:['New releases',s=>(s.year||0)>=2024],
+  rap:['Rap',s=>s.vibe==='rap'||s.tags.includes('rap')],
+  anthem:['Mass anthems',s=>s.vibe==='anthem'],
+  fast:['Fast',s=>s.energy===5],
+  classic:['Classics',s=>!!s.year&&s.year<2000],
+  deep:['Deep cuts',s=>s.tags.includes('deep')]
+};
+const QFSET = {
+  focus:['novoc'],sleep:['novoc'],temple:['novoc'],
+  'gf-drive':['duet','soft'],'gf-intimate':['duet','soft'],'gf-missing':['duet','soft'],beach:['duet','soft'],river:['duet','soft'],
+  highway:['known','sing','fresh'],bonfire:['known','sing','fresh'],party:['known','sing','fresh'],'drinks-early':['known','sing','fresh'],'drinks-peak':['known','sing','fresh'],'drinks-late':['known','sing','fresh'],
+  gym:['rap','anthem','fast'],bike:['rap','anthem','fast'],
+  'night-drive':['classic','fresh','deep'],train:['classic','fresh','deep'],rain:['classic','fresh','deep'],morning:['classic','fresh','deep'],
+  parents:['known','classic']
+};
 const SACRED = ['river','drinks-early','drinks-peak','drinks-late','party','bonfire','gf-intimate','gym','beach'];
 const PLAYERS = {
   spotify:{n:'Spotify',c:'sp',u:q=>'https://open.spotify.com/search/'+encodeURIComponent(q)},
@@ -76,4 +99,4 @@ const store = {get(k,d){try{const v=localStorage.getItem('paattu.'+k);return v?J
 const YEARS = SONGS.map(s=>s.year).filter(Boolean);
 const YMIN = Math.max(1950, Math.min(...YEARS)), YMAX = Math.max(...YEARS);
 const LOVE0 = ['K. J. Yesudas','Ilaiyaraaja','Yuvan Shankar Raja','A. R. Rahman','Anirudh Ravichander'];
-const DEFAULTS = {v:2,loves:LOVE0,langs:[],kinds:[],vibes:[],eras:[],people:[],songs:[],yearMin:YMIN,yearMax:YMAX,keepUndated:true,hideUnverified:false,sacred:true,player:'spotify',oneoffTag:true};
+const DEFAULTS = {v:2,loves:LOVE0,langs:[],kinds:[],vibes:[],eras:[],people:[],songs:[],yearMin:YMIN,yearMax:YMAX,keepUndated:true,hideUnverified:false,sacred:true,faiths:[],player:'spotify',oneoffTag:true};
