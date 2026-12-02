@@ -1,0 +1,70 @@
+Hindi|Bin Tere|I Hate Luv Storys|romance,longing|3|gf-drive,drive-solo|3|4|duet|Imran Khan|Sonam Kapoor|year=2010;film=I Hate Luv Storys;md=Vishal-Shekhar;artist=Shafqat Amanat Ali, Sunidhi Chauhan
+Hindi|Bahara|I Hate Luv Storys|romance,longing|3|gf-drive,drive-solo|3|3|female|Imran Khan|Sonam Kapoor|year=2010;film=I Hate Luv Storys;md=Vishal-Shekhar;artist=Shreya Ghoshal, Sona Mohapatra
+Hindi|Ye Tune Kya Kiya|Once Upon Ay Time in Mumbai Dobaara|romance,longing|3|gf-drive,drive-solo|2|3|male|||year=2013;film=Once Upon Ay Time in Mumbai Dobaara;md=Pritam;artist=Javed Bashir
+Hindi|Ajab Si|Om Shanti Om|romance,happy|3|gf-drive,drive-solo|3|3|male|||year=2007;film=Om Shanti Om;md=Vishal-Shekhar;artist=KK
+Hindi|Raanjhanaa|Raanjhanaa|romance,longing|4|gf-drive,drive-solo|3|4|male|Dhanush|Sonam Kapoor|year=2013;film=Raanjhanaa;md=A.R. Rahman;artist=Jaswinder Singh, Shiraz Uppal
+Hindi|Mauja Hi Mauja|Jab We Met|happy,dance|4|drive-group,drinks-early|5|4|male|Shahid Kapoor|Kareena Kapoor|year=2007;film=Jab We Met;md=Pritam;artist=Mika Singh
+Hindi|O Rangrez|Bhaag Milkha Bhaag|romance,longing|3|gf-drive,drive-solo|3|3|duet|Farhan Akhtar|Sonam Kapoor|year=2013;film=Bhaag Milkha Bhaag;md=Shankar-Ehsaan-Loy;artist=Shreya Ghoshal, Javed Bashir
+Hindi|Teri Ore|Singh Is Kinng|romance,longing|3|gf-drive,drive-solo|3|4|duet|Akshay Kumar|Katrina Kaif|year=2008;film=Singh Is Kinng;md=Pritam;artist=Rahat Fateh Ali Khan, Shreya Ghoshal
+Hindi|Maula Mere Maula|Anwar (2007 film)|devotion,longing|3|drive-solo,temple|4|4|male|||year=2007;film=Anwar;md=A.R. Rahman;artist=Roop Kumar Rathod, Sayeed Quadri
+Hindi|Ishq Sufiyana|The Dirty Picture|romance,longing|3|gf-drive,drive-solo|3|4|male||Vidya Balan|year=2011;film=The Dirty Picture;md=Vishal-Shekhar;artist=Kamal Khan
+Hindi|Sooraj Dooba Hain|Roy (2015 film)|romance,longing|3|drive-solo,gf-missing|4|4|male|Ranbir Kapoor||year=2015;film=Roy;md=Amaal Mallik;artist=Arijit Singh, Aditi Singh Sharma
+Hindi|Where's the Party Tonight|Kabhi Alvida Naa Kehna|dance,happy|4|house-party,drinks-peak|4|4|male|Shah Rukh Khan|Rani Mukerji|year=2006;film=Kabhi Alvida Naa Kehna;md=Shankar-Ehsaan-Loy;artist=Shaan, Vasundhara Das
+Hindi|Bole Chudiyan|Kabhi Khushi Kabhie Gham...|romance,happy|3|house-party,parents|5|5|male|Shah Rukh Khan|Kajol|year=2001;film=Kabhi Khushi Kabhie Gham...;md=Jatin-Lalit;artist=Amit Kumar, Sonu Nigam
+Hindi|Haan Tu Hain|Jannat (film)|romance,longing|3|gf-drive,drive-solo|3|3|male|Emraan Hashmi|Sonal Chauhan|year=2008;film=Jannat;md=Pritam;artist=KK
+Hindi|Lat Lag Gayee|Race 2|romance,dance|4|gf-drive,house-party|4|4|duet|Saif Ali Khan|Jacqueline Fernandez|year=2013;film=Race 2;md=Pritam;artist=Benny Dayal, Shalmali Kholgade
+Hindi|Tu Hi Haqeeqat|Tum Mile|romance,longing|3|gf-drive,rain|3|3|male|||year=2009;film=Tum Mile;md=Pritam;artist=Javed Ali
+Hindi|Make Some Noise For The Desi Boyz|Desi Boyz|dance,happy|5|house-party,drinks-peak|4|4|male|John Abraham|Deepika Padukone|year=2011;film=Desi Boyz;md=Pritam;artist=KK
+Hindi|Yeh Fitoor Mera|Fitoor|romance,longing|3|gf-drive,drive-solo|3|4|male|Aditya Roy Kapur|Katrina Kaif|year=2016;film=Fitoor;md=Amit Trivedi;artist=Arijit Singh
+Hindi|Ishq Wala Love|Student of the Year|dance,happy|4|house-party,drinks-peak|4|4|male|||year=2012;film=Student of the Year;md=Vishal-Shekhar;artist=Salim Merchant
+Hindi|Darkhaast|Shivaay|romance,longing|3|drive-solo,gf-missing|3|3|duet|Ajay Devgn|Erika Kaar|year=2016;film=Shivaay;md=Mithoon;artist=Arijit Singh, Sunidhi Chauhan
+Hindi|Haule Haule|Rab Ne Bana Di Jodi|romance,happy|3|gf-drive,drive-solo|3|4|male|Shah Rukh Khan|Anushka Sharma|year=2008;film=Rab Ne Bana Di Jodi;md=Salim-Sulaiman;artist=Sukhwinder Singh
+Hindi|Sham|Aisha (2010 film)|romance,longing|3|drive-solo,rain|3|3|male|||year=2010;film=Aisha;md=Amit Trivedi;artist=Nikhil D'Souza
+Hindi|Tujhe Bhula Diya|Anjaana Anjaani|romance,heartbreak|2|drive-solo,gf-missing|3|4|male|Ranbir Kapoor|Priyanka Chopra|year=2010;film=Anjaana Anjaani;md=Vishal-Shekhar;artist=Mohit Chauhan
+Hindi|Khamoshiyan|Khamoshiyan|heartbreak,longing|2|drive-solo,rain|3|3|male|||year=2015;film=Khamoshiyan;md=Jeet Gannguli;artist=Arijit Singh
+Hindi|Jhalla Wallah|Ishaqzaade|romance,dance|4|drive-group,gf-drive|4|4|duet|Arjun Kapoor|Parineeti Chopra|year=2012;film=Ishaqzaade;md=Amit Trivedi;artist=Shreya Ghoshal, Amit Trivedi
+Hindi|It's the Time to Disco|Kal Ho Naa Ho|dance,happy|4|house-party,drinks-peak|5|5|group|Shah Rukh Khan|Preity Zinta|year=2003;film=Kal Ho Naa Ho;md=Shankar-Ehsaan-Loy;artist=Vasundhara Das, KK
+Hindi|Zindagi Do Pal Ki|Kites|romance,reflective|3|drive-solo,morning|4|4|male|Hrithik Roshan|Barbara Mori|year=2010;film=Kites;md=Rajesh Roshan;artist=KK
+Hindi|Main Yahaan Hoon|Veer-Zaara|romance,longing|2|drive-solo,morning|3|4|duet|Shah Rukh Khan|Preity Zinta|year=2004;film=Veer-Zaara;md=Madan Mohan;artist=Udit Narayan
+Hindi|Tujhko|Cocktail 2|romance,longing|3|gf-drive,drive-solo|3|3|duet|||year=2024;film=Cocktail 2;md=Pritam;artist=Arijit Singh, Sunidhi Chauhan
+Hindi|Shararat|Dhurandhar (2025 film)|dance,happy|4|drinks-peak,house-party|4|3|duet|Ranveer Singh||year=2025;film=Dhurandhar;md=Shashwat Sachdev;artist=Madhubanti Bagchi, Jasmine Sandlas
+Hindi|Labon Ko|Bhool Bhulaiyaa|romance,longing|3|gf-drive,rain|3|3|male|Akshay Kumar|Vidya Balan|year=2007;film=Bhool Bhulaiyaa;md=Pritam;artist=KK
+Hindi|Banjaara|Ek Villain|romance,longing|3|drive-solo,gf-missing|3|4|male|Siddharth Malhotra|Shraddha Kapoor|year=2014;film=Ek Villain;md=Mithoon;artist=Mohammed Irfan
+Hindi|Locha-E-Ulfat|2 States (2014 film)|romance,happy|3|gf-drive,drive-solo|3|3|male|Arjun Kapoor|Alia Bhatt|year=2014;film=2 States;md=Shankar-Ehsaan-Loy;artist=Benny Dayal
+Hindi|Teri Jhuki Nazar|Murder 3|romance,longing|2|gf-drive,drive-solo|3|3|duet|Randeep Hooda|Aditi Rao Hydari|year=2013;film=Murder 3;md=Pritam;artist=Shafqat Amanat Ali
+Hindi|Kukkad|Student of the Year|dance,happy|4|house-party,drinks-peak|4|4|male|||year=2012;film=Student of the Year;md=Vishal-Shekhar;artist=Shahid Mallya
+Hindi|Bol Na Halke Halke|Jhoom Barabar Jhoom|romance,happy|3|gf-drive,house-party|4|3|duet|Abhishek Bachchan|Preity Zinta|year=2007;film=Jhoom Barabar Jhoom;md=Shankar-Ehsaan-Loy;artist=Rahat Fateh Ali Khan, Mahalakshmi Iyer
+Hindi|Tera Chehra|Sanam Teri Kasam|romance,longing|3|gf-drive,drive-solo|3|4|male|Harshvardhan Rane|Mawra Hocane|year=2016;film=Sanam Teri Kasam;md=Himesh Reshammiya;artist=Arijit Singh
+Hindi|Tu Hi Mera|Jannat 2|romance,longing|3|gf-drive,drive-solo|3|3|male|Emraan Hashmi|Esha Gupta|year=2012;film=Jannat 2;md=Pritam;artist=Shafqat Amanat Ali
+Hindi|Subhanallah|Yeh Jawaani Hai Deewani|romance,happy|4|house-party,gf-drive|3|4|duet|Ranbir Kapoor|Deepika Padukone|year=2013;film=Yeh Jawaani Hai Deewani;md=Pritam;artist=Sreerama Chandra, Shilpa Rao
+Hindi|Koi Kahe Kehta Rahe|Dil Chahta Hai|friends,nostalgia|3|drive-group,drinks-early|4|4|group|||year=2001;film=Dil Chahta Hai;md=Shankar-Ehsaan-Loy;artist=Shankar Mahadevan, Shaan, KK
+Hindi|O Gujariya|Queen (2014 film)|romance,happy|3|drive-group,gf-drive|4|3|duet|||year=2014;film=Queen;md=Amit Trivedi;artist=Shefali Alvares, Nikhil D'Souza
+Hindi|Masakali|Delhi-6|romance,longing|3|drive-solo,morning|3|4|male|Abhishek Bachchan|Sonam Kapoor|year=2009;film=Delhi-6;md=A.R. Rahman;artist=Mohit Chauhan, A.R. Rahman
+Hindi|Dil Kyun Yeh Mera|Kites|romance,heartbreak|2|drive-solo,rain|3|3|male|Hrithik Roshan|Barbara Mori|year=2010;film=Kites;md=Rajesh Roshan;artist=KK
+Hindi|Gal Mitthi Mitthi|Aisha (2010 film)|romance,happy|3|gf-drive,drive-group|3|3|duet|||year=2010;film=Aisha;md=Amit Trivedi;artist=Amit Trivedi, Tochi Raina
+Hindi|Tumhi Dekho Naa|Kabhi Alvida Naa Kehna|romance,longing|3|gf-drive,drive-solo|3|3|duet|Shah Rukh Khan|Rani Mukerji|year=2006;film=Kabhi Alvida Naa Kehna;md=Shankar-Ehsaan-Loy;artist=Sonu Nigam, Alka Yagnik
+Hindi|Shukran Allah|Kurbaan|romance,longing|3|drive-solo,gf-missing|3|3|duet|Saif Ali Khan|Kareena Kapoor|year=2009;film=Kurbaan;md=Salim-Sulaiman;artist=Sonu Nigam, Shreya Ghoshal
+Hindi|Jeena Jeena|Badlapur|romance,longing|3|drive-solo,gf-missing|4|4|male|Varun Dhawan|Yami Gautam|year=2015;film=Badlapur;md=Sachin-Jigar;artist=Atif Aslam
+Hindi|Tera Rastaa Chhodoon Na|Chennai Express|romance,dance|4|gf-drive,house-party|4|3|duet|Shah Rukh Khan|Deepika Padukone|year=2013;film=Chennai Express;md=Vishal-Shekhar;artist=Anusha Mani
+Hindi|Falak Tak|Tashan|romance,happy|4|gf-drive,house-party|4|4|group|Akshay Kumar|Kareena Kapoor|year=2008;film=Tashan;md=Vishal-Shekhar;artist=Udit Narayan, Mahalakshmi Iyer
+Hindi|Aawaara Angaara|Tere Ishk Mein|romance,longing|4|gf-drive,drive-solo|3|3|male|Dhanush|Kriti Sanon|year=2025;film=Tere Ishk Mein;md=A.R. Rahman;artist=Faheem Abdullah
+Hindi|O Re Piya|Aaja Nachle|dance,romance|4|house-party,gf-drive|4|5|male||Madhuri Dixit|year=2007;film=Aaja Nachle;md=Salim-Sulaiman;artist=Rahat Fateh Ali Khan
+Hindi|Pani Da Rang|Vicky Donor|romance,calm|2|gf-drive,morning|3|3|male|Ayushmann Khurrana|Yami Gautam|year=2012;film=Vicky Donor;md=Rochak Kohli;artist=Ayushmann Khurrana
+Hindi|Dus Bahane|Dus|dance,happy|4|house-party,drive-group|4|4|group|||year=2005;film=Dus;md=Vishal-Shekhar;artist=Shaan, KK
+Hindi|Aavan Jaavan|War 2|dance,happy|5|drinks-peak,house-party|4|4|male|Hrithik Roshan|Kiara Advani|year=2025;film=War 2;md=Pritam;artist=Arijit Singh, Nikhita Gandhi
+Hindi|Party On My Mind|Race 2|dance,happy|4|house-party,drinks-peak|4|4|male|||year=2013;film=Race 2;md=Pritam;artist=KK, Shefali Alvares
+Hindi|Uff Teri Adaa|Karthik Calling Karthik|dance,romance|4|house-party,gf-drive|3|3|duet|Farhan Akhtar|Deepika Padukone|year=2010;film=Karthik Calling Karthik;md=Pritam;artist=Shankar Mahadevan, Alyssa Mendonsa
+Hindi|Guzarish|Guzaarish|romance,longing|2|drive-solo,rain|3|3|male|Hrithik Roshan|Aishwarya Rai Bachchan|year=2010;film=Guzaarish;md=Sanjay Leela Bhansali;artist=Satinder Sartaaj
+Hindi|Uyi Amma|Azaad (film)|family,happy|3|drive-group,parents|3|2|duet|Ajay Devgn|Rasha Thadani|year=2026;film=Azaad;md=Amit Trivedi;artist=Amit Trivedi, Madhubanti Bagchi
+Hindi|Halka Halka|Fanney Khan|romance,happy|3|gf-drive,drive-solo|3|3|male|||year=2018;film=Fanney Khan;md=Amit Trivedi;artist=Rahat Fateh Ali Khan
+Hindi|Sitaare|Ikkis|reflective,longing|3|drive-solo,morning|3|3|male|Agastya Nanda||year=2026;film=Ikkis;md=Sachin-Jigar;artist=Arijit Singh
+Hindi|Achchi Lagti Ho|Kuch Naa Kaho|romance,happy|3|gf-drive,drive-solo|3|3|duet|Abhishek Bachchan|Aishwarya Rai Bachchan|year=2003;film=Kuch Naa Kaho;md=Anu Malik;artist=Udit Narayan, Kavita Krishnamurthy
+Hindi|Phir Se|-|mass,reflective|4|drive-solo,rain|3|3|male|Ranveer Singh||year=2026;film=Dhurandhar The Revenge;md=Shashwat Sachdev;artist=Arijit Singh, Shashwat Sachdev
+Urdu/Punjabi|Jaiye Sajana|-|romance,longing|3|drive-solo,gf-missing|3|2|duet|||year=2026;film=Dhurandhar The Revenge;md=Shashwat Sachdev;artist=Jasmine Sandlas, Satinder Sartaaj
+Hindi|Mann Mera|Table No. 21|romance,calm|2|drive-solo,rain|3|3|male|||year=2013;film=Table No. 21;md=Gajendra Verma;artist=Gajendra Verma
+Hindi|Hasi Ban Gaye|Hamari Adhuri Kahani|romance,heartbreak|2|drive-solo,rain|3|4|male|Emraan Hashmi|Vidya Balan|year=2015;film=Hamari Adhuri Kahani;md=Mithoon;artist=Arijit Singh
+Hindi|Phir Le Aaya Dil|Barfi!|romance,calm|2|gf-drive,rain|3|4|male|Ranbir Kapoor||year=2012;film=Barfi!;md=Pritam;artist=Arijit Singh
+Hindi|Chahun Main Ya Naa|Aashiqui 2|romance,longing|3|gf-drive,drive-solo|3|5|male|Aditya Roy Kapur|Shraddha Kapoor|year=2013;film=Aashiqui 2;md=Ankit Tiwari;artist=Arijit Singh
+Hindi|Aashiq Banaya Aapne|Aashiq Banaya Aapne|romance,happy|4|gf-drive,house-party|4|4|male|Emraan Hashmi|Tanushree Dutta|year=2005;film=Aashiq Banaya Aapne;md=Himesh Reshammiya;artist=Himesh Reshammiya
+Hindi|Tera Surroor|Teraa Surroor|romance,longing|3|gf-drive,drive-solo|3|4|male|||year=2007;film=Teraa Surroor;md=Himesh Reshammiya;artist=Himesh Reshammiya
+Hindi|Ram Siya Ram|Adipurush|devotion,reflective|3|temple,meditation|3|5|male|||year=2023;film=Adipurush;md=Sachet-Parampara;artist=Sachet Tandon

@@ -3,6 +3,7 @@
 node_modules/
 data/raw/cache/
 data/raw/cache-itunes/
+data/raw/cache-spotify/
 data/raw/work-*/
 data/chk/
 app/Paattu.html

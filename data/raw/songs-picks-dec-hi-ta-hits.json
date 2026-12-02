@@ -1,0 +1,413 @@
+[
+ {
+  "title": "Tujh Mein Rab Dikhta Hai",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Rab Ne Bana Di Jodi",
+  "year": 2008,
+  "apple": null,
+  "ms": null,
+  "singers": "Roop Kumar Rathod",
+  "md": "Salim–Sulaiman",
+  "lyricist": null,
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Anushka Sharma"
+  ],
+  "director": "Aditya Chopra",
+  "moods": [
+   "romance;devotion"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Rab_Ne_Bana_Di_Jodi_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Rab_Ne_Bana_Di_Jodi",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ude Dil Befikre",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Befikre",
+  "year": 2016,
+  "apple": null,
+  "ms": null,
+  "singers": "Benny Dayal",
+  "md": ", Vishal–Shekhar",
+  "lyricist": "Jaideep Sahni",
+  "hero": [
+   "Ranveer Singh"
+  ],
+  "heroine": [
+   "Vaani Kapoor"
+  ],
+  "director": "Aditya Chopra",
+  "moods": [
+   "dance;happy"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party;drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Befikre",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Chammak Challo",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Ra.One",
+  "year": 2011,
+  "apple": null,
+  "ms": null,
+  "singers": "Akon, Hamsika Iyer, Blaaze",
+  "md": "Vishal–Shekhar",
+  "lyricist": "Vishal–Shekhar, Niranjan Iyengar",
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Kareena Kapoor"
+  ],
+  "director": "Anubhav Sinha",
+  "moods": [
+   "dance;happy"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party;drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ra.One_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Ra.One",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Dheere Dheere Se",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Aashiqui",
+  "year": 1990,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": "Nadeem–Shravan",
+  "lyricist": null,
+  "hero": [
+   "Rahul Roy"
+  ],
+  "heroine": [
+   "Anu Agarwal"
+  ],
+  "director": "Mahesh Bhatt",
+  "moods": [
+   "romance;longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive;gf-intimate"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Aashiqui",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Yeh Dooriyan",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Love Aaj Kal",
+  "year": 2009,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": ", Pritam",
+  "lyricist": null,
+  "hero": [
+   "Saif Ali Khan"
+  ],
+  "heroine": [
+   "Deepika Padukone"
+  ],
+  "director": "Imtiaz Ali",
+  "moods": [
+   "longing;romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo;gf-missing"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Love_Aaj_Kal_(2009_film)",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Sun Saathiya",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "ABCD 2",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Priya Saraiya, Divya Kumar",
+  "md": "Sachin–Jigar",
+  "lyricist": "Priya Saraiya",
+  "hero": [
+   "Varun Dhawan"
+  ],
+  "heroine": [
+   "Shraddha Kapoor"
+  ],
+  "director": "Remo D'Souza",
+  "moods": [
+   "romance;happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive;house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/ABCD_2",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kajra Re",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Bunty Aur Babli",
+  "year": 2005,
+  "apple": null,
+  "ms": null,
+  "singers": "Alisha Chinai, Shankar Mahadevan, Javed Ali",
+  "md": "Shankar–Ehsaan–Loy",
+  "lyricist": null,
+  "hero": [
+   "Abhishek Bachchan",
+   "Aishwarya Rai Bachchan"
+  ],
+  "heroine": [
+   "Aishwarya Rai Bachchan"
+  ],
+  "director": "Shaad Ali",
+  "moods": [
+   "dance;happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party;drinks-early"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bunty_Aur_Babli",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Senjitaley",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Remo",
+  "year": 2016,
+  "apple": null,
+  "ms": null,
+  "singers": "Anirudh Ravichander",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Vignesh Shivan",
+  "hero": [
+   "Sivakarthikeyan"
+  ],
+  "heroine": [
+   "Keerthy Suresh"
+  ],
+  "director": "Bakkiyaraj Kannan",
+  "moods": [
+   "dance;mass"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group;house-party"
+  ],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Remo_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Remo_(film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kaala Karikaalan",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": null,
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Rajinikanth"
+  ],
+  "heroine": [
+   "Huma Qureshi"
+  ],
+  "director": null,
+  "moods": [
+   "mass;dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "drive-group;house-party"
+  ],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Kutti Story",
+  "title_native": null,
+  "lang": "Tamil",
+  "group": null,
+  "film": "Master",
+  "year": 2021,
+  "apple": null,
+  "ms": null,
+  "singers": "Vijay, Anirudh Ravichander",
+  "md": "Anirudh Ravichander",
+  "lyricist": "Arunraja Kamaraj",
+  "hero": [
+   "Vijay"
+  ],
+  "heroine": [
+   "Malavika Mohanan"
+  ],
+  "director": "Lokesh Kanagaraj",
+  "moods": [
+   "mass;dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "drive-group;house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Master_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Master_(2021_film)",
+  "check": "verified",
+  "notes": null
+ }
+]

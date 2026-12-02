@@ -1,0 +1,22 @@
+Malayalam|Harivarasanam|Harivarasanam|devotion|2|temple|4|4|male|||group=devotional;deity=Ayyappa;artist=K. J. Yesudas
+Hindi|Raghupati Raghava Raja Ram|Raghupati Raghava Raja Ram|devotion|2|temple|4|4|male|||group=devotional;deity=Rama
+World|Vaishnav Jan To|Vaishnava Jana To|devotion|2|temple|4|5|male|||group=devotional;deity=Vishnu;track=Vaishnav Jan To
+World|Om Namah Shivaya|Om Namah Shivaya|devotion|2|temple|4|4|male|||group=devotional;deity=Shiva
+World|Ganesha Pancharatnam|Ganesha pancharatnam|devotion|2|temple|3|3|male|||group=devotional;deity=Ganesha
+World|Hari Om|Hari Om|devotion|2|temple|4|4|male|||group=devotional;deity=Vishnu
+World|Gayatri Mantra|Gayatri Mantra|devotion|2|temple|3|4|male|||group=devotional;deity=Gayatri
+World|Mahamrityunjaya Mantra|Mahamrityunjaya Mantra|devotion|2|temple|3|3|male|||group=devotional;deity=Shiva
+World|Lalita Sahasranama|Lalita Sahasranama|devotion|2|temple|2|3|group|||group=devotional;deity=Lalita
+World|Kanakadhara Stotra|Kanakadhara Stotra|devotion|2|temple|2|3|male|||group=devotional;deity=Lakshmi
+English|1/1|Ambient 1: Music for Airports|calm,reflective|1|meditation,focus|1|3|none|||group=instrumental;artist=Brian Eno;track=1/1
+English|Thursday Afternoon|Thursday Afternoon|calm,reflective|1|meditation,focus|1|2|none|||group=instrumental;artist=Brian Eno
+English|An Ending (Ascent)|Apollo: Atmospheres and Soundtracks|calm,reflective|2|meditation,focus|1|3|none|||group=instrumental;artist=Brian Eno;track=An Ending (Ascent)
+English|On Land|Ambient 4: On Land|calm|1|meditation,focus|1|2|none|||group=instrumental;artist=Brian Eno
+English|Discreet Music|Discreet Music|calm|1|meditation,focus|1|2|none|||group=instrumental;artist=Brian Eno
+English|The Plateaux of Mirror|Ambient 2: The Plateaux of Mirror|calm|1|meditation,focus|1|2|none|||group=instrumental;artist=Brian Eno;track=The Plateaux of Mirror
+English|Day of Radiance|Ambient 3: Day of Radiance|calm|1|meditation,focus|1|2|none|||group=instrumental;artist=Brian Eno;track=Day of Radiance
+World|Le onde|Le Onde|calm,reflective|2|meditation,focus|1|3|none|||group=instrumental;artist=Ludovico Einaudi
+World|Cinema Paradiso Love Theme|Cinema Paradiso|nostalgia,calm|2|focus,meditation|1|4|none|||group=instrumental;artist=Ennio Morricone;track=Love Theme from Cinema Paradiso
+English|Walking on Sunshine|Walking on Sunshine|happy,dance|4|beach,drive-group|5|5|female|||artist=Katrina and the Waves
+English|Kokomo|Kokomo (song)|happy,dance|4|beach,drive-group|5|5|group|||artist=The Beach Boys
+English|A Thousand Years|A Thousand Years|romance|1|gf-intimate|4|4|female|||artist=Christina Perri

@@ -1,0 +1,100 @@
+Tamil|Shanmuga Kavasam|-|devotion,calm|2|temple,morning|4|4|male|||group=devotional;deity=Murugan;artist=Sirkazhi Govindarajan
+Tamil|Kandha Sashti Kavacham|-|devotion,calm|2|temple,morning|4|3|male|||group=devotional;deity=Murugan;artist=Sirkazhi Govindarajan
+Tamil|Maruthamalai Maamaniye|-|devotion,calm|2|temple,morning|4|4|male|||group=devotional;deity=Murugan;artist=Madurai Somasundaram
+Tamil|Mannaanalum|-|devotion,calm|2|temple,meditation|3|3|male|||group=devotional;artist=T. M. Soundararajan
+Tamil|Villaali Veerane|-|devotion,mass|3|temple|4|3|male|||group=devotional;deity=Ayyappan;artist=K. Veeramani
+Tamil|Aadi Vanthen Aadi Vanthen|-|devotion,dance|3|temple,morning|4|3|female|||group=devotional;deity=Amman;artist=K. S. Chithra
+Tamil|Aayarpadi Maligaiyil|-|devotion,calm|2|morning,temple|3|3|male|||group=devotional;deity=Krishna;artist=S. P. Balasubrahmanyam
+Malayalam|Ayyappa Suprabhatham|-|devotion,calm|1|morning,temple|3|2|male|||group=devotional;deity=Ayyappan;artist=Traditional
+Malayalam|Aanayirangum Mamalayil|-|devotion,calm|2|temple,morning|4|3|male|||group=devotional;deity=Ayyappan;artist=K. J. Yesudas
+Malayalam|Swamiye Saranam Ayyappa|-|devotion,mass|3|temple|5|4|group|||group=devotional;deity=Ayyappan;artist=Traditional
+Telugu|Suddha Brahma|-|devotion,calm|2|temple,meditation|3|3|male|||group=devotional;deity=Rama;artist=M. M. Keeravaani;film=Sri Ramadasu
+Telugu|Akhilanda Koti|-|devotion,calm|2|temple,morning|3|3|male|||group=devotional;deity=Venkateswara;artist=M. M. Keeravaani;film=Om Namo Venkatesaya
+Telugu|Brahma Okate|-|devotion,reflective|2|temple,meditation|3|2|female|||group=devotional;deity=Venkateswara;artist=M. S. Subbulakshmi
+Hindi|Hare Krishna Hare Rama|-|devotion,happy|3|morning,meditation|4|3|male|||group=devotional;deity=Krishna;artist=Jubin Nautiyal
+Hindi|Shri Krishna Govind Hare Murari|-|devotion,calm|3|morning,meditation|4|3|male|||group=devotional;deity=Krishna;artist=Jubin Nautiyal
+Hindi|Narayan Mil Jayega|-|devotion,calm|2|morning|4|2|male|||group=devotional;deity=Vishnu;artist=Jubin Nautiyal
+Hindi|Mere Baba|-|devotion,happy|3|temple|4|2|male|||group=devotional;deity=Shiva;artist=Jubin Nautiyal
+Hindi|Mera Bhola Hai Bhandari|-|devotion,happy|3|temple|4|3|male|||group=devotional;deity=Shiva;artist=Hansraj Raghuwanshi
+Hindi|Ram Siya Ram|-|devotion,calm|3|morning,temple|4|3|male|||group=devotional;deity=Rama;artist=Sachet Tandon
+Hindi|Shree Hanuman Chalisa|-|devotion,calm|2|temple,morning|5|5|male|||group=devotional;deity=Hanuman;artist=Hariharan
+Hindi|Krishnaya Vasudevaya|-|devotion,calm|2|morning,meditation|3|2|male|||group=devotional;deity=Krishna;artist=Siddharth Amit Bhavsar
+Hindi|Adharam Madhuram|-|devotion,romance|2|morning,meditation|3|2|female|||group=devotional;deity=Krishna;artist=Swasti Mehul
+Hindi|Ashutosh Shashank Shekhar|-|devotion,mass|3|temple|4|2|male|||group=devotional;deity=Shiva;artist=Sonu Nigam
+Hindi|Raghupati Raghav Raja Ram|-|devotion,calm|2|morning,temple|4|4|group|||group=devotional;deity=Rama;artist=Traditional
+Hindi|Shri Ram Chandra Kripalu Bhajman|-|devotion,calm|2|morning,meditation|4|3|group|||group=devotional;deity=Rama;artist=Traditional
+Tamil|Thiruppugazh|-|devotion,calm|2|temple,morning|3|3|male|||group=devotional;deity=Murugan;artist=Traditional
+Hindi|Jai Ganesh Deva|-|devotion,happy|3|temple|5|4|group|||group=devotional;deity=Ganesha;artist=Traditional
+Hindi|Jai Shiv Omkara|-|devotion,calm|2|temple,morning|5|5|group|||group=devotional;deity=Shiva;artist=Traditional
+Sanskrit|Venkatesa Suprabhatam|-|devotion,calm|1|morning,temple|3|4|female|||group=devotional;deity=Venkateswara;artist=M. S. Subbulakshmi;year=1969
+Sanskrit|Vishnu Sahasranama|-|devotion,calm|1|morning,meditation|2|3|female|||group=devotional;deity=Vishnu;artist=M. S. Subbulakshmi
+Hindi|Jai Ambe Gauri|-|devotion,happy|3|temple|5|4|group|||group=devotional;deity=Durga;artist=Traditional
+Sanskrit|Vishnu Ashtakam|-|devotion,calm|1|morning,meditation|1|2|group|||group=devotional;deity=Vishnu;artist=Traditional
+Sanskrit|Gayatri Mantra|-|devotion,calm|1|morning,meditation|1|4|group|||group=devotional;artist=Traditional
+Sanskrit|Shiva Panchakshara Stotram|-|devotion,calm|1|meditation,temple|1|2|group|||group=devotional;deity=Shiva;artist=Traditional
+Sanskrit|Shri Suktam|-|devotion,calm|1|temple,morning|1|2|group|||group=devotional;deity=Lakshmi;artist=Traditional
+Sanskrit|Lakshmi Ashtakam|-|devotion,calm|1|temple,morning|2|2|group|||group=devotional;deity=Lakshmi;artist=Traditional
+Sanskrit|Mahishasura Mardini|-|devotion,mass|4|temple|3|3|female|||group=devotional;deity=Durga;artist=Traditional
+Sanskrit|Kanakadhara Stotram|-|devotion,calm|1|morning,meditation|2|2|group|||group=devotional;deity=Lakshmi;artist=Traditional
+Sanskrit|Surya Ashtakam|-|devotion,calm|1|morning|1|2|group|||group=devotional;deity=Surya;artist=Traditional
+Sanskrit|Ganesha Atharvashirsha|-|devotion,calm|1|temple,morning|1|2|group|||group=devotional;deity=Ganesha;artist=Traditional
+Sanskrit|Aditya Hridayam|-|devotion,mass|3|morning,temple|1|2|group|||group=devotional;deity=Surya;artist=Traditional
+Sanskrit|Dakshinamurthy Stotram|-|devotion,reflective|1|meditation|1|2|group|||group=devotional;deity=Shiva;artist=Traditional
+Sanskrit|Shiva Manasa Puja|-|devotion,reflective|1|meditation|1|2|group|||group=devotional;deity=Shiva;artist=Traditional
+Sanskrit|Durga Suktam|-|devotion,calm|1|temple,morning|1|2|group|||group=devotional;deity=Durga;artist=Traditional
+Sanskrit|Ram Raksha Stotram|-|devotion,calm|1|morning,meditation|1|2|group|||group=devotional;deity=Rama;artist=Traditional
+Instrumental|Oltremare|-|calm,reflective|1|focus,sleep|1|2|none|||group=instrumental;artist=Ludovico Einaudi
+Instrumental|Eden Roc|-|calm,reflective|1|focus,rain|1|2|none|||group=instrumental;artist=Ludovico Einaudi
+Instrumental|Divenire|-|calm,reflective|2|focus,meditation|1|3|none|||group=instrumental;artist=Ludovico Einaudi
+Instrumental|Dream 2|-|calm|1|sleep,meditation|1|2|none|||group=instrumental;artist=Max Richter;year=2015
+Instrumental|Ponyo on the Cliff by the Sea|-|calm,nostalgia|1|morning,focus|1|3|none|||group=instrumental;tags=anime;artist=Joe Hisaishi;film=Ponyo;year=2008
+Instrumental|Dream 3|-|calm|1|sleep,meditation|1|2|none|||group=instrumental;artist=Max Richter;year=2015
+Instrumental|Near Light|-|calm,reflective|1|rain,sleep|1|3|none|||group=instrumental;artist=Ólafur Arnalds;year=2011
+Instrumental|Says|-|calm,reflective|2|focus,rain|1|2|none|||group=instrumental;artist=Nils Frahm;year=2013
+Instrumental|The Big Ship|-|calm,reflective|1|sleep,focus|1|2|none|||group=instrumental;artist=Brian Eno;year=1975
+Instrumental|Ambre|-|calm,reflective|1|rain,sleep|1|1|none|||group=instrumental;artist=Nils Frahm
+Instrumental|Metamorphosis Two|-|focus,calm|2|focus,morning|1|2|none|||group=instrumental;artist=Philip Glass;year=1988
+Instrumental|Raga Kafi|-|calm|1|meditation,morning|1|2|none|||group=instrumental;artist=Hariprasad Chaurasia
+Instrumental|A Town with an Ocean View|-|calm,nostalgia|1|morning,focus|1|3|none|||group=instrumental;artist=Joe Hisaishi;film=Kiki's Delivery Service;year=1989
+Instrumental|Raga Madhuvanti|-|calm,devotion|1|morning,meditation|1|2|none|||group=instrumental;artist=Vishwa Mohan Bhatt
+Instrumental|Raga Kirwani|-|calm|1|meditation,sleep|1|2|none|||group=instrumental;artist=Shivkumar Sharma
+Instrumental|Santorini|-|romance,calm|2|morning,focus|1|3|none|||group=instrumental;artist=Yanni;year=1988
+Instrumental|Rachel's Song|-|calm,longing|1|focus,rain|1|3|none|||group=instrumental;artist=Vangelis;film=Blade Runner;year=1982
+Instrumental|Metamorphosis One|-|focus,calm|2|focus,morning|1|3|none|||group=instrumental;artist=Philip Glass;year=1988
+Instrumental|Conquest of Paradise|Conquest of Paradise|calm,nostalgia|2|morning|1|4|none|||group=instrumental;artist=Vangelis;year=1992
+Instrumental|Reflections of Passion|-|romance,calm|2|morning,focus|1|3|none|||group=instrumental;artist=Yanni;year=1988
+Instrumental|Lumiere|-|calm,reflective|1|sleep,rain|1|2|none|||group=instrumental;artist=Dustin O'Halloran;year=2011
+Instrumental|Raga Yaman|-|calm,devotion|1|meditation,morning|1|3|none|||group=instrumental;artist=Hariprasad Chaurasia
+Instrumental|Raga Malkauns|-|calm,reflective|1|meditation,sleep|1|2|none|||group=instrumental;artist=Hariprasad Chaurasia
+Instrumental|Raga Mohanam|-|calm|1|meditation,morning|1|2|none|||group=instrumental;artist=Hariprasad Chaurasia
+Instrumental|Raga Bihag|-|calm|1|meditation,sleep|1|2|none|||group=instrumental;artist=Hariprasad Chaurasia
+Instrumental|Raga Mishra Piloo|-|calm,reflective|1|meditation,sleep|1|2|none|||group=instrumental;artist=Ravi Shankar
+Instrumental|Raga Pahadi|-|calm|1|meditation,morning|1|2|none|||group=instrumental;artist=Shivkumar Sharma
+Instrumental|Raga Jog|-|calm|1|meditation,sleep|1|2|none|||group=instrumental;artist=Ravi Shankar
+Instrumental|Raga Puriya Dhanashree|-|calm,reflective|1|meditation,morning|1|2|none|||group=instrumental;artist=Ravi Shankar
+Instrumental|Raga Hamsadhwani|-|calm,happy|1|morning,focus|1|2|none|||group=instrumental;artist=U. Srinivas
+Instrumental|Raga Shuddh Kalyan|-|calm|1|morning,meditation|1|2|none|||group=instrumental;artist=U. Srinivas
+Instrumental|Raga Hindolam|-|calm|1|meditation,sleep|1|2|none|||group=instrumental;artist=Jayanthi Kumaresh
+Instrumental|Kaapi Thillana|-|calm,happy|2|morning,focus|1|3|none|||group=instrumental;artist=Jayanthi Kumaresh
+Instrumental|Raga Sahana|-|calm|1|meditation,rain|1|2|none|||group=instrumental;artist=L. Subramaniam
+Instrumental|Raga Bhairavi|-|calm,devotion|1|morning,meditation|1|2|none|||group=instrumental;artist=Lalgudi Jayaraman
+Instrumental|Mountains|-|reflective,longing|3|focus,sleep|1|3|none|||group=instrumental;tags=score;artist=Hans Zimmer;film=Interstellar;year=2014
+Instrumental|The Medallion Calls|-|mass,dance|4|drive-group,focus|1|4|none|||group=instrumental;tags=score;artist=Klaus Badelt;film=Pirates of the Caribbean: The Curse of the Black Pearl;year=2003
+Instrumental|Game of Thrones Theme|-|mass,reflective|4|drive-group,focus|1|5|none|||group=instrumental;tags=score;artist=Ramin Djawadi;film=Game of Thrones;year=2011
+Instrumental|Raiders March|-|mass,happy|4|drive-group,focus|1|5|none|||group=instrumental;tags=score;artist=John Williams;film=Raiders of the Lost Ark;year=1981
+Instrumental|The Legend of Zelda Main Theme|-|calm,nostalgia|2|focus,morning|1|5|none|||group=instrumental;tags=game;artist=Koji Kondo;film=The Legend of Zelda;year=1986
+Instrumental|Prelude|-|calm,nostalgia|2|focus,morning|1|4|none|||group=instrumental;tags=game;artist=Nobuo Uematsu;film=Final Fantasy;year=1987
+Instrumental|Duel of the Fates|-|mass|5|gym,focus|1|5|none|||group=instrumental;tags=score;artist=John Williams;film=Star Wars: Episode I - The Phantom Menace;year=1999
+Instrumental|Throne Room and End Title|-|mass|4|gym,focus|1|3|none|||group=instrumental;tags=score;artist=John Williams;film=Star Wars;year=1977
+Instrumental|Love Theme from The Godfather|The Godfather|romance,nostalgia|2|focus,morning|1|4|none|||group=instrumental;tags=score;artist=Nino Rota;film=The Godfather;year=1972
+Instrumental|The Ecstasy of Gold|The Good, the Bad and the Ugly|mass,reflective|4|drive-solo,focus|1|4|none|||group=instrumental;tags=score;artist=Ennio Morricone;film=The Good, the Bad and the Ugly;year=1966
+Instrumental|Harry's Wondrous World|-|mass,nostalgia|3|focus,morning|1|4|none|||group=instrumental;tags=score;artist=John Williams;film=Harry Potter and the Philosopher's Stone;year=2001
+Instrumental|Epilogue|La La Land (film)|romance,nostalgia|2|drive-solo,focus|1|4|none|||group=instrumental;tags=score;artist=Justin Hurwitz;film=La La Land;year=2016
+Instrumental|Geralt of Rivia|-|mass,reflective|3|focus,drive-solo|1|3|none|||group=instrumental;tags=game;artist=Marcin Przybylowicz;film=The Witcher 3: Wild Hunt;year=2015
+Instrumental|Theme from Red Dead Redemption|-|nostalgia,mass|3|drive-solo,focus|1|3|none|||group=instrumental;tags=game;artist=Bill Elm, Woody Jackson;film=Red Dead Redemption;year=2010
+Instrumental|Assassin's Creed IV Black Flag Main Theme|-|mass,dance|4|drive-solo,focus|1|3|none|||group=instrumental;tags=game;artist=Brian Tyler;film=Assassin's Creed IV: Black Flag;year=2013
+Instrumental|Haggstrom|-|calm,reflective|2|focus,sleep|1|3|none|||group=instrumental;tags=game;artist=C418;film=Minecraft;year=2011
+Instrumental|Devil Trigger|-|mass|5|gym|1|3|none|||group=instrumental;tags=game;artist=Casey Edwards;film=Devil May Cry 5;year=2019
+Instrumental|Soviet Connection|-|mass,dance|4|drive-solo|1|2|none|||group=instrumental;tags=game;artist=Michael Hunter;film=Grand Theft Auto IV;year=2008
+Instrumental|The Batman Theme|Batman (1989 film)|mass,reflective|4|focus,drive-solo|1|5|none|||group=instrumental;tags=score;artist=Danny Elfman;film=Batman;year=1989
+World|A Cruel Angel's Thesis|-|mass,reflective|4|gym,drive-solo|4|4|female|||tags=anime;artist=Yoko Takahashi;film=Neon Genesis Evangelion

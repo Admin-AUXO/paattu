@@ -1,0 +1,99 @@
+World|Tití Me Preguntó|Tití Me Preguntó|dance,happy|5|house-party,drinks-peak|4|4|male|||year=2022;artist=Bad Bunny;tags=latin
+World|Ella Baila Sola|Ella Baila Sola|dance,heartbreak|4|house-party,drinks-peak|3|4|male|||year=2023;artist=Eslabon Armado;tags=latin
+World|Gasolina|Gasolina (Daddy Yankee song)|dance|5|house-party,drinks-peak|4|4|male|||year=2004;artist=Daddy Yankee;tags=latin
+World|Loca|Loca (Shakira song)|dance|5|house-party,drinks-peak|4|4|female|||year=2010;artist=Shakira;tags=latin
+World|Señorita|Señorita (Shawn Mendes and Camila Cabello song)|romance,dance|4|house-party,drinks-peak,gf-drive|5|5|duet|||year=2019;artist=Shawn Mendes;tags=latin
+World|Taki Taki|Taki Taki|dance|5|house-party,drinks-peak|4|4|group|||year=2018;artist=DJ Snake;tags=latin
+World|Hasta la Raíz|Hasta la Raíz|romance,longing|4|gf-intimate,drive-solo|3|3|female|||year=2019;artist=Natti Natasha;tags=latin
+World|Sin Pijama|Sin Pijama|romance,dance|4|house-party,gf-drive|4|4|duet|||year=2018;artist=Becky G;tags=latin
+World|Mayores|Mayores|dance,romance|4|house-party,drinks-peak|3|4|duet|||year=2020;artist=Becky G;tags=latin
+World|Callaíta|Callaíta|dance|5|house-party,drinks-peak|3|3|male|||year=2019;artist=Bad Bunny;tags=latin
+World|Safaera|Safaera|dance|5|house-party,drinks-peak|3|3|male|||year=2022;artist=Bad Bunny;tags=latin
+World|Yo Perreo Sola|Yo Perreo Sola|dance|5|house-party,drinks-peak|3|3|female|||year=2020;artist=Bad Bunny;tags=latin
+World|Vivir Mi Vida|Vivir mi vida|romance,happy|4|house-party,drive-group|4|4|male|||year=2013;artist=Marc Anthony;tags=latin
+World|Bichota|Bichota|dance|4|house-party,drinks-peak|3|4|female|||year=2020;artist=Karol G;tags=latin
+World|Gatúbela|Gatúbela|dance,romance|4|house-party,drinks-early|3|3|duet|||year=2023;artist=Karol G;tags=latin
+World|Neverita|Neverita|dance|5|house-party,drinks-peak|3|3|male|||year=2018;artist=Bad Bunny;tags=latin
+World|Efecto|Efecto|dance,happy|4|house-party,drinks-peak|3|3|male|||year=2022;artist=Bad Bunny;tags=latin
+World|La Canción|La Canción|romance,longing|3|gf-missing,drive-solo|4|4|duet|||year=2019;artist=Bad Bunny;tags=latin
+World|I Like It|I Like It (Cardi B, Bad Bunny and J Balvin song)|dance,happy|5|house-party,drinks-peak,drive-group|4|5|group|||year=2018;artist=Cardi B;tags=latin
+World|Hawái|Hawái (song)|dance,romance|4|house-party,beach,drinks-early|4|4|male|||year=2020;artist=Maluma;tags=latin
+World|Borro Cassette|Borro Cassette|dance,heartbreak|4|house-party,drinks-peak|3|3|male|||year=2020;artist=Maluma;tags=latin
+World|Baila Baila Baila|Baila Baila Baila|dance|5|house-party,drinks-peak|3|3|male|||year=2017;artist=Ozuna;tags=latin
+World|Caramelo|Caramelo (Ozuna song)|dance,romance|4|house-party,drinks-early|3|3|duet|||year=2019;artist=Ozuna;tags=latin
+World|Te Boté|Te Boté|dance|5|house-party,drinks-peak|3|3|group|||year=2018;artist=Nio García;tags=latin
+World|El Perdón|El Perdón|romance,longing|3|gf-missing,drive-solo|4|3|duet|||year=2015;artist=Enrique Iglesias;tags=latin
+World|Malamente|Malamente|romance,heartbreak|4|gf-missing,drive-solo|3|4|female|||year=2018;artist=Rosalía;tags=latin
+World|Con Altura|Con Altura|dance,romance|4|house-party,drinks-peak|3|3|duet|||year=2019;artist=Rosalía;tags=latin
+World|Despechá|Despechá|heartbreak,dance|4|house-party,drinks-late|3|3|female|||year=2020;artist=Rosalía;tags=latin
+World|TKN|TKN|dance|4|house-party,drinks-peak|3|3|duet|||year=2020;artist=Rosalía;tags=latin
+World|La Fama|La Fama|romance,dance|3|gf-intimate,drive-solo|3|3|duet|||year=2022;artist=The Weeknd;tags=latin
+World|Darte un Beso|Darte un Beso|romance,longing|3|gf-intimate,drive-solo|4|4|male|||year=2012;artist=Prince Royce;tags=latin
+World|Corazón Sin Cara|Corazón sin cara|romance,longing|3|gf-missing,drive-solo|3|3|male|||year=2010;artist=Prince Royce;tags=latin
+World|Te Felicito|Te Felicito|dance,happy|4|house-party,drinks-early|3|3|duet|||year=2022;artist=Shakira;tags=latin
+World|Monotonía|Monotonía|dance,heartbreak|4|house-party,drinks-peak|2|3|duet|||year=2023;artist=Shakira;tags=latin
+World|Whenever, Wherever|Whenever, Wherever|romance,dance|4|house-party,drive-group|4|5|female|||year=2001;artist=Shakira;tags=latin
+World|Propuesta Indecente|Propuesta Indecente|romance,longing|3|gf-intimate,drive-solo|3|4|male|||year=2013;artist=Romeo Santos;tags=latin
+World|Eres Mía|Eres mía|romance,longing|3|gf-intimate,drive-solo|3|3|male|||year=2012;artist=Romeo Santos;tags=latin
+World|Todo de Ti|Todo de Ti|romance|3|gf-intimate,drive-solo|3|3|male|||year=2021;artist=Rauw Alejandro;tags=latin
+World|Otro Trago|Otro Trago|dance,heartbreak|4|house-party,drinks-peak|3|3|male|||year=2019;artist=Sech;tags=latin
+World|Un x100to|Un x100to|dance,romance|4|house-party,drinks-peak|3|3|male|||year=2023;artist=Grupo Frontera;tags=latin
+World|La Gozadera|La Gozadera|dance,happy|5|house-party,drinks-peak,beach|4|4|group|||year=2014;artist=Gente de Zona;tags=latin
+World|Dura|Dura (Daddy Yankee song)|dance|5|house-party,drinks-peak|3|3|male|||year=2016;artist=Daddy Yankee;tags=latin
+World|Krippy Kush|Krippy Kush|dance,happy|4|house-party,drinks-late|3|3|group|||year=2017;artist=Farruko;tags=latin,stoner
+World|Tutu|Tutu (Camilo song)|romance,dance|4|house-party,drive-group|3|3|male|||year=2018;artist=Camilo;tags=latin
+World|A Dios le Pido|A Dios le Pido|reflective,longing|2|drive-solo,sleep|4|4|male|||year=2002;artist=Juanes;tags=latin
+World|Me Rehúso|Me Rehúso|dance,romance|4|house-party,drinks-early|3|3|male|||year=2019;artist=Danny Ocean;tags=latin
+World|On the Floor|On the Floor|dance|5|house-party,drinks-peak|4|5|female|||year=2011;artist=Jennifer Lopez;tags=latin
+World|Havana|Havana (song)|romance,dance|4|house-party,gf-drive,drinks-early|5|5|male|||year=2017;artist=Camila Cabello;tags=latin
+World|X|X (Nicky Jam and J Balvin song)|dance|4|house-party,drinks-peak|3|3|duet|||year=2018;artist=Nicky Jam;tags=latin
+World|Reggaetón Lento (Bailemos)|Reggaetón Lento (Bailemos)|dance,romance|4|house-party,drinks-early,gf-drive|4|4|male|||year=2016;artist=CNCO;tags=latin
+World|Safari|Safari (J Balvin song)|dance|5|house-party,drinks-peak|3|3|group|||year=2018;artist=J Balvin;tags=latin
+World|Formidable|Formidable (Stromae song)|happy,dance|4|house-party,drive-group|3|4|male|||year=2013;artist=Stromae;tags=french
+World|Tous les mêmes|Tous les mêmes|dance|4|house-party|2|3|male|||year=2014;artist=Stromae;tags=french
+World|Dernière danse|Dernière danse|romance,longing|3|drive-solo,gf-missing|4|4|female|||year=2014;artist=Indila;tags=french
+World|Ai Se Eu Te Pego|Ai Se Eu Te Pego|dance,happy|5|house-party,drinks-peak,beach|5|5|male|||year=2011;artist=Michel Teló;tags=portuguese
+World|Vai Malandra|Vai Malandra|dance|5|house-party,drinks-peak|3|3|female|||year=2017;artist=Anitta;tags=portuguese
+World|Bum Bum Tam Tam|Bum Bum Tam Tam|dance|5|house-party,drinks-peak|3|3|male|||year=2017;artist=MC Fioti;tags=portuguese
+World|Envolver|Envolver|dance,romance|4|house-party,drinks-early|3|3|female|||year=2022;artist=Anitta;tags=portuguese
+World|Downtown|Downtown (J Balvin and Anitta song)|dance|4|house-party,beach|3|3|duet|||year=2019;artist=J Balvin;tags=portuguese
+World|Kuzu Kuzu|Kuzu Kuzu|dance|4|house-party,drive-group|3|3|male|||year=2001;artist=Tarkan;tags=turkish
+World|Dudu|Dudu (Tarkan song)|dance|4|house-party,drive-group|3|3|male|||year=2003;artist=Tarkan;tags=turkish
+World|Bella Ciao|Bella ciao|mass,reflective|3|drive-group,bonfire|5|5|group|||year=2017;artist=Money Heist cast;tags=italian
+World|Soldi|Soldi (song)|dance,romance|3|drive-group,drinks-early|3|3|male|||year=2019;artist=Mahmood;tags=italian
+World|Atemlos durch die Nacht|Atemlos durch die Nacht|dance,happy|4|house-party,drive-group,drinks-early|3|3|female|||year=2013;artist=Helene Fischer;tags=german
+World|TT|TT (song)|dance|4|house-party|3|3|group|||year=2016;artist=Twice;tags=kpop
+World|Next Level|Next Level (song)|dance|5|house-party,drinks-peak|4|4|group|||year=2021;artist=Aespa;tags=kpop
+World|Idol|Idol (BTS song)|dance|5|house-party,drinks-peak|4|4|group|||year=2018;artist=BTS;tags=kpop
+World|Fake Love|Fake Love|heartbreak,dance|4|drinks-late,drive-solo|3|4|group|||year=2018;artist=BTS;tags=kpop
+World|Boy with Luv|Boy with Luv|happy,dance|4|house-party,drive-group|4|4|group|||year=2019;artist=BTS;tags=kpop
+World|Blood Sweat & Tears|Blood Sweat & Tears|dance|5|house-party,drinks-peak|3|3|group|||year=2016;artist=BTS;tags=kpop
+World|Kill This Love|Kill This Love|dance|5|house-party,drinks-peak|3|4|group|||year=2019;artist=BLACKPINK;tags=kpop
+World|DDU-DU DDU-DU|DDU-DU DDU-DU|dance|5|house-party|3|3|group|||year=2018;artist=BLACKPINK;tags=kpop
+World|Ice Cream|Ice Cream (Blackpink and Selena Gomez song)|dance,happy|4|house-party,beach|3|3|duet|||year=2020;artist=BLACKPINK;tags=kpop
+World|OMG|OMG (NewJeans song)|dance,happy|4|house-party,drive-group|3|3|group|||year=2023;artist=NewJeans;tags=kpop
+World|Gee|Gee (song)|dance|4|house-party|3|4|group|||year=2009;artist=Girls' Generation;tags=kpop
+World|Tell Me|Tell Me (Wonder Girls song)|dance|4|house-party|3|3|group|||year=2007;artist=Wonder Girls;tags=kpop
+World|Nobody|Nobody (Wonder Girls song)|dance,happy|4|house-party|3|3|group|||year=2008;artist=Wonder Girls;tags=kpop
+World|God's Menu|God's Menu|dance|5|house-party|3|3|group|||year=2020;artist=Stray Kids;tags=kpop
+World|Cheer Up|Cheer Up (Twice song)|happy,dance|5|house-party,drive-group|4|4|group|||year=2016;artist=Twice;tags=kpop
+World|Lemon|Lemon (Kenshi Yonezu song)|reflective,longing|2|drive-solo,train,rain|3|4|male|||year=2018;artist=Kenshi Yonezu;tags=jpop
+World|Kick Back|Kick Back (song)|dance|5|house-party,drive-group|3|3|male|||year=2022;artist=Kenshi Yonezu;tags=jpop
+World|Pretender|Pretender (Official Hige Dandism song)|romance,longing|3|gf-missing,drive-solo|3|4|male|||year=2019;artist=Official Hige Dandism;tags=jpop
+World|Idol (YOASOBI)|Idol (Yoasobi song)|dance,happy|4|house-party,drinks-peak|3|3|duet|||year=2023;artist=YOASOBI;tags=jpop
+Arabic|Bum Bum|-|dance|5|house-party,drinks-peak|4|4|male|||year=2018;artist=Mohamed Ramadan;tags=
+Arabic|Min Awel Dekika|-|romance,longing|3|gf-intimate,drive-solo|3|3|duet|||year=2022;artist=Saad Lamjarred;tags=
+Arabic|Bel Bont El3areedh|-|dance|4|house-party,drinks-peak|3|3|male|||year=2020;artist=Hussain Al Jassmi;tags=
+World|Rush|Rush (Ayra Starr song)|dance|4|house-party,drinks-peak|4|4|female|||year=2022;artist=Ayra Starr;tags=afro
+World|Fall|Fall (Davido song)|dance,romance|4|house-party,drinks-early|3|4|male|||year=2017;artist=Davido;tags=afro
+World|Unavailable|Unavailable (Davido song)|romance,heartbreak|3|gf-missing,drive-solo|4|4|duet|||year=2022;artist=Davido;tags=afro
+World|Buga|Buga (song)|dance|5|house-party,drinks-peak|4|4|male|||year=2022;artist=Kizz Daniel;tags=afro
+World|Jerusalema|Jerusalema (song)|dance,happy|4|house-party,beach|4|5|duet|||year=2019;artist=Master KG;tags=afro
+World|Ke Star|Ke Star|dance|4|house-party,drinks-peak|3|3|male|||year=2019;artist=Master KG;tags=afro
+World|Water|Water (Tyla song)|romance,dance|4|house-party,drive-group|4|5|female|||year=2023;artist=Tyla;tags=afro
+World|Ku Lo Sa|Ku Lo Sa|romance,dance|4|house-party,drinks-early|3|3|male|||year=2022;artist=Oxlade;tags=afro
+World|Free Mind|Free Mind (song)|calm,reflective|2|drive-solo,morning|4|4|female|||year=2020;artist=Tems;tags=afro
+World|Godly|Godly (song)|romance,happy|3|drive-group,gf-drive|3|3|male|||year=2020;artist=Omah Lay;tags=afro
+World|Sungba|Sungba|dance|4|house-party,drinks-peak|3|3|duet|||year=2023;artist=Asake;tags=afro
+World|Ginger|Ginger (song)|dance|4|house-party,drinks-early|3|3|duet|||year=2021;artist=Wizkid;tags=afro
+World|Organise|Organise|dance|4|house-party,drinks-peak|3|3|male|||year=2022;artist=Asake;tags=afro

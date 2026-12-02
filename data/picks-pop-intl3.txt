@@ -1,0 +1,80 @@
+World|Livin' la Vida Loca|Livin' la Vida Loca|dance,happy|5|house-party,drinks-peak|5|5|male|||year=2000;artist=Ricky Martin;tags=latin
+World|Hasta el Amanecer|-|romance,dance|3|drinks-early,gf-drive|4|4|male|||year=2016;artist=Nicky Jam;tags=latin
+World|La Tortura|La Tortura|heartbreak,longing|3|drive-solo,drinks-late|4|4|duet|||year=2005;artist=Shakira, Alejandro Sanz;tags=latin
+World|Obsesión|Obsesión (Aventura song)|romance,longing|3|drinks-early,gf-intimate|4|4|group|||year=2002;artist=Aventura;tags=latin
+World|Felices los 4|Felices los 4|happy,dance|3|drive-group,beach|4|4|male|||year=2017;artist=Maluma;tags=latin
+World|Échame la Culpa|Échame la Culpa|romance,dance|4|drive-group,house-party|4|4|duet|||year=2017;artist=Luis Fonsi, Demi Lovato;tags=latin
+World|Baila Conmigo|-|romance,dance|3|gf-drive,drinks-early|3|3|duet|||year=2021;artist=Selena Gomez, Rauw Alejandro;tags=latin
+World|Chantaje|Chantaje (song)|dance,romance|4|house-party,drinks-peak|4|4|duet|||year=2016;artist=Shakira, Maluma;tags=latin
+World|Show das Poderosas|Show das Poderosas|dance,happy|4|house-party,drinks-peak|3|3|female|||year=2013;artist=Anitta;tags=latin
+World|Girl from Rio|Girl from Rio|dance,happy|4|beach,house-party|3|3|female|||year=2021;artist=Anitta;tags=latin
+World|Boa Sorte / Good Luck|-|romance,calm|2|morning,gf-intimate,drive-solo|3|3|duet|||year=2008;artist=Vanessa da Mata, Ben Harper;tags=latin
+World|Zona de Perigo|-|dance,happy|4|house-party,beach|3|3|male|||year=2018;artist=Léo Santana;tags=latin
+World|Volví|-|dance,mass|4|house-party,drinks-peak|3|4|duet|||year=2022;artist=Aventura, Bad Bunny;tags=latin
+World|Mamiii|-|dance,happy|4|house-party,drinks-peak|3|4|female|||year=2022;artist=Becky G, Karol G;tags=latin
+World|MIA|Mia (Bad Bunny song)|dance,romance|3|drinks-early,gf-drive|3|4|duet|||year=2018;artist=Bad Bunny, Drake;tags=latin
+World|Soltera|-|dance,happy|4|house-party,drinks-peak|3|3|male|||year=2019;artist=Lunay, Daddy Yankee, Bad Bunny;tags=latin
+World|Ojos Así|Ojos Así|romance,longing|3|gf-drive,drive-solo|4|4|female|||year=1999;artist=Shakira;tags=latin
+World|Me Enamoré|-|romance,happy|3|gf-drive,beach|4|4|female|||year=2017;artist=Shakira;tags=latin
+Arabic|Amarain|-|romance,happy|3|drive-group,beach|3|4|male|||year=2009;artist=Amr Diab
+Arabic|Al Alem Allah|-|happy,dance|3|drive-group,house-party|3|3|male|||year=2012;artist=Amr Diab
+Arabic|Ya Tabtab Wa Dallaa|-|romance,dance|3|house-party,drive-group|3|4|female|||year=2003;artist=Nancy Ajram
+Arabic|Inta Eih|-|romance,dance|3|house-party,gf-drive|3|4|female|||year=2007;artist=Nancy Ajram
+Arabic|Ma Tegi Hena|-|dance,happy|4|house-party,drinks-peak|3|3|female|||year=2008;artist=Nancy Ajram
+Arabic|Sheikh El Shabab|-|dance,happy|4|house-party,drive-group|3|3|female|||year=2008;artist=Nancy Ajram
+Arabic|Ayami Bik|-|romance,longing|3|gf-drive,drive-solo|3|3|female|||year=2008;artist=Elissa
+Arabic|Aa Bali Habibi|-|longing,romance|3|gf-missing,drive-solo|3|3|female|||year=2006;artist=Elissa
+Arabic|Ya Merayti|-|romance,reflective|3|gf-drive,drive-solo|3|3|female|||year=2009;artist=Elissa
+Arabic|Ahla Haga Fiki|-|romance,happy|3|gf-drive,drive-group|3|3|male|||year=2008;artist=Tamer Hosny
+Arabic|Lessa Faker|-|longing,heartbreak|3|drive-solo,gf-missing|3|4|male|||year=2013;artist=Mohamed Hamaki
+Arabic|Mal Hbibi Malou|-|dance,happy|4|house-party,drive-group|3|4|male|||year=2015;artist=Saad Lamjarred
+Arabic|Enty|-|romance,dance|3|drive-group,gf-drive|3|3|male|||year=2016;artist=Saad Lamjarred
+Arabic|Dorak Gai|-|dance,mass|4|house-party,drinks-peak|3|3|male|||year=2021;artist=Wegz;tags=rap,viral
+Arabic|El Bakht|-|reflective,mass|3|drive-solo,drinks-late|3|3|male|||year=2021;artist=Wegz;tags=rap
+Arabic|Ali El Kofiyyeh|-|mass,happy|4|drive-group|4|4|male|||year=2013;artist=Mohammed Assaf
+Arabic|Ya Halali Ya Mali|-|happy,nostalgia|3|drive-group,house-party|4|4|male|||year=2013;artist=Mohammed Assaf
+Arabic|Ya Ghayeb Anni|-|longing,heartbreak|2|drive-solo,gf-missing|3|3|male|||year=2003;artist=Fadl Shaker
+Arabic|Saharouni|-|romance,dance|3|house-party,gf-drive|3|3|male|||year=2005;artist=Ragheb Alama
+World|Sorry, Sorry|Sorry, Sorry|dance,happy|4|house-party,gym|3|4|group|||year=2009;artist=Super Junior
+World|Fantastic Baby|Fantastic Baby|dance,happy|5|house-party,gym|3|4|group|||year=2012;artist=Big Bang
+World|Lovesick Girls|Lovesick Girls|dance,heartbreak|4|house-party,gym|3|4|group|||year=2020;artist=BLACKPINK
+World|Shut Down|Shut Down (Blackpink song)|dance,mass|4|gym,house-party|3|4|group|||year=2022;artist=BLACKPINK
+World|Life Goes On|Life Goes On (BTS song)|reflective,calm|2|drive-solo,rain|4|4|group|||year=2020;artist=BTS
+World|Mic Drop|Mic Drop (BTS song)|dance,mass|5|gym,house-party|3|4|group|||year=2017;artist=BTS;tags=rap
+World|Yoru ni Kakeru|Yoru ni Kakeru|longing,reflective|4|drive-solo,focus|3|4|female|||year=2019;artist=YOASOBI
+World|Gurenge|Gurenge|mass,dance|5|gym,drive-group|3|4|female|||year=2019;artist=LiSA
+World|Cry Baby|-|dance,mass|4|drive-solo,gym|2|4|male|||year=2021;artist=Official Hige Dandism
+World|Zankyou Sanka|-|reflective,mass|4|drive-solo,gym|2|4|female|||year=2019;artist=Aimer
+World|Mojito|-|romance,happy|3|gf-drive,drive-solo|3|4|male|||year=2020;artist=Jay Chou
+World|Qing Hua Ci|-|romance,nostalgia|2|gf-intimate,rain|3|4|male|||year=2007;artist=Jay Chou
+World|Ye|Ye (Burna Boy song)|happy,mass|3|drive-group,beach|4|4|male|||year=2018;artist=Burna Boy;tags=afro
+World|Terminator|-|dance,mass|4|house-party,gym|3|3|male|||year=2022;artist=Asake;tags=afro
+World|Tshwala Bam|-|dance,happy|5|house-party,drinks-peak|3|3|group|||year=2023;artist=TitoM, Yuppe;tags=afro,viral
+World|Mnike|-|dance,happy|4|house-party,drinks-peak|3|3|group|||year=2023;artist=TitoM, Yuppe, Burna Boy;tags=afro
+World|Soweto|-|dance,happy|4|house-party,beach|3|3|male|||year=2022;artist=Victony, Tempoe;tags=afro
+World|City Boys|-|dance,mass|4|house-party,drive-group|3|3|male|||year=2022;artist=Burna Boy;tags=afro
+World|Djadja|Djadja|dance,happy|4|house-party,drinks-peak|3|4|female|||year=2018;artist=Aya Nakamura
+World|Pookie|-|dance,happy|4|house-party,drinks-peak|3|3|female|||year=2022;artist=Aya Nakamura
+World|Santé|-|dance,happy|3|drinks-peak,house-party|3|3|male|||year=2022;artist=Stromae
+World|Occidentali's Karma|Occidentali's Karma|happy,dance|4|drive-group,house-party|4|4|male|||year=2017;artist=Francesco Gabbani
+World|Brividi|Brividi (song)|romance,longing|2|gf-intimate,drive-solo|3|3|duet|||year=2022;artist=Mahmood, Blanco
+World|Auf uns|Auf uns|happy,reflective|3|drive-group,drinks-early|4|3|male|||year=2014;artist=Andreas Bourani
+World|Stefania|Stefania (song)|happy,dance|4|drive-group,house-party|3|3|group|||year=2022;artist=Kalush Orchestra
+World|Karakol|-|romance,longing|3|drive-solo,gf-missing|3|3|male|||year=2013;artist=Mabel Matiz
+World|Roller|-|dance,mass|4|drive-group,gym|3|3|male|||year=2019;artist=Apache 207;tags=rap
+World|Hepsi Senin mi?|-|romance,happy|3|drive-group,drinks-early|3|3|male|||year=2010;artist=Tarkan
+World|Travesuras|-|dance,happy|4|house-party,drive-group|4|4|male|||year=2014;artist=Nicky Jam;tags=latin
+World|Adictiva|-|dance,romance|4|house-party,drinks-peak|3|4|duet|||year=2022;artist=Daddy Yankee, Anuel AA;tags=latin
+World|Ni Bien Ni Mal|-|dance,romance|3|drinks-early,gf-drive|3|3|male|||year=2018;artist=Bad Bunny;tags=latin
+World|Ay Dios Mío!|-|dance,happy|4|house-party,drinks-peak|3|3|female|||year=2022;artist=Karol G;tags=latin
+World|Tacones Rojos|-|dance,romance|3|drinks-early,drive-group|3|3|male|||year=2019;artist=Sebastián Yatra;tags=latin
+World|El Farsante|-|dance,heartbreak|3|drinks-late,house-party|3|3|male|||year=2018;artist=Ozuna, Romeo Santos;tags=latin
+World|Ahora Dice|-|dance,mass|4|house-party,drinks-peak|3|3|male|||year=2018;artist=Chris Jeday, J Balvin, Ozuna, Arcángel;tags=latin
+Arabic|Nari Narain|-|dance,happy|4|house-party,drive-group|3|4|male|||year=2001;artist=Hakim
+World|Haru Haru|-|longing,heartbreak|3|drive-solo,drinks-late|3|4|group|||year=2008;artist=Big Bang
+World|Boombayah|-|dance,mass|5|gym,house-party|3|3|group|||year=2016;artist=BLACKPINK
+World|Supernova|-|dance,mass|5|gym,house-party|3|3|group|||year=2024;artist=aespa
+World|Rave & Roses|-|dance,happy|4|house-party,beach|3|4|male|||year=2022;artist=Rema;tags=afro
+World|Sability|-|dance,happy|4|house-party,drive-group|3|3|female|||year=2022;artist=Ayra Starr;tags=afro
+World|Bloody Samaritan|-|dance,mass|4|house-party,drinks-peak|3|3|female|||year=2022;artist=Ayra Starr;tags=afro
+World|Monalisa|-|romance,dance|3|beach,gf-drive|3|4|male|||year=2022;artist=Lojay, Sarz;tags=afro

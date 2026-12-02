@@ -1,0 +1,36 @@
+Telugu|Idhedho Bagundhe|Mirchi (film)|romance,happy|4|drive-group|4|4|duet|||year=2013;film=Mirchi;md=Devi Sri Prasad;artist=Vijay Prakash, Anitha;tags=viral;why=On 6 Spotify playlists in the source list
+Telugu|Oosupodu|Fidaa|romance|3|gf-drive|3|4|male|Varun Tej|Sai Pallavi|year=2017;film=Fidaa;md=Shakthikanth Karthick;artist=Hemachandra Vedala;tags=viral;why=On 5 Spotify playlists in the source list
+Telugu|Anjaana Anjaani|-|romance,longing|3|gf-drive|3|2|duet|||year=2026;film=The Paradise;md=Anirudh Ravichander;artist=Anirudh Ravichander, Sublahshini;tags=viral;why=On 5 Spotify playlists in the source list
+Telugu|Endhayya Saami|-|mass,dance|4|house-party|4|3|group|||year=2026;film=Ranabaali;md=Ajay-Atul;artist=Ajay Gogavale, Shweta Mohan;tags=viral;why=On 5 Spotify playlists in the source list
+Telugu|Arerey Manasa|Falaknuma Das|romance,calm|3|gf-drive|3|3|male|Vishwak Sen|Nivetha Pethuraj|year=2015;film=Falaknuma Das;md=Vivek Sagar;artist=Sid Sriram;tags=viral;why=On 5 Spotify playlists in the source list
+Telugu|Rebel Saab|-|mass,dance|5|house-party|4|3|male|||year=2026;film=The Rajasaab;md=Thaman S;artist=Sanjith Hegde, Blaaze;tags=viral;why=On 5 Spotify playlists in the source list
+Telugu|Vellipomaake|Saahasam Swaasaga Saagipo|romance,calm|2|rain|2|3|male|||year=2016;film=Saahasam Swaasaga Saagipo;md=A.R. Rahman;artist=Sid Sriram;tags=viral;why=On 5 Spotify playlists in the source list
+Telugu|Massa Massa|-|mass,dance|5|house-party|4|3|male|||year=2026;film=Peddi;md=A.R. Rahman;artist=Vishal Mishra;tags=viral;why=On 5 Spotify playlists in the source list
+Telugu|Yeshanagula|-|dance,mass|4|house-party|3|3|female|||year=2026;film=The Paradise;md=Anirudh Ravichander;artist=Singer Prabha;tags=viral;why=On 4 Spotify playlists in the source list
+Telugu|Poovai Poovai|Dookudu|happy,dance|4|house-party|3|3|group|Mahesh Babu|Samantha|year=2011;film=Dookudu;md=Thaman S;artist=Ramya NSK, Naveen Madhav;tags=viral;why=On 4 Spotify playlists in the source list
+Telugu|Neno Butterfly|-|romance,happy|3|drive-group|3|2|duet|||year=2025;film=Vishwanath & Sons;md=G. V. Prakash Kumar;artist=G. V. Prakash Kumar, Sublahshini;tags=viral;why=On 4 Spotify playlists in the source list
+Telugu|Chikiri Chikiri|-|dance,happy|4|house-party|3|3|male|Ram Charan|Janhvi Kapoor|year=2026;film=Peddi;md=A.R. Rahman;artist=Mohit Chauhan;tags=viral;why=On 4 Spotify playlists in the source list
+Telugu|Mallika Gandha|-|romance|3|gf-drive|2|2|male|||year=2018;film=Telusu Kada;md=Thaman S;artist=Sid Sriram;tags=viral;why=On 4 Spotify playlists in the source list
+Telugu|Yenno Yenno|-|romance,happy|3|gf-drive|3|2|duet|||year=2022;film=Malli Malli Idi Rani Roju;md=Gopi Sundar;artist=Karthik, Chinmayi;tags=viral;why=On 4 Spotify playlists in the source list
+Telugu|Badhulu Thochani|-|happy,dance|4|house-party|3|3|male|Prabhas|Kajal Aggarwal|year=2011;film=Mr. Perfect;md=Devi Sri Prasad;artist=Karthik;tags=viral;why=On 4 Spotify playlists in the source list
+Telugu|Shiva Shiva Shankara|-|devotion,dance|4|temple|4|4|male|Nagarjuna|Anushka Shetty|year=2012;film=Damarukam;md=Devi Sri Prasad;artist=Shankar Mahadevan;tags=viral;why=On 4 Spotify playlists in the source list
+Telugu|Manasu Maree|-|romance,calm|2|gf-missing|2|2|duet|||year=2020;film=V;md=Amit Trivedi;artist=Shashaa Tirupati, Yazin Nizar;tags=viral;why=On 4 Spotify playlists in the source list
+Telugu|Ola Olaala Ala|Orange (2010 film)|romance,happy|3|drive-group|2|2|female|Ram Charan|Genelia D'Souza|year=2010;film=Orange;md=Harris Jayaraj;artist=Karunya, Ranina Reddy;tags=viral;why=On 4 Spotify playlists in the source list
+Telugu|Seethakaalam|Son of Satyamurthy|romance,calm|2|gf-missing,rain|3|2|male|Allu Arjun|Samantha|year=2013;film=Son of Satyamurthy;md=Devi Sri Prasad;artist=Yazin Nizar;tags=viral;why=On 4 Spotify playlists in the source list
+Malayalam|Lailakame|Ezra (film)|romance|3|gf-drive|3|3|male|||year=2017;film=Ezra;md=Rahul Raj;artist=Haricharan;tags=viral;why=On 5 Spotify playlists in the source list
+Malayalam|Asalayavale|Khalifa (film)|romance,calm|3|gf-drive|3|3|male|||year=2016;film=Khalifa;md=Jakes Bejoy;artist=Sid Sriram;tags=viral;why=On 5 Spotify playlists in the source list
+Malayalam|Puthiyoru Pathayil|Varathan|happy,romance|3|drive-group|3|2|female|||year=2018;film=Varathan;md=Sushin Shyam;artist=Nazriya Nazim;tags=viral;why=On 5 Spotify playlists in the source list
+Malayalam|Vaathilil|Ustad Hotel|romance,calm|2|morning|3|3|male|Dulquer Salmaan|Nithya Menen|year=2012;film=Ustad Hotel;md=Gopi Sundar;artist=Haricharan;tags=viral;why=On 5 Spotify playlists in the source list
+Malayalam|Puthiyoru Lokam|Hridayam (film)|happy,nostalgia|4|drive-group|3|3|group|Pranav Mohanlal|Kalyani Priyadarshan|year=2022;film=Hridayam;md=Hesham Abdul Wahab;artist=Vimal Roy, Bhadra Rajin;tags=viral;why=On 5 Spotify playlists in the source list
+Malayalam|Engotta|-|happy|4|drive-group|3|2|male|||year=2018;film=Balan - The Boy;md=Sushin Shyam;artist=Anwar Ali;tags=viral;why=On 4 Spotify playlists in the source list
+Malayalam|Minnalvala|Narivetta|romance,calm|3|gf-drive,rain|3|3|duet|||year=2019;film=Narivetta;md=Jakes Bejoy;artist=Sid Sriram, Sithara Krishnakumar;tags=viral;why=On 4 Spotify playlists in the source list
+Malayalam|Koodappirannor|-|happy,friends|4|drive-group|4|3|group|||year=2025;film=Vaazha 2;md=Vishnu Vijay;artist=Parvatish Pradeep, Sooraj Santhosh;tags=viral;why=On 4 Spotify playlists in the source list
+Malayalam|Jaalakaari|-|dance,happy|4|house-party|3|2|female|||year=2026;film=Balti;md=Sai Abhyankkar;artist=Sublahshini;tags=viral;why=On 4 Spotify playlists in the source list
+Malayalam|Kutty Kudiye|Premalu|happy,friends|4|drive-group|4|3|male|Naslen|Mamitha Baiju|year=2024;film=Premalu;md=Vishnu Vijay;artist=Suhail Koya;tags=viral;why=On 4 Spotify playlists in the source list
+Malayalam|Thaazhvaram|-|calm,nostalgia|2|rain|2|2|male|||year=2021;film=Neelakasham Pachakadal Chuvanna Bhoomi;md=Rex Vijayan;artist=Sushin Shyam;tags=viral;why=On 4 Spotify playlists in the source list
+Malayalam|Nebulakal - Travel Song|Manjummel Boys|friends,happy|4|drive-group|4|3|male|||year=2024;film=Manjummel Boys;md=Sushin Shyam;artist=Pradeep Kumar, Anwar Ali;tags=viral;why=On 4 Spotify playlists in the source list
+Malayalam|Ennile Punchiri|-|romance,calm|3|gf-drive|3|2|male|||year=2019;film=Phoenix;md=Sam C.S.;artist=Kapil Kapilan, K. S. Chithra;tags=viral;why=On 4 Spotify playlists in the source list
+Malayalam|Sreeraagamo Thedunnu|-|nostalgia,devotion|2|morning|3|4|male|||year=1994;film=Pavithram;md=Ravindran;artist=K. J. Yesudas;tags=cult;why=On 8 Spotify playlists in the source list
+Malayalam|Parayaathe Ariyaathe|-|romance,nostalgia|2|gf-missing|3|3|duet|||year=2005;film=Udayananu Tharam;md=Deepak Dev;artist=K. J. Yesudas, K. S. Chithra;tags=cult;why=On 6 Spotify playlists in the source list
+Malayalam|Moovandhi Thaazhvarayil|-|nostalgia,calm|2|morning|2|3|male|||year=1998;film=Kanmadam;md=Raveendran;artist=K. J. Yesudas;tags=cult;why=On 5 Spotify playlists in the source list
+Malayalam|Kannaadi Koodum Kootti|-|nostalgia,romance|2|gf-missing|2|3|duet|||year=1997;film=Pranayavarnangal;md=Vidyasagar;artist=K. J. Yesudas, K. S. Chithra;tags=cult;why=On 4 Spotify playlists in the source list

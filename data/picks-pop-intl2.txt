@@ -1,0 +1,19 @@
+World|Calma|Calma (song)|happy|3|beach,drive-group|4|4|male|||year=2018;artist=Pedro Capó;tags=latin
+World|Súbeme la Radio|Súbeme la Radio|dance|4|house-party,drive-group|4|4|male|||year=2017;artist=Enrique Iglesias;tags=latin
+World|Vente Pa' Ca|Vente Pa' Ca|dance|4|house-party,beach|4|4|male|||year=2016;artist=Ricky Martin, Maluma;tags=latin
+World|Que Tire Pa' Lante|Que Tire Pa' Lante|dance|5|house-party,gym|4|4|male|||year=2019;artist=Daddy Yankee;tags=latin
+World|Quevedo: Bzrp Music Sessions, Vol. 52|Quevedo: Bzrp Music Sessions, Vol. 52|dance|4|house-party,drinks-late|3|4|male|||year=2022;artist=Bizarrap, Quevedo;tags=latin
+World|El Mismo Sol|El Mismo Sol|happy|4|beach,drive-group|4|4|male|||year=2015;artist=Álvaro Soler;tags=latin
+World|Criminal|Criminal (Natti Natasha and Ozuna song)|dance|4|house-party,drinks-late|3|4|duet|||year=2017;artist=Natti Natasha, Ozuna;tags=latin
+World|Echa Pa'llá (Manos Pa' Arriba)|Echa Pa'llá (Manos Pa' Arriba)|dance|5|house-party,drinks-peak|5|4|male|||year=2013;artist=Pitbull;tags=latin
+World|Fancy|Fancy (Twice song)|dance,happy|4|house-party,drive-group|4|4|group|||year=2019;artist=Twice
+World|Magnetic|Magnetic (Illit song)|happy|4|drive-group,morning|4|4|group|||year=2024;artist=Illit
+World|Love Nwantiti (Ah Ah Ah)|Love Nwantiti|romance,dance|4|house-party,gf-drive|4|5|male|||year=2019;artist=CKay;tags=afro
+World|Joro|Joro (song)|romance,calm|3|gf-drive,drinks-late|3|4|male|||year=2019;artist=Wizkid;tags=afro
+Arabic|Ghaltana|-|romance,dance|4|house-party,drive-group|4|4|male|||year=2016;artist=Saad Lamjarred
+Arabic|Number One|-|mass,dance|5|house-party,gym|4|4|male|||year=2018;artist=Mohamed Ramadan
+Arabic|3 Daqat|3 Daqat|romance,happy|3|gf-drive,drive-solo|4|5|duet|||year=2017;artist=Abu, Yousra
+Arabic|Boos El Wawa|-|happy|3|house-party|3|4|female|||year=2006;artist=Haifa Wehbe
+World|Je veux|Je veux (Zaz song)|happy|4|drive-group,morning|4|4|female|||year=2010;artist=Zaz
+World|Andalouse|-|romance,happy|4|beach,drive-group|4|4|male|||year=2014;artist=Kendji Girac
+World|Zitti e buoni|Zitti e buoni|mass|5|gym,drive-group|3|4|group|||year=2021;artist=Måneskin

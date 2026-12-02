@@ -1,4 +1,4 @@
-in 2865 out 2312
+in 3625 out 2368
 
 ## merged duplicates
 Vaseegara (Minnale) ← tamil + seed
@@ -7,7 +7,7 @@ Chinna Chinna Aasai (Roja) ← tamil + seed
 Mandram Vantha Thendralukku (Mouna Ragam) ← tamil + seed
 Rakkamma Kaiyaththattu (Thalapathi) ← tamil + seed
 Thenpandi Seemayile (Nayakan) ← tamil + seed
-Kannae Kalaimaane (Moondram Pirai) ← tamil + seed
+Kannae Kalaimaane (Moondram Pirai) ← tamil + seed + picks-dec-yesudas-raja
 Pathala Pathala (Vikram) ← tamil + seed + picks-newgen-ta
 Vaathi Coming (Master) ← tamil + seed + picks-newgen-ta
 Neruppu Da (Kabali) ← tamil + seed
@@ -31,7 +31,7 @@ Kuthanthram (Manjummel Boys) ← seed + picks-m16-ml
 Chaiyya Chaiyya (Dil Se..) ← picks + seed
 Kun Faya Kun (Rockstar) ← special + seed
 Kabira (Yeh Jawaani Hai Deewani) ← scenes + seed
-Phir Le Aya Dil (Barfi!) ← picks + seed
+Phir Le Aya Dil (Barfi!) ← picks + picks-pop-hi + seed
 Channa Mereya (Ae Dil Hai Mushkil) ← seed + picks-heroes
 Ek Ladki Ko Dekha (1942: A Love Story) ← seed + picks
 Hotel California (Hotel California) ← scenes + seed
@@ -43,6 +43,7 @@ Pasoori (null) ← scenes + picks-trend
 Hosanna (Vinnaithaandi Varuvaayaa) ← tamil + scenes
 Kannalane (Bombay) ← tamil + scenes
 Samajavaragamana (Ala Vaikunthapurramuloo) ← scenes + picks-trend
+Gayatri Mantra (Gayatri Mantra) ← special + picks-dec-thin-settings + picks-pop-calm
 Time (Inception (soundtrack)) ← special + picks-scores
 Mere Sapno Ki Rani (Aradhana) ← picks + hi-en
 Pehla Nasha (Jo Jeeta Wohi Sikandar) ← picks + hi-en
@@ -68,12 +69,13 @@ Dancing Queen (Arrival) ← picks + hi-en
 Riptide (God Loves You When You're Dancing) ← hi-en + picks-couple
 Let Her Go (All the Little Lights) ← hi-en + picks
 Yellow (Parachutes) ← picks + hi-en
+Derniere Danse (Mini World) ← hi-en + picks-pop-intl
 Africa (null) ← picks-english-charts + picks-80s-rock
 Take On Me (Take On Me) ← picks-english-charts + picks-80s-rock
 Every Breath You Take (Every Breath You Take) ← picks-english-charts + picks-80s-rock
 Another One Bites the Dust (Another One Bites the Dust) ← picks-english-charts + picks-80s-rock
 Under Pressure (Under Pressure) ← picks-english-charts + picks-80s-rock
-Zombie (Zombie) ← picks-genres + picks-80s-rock
+Zombie (Zombie) ← picks-genres + picks-80s-rock + picks-pop-en
 Insane (null) ← picks-albums + picks-newgen-hi-te
 Kahani Suno 2.0 (null) ← picks-albums + picks-trend
 Neeye Oli (Sarpatta Parambarai) ← picks-tamil-charts + picks-tamil-eras + picks-albums
@@ -87,6 +89,15 @@ Vikram (Title Track) (Vikram) ← picks-tamil-sounds + picks-comp-ta
 Aasa Kooda (null) ← picks-hits-2026 + picks-tamil-sounds + picks-comp-ta
 Oorum Blood (Dude) ← picks-tamil-charts + picks-comp-ta
 Maan Meri Jaan (null) ← picks-couple + picks-trend
+Treasure (Treasure) ← picks-dec-fixes + picks-couple
+Love Nwantiti (Ah Ah Ah) (Love Nwantiti) ← picks-pop-intl2 + picks-couple
+Thriller (Thriller) ← picks-dec-fixes + picks-english-charts
+Empire State of Mind (Empire State of Mind) ← picks-dec-fixes + picks-english-charts + picks-pack-rap
+Vivir Mi Vida (C'est la vie) ← picks-dec-fixes + picks-genres
+Humble (Bad Blood) ← picks-english-charts + picks-dec-fixes + picks-pack-rap
+Anti-Hero (Anti-Hero) ← picks-dec-fixes + picks-english-charts
+Kutti Story (Master) ← picks-dec-hi-ta-hits + tamil + picks-newgen-ta
+Pramadavanam (His Highness Abdullah) ← picks + picks-dec-ml-te
 In da Club (In da Club) ← picks-party + picks-english-charts
 Low (Low) ← picks-english-charts + picks-pack-rap
 Lose Control (Lose Control) ← picks-english-charts + picks-trend
@@ -102,15 +113,14 @@ Numb (Numb) ← picks-english-charts + picks-pack-stoner
 Legalize It (Legalize It) ← picks-english-charts + picks-genres
 The Next Episode (Where I Wanna Be) ← picks-pack-stoner + picks-english-charts
 Lucy in the Sky with Diamonds (Lucy in the Sky with Diamonds) ← picks-english-charts + picks-genres
-Humble (Bad Blood) ← picks-english-charts + picks-pack-rap
 Sicko Mode (Sicko Mode) ← picks-english-charts + picks-party
-Empire State of Mind (Fireflies) ← picks-english-charts + picks-pack-rap
 Mr. Brightside (Mr. Brightside) ← picks-english-charts + picks-party
-Dreams (Dreams) ← picks-english-charts + picks-party
+Never Gonna Give You Up (Never Gonna Give You Up) ← picks-pop-en + picks-english-charts
+Dreams (Dreams) ← picks-english-charts + picks-party + picks-pop-en
 Running Up That Hill (Running Up That Hill) ← picks-english-charts + picks-scores
 Espresso (Espresso) ← picks-english-charts + picks-trend
 Birds of a Feather (Birds of a Feather) ← picks-english-charts + picks-trend
-Bella Ciao (Bella ciao) ← picks-english-charts + picks-genres
+Bella Ciao (Bella ciao) ← picks-english-charts + picks-pop-intl + picks-genres
 Teardrop (Something New) ← picks-pack-stoner + picks-genres
 Roads (Road) ← picks-pack-stoner + picks-genres
 White Rabbit (Somebody to Love) ← picks-pack-stoner + picks-genres
@@ -140,6 +150,7 @@ Chaleya (Jawan) ← picks-hindi-charts + picks-trend
 Lungi Dance (Chennai Express) ← picks-hindi-charts + picks-pack-rap
 Tauba Tauba (Bad Newz) ← picks-hindi-charts + picks-trend
 Ennai Vittu (Love Today) ← picks-hits-2026 + picks-newgen-ta
+Dheema (Love Insurance Kompany) ← picks-hits-2026 + picks-pop-ta
 Rathamaarey (Jailer) ← picks-hits-2026 + picks-tamil-discog + picks-newgen-ta
 Vaathi Raid (Master) ← picks-tamil-discog + picks-tamil-sounds + picks-hits-2026
 Vaa Vaathi (Vaathi) ← picks-tamil-discog + picks-hits-2026
@@ -205,13 +216,16 @@ Chamkeela Angeelesi (Dasara) ← picks-newgen-hi-te + picks-new-south
 Aradhya (Kushi) ← picks-newgen-hi-te + picks-new-south
 Mannurunda Mele (Soorarai Pottru) ← picks-suriya + picks-new-tamil-a
 Thaai Kizhavi (Thiruchitrambalam) ← picks-new-tamil-b + picks-new-tamil-a
+Ayyayo (Aadukalam) ← picks-pop-ta + picks-new-tamil-a
 Vanganna Vanakkamnga (Pariyerum Perumal) ← picks-new-tamil-a + picks-new-tamil-b
 Maara Theme (Soorarai Pottru) ← picks-new-tamil-b + picks-newgen-ta
 Andha Kanna Paathaakaa Remix (Master) ← picks-newgen-ta + picks-new-tamil-b
 Nenjae Ezhu (Maryan) ← picks-new-tamil-b + picks-new-tamil
 Loosu Penne (Vallavan) ← picks-tamil-charts + picks-new-tamil-b
 Karuppi Karuppi (Pariyerum Perumal) ← picks-newgen-ta + picks-new-tamil-b
+Agayam Theepiditha (Madras) ← picks-pop-ta + picks-new-tamil
 Senthoora Poove (16 Vayathinile) ← tamil + picks-new-tamil
+Innum Konjam Neram (Maryan) ← picks-pop-ta + picks-new-tamil
 Nenjukkule (Kadal) ← tamil + picks-new-tamil
 Ninaivo Oru Paravai (Sigappu Rojakkal) ← tamil + picks-new-tamil
 Namastute (null) ← picks-newgen-hi-te + picks-pack-rap
@@ -228,7 +242,6 @@ Hukum (Jailer) ← tamil + picks-newgen-ta
 Kaavaalaa (Jailer) ← tamil + picks-newgen-ta
 Naa Ready (Leo) ← tamil + picks-trend + picks-newgen-ta
 Ordinary Person (Leo) ← picks-tamil-discog + picks-trend + picks-newgen-ta
-Kutty Story (Master) ← tamil + picks-newgen-ta
 Porkanda Singam (Vikram) ← picks-tamil-eras + picks-newgen-ta
 Raasa Kannu (Maamannan) ← picks-tamil-sounds + picks-newgen-ta
 Maamadura (Jigarthanda DoubleX) ← picks-tamil-sounds + picks-newgen-ta
@@ -256,9 +269,21 @@ Abracadabra (null) ← picks-pack-reels + picks-trend
 Messy (null) ← picks-pack-reels + picks-trend
 Luther (null) ← picks-pack-reels + picks-trend
 Sailor Song (null) ← picks-pack-reels + picks-trend
-Titi Me Pregunto (null) ← picks-pack-reels + picks-trend
+Tití Me Preguntó (Tití Me Preguntó) ← picks-pop-intl + picks-pack-reels + picks-trend
+Hawái (Hawái) ← picks-pop-intl + picks-pack-reels
 Brown Munde (null) ← picks-trend + picks-party
 Excuses (null) ← picks-trend + picks-party
+Tutu (null) ← picks-pop-intl + picks-pop-intl
+Idol (Idol) ← picks-pop-intl + picks-pop-intl
+Mundhinam (Vaaranam Aayiram) ← picks-pop-ta + picks
+Ava Enna (Vaaranam Aayiram) ← picks-pop-ta + picks
+Suttum Vizhi (Ghajini) ← picks-pop-ta + picks
+Mudhal Nee Mudivum Nee (Mudhal Nee Mudivum Nee) ← tamil + picks-pop-ta
+Vizhi Moodi Yosithaal (Ayan) ← picks-tamil-charts + picks-pop-ta + picks-tamil-gaps2
+Thendral Vanthu Theendum Bothu (Avatharam) ← picks + picks-pop-ta
+Paartha Mudhal (Vettaiyaadu Vilaiyaadu) ← picks-pop-ta + picks-tamil-eras
+Danga Maari Oodhari (Anegan) ← picks-pop-ta + tamil
+Sreeragamo (Pavithram) ← picks-te-ml-charts + picks-pop-teml
 Idhu Varai (Goa) ← picks-river-favs + picks-tamil-sounds
 Kadhal Anukkal (Enthiran) ← picks-tamil-discog + picks-river-favs
 Muththa Mazhai (Thug Life) ← picks-tamil-discog + picks-river-favs + picks-trend
@@ -276,7 +301,6 @@ Arjunaru Villu (Ghilli) ← picks-tamil-eras + picks-tamil-charts
 Raa Raa (Chandramukhi) ← picks-tamil-charts + picks-tamil-eras
 My Name Is Billa (Billa) ← picks-tamil-charts + picks-tamil-eras
 Anal Mele Panithuli (Vaaranam Aayiram) ← picks-tamil-charts + picks-tamil-eras
-Vizhi Moodi Yosithaal (Ayan) ← picks-tamil-charts + picks-tamil-gaps2
 Kilimanjaro (Enthiran) ← picks-tamil-charts + picks-tamil-gaps2
 Omana Penne (Vinnaithaandi Varuvaayaa) ← picks-tamil-charts + picks-tamil-gaps2 + picks-tamil-eras
 Pookal Pookum Tharunam (Madrasapattinam) ← picks-tamil-charts + picks-tamil-gaps2
@@ -327,23 +351,23 @@ Ammadi (Hi Nanna) ← picks + te-ml
 
 ## fixes
 fixed kan-pona-pokkile-panam-padaithavan singers
-fixed chinna-veeda-ottran singers
+no row chinna-veeda-ottran
 fixed saroja-saman-nikalo-chennai-600028 singers
 fixed saroja-saman-nikalo-chennai-600028 lyricist
-fixed sambo-siva-sambo-naadodigal singers
-fixed sambo-siva-sambo-naadodigal check
+no row sambo-siva-sambo-naadodigal
+no row sambo-siva-sambo-naadodigal
 fixed asku-laska-nanban singers
 fixed asku-laska-nanban lyricist
 fixed vevela-gopemmala-sagara-sangamam singers
 fixed vevela-gopemmala-sagara-sangamam lyricist
-fixed jamu-rathiri-jabilamma-kshana-kshanam singers
-fixed jamu-rathiri-jabilamma-kshana-kshanam lyricist
-fixed bommani-geesthe-bommarillu singers
-fixed bommani-geesthe-bommarillu lyricist
+no row jamu-rathiri-jabilamma-kshana-kshanam
+no row jamu-rathiri-jabilamma-kshana-kshanam
+no row bommani-geesthe-bommarillu
+no row bommani-geesthe-bommarillu
 fixed adhento-gaani-vunnapaatuga-jersey singers
 fixed adhento-gaani-vunnapaatuga-jersey lyricist
 fixed oru-chirikandal-ponmudipuzhayorathu singers
-fixed appangalembadum-ustad-hotel singers
+no row appangalembadum-ustad-hotel
 fixed parudeesa-bheeshma-parvam singers
 fixed parudeesa-bheeshma-parvam lyricist
 fixed tum-na-jaane-kis-jahan-mein-kho-gaye-sazaa singers
@@ -360,18 +384,18 @@ fixed kanave-kanave-david singers
 fixed akale-charlie singers
 fixed akale-charlie md
 fixed akale-charlie year
-fixed chamma-chamma-china-gate singers
-fixed chamma-chamma-china-gate md
-fixed chamma-chamma-china-gate year
+no row chamma-chamma-china-gate
+no row chamma-chamma-china-gate
+no row chamma-chamma-china-gate
 fixed dil-chahta-hai-dil-chahta-hai singers
 fixed nothing-but-wind-nothing-but-wind year
 fixed nothing-but-wind-nothing-but-wind singers
 fixed aaromale-vinnaithaandi-varuvaayaa singers
 fixed aaromale-vinnaithaandi-varuvaayaa check
 fixed aaromale-vinnaithaandi-varuvaayaa note
-fixed saahore-baahubali-baahubali-2-the-conclusion singers
-fixed saahore-baahubali-baahubali-2-the-conclusion check
-fixed saahore-baahubali-baahubali-2-the-conclusion note
+no row saahore-baahubali-baahubali-2-the-conclusion
+no row saahore-baahubali-baahubali-2-the-conclusion
+no row saahore-baahubali-baahubali-2-the-conclusion
 fixed na-roja-nuvve-kushi singers
 fixed na-roja-nuvve-kushi check
 fixed na-roja-nuvve-kushi note
@@ -420,12 +444,692 @@ removed Aaraaro Aariraro (no singer found)
 removed Gayatri Mantra (no recording found)
 removed Raghupati Raghav Raja Ram (1970 film song, before the 1990 cut-off)
 removed Dama Dam Mast Qalandar (1956 film song, before the 1990 cut-off)
+removed Jammin' (duplicate: Same song as 'Jamming' (Bob Marley, row jamming-bob-marley); that row is verified and has more credits, so this unverified copy goes.)
+removed Tequila Makes Her Clothes Fall Off (novelty: Joke-title novelty hit that relies on its gimmick rather than the music.)
+removed Raataan Lambiyan Lofi (version: Lo-fi re-edit of Raataan Lambiyan (Shershaah), and the original is already in the list.)
+removed Pasoori Nu (version: Remix-tagged version of Pasoori; the original Pasoori by Ali Sethi and Shae Gill is already in the list.)
+removed The Hook Up Song (cringe: Widely panned for crude, leering lyrics that are embarrassing to play in mixed company.)
+removed Tamma Tamma Again (cringe: Lazy recreation of Bappi Lahiri's old hit, widely mocked as a copy with the magic gone.)
+removed Coca Cola Tu (novelty: Meme-level novelty track with a jingle-like hook, known more as a joke than as a song to suggest.)
+removed Astronaut in the Ocean (novelty: Viral TikTok meme track, known more as a meme than as a song to suggest)
+removed Tum Hi Ho Mashup (version: Mashup medley, not the original Tum Hi Ho recording)
+removed Cold Heart (Pnau Remix) (version: Dance remix of Cold Heart, not the original recording)
+removed Calm Down Remix (version: Fan trap remix; the Rema original is already in the list)
+removed Savage Love (Laxed - Siren Beat) (version: Viral beat remix of Savage Love, not the original recording)
+removed Me Porto Bonito (version: Cover by Grupo Contento of Bad Bunny's song; the original is already in the list)
+removed Daakko Daakko Meka (duplicate: Same song as the verified Pushpa row (daakko-daakko-meka-pushpa-the-rise); this copy has no film and is unverified.)
+removed Ma Ma Mahesha (duplicate: Same song as the verified Sarkaru Vaari Paata row (ma-ma-mahesha-sarkaru-vaari-paata); this copy has no film and is unverified.)
+removed Sooseki (duplicate: Same song as the Pushpa 2 row (sooseki-pushpa-2-the-rule), which names the film and singer.)
+removed Jimikki Kammal (duplicate: Same song as the verified row Entammede Jimikki Kammal from Velipadinte Pusthakam, which has more credits.)
+removed Daavudi (duplicate: Same title as the Devara: Part 1 row (daavudi-devara-part-1), which names the film; this copy has no film credit.)
+removed Hridayam Title (novelty: A film title-card jingle, not a song to suggest; no singer or composer credited and unverified.)
+removed Premalu Title (novelty: A film title-card jingle, not a song to suggest; no singer credited and unverified.)
+removed Ponman Title (novelty: A film title-card jingle, not a song to suggest; no singer credited and unverified.)
+removed Dabidi Dibidi (cringe: Widely criticised as crude, with vulgar lyrics and hook moves; embarrassing to play as a suggestion.)
+removed Thendral Vanthu Ennai Thodum (doubtful: The song is from Thendrale Ennai Thodu (1985), not Avatharam; the Avatharam track is already covered by row 175.)
+removed Paal Dabba (doubtful: The 2022 Tamil film Don's soundtrack lists three songs (Jalabulajangu, Bae, Private Party) and no Paal Dabba track; Paal Dabba is a rapper, not a Don credit.)
+removed Takkaru Takkaru Remix (version: Remix of Takkaru Takkaru, and the original is already in the list)
+removed Nenjukkul Peidhidum (Lofi Flip) (version: Lo-fi flip of Nenjukkul Peidhidum, and the original is already in the list)
+removed Naa Ready Lofi (version: Lo-fi version of Naa Ready, and the original is already in the list)
+removed Thalli Pogathey Unplugged (version: Unplugged version of Thalli Pogathey, and the original is already in the list)
+removed Andha Kanna Paathaakaa Remix (version: Remix cut from Master, a reworked version rather than a separate song)
+removed Thaai Thindra Mannae Remix (version: Remix version, unverified row with no clear main track)
+removed Yaaradi Nee Mohini Remix (version: Remix version of Yaaradi Nee Mohini, unverified row)
+removed Oru Maalai (Lofi Flip) (version: Lo-fi flip of an existing song, not a separate track)
+removed Jailer Alappara (duplicate: Same Jailer Anirudh track as Thalaivar Alappara, listed twice under different titles)
+removed Kadhal Remo (duplicate: Same Remo Anirudh track as Remo Nee Kadhalan Remo, listed twice)
+removed Vaadi Pulla Vaadi (duplicate: wrong credit, the correct row is kept)
+removed Neeye Oli (duplicate: wrong credit, the correct row is kept)
+removed Kuthu Kuthu (doubtful: No 2020 Mugen Rao track by this title found; his only 2020 credit is Thedinen)
+removed Kuthu Fire (doubtful: Only known Kuthu Fire is a 2017 Vidya Vox track; no Arivu 2020 credit found)
+remove: no match thriller-1999
+remove: no match vogue-like-a-virgin
+remove: no match toxic-vogue
+remove: no match scar-tissue-give-it-away
+remove: no match learn-to-fly-breakout
+remove: no match i-gotta-feeling-down
+remove: no match empire-state-of-mind-fireflies
+removed vivir-mi-vida-c-est-la-vie (wrong page match, re-added from picks-dec-fixes)
+remove: no match pompeii-happy
+remove: no match treasure-that-s-what-i-like
+removed humble-bad-blood (wrong page match, re-added from picks-dec-fixes)
+remove: no match anti-hero-rain-on-me
+removed Mere Rashke Qamar (rebalance: hindi pre-2000)
+removed Pehli Pehli Baar Mohabbat Ki Hai (rebalance: hindi pre-2000)
+removed Tere Bin Nahin Lagda (rebalance: hindi pre-2000)
+removed Dheere Dheere Se (rebalance: hindi pre-2000)
+removed Gala Gala (rebalance: te/ml pre-2010)
+removed Mellaga (Ee Varsham Saakshiga) (rebalance: te/ml pre-2010)
+removed Dheera Dheera (rebalance: te/ml pre-2010)
+removed Cheliya Cheliya (rebalance: te/ml pre-2010)
+removed Pinneyum Pinneyum (rebalance: te/ml pre-2010)
+removed Nuvve Nuvve (rebalance: te/ml pre-2010)
+removed Karutha Penne (rebalance: te/ml pre-2010)
+removed Ringa Ringa (rebalance: te/ml pre-2010)
+removed Cheppave Chirugaali (rebalance: te/ml pre-2010)
+removed Arere Arere (rebalance: te/ml pre-2010)
+removed Ente Khalbile (rebalance: te/ml pre-2010)
+removed Alanati Ramachandrudu (rebalance: te/ml pre-2010)
+removed Bommani Geesthe (rebalance: te/ml pre-2010)
+removed Adhivo Alladivo (rebalance: te/ml pre-2010)
+removed Bangaru Kodipetta (rebalance: te/ml pre-2010)
+removed Sreelalolayam (rebalance: te/ml pre-2010)
+removed Karmukil Varnante (rebalance: te/ml pre-2010)
+removed Vaana Vaana Velluvaye (rebalance: te/ml pre-2010)
+removed Telusa Manasa (rebalance: te/ml pre-2010)
+removed Aa Ante Amalapuram (rebalance: te/ml pre-2010)
+removed Ooty Pattanam (rebalance: te/ml pre-2010)
+removed Paalapoove (rebalance: te/ml pre-2010)
+removed Ezhimala Poonchola (rebalance: te/ml pre-2010)
+removed Chingamaasam (rebalance: te/ml pre-2010)
+removed Penne Penne (rebalance: te/ml pre-2010)
+removed Shivamallikaavil (rebalance: te/ml pre-2010)
+removed Chotta Mumbai (rebalance: te/ml pre-2010)
+removed Panchadara Bomma (rebalance: te/ml pre-2010)
+removed Jamu Rathiri Jabilamma (rebalance: te/ml pre-2010)
+removed Kalavaramaye Madilo (rebalance: te/ml pre-2010)
+removed Devanganagal Kayyozhinja tharakam (rebalance: te/ml pre-2010)
+removed Kannadi Koodum (rebalance: te/ml pre-2010)
+removed Inta Omri (rebalance: intl pre-2000)
+removed Alf Leila wa Leila (rebalance: intl pre-2000)
+removed Aicha (rebalance: intl pre-2000)
+removed Zidini Ishqan (rebalance: intl pre-2000)
+removed Nour El Ain (rebalance: intl pre-2000)
+removed Ya Rayah (rebalance: intl pre-2000)
+removed Ana Wa Laila (rebalance: intl pre-2000)
+removed Moliendo Café (rebalance: intl pre-2000)
+removed Chariots of Fire (rebalance: calm over target)
+removed River Flows in You (rebalance: calm over target)
+removed Raghupati Raghava Raja Ram (rebalance: calm over target)
+removed Achyutam Keshavam (rebalance: calm over target)
+removed Toccata and Fugue in D minor, BWV 565 (rebalance: calm over target)
+removed Piano Sonata No. 11, 3rd mvt "Rondo alla Turca" (rebalance: calm over target)
+removed Sing Sing Sing (rebalance: calm over target)
+removed Autumn Leaves (rebalance: calm over target)
+removed Gabriel's Oboe (rebalance: calm over target)
+removed Pillaiyar Pillaiyar (rebalance: calm over target)
+removed Annamalai Potri (rebalance: calm over target)
+removed Arulum Annamalai (rebalance: calm over target)
+removed Vaishnav Jan To (rebalance: calm over target)
+removed Veridis Quo (rebalance: calm over target)
+removed All Blues (rebalance: calm over target)
+removed Waltz for Debby (rebalance: calm over target)
+removed Cinema Paradiso Love Theme (rebalance: calm over target)
+removed Le onde (rebalance: calm over target)
+removed Vedha's Swag (rebalance: calm over target)
+removed VadaChennai Theme (rebalance: calm over target)
+removed Night Is Dark (rebalance: calm over target)
+removed Kurai Onrum Illai (rebalance: calm over target)
+removed Hari Om (rebalance: calm over target)
+removed Ekadantaya Vakratundaya (rebalance: calm over target)
+removed Maria También (rebalance: calm over target)
+removed Stolen Moments (rebalance: calm over target)
+removed West Meets East (rebalance: calm over target)
+removed Call of the Valley (rebalance: calm over target)
+removed Discreet Music (rebalance: calm over target)
+removed 1/1 (rebalance: calm over target)
+removed An Ending (Ascent) (rebalance: calm over target)
+removed Thursday Afternoon (rebalance: calm over target)
+removed Planet Drum (rebalance: calm over target)
+removed Ganesha Pancharatnam (rebalance: calm over target)
+removed Mahamrityunjaya Mantra (rebalance: calm over target)
+removed Lalita Sahasranama (rebalance: calm over target)
+removed Kanakadhara Stotra (rebalance: calm over target)
+removed People Everywhere (Still Alive) (rebalance: calm over target)
+removed White Gloves (rebalance: calm over target)
+removed Concerto for Sitar and Orchestra (rebalance: calm over target)
+removed Shakti (rebalance: calm over target)
+removed The Plateaux of Mirror (rebalance: calm over target)
+removed Day of Radiance (rebalance: calm over target)
+removed On Land (rebalance: calm over target)
+removed Girivalam (rebalance: calm over target)
+removed Vaa Vaa Thalaivaa (rebalance: tamil over target)
+removed Bae (rebalance: tamil over target)
+removed Ellam Maarum (rebalance: tamil over target)
+removed Tu Tu Tu Tu Tara (rebalance: tamil over target)
+removed Thalaivar Alappara (rebalance: tamil over target)
+removed Muthuvel Pandian (rebalance: tamil over target)
+removed Cool Down (rebalance: tamil over target)
+removed Vandha Edam (rebalance: tamil over target)
+removed Neelorpam (rebalance: tamil over target)
+removed Kalyana Kacheri (rebalance: tamil over target)
+removed Vizhi Veekura (rebalance: tamil over target)
+removed Minsara Kanna (rebalance: tamil over target)
+removed Pachchai Nirame (rebalance: tamil over target)
+removed Swasame (rebalance: tamil over target)
+removed Olli Kuchi (rebalance: tamil over target)
+removed Thottu Thottu Pesum Sultana (rebalance: tamil over target)
+removed Engeyum Kaadhal (rebalance: tamil over target)
+removed Manasay (rebalance: tamil over target)
+removed Aval Varuvala (rebalance: tamil over target)
+removed Kanda Naal Mudhal (rebalance: tamil over target)
+removed Seval Kodi Parakkuthu (rebalance: tamil over target)
+removed Khwaja Endan Khwaja (rebalance: tamil over target)
+removed Kanaa Kaangiren (rebalance: tamil over target)
+removed Sambo Siva Sambo (rebalance: tamil over target)
+removed Mayam Seidhayo (rebalance: tamil over target)
+removed Amali Thumali (rebalance: tamil over target)
+removed Yenga Pona Raasa (rebalance: tamil over target)
+removed Hey Baby (rebalance: tamil over target)
+removed Iraiva (rebalance: tamil over target)
+removed Tasakku Tasakku (rebalance: tamil over target)
+removed Vaa Vaa Kalaivaa (rebalance: tamil over target)
+removed Gangsta (rebalance: tamil over target)
+removed Sigarettae (rebalance: tamil over target)
+removed Soul of Varisu (rebalance: tamil over target)
+removed Idhayam (rebalance: tamil over target)
+removed Fire Song (rebalance: tamil over target)
+removed Yenda Vittu Ponae (rebalance: tamil over target)
+removed Sugar Baby (rebalance: tamil over target)
+removed Urugudhey Marugudhey (rebalance: tamil over target)
+removed Aathangara Marame (rebalance: tamil over target)
+removed Solla Solla Inikkum (rebalance: tamil over target)
+removed Thulluvadho Ilamai (rebalance: tamil over target)
+removed Mounam Pesiyadhe (rebalance: tamil over target)
+removed Manasu Rendum (rebalance: tamil over target)
+removed Naan Thedum Pothu (rebalance: tamil over target)
+removed Poo Vaasam (rebalance: tamil over target)
+removed Kannai Nambathey (rebalance: tamil over target)
+removed Naan Aanaiyittal (rebalance: tamil over target)
+removed Private Party (rebalance: tamil over target)
+removed Ooru Sanam (rebalance: tamil over target)
+removed Pattikattu (rebalance: tamil over target)
+removed Kattabomman (rebalance: tamil over target)
+removed Pirivom (rebalance: tamil over target)
+removed Oru Koodai Sunlight (rebalance: tamil over target)
+removed Oororam Puliyamaram (rebalance: tamil over target)
+removed Ennama Kannu (rebalance: tamil over target)
+removed Hayyoh Hayyoh (rebalance: tamil over target)
+removed Yaaradi Nee Mohini (rebalance: tamil over target)
+removed Maalai Neram (rebalance: tamil over target)
+removed Kadhal Yen Kadhal (rebalance: tamil over target)
+removed Kutti Puli Kootam (rebalance: tamil over target)
+removed Yella Oorum (rebalance: tamil over target)
+removed Ora Kannala (rebalance: tamil over target)
+removed Pogatha Yennavittu (rebalance: tamil over target)
+removed Karuppu Vellai (rebalance: tamil over target)
+removed Top Tucker (rebalance: tamil over target)
+removed Katravai Patravai (rebalance: tamil over target)
+removed Thaabangale (rebalance: tamil over target)
+removed Maadila Nikkura Maankutty (rebalance: tamil over target)
+removed Adchithooku (rebalance: tamil over target)
+removed Aadi Kuththu (rebalance: tamil over target)
+removed Kandaa Vara Sollunga (rebalance: tamil over target)
+removed Vambula Thumbula (rebalance: tamil over target)
+removed Raawadi (rebalance: tamil over target)
+removed Nenjame Nenjame (rebalance: tamil over target)
+removed Kangal Edho (rebalance: tamil over target)
+removed Makkamishi (rebalance: tamil over target)
+removed Thaensudare (rebalance: tamil over target)
+removed En Kadhaa (rebalance: tamil over target)
+removed Aiyo Kadhaley (rebalance: tamil over target)
+removed Veerapandi Kottayile (rebalance: tamil over target)
+removed Chikku Bukku Rayile (rebalance: tamil over target)
+removed Mukkala Muqabla (rebalance: tamil over target)
+removed Pettai Rap (rebalance: tamil over target)
+removed Azhagu Azhagu Nee Nadanthal (rebalance: tamil over target)
+removed Oruvan Oruvan Mudhalali (rebalance: tamil over target)
+removed Poo Pookum Osai (rebalance: tamil over target)
+removed Nee Illai Nee Illai (rebalance: tamil over target)
+removed Annakili (rebalance: tamil over target)
+removed Kallai Mattum Kandal (rebalance: tamil over target)
+removed Aaradi Moongil Kaadu (rebalance: tamil over target)
+removed Pookal Pookum Tharunam (rebalance: tamil over target)
+removed Oh Ringa Ringa (rebalance: tamil over target)
+removed Innum Enna Thozha (rebalance: tamil over target)
+removed Kaasu Panam Thuttu (rebalance: tamil over target)
+removed Veera Vinayaka (rebalance: tamil over target)
+removed Nooru Saamigal (rebalance: tamil over target)
+removed Semma Weight (rebalance: tamil over target)
+removed Vaayadi Petha Pulla (rebalance: tamil over target)
+removed Vetti Kattu (rebalance: tamil over target)
+removed Mother Song (rebalance: tamil over target)
+removed Vaa Vaathi Vaa (rebalance: tamil over target)
+removed Thumbi Thullal (rebalance: tamil over target)
+removed Alaikadal (rebalance: tamil over target)
+removed Kaalathukkum Nee Venum (rebalance: tamil over target)
+removed Summa Surunu (rebalance: tamil over target)
+removed Ullam Uruguthaiya (rebalance: tamil over target)
+removed Vannarapettayila (rebalance: tamil over target)
+removed Yaedho Maayam (rebalance: tamil over target)
+removed Bagundhi (rebalance: tamil over target)
+removed Poraale Ponnuthayi (rebalance: tamil over target)
+removed Kuchi Kuchi Rakkamma (rebalance: tamil over target)
+removed Nila Kaigirathu (rebalance: tamil over target)
+removed Kuluvaalile (rebalance: tamil over target)
+removed Narumugaye (rebalance: tamil over target)
+removed Hello Mister Ethirkatchi (rebalance: tamil over target)
+removed Poovukkul Olinthirukkum (rebalance: tamil over target)
+removed Margazhi Thingal Allava (rebalance: tamil over target)
+removed Shakalaka Baby (rebalance: tamil over target)
+removed Anbe Sivam (rebalance: tamil over target)
+removed Ennai Konjam Maatri (rebalance: tamil over target)
+removed Ovvoru Pookalume (rebalance: tamil over target)
+removed Devuda Devuda (rebalance: tamil over target)
+removed Kokku Para Para (rebalance: tamil over target)
+removed Kannum Kannum Nokia (rebalance: tamil over target)
+removed Anal Mele Panithuli (rebalance: tamil over target)
+removed Naan Adicha Thaangamaatta (rebalance: tamil over target)
+removed Thaai Thindra Mannae (rebalance: tamil over target)
+removed Pemmane (rebalance: tamil over target)
+removed Vaama Duraiyamma (rebalance: tamil over target)
+removed Kaiya Pudi (rebalance: tamil over target)
+removed Nadukadalula Kappala (rebalance: tamil over target)
+removed Club Le Mabbu Le (rebalance: tamil over target)
+removed Poosani Kaai (rebalance: tamil over target)
+removed The Madras Song (rebalance: tamil over target)
+removed Pandi Naattu Kodi (rebalance: tamil over target)
+removed Verasa Pogayile (rebalance: tamil over target)
+removed Paatha Oru Lookula (rebalance: tamil over target)
+removed Venpani Malare (rebalance: tamil over target)
+removed Vasantha Kaalangal (rebalance: tamil over target)
+removed Iravingu Theevai (rebalance: tamil over target)
+removed Ellu Vaya Pookalaye (rebalance: tamil over target)
+removed Thooku Durai (rebalance: tamil over target)
+removed Veedhikor Jaadhi (rebalance: tamil over target)
+removed Naan Pizhaippeno (rebalance: tamil over target)
+removed Saami Kulasaami (rebalance: tamil over target)
+removed Oo Solriya (rebalance: tamil over target)
+removed Naan Dhaan Da Mass (rebalance: tamil over target)
+removed Pachigalam Paravaigalam (rebalance: tamil over target)
+removed Pachaikili (rebalance: tamil over target)
+removed Pona Povura (rebalance: tamil over target)
+removed Rich Rich (rebalance: tamil over target)
+removed Kasethan Kadavulada (rebalance: tamil over target)
+removed Please Purinjukko (rebalance: tamil over target)
+removed Kaakarattan (rebalance: tamil over target)
+removed Elay Makka (rebalance: tamil over target)
+removed Nammaaley (rebalance: tamil over target)
+removed Thaai Kizhavi (rebalance: tamil over target)
+removed Thillana Thillana (rebalance: tamil over target)
+removed Kappaleri Poyaachu (rebalance: tamil over target)
+removed Strawberry Kannae (rebalance: tamil over target)
+removed Varaaga Nadhikkarai (rebalance: tamil over target)
+removed Panikatre (rebalance: tamil over target)
+removed Konja Neram (rebalance: tamil over target)
+removed Iyengaru Veetu Azhage (rebalance: tamil over target)
+removed Karka Karka (rebalance: tamil over target)
+removed Uyirile (rebalance: tamil over target)
+removed Vizhi Moodi Yosithaal (rebalance: tamil over target)
+removed Alaikka Laika (rebalance: tamil over target)
+removed Poi Varavaa (rebalance: tamil over target)
+removed Antartica (rebalance: tamil over target)
+removed Karuppi Karuppi (rebalance: tamil over target)
+removed Engeyum Kadhal Naan (rebalance: tamil over target)
+removed Vaa Rayil Vida Pogalaam (rebalance: tamil over target)
+removed Vanakkam Vanakkam (rebalance: tamil over target)
+removed Clubuley Pubuley (rebalance: tamil over target)
+removed Hey Amigo (rebalance: tamil over target)
+removed Kathari Poove (rebalance: tamil over target)
+removed Naan Vazhvene (rebalance: tamil over target)
+removed Vaa Vaa Kadhal (rebalance: tamil over target)
+removed Anti Indian. (rebalance: tamil over target)
+removed Mannurunda Mele (rebalance: tamil over target)
+removed Vaanaambaa (rebalance: tamil over target)
+removed Bodhai Kodhai (rebalance: tamil over target)
+removed Manjanathi Puranam (rebalance: tamil over target)
+removed Pandarathi Puranam (rebalance: tamil over target)
+removed Gethu Dhaan (rebalance: tamil over target)
+removed Thalaikodhum Ilamai (rebalance: tamil over target)
+removed Semma Bodha (rebalance: tamil over target)
+removed Vada Thambi (rebalance: tamil over target)
+removed Naan Kaalai (rebalance: tamil over target)
+removed Jigarthanda Title Track (rebalance: tamil over target)
+removed Kaattu Mallika (rebalance: tamil over target)
+removed French Kuthu (rebalance: tamil over target)
+removed Naan Gaali (rebalance: tamil over target)
+removed Kaadhal Kaanguthu (rebalance: tamil over target)
+removed Poongodi (rebalance: tamil over target)
+removed Oru Vaanavil (rebalance: tamil over target)
+removed Maruthani (rebalance: tamil over target)
+removed Rise of Dragon (rebalance: tamil over target)
+removed Ji Ji (rebalance: tamil over target)
+removed Chi Pae Thu (rebalance: tamil over target)
+removed Chandralekha (rebalance: tamil over target)
+removed Konjum Mainakkale (rebalance: tamil over target)
+removed Anbendra Mazhaiyile (rebalance: tamil over target)
+removed Vetri Kodi Kattu (rebalance: tamil over target)
+removed Ulagalum Rajaganapathy (rebalance: tamil over target)
+removed Chinna Veeda (rebalance: tamil over target)
+removed Kokkara Kokkarakko (rebalance: tamil over target)
+removed Ragasiya Kanavugal (rebalance: tamil over target)
+removed Lesa Parakkudhu (rebalance: tamil over target)
+removed Irukkanaa Illaiyaa (rebalance: tamil over target)
+removed Venpaniye (rebalance: tamil over target)
+removed Kaal Mulaitha Poove (rebalance: tamil over target)
+removed Aadi Pona Aavani (rebalance: tamil over target)
+removed Veera Thurandhara (rebalance: tamil over target)
+removed Vaanam Paarthen (rebalance: tamil over target)
+removed Eena Meena Deeka (rebalance: tamil over target)
+removed Nenjukkul Maanagaram (rebalance: tamil over target)
+removed Kalakalakkum (rebalance: tamil over target)
+removed Kaala Karikaalan (rebalance: tamil over target)
+removed Vanganna Vanakkamnga (rebalance: tamil over target)
+removed Yekka Sakka (rebalance: tamil over target)
+removed Kaadhal Sudoku (rebalance: tamil over target)
+removed Naan Kudikka Poren (rebalance: tamil over target)
+removed Jingrudha Dhanga (rebalance: tamil over target)
+removed Killer Killer (rebalance: tamil over target)
+removed Kadhal Fail (rebalance: tamil over target)
+removed Devathayai Kandein (rebalance: tamil over target)
+removed Dhinam Dhinam (rebalance: tamil over target)
+removed Akkada Naanga (rebalance: tamil over target)
+removed Innisai Paadi Varum (rebalance: tamil over target)
+removed Ivan Yaaro (rebalance: tamil over target)
+removed Oru Poiyavadhu (rebalance: tamil over target)
+removed Oru Ooril Azhagae (rebalance: tamil over target)
+removed Thanimaye Thanimaye (rebalance: tamil over target)
+removed Kalyana Thaen Nilavu (rebalance: tamil over target)
+removed Andangkaka (rebalance: tamil over target)
+removed Vethalaiya Pottukkitten (rebalance: tamil over target)
+removed Anjala (rebalance: tamil over target)
+removed Naan Autokaaran (rebalance: tamil over target)
+removed Kadavul Paadhi Mirugam Paadhi (rebalance: tamil over target)
+removed Anwar (rebalance: tamil over target)
+removed Iraivanidam Kaiyenthungal (rebalance: tamil over target)
+removed Vaasamilla Malarithu (rebalance: tamil over target)
+removed Raja Kaiya Vachaa (rebalance: tamil over target)
+removed Raja Chinna Roja (rebalance: tamil over target)
+removed Vandhenda Paalkaaran (rebalance: tamil over target)
+removed Kavalai Padathey Sagodhara (rebalance: tamil over target)
+removed Kaalamellam Kaathal Vaazhga (rebalance: tamil over target)
+removed Athanda Ithanda (rebalance: tamil over target)
+removed Scene Ah Scene Ah (rebalance: tamil over target)
+removed Kadavul Vaazhum Kovilile (rebalance: tamil over target)
+removed Naan Oru Sindhu (rebalance: tamil over target)
+removed Natchathira Jannalil (rebalance: tamil over target)
+removed Veyilodu Vilaiyaadi (rebalance: tamil over target)
+removed Ilamai Idho Idho (rebalance: tamil over target)
+removed Madras Central (rebalance: tamil over target)
+removed Vetri Nichayam (rebalance: tamil over target)
+removed Mannil Indha Kadhalinri (rebalance: tamil over target)
+removed Sollamale (rebalance: tamil over target)
+removed Poovellam Kettupar (rebalance: tamil over target)
+removed Mookkuthi Poo Mele Kaathu (rebalance: tamil over target)
+removed Chithirame Un Vizhigal (rebalance: tamil over target)
+removed Oorai Therinchikkitta (rebalance: tamil over target)
+removed Meenamma Meenamma (rebalance: tamil over target)
+removed Mutham Katti Mutham (rebalance: tamil over target)
+removed Komuram Bheemudo (rebalance: teml over target)
+removed Prathi Gaadhalo (rebalance: teml over target)
+removed Big Dawgs (rebalance: teml over target)
+removed Mounam Chorum Neram (rebalance: teml over target)
+removed Aluva Puzhayude (rebalance: teml over target)
+removed Kaathirunnu Kaathirunnu (rebalance: teml over target)
+removed Fish Rock (rebalance: teml over target)
+removed Etho Mazhayil (rebalance: teml over target)
+removed Mazhapaattu (rebalance: teml over target)
+removed Neelakuyile (rebalance: teml over target)
+removed Pazhamthamizh (rebalance: teml over target)
+removed Lokah Theme (rebalance: teml over target)
+removed Pandagala Digivachchavu (rebalance: teml over target)
+removed Pranaamam (rebalance: teml over target)
+removed Swing Zara (rebalance: teml over target)
+removed Mellaga Tellarindoi (rebalance: teml over target)
+removed Saahore Baahubali (rebalance: teml over target)
+removed Dimaak Kharaab (rebalance: teml over target)
+removed Nee Neeli Kannullo (rebalance: teml over target)
+removed Sooryudivo Chandrudivo (rebalance: teml over target)
+removed Sittharala Sirapadu (rebalance: teml over target)
+removed Jala Jala Jalapaatham (rebalance: teml over target)
+removed Sathyameva Jayathe (rebalance: teml over target)
+removed Okey Oka Lokam (rebalance: teml over target)
+removed Etthara Jenda (rebalance: teml over target)
+removed Raamam Raaghavam (rebalance: teml over target)
+removed Ra Ra Reddy (rebalance: teml over target)
+removed Maa Bava Manobhavalu (rebalance: teml over target)
+removed Suguna Sundari (rebalance: teml over target)
+removed Tella Tella Chiraloo (rebalance: teml over target)
+removed Radhika (rebalance: teml over target)
+removed Pilla Padaledu (rebalance: teml over target)
+removed Anjanadri Thanaya (rebalance: teml over target)
+removed Daavudi (rebalance: teml over target)
+removed Run It Up (rebalance: teml over target)
+removed Aathmavil (rebalance: teml over target)
+removed Mazhaneer Thullikal (rebalance: teml over target)
+removed Manathe Marikurumbe (rebalance: teml over target)
+removed Mizhiyil Ninnum (rebalance: teml over target)
+removed Paranne Paranne (rebalance: teml over target)
+removed Poomaram (rebalance: teml over target)
+removed Thaane Poovittu (rebalance: teml over target)
+removed Freak Penne (rebalance: teml over target)
+removed Pennalle (rebalance: teml over target)
+removed Born Alone Die Alone (rebalance: teml over target)
+removed Thallumaala (rebalance: teml over target)
+removed Go To Sleep (rebalance: teml over target)
+removed Monsoon Season (rebalance: teml over target)
+removed Rush Hour (rebalance: teml over target)
+removed Panchakattu (rebalance: teml over target)
+removed Oorantha Cheekatlo (rebalance: teml over target)
+removed Voice of Voiceless (rebalance: teml over target)
+removed Muthuchippi Poloru (rebalance: teml over target)
+removed Appangalembadum (rebalance: teml over target)
+removed Aluva Puzha (rebalance: teml over target)
+removed Chennai Pattanam (rebalance: teml over target)
+removed Navarasam (rebalance: teml over target)
+removed Ayalathe (rebalance: teml over target)
+removed Oorakam (rebalance: teml over target)
+removed Mayilpeeli (rebalance: teml over target)
+removed Pranayam Paadaam (rebalance: teml over target)
+removed Kaathirikkum (rebalance: teml over target)
+removed Aaro Nee Raavil (rebalance: teml over target)
+removed Ee Raavil (rebalance: teml over target)
+removed Manushyan (rebalance: teml over target)
+removed Poovin Ithalil (rebalance: teml over target)
+removed Kaanaan (rebalance: teml over target)
+removed Kaiyethum Doorathu (rebalance: teml over target)
+removed Nalla Chilla (rebalance: teml over target)
+removed Thilakkam (rebalance: teml over target)
+removed Kaattil Aadum (rebalance: teml over target)
+removed Bhoomi Njan Vaazhunna (rebalance: teml over target)
+removed Kaadoram (rebalance: teml over target)
+removed Chiriyude (rebalance: teml over target)
+removed Ponnoli (rebalance: teml over target)
+removed Kaalam Maayam (rebalance: teml over target)
+removed Nilavu Pole (rebalance: teml over target)
+removed Mukkabla (rebalance: teml over target)
+removed Mayakkam Ekum (rebalance: teml over target)
+removed Thoomanjil (rebalance: teml over target)
+removed Chempoove (rebalance: teml over target)
+removed Goated (rebalance: teml over target)
+removed Kalari Kid (rebalance: teml over target)
+removed Perilla Praanan (rebalance: teml over target)
+removed Blood (rebalance: teml over target)
+removed Guna Cave (rebalance: teml over target)
+removed Kaanum Kannil (rebalance: teml over target)
+removed Aavesham Theme (rebalance: teml over target)
+removed Aaro Nee Pennale (rebalance: teml over target)
+removed Kanna Nidurinchara (rebalance: teml over target)
+removed Follow Follow (rebalance: teml over target)
+removed Ee Pilla (rebalance: teml over target)
+removed Oka Praanam (rebalance: teml over target)
+removed Dandaalayyaa (rebalance: teml over target)
+removed Jiyo Re Baahubali (rebalance: teml over target)
+removed Gudilo Badilo Madilo Odilo (rebalance: teml over target)
+removed Kaayalinarike (rebalance: teml over target)
+removed Moovanthi Thaazhvarayil (rebalance: teml over target)
+removed Pookalam Vannu (rebalance: teml over target)
+removed Vaa (rebalance: teml over target)
+removed Ennum Ennum (rebalance: teml over target)
+removed Pallivaal (rebalance: teml over target)
+removed Kalyaanam Kalyaanam (rebalance: teml over target)
+removed Restart (rebalance: hindi over target)
+removed Rukega Nahi Saala (rebalance: hindi over target)
+removed Kohinoor (rebalance: hindi over target)
+removed Dhokha (rebalance: hindi over target)
+removed Tu Mile Dobara (rebalance: hindi over target)
+removed Odh Li Chunariya (rebalance: hindi over target)
+removed Sakal Ban (rebalance: hindi over target)
+removed Tilasmi Bahein (rebalance: hindi over target)
+removed Legend (rebalance: hindi over target)
+removed Just Listen (rebalance: hindi over target)
+removed Dollar (rebalance: hindi over target)
+removed 295 (rebalance: hindi over target)
+removed Baller (rebalance: hindi over target)
+removed The Last Ride (rebalance: hindi over target)
+removed Hum Dono (rebalance: hindi over target)
+removed Leaves (rebalance: hindi over target)
+removed Still Rollin (rebalance: hindi over target)
+removed Chaar Din (rebalance: hindi over target)
+removed Brown Rang (rebalance: hindi over target)
+removed Dhoom Machale (rebalance: hindi over target)
+removed Pavitra Rishta (rebalance: hindi over target)
+removed Tattad Tattad (rebalance: hindi over target)
+removed Punjabi Wedding Song (rebalance: hindi over target)
+removed Chaar Kadam (rebalance: hindi over target)
+removed Calcutta Kiss (rebalance: hindi over target)
+removed Basanti (rebalance: hindi over target)
+removed Husn Parcham (rebalance: hindi over target)
+removed Khatam Hai Tu (rebalance: hindi over target)
+removed Bohot Hard (rebalance: hindi over target)
+removed Naina Banjare (rebalance: hindi over target)
+removed Jungli Sher (rebalance: hindi over target)
+removed Yeh Mera Bombay (rebalance: hindi over target)
+removed Aafat Naezy (rebalance: hindi over target)
+removed Control (rebalance: hindi over target)
+removed Lagdi Lahore Di (rebalance: hindi over target)
+removed Kahin Aur Chal (rebalance: hindi over target)
+removed Friendzone (rebalance: hindi over target)
+removed Shaktimaan (rebalance: hindi over target)
+removed Kaun Ho Tum (rebalance: hindi over target)
+removed Old Skool (rebalance: hindi over target)
+removed Joota Phad Ke (rebalance: hindi over target)
+removed Kandisa (rebalance: hindi over target)
+removed Awarapan Banjarapan (rebalance: hindi over target)
+removed Woh Lamhe (rebalance: hindi over target)
+removed Give Me Some Sunshine (rebalance: hindi over target)
+removed Zoobi Doobi (rebalance: hindi over target)
+removed Khwabon Ke Parindey (rebalance: hindi over target)
+removed Laal Ishq (rebalance: hindi over target)
+removed Tere Mere Beech Mein (rebalance: hindi over target)
+removed Love Is a Waste of Time (rebalance: hindi over target)
+removed Dil Darbadar (rebalance: hindi over target)
+removed Yeh Dooriyan (rebalance: hindi over target)
+removed Ye (rebalance: english over quota)
+removed Arabella (rebalance: english over quota)
+removed When the Party's Over (rebalance: english over quota)
+removed Highest in the Room (rebalance: english over quota)
+removed NEW MAGIC WAND (rebalance: english over quota)
+removed Why Won't You Make Up Your Mind? (rebalance: english over quota)
+removed Maria También (rebalance: english over quota)
+removed White Gloves (rebalance: english over quota)
+removed Evan Finds the Third Room (rebalance: english over quota)
+removed People Everywhere (Still Alive) (rebalance: english over quota)
+removed Easy Skanking (rebalance: english over quota)
+removed Paradise Circus (rebalance: english over quota)
+removed All Mine (rebalance: english over quota)
+removed Roll Up (rebalance: english over quota)
+removed Hand on the Pump (rebalance: english over quota)
+removed I Wanna Get High (rebalance: english over quota)
+removed Dr. Greenthumb (rebalance: english over quota)
+removed Soundtrack 2 My Life (rebalance: english over quota)
+removed Mr. Rager (rebalance: english over quota)
+removed Cudi Zone (rebalance: english over quota)
+removed Stargazing (rebalance: english over quota)
+removed Never Catch Me (rebalance: english over quota)
+removed Zodiac Shit (rebalance: english over quota)
+removed Kiara (rebalance: english over quota)
+removed Black Mambo (rebalance: english over quota)
+removed Dang! (rebalance: english over quota)
+removed Good News (rebalance: english over quota)
+removed Indian Summer (rebalance: english over quota)
+removed Lebanese Blonde (rebalance: english over quota)
+removed Aruarian Dance (rebalance: english over quota)
+removed Come Down (rebalance: english over quota)
+removed Mood Indigo (rebalance: english over quota)
+removed Kaya (rebalance: english over quota)
+removed All of the Lights (rebalance: english over quota)
+removed Solitude Is Bliss (rebalance: english over quota)
+removed Weightless (rebalance: english over quota)
+removed Work Hard Play Hard (rebalance: english over quota)
+removed Rolling Stoned (rebalance: english over quota)
+removed Pink Matter (rebalance: english over quota)
+removed Pyramids (rebalance: english over quota)
+removed Apocalypse Dreams (rebalance: english over quota)
+removed Poetic Justice (rebalance: english over quota)
+removed Breezeblocks (rebalance: english over quota)
+removed Black Sands (rebalance: english over quota)
+removed West Coast (rebalance: english over quota)
+removed Magic (rebalance: english over quota)
+removed A Walk (rebalance: english over quota)
+removed Awake (rebalance: english over quota)
+removed Gooey (rebalance: english over quota)
+removed Ocean Drive (rebalance: english over quota)
+removed Sunset Lover (rebalance: english over quota)
+removed Eventually (rebalance: english over quota)
+removed New Person, Same Old Mistakes (rebalance: english over quota)
+removed King Kunta (rebalance: english over quota)
+removed Elephant (rebalance: english over quota)
+removed Time Moves Slow (rebalance: english over quota)
+removed White Iverson (rebalance: english over quota)
+removed Redbone (rebalance: english over quota)
+removed Pork Soda (rebalance: english over quota)
+removed On the Low (rebalance: english over quota)
+removed Nice for What (rebalance: english over quota)
+removed Butterfly Effect (rebalance: english over quota)
+removed This Is America (rebalance: english over quota)
+removed Self Care (rebalance: english over quota)
+removed Borderline (rebalance: english over quota)
+removed Middle Child (rebalance: english over quota)
+removed Supermarine (rebalance: unique over target)
+removed Paul's Dream (rebalance: unique over target)
+removed Primavera (rebalance: unique over target)
+removed I Giorni (rebalance: unique over target)
+removed Princess Mononoke Theme (rebalance: unique over target)
+removed Gerudo Valley (rebalance: unique over target)
+removed Halo Theme (rebalance: unique over target)
+removed Tears in Rain (rebalance: unique over target)
+removed Hand Covers Bruise (rebalance: unique over target)
+removed Vivir Mi Vida (wrong page match duplicate)
+removed Chamma Chamma (rebalance: hindi pre-2000)
+removed Dos Gardenias (rebalance: intl pre-2000)
+removed Corazon Espinado (rebalance: intl pre-2000)
+removed Ojos Así (rebalance: intl pre-2000)
+removed Deva Shree Ganesha (rebalance: calm over target)
+removed Venkateswara Suprabhatam (rebalance: calm over target)
+removed Clair de lune (rebalance: calm over target)
+removed Canon in D (rebalance: calm over target)
+removed The Four Seasons: Spring (rebalance: calm over target)
+removed Eine kleine Nachtmusik (rebalance: calm over target)
+removed Piano Sonata No. 14 "Moonlight" (1st mvt) (rebalance: calm over target)
+removed Symphony No. 9 "Ode to Joy" (rebalance: calm over target)
+removed Nocturne in E-flat major, Op. 9 No. 2 (rebalance: calm over target)
+removed Air on the G String (rebalance: calm over target)
+removed Swan Lake (ballet) (rebalance: calm over target)
+removed Spain (rebalance: calm over target)
+removed Insha Allah (rebalance: calm over target)
+removed Tala'a al-Badru 'Alayna (rebalance: calm over target)
+removed Al-Mu'allim (rebalance: calm over target)
+removed Ya Nabi Salam Alayka (rebalance: calm over target)
+removed Blue Rondo à la Turk (rebalance: calm over target)
+removed Blue in Green (rebalance: calm over target)
+removed My Favorite Things (rebalance: calm over target)
+removed Watermelon Man (rebalance: calm over target)
+removed Cantaloupe Island (rebalance: calm over target)
+removed Dayvan Cowboy (rebalance: calm over target)
+removed Intro (rebalance: calm over target)
+removed Roygbiv (rebalance: calm over target)
+removed Time: The Donut of the Heart (rebalance: calm over target)
+removed Kerala (rebalance: calm over target)
+removed Go Big or Go Extinct (rebalance: unique over target)
+removed How You Like That (rebalance: intl over target)
+removed Lalisa (rebalance: intl over target)
+removed Ditto (rebalance: intl over target)
+removed Pink Venom (rebalance: intl over target)
+removed Antifragile (rebalance: intl over target)
+removed Bzrp Music Sessions, Vol. 53 (rebalance: intl over target)
+removed Kifak Inta (rebalance: intl over target)
+removed Hal Endak Shak (rebalance: intl over target)
+removed Ana Radhi (rebalance: intl over target)
+removed Hob Kol Hayaty (rebalance: intl over target)
+removed Jailer Theme (duplicate of the instrumental row)
+removed Uyirey (verify: duplicate of uyire-amaran)
 fixed I Will Always Love You
 fixed Red Red Wine
 fixed Fly Me to the Moon
 fixed Take On Me
-fixed My Favorite Things
-fixed Blue Rondo à la Turk
+fix: no match My Favorite Things
+fix: no match Blue Rondo à la Turk
 fixed Oh Yeah
 fixed With or Without You
 fixed Where the Streets Have No Name
@@ -433,8 +1137,8 @@ fixed Love the Way You Lie
 fixed The Night We Met
 fixed Yellow
 fixed Sandstorm
-fixed Gabriel's Oboe
-fixed Karmukil Varnante
+fix: no match Gabriel's Oboe
+fix: no match Karmukil Varnante
 fixed Zara Sa
 fixed Kun Faya Kun
 fixed Arjunaru Villu
@@ -443,3 +1147,1751 @@ fixed Lose Yourself
 fixed Satranga
 fixed Dheema
 fixed Vaa Vaathi
+fix: no match Yenga Pona Raasa
+fixed Nenjae Ezhu
+fix: no match Innum Konja Neram
+fixed Sonapareeya
+fixed Saarattu Vandiyila
+fixed Nallai Allai
+fixed Idhayathai Yedho Ondru
+fixed Aagasam
+fix: no match Oru Koodai Sunlight
+fixed Kaathodu Kaathanen
+fix: no match Pogatha Yennavittu
+fixed Un Mela Aasaidhan
+fix: no match Thaai Thindra Mannae
+fix: no match Pemmane
+fix: no match Ayyayo Nenju Alaiyudhey
+fix: no match Vanganna Vanakkamnga
+fix: no match Pandi Naattu Kodi
+fix: no match Veera Thurandhara
+fix: no match Vaanam Paarthen
+fix: no match Irukkanaa Illaiyaa
+fix: no match Verasa Pogayile
+fixed Mersalaayitten
+fix: no match Vaama Duraiyamma
+fixed Jujubee
+fix: no match Jailer Theme
+fix: no match Venpaniye
+fixed Naani Koni
+fix: no match Kaal Mulaitha Poove
+fix: no match Top Tucker
+fix: no match Private Party
+fix: no match Paal Dabba
+fixed Pathikichu
+fix: no match Hayyoh Hayyoh
+fix: no match Anjala
+fix: no match Vethalaiya Pottukkitten
+fix: no match Solla Solla Inikkum
+fix: no match Antartica
+fixed Aathi
+fix: no match Eena Meena Deeka
+fixed En Jeevan
+fixed Chella Kutti
+fixed Unakaaga
+fixed Megam Karukuthu
+fix: no match Killer Killer
+fix: no match Thumbi Thullal
+fix: no match Alaikadal
+fix: no match Kaalathukkum Nee Venum
+fixed Open the Tasmac
+fixed Un Mela Oru Kannu
+fix: no match Vetri Nichayam
+fix: no match Akkada Naanga
+fixed Uppu Karuvadu
+fix: no match Yaaradi Nee Mohini
+fixed Nee Naan
+fixed Nangaai
+fixed Senthoora
+fixed Kanja Poovu Kannala
+fixed Jana Gana Mana
+fixed Endrendrum Punnagai
+fix: no match Vetri Kodi Kattu
+fix: no match Kadavul Paadhi Mirugam Paadhi
+fixed Onna Vida
+fix: no match Konjum Mainakkale
+fix: no match Mayam Seidhayo
+fix: no match Anbendra Mazhaiyile
+fix: no match Chandralekha
+fixed Ennamo Edho
+fixed Aasai Oru Pulveli
+fix: no match Aadi Pona Aavani
+fix: no match Aagayam Theepidichaa
+fix: no match Vaayadi Petha Pulla
+fixed Poove Poochudava
+fixed Maari Gethu
+fixed Ethir Neechal
+fixed Jolly O Gymkhana
+fixed Halamithi Habibo
+fixed Iragai Pole
+fix: no match Ellu Vaya Pookalaye
+fix: no match Kathari Poove
+fix: no match Yekka Sakka
+fixed Onnum Puriyala
+fixed Sollitaley Ava Kaadhala
+fixed Ayayayoo Aananthamey
+fix: no match Yella Oorum
+fix: no match Raja Kaiya Vachaa
+fixed Bang Bang Bang
+fixed Ek Do Teen
+fixed Kaadhal Aasai
+fixed Oru Kan Jaadai
+fixed Moongil Thottam
+fixed Adiye
+fixed Meendum Meendum Vaa
+fixed Once Upon a Time
+fix: no match Nila Kaigirathu
+fix: no match Mannil Indha Kadhalinri
+fix: no match Natchathira Jannalil
+fixed Ilamai Ennum Poongaatru
+fix: no match Konja Neram
+fixed Dole Dole
+fixed Dosth Bada Dosth
+fixed Kadhal Vandhaal
+fixed Nenjil Nenjil
+fixed Naan Un
+fixed Mei Nigara
+fixed Pullinangal
+fixed Kaalam En Kadhali
+fixed Endhira Logathu Sundariye
+fix: no match Thaai Thindra Mannae Remix
+fix: no match Nenjukkul Maanagaram
+fix: no match Kalakalakkum
+fix: no match Semma Weight
+fix: no match Engeyum Kadhal Naan
+fix: no match Yaaradi Nee Mohini Remix
+fixed Kannamma Kannamma
+fixed Enna Solla
+fixed Dumm Dumm
+fix: no match Vaa Vaa Kalaivaa
+fixed Anbae Peranbae
+fixed Thandalkaaran
+fix: no match Andha Kanna Paathaakaa Remix
+fixed Cheddi
+fixed Kannadi Poove
+fix: no match Manjanathi Puranam
+fixed Thattaan Thattaan
+fix: no match Pandarathi Puranam
+fix: no match Thalaikodhum Ilamai
+fix: no match Gangsta
+fixed Pallikoodam Pogamale
+fix: no match Sigarettae
+fix: no match Ellam Maarum
+fix: no match Tu Tu Tu Tu Tara
+fix: no match Jigarthanda Title Track
+fix: no match Kaattu Mallika
+fix: no match Kaadhal Kaanguthu
+fix: no match Uyirey
+fix: no match Poongodi
+fixed Chilla Chillaa
+fixed Yaaro Yaaro
+fix: no match Yaedho Maayam
+fix: no match Oru Vaanavil
+fix: no match Rise of Dragon
+fix: no match Ji Ji
+fix: no match Yenda Vittu Ponae
+fix: no match Kadhal Fail
+fixed Kannadi Poove
+fixed The One
+fix: no match Sittharala Sirapadu
+fix: no match Kanna Nidurinchara
+fixed Hamsa Naava
+fix: no match Oka Praanam
+fix: no match Dandaalayyaa
+fix: no match Jiyo Re Baahubali
+fixed Mooga Manasulu
+fix: no match Nee Neeli Kannullo
+fixed Gaali Vaaluga
+fixed Bapu Gari Bomma
+fix: no match Panchadara Bomma
+fix: no match Kalavaramaye Madilo
+fix: no match Okey Oka Lokam
+fixed Choosi Chudangane
+fixed Nee Selavadigi
+fix: no match Pranaamam
+fix: no match Follow Follow
+fix: no match Ee Pilla
+fixed Unnattundi Gundey
+fix: no match Gudilo Badilo Madilo Odilo
+fixed Nuvve Samastham
+fixed Padara Padara
+fixed Choti Choti Baatein
+fix: no match Dimaak Kharaab
+fixed Whattey Beauty
+fixed Singles Anthem
+fix: no match Sooryudivo Chandrudivo
+fixed Life of Ram
+fixed Ay Pilla
+fix: no match Sathyameva Jayathe
+fixed Bhoom Bhaddhal
+fix: no match Komuram Bheemudo
+fixed Janani
+fix: no match Etthara Jenda
+fixed Komma Uyyala
+fix: no match Raamam Raaghavam
+fixed Penny
+fixed Ma Ma Mahesha
+fixed Ori Vaari
+fixed Chamkeela Angeelesi
+fix: no match Oorantha Cheekatlo
+fixed Poonakaalu Loadingu
+fix: no match Maa Bava Manobhavalu
+fix: no match Suguna Sundari
+fixed Mastaaru Mastaaru
+fixed Kushi
+fixed Aradhya
+fix: no match Prathi Gaadhalo
+fixed O Rendu Prema Meghaalila
+fixed Prema Ane
+fixed Deviyaa
+fix: no match Tella Tella Chiraloo
+fixed Ooru Palletooru
+fixed Pachapanam Thathe
+fix: no match Moovanthi Thaazhvarayil
+fixed Chundari Penne
+fix: no match Kannadi Koodum
+fix: no match Jimikki Kammal
+fixed Uyirin Nadhi
+fix: no match Pallivaal
+fixed Aaradhike
+fixed Nagumo
+fix: no match Hridayam Title
+fixed Ariro
+fix: no match Thallumaala
+fixed Ole Melody
+fix: no match Mayakkam Ekum
+fixed Sthuthi
+fixed Galatta
+fix: no match Aavesham Theme
+fixed Omane
+fix: no match Perilla Praanan
+fixed Periyone
+fixed Kiliye
+fix: no match Blood
+fix: no match Aaro Nee Pennale
+fixed Kanmani Poove
+fix: no match Ponman Title
+fixed Kinavu
+fix: no match Lokah Theme
+fixed Yun Hi Chala
+fixed Lutt Putt Gaya
+fixed Saiyaara
+fixed Muskurane
+fixed Phir Bhi Tumko Chaahunga
+fixed Sanam Re
+fixed Ve Maahi
+fix: no match Laal Ishq
+fixed Nagada Sang Dhol
+fixed Enna Sona
+fixed Bolna
+fixed Kar Gayi Chull
+fixed Tera Yaar Hoon Main
+fixed Bom Diggy Diggy
+fixed Manwa Laage
+fixed Phir Kabhi
+fix: no match Woh Lamhe
+fixed Tere Sang Yaara
+fixed Bakhuda Tumhi Ho
+fixed Tum Hi Aana
+fixed Teri Meri
+fixed Barso Re
+fixed Tadap Tadap
+fixed Alvida
+fixed Piya Aaye Na
+fixed Aashayein
+fixed Kya Mujhe Pyar Hai
+fixed Main Agar Kahoon
+fixed Tumse Milke Dil Ka
+fix: no match Give Me Some Sunshine
+fix: no match Zoobi Doobi
+fixed Jag Ghoomeya
+fixed Aaj Din Chadheya
+fixed Ik Junoon
+fix: no match Khwabon Ke Parindey
+fixed Aaj Kal Zindagi
+fixed Patakha Guddi
+fixed Maahi Ve
+fix: no match Dhoom Machale
+fixed Nashe Si Chadh Gayi
+fixed Aankh Marey
+fixed Dilliwaali Girlfriend
+fixed Swag Se Swagat
+fix: no match Tamma Tamma Again
+fixed Moh Moh Ke Dhaage
+fixed Bulleya
+fixed The Breakup Song
+fixed Alizeh
+fix: no match Pehli Pehli Baar Mohabbat Ki Hai
+fixed Asli Hip Hop
+fixed Dil To Pagal Hai
+fixed Piya O Re Piya
+fixed London Thumakda
+fixed Kabhi Jo Baadal Barse
+fixed Gulabi
+fix: no match Tere Mere Beech Mein
+fixed Preet
+fixed Chokra Jawaan
+fix: no match Punjabi Wedding Song
+fix: no match Love Is a Waste of Time
+fix: no match Chaar Kadam
+fix: no match Dil Darbadar
+fixed Ishq Bulava
+fixed Naina
+fixed Dhaakad
+fixed Haanikaarak Bapu
+fixed Gilehriyaan
+fixed Tu Hai
+fixed Sarsariya
+fixed Mere Naam Tu
+fixed Issaqbaazi
+fix: no match Husn Parcham
+fixed Aaj Se Teri
+fixed Jai Jai Shivshankar
+fixed Aabaad Barbaad
+fixed Rihaayi De
+fixed Chaka Chak
+fixed Tere Rang
+fixed Little Little
+fixed Rasiya
+fixed Dance Ka Bhoot
+fixed Not Ramaiya Vastavaiya
+fixed Faraatta
+fixed Bolo Na
+fix: no match Restart
+fix: no match Odh Li Chunariya
+fixed boshret-kheir-hussain-al-jassmi
+fixed wagon-wheel-old-crow-medicine-show
+fixed walking-on-sunshine-katrina
+fixed so-what-english
+fix: no match weightless-marconi-union
+fix: no match mood-indigo-duke-ellington-and-his-orchestra
+fixed rivers-of-babylon-nightflight-to-venus
+fix: no match pink-matter-channel-orange
+fixed thinkin-bout-you-channel-orange
+fix: no match pyramids-channel-orange
+fix: no match apocalypse-dreams-lonerism
+fix: no match eventually-currents
+fix: no match new-person-same-old-mistakes-currents
+fix: no match borderline-the-slow-rush
+fixed lost-in-yesterday-the-slow-rush
+fixed do-i-wanna-know-am
+fixed 505-favourite-worst-nightmare
+fixed fluorescent-adolescent-favourite-worst-nightmare
+fixed cornerstone-humbug
+fixed die-for-you-starboy
+fixed often-beauty-behind-the-madness
+fixed out-of-time-dawn-fm
+fixed take-my-breath-dawn-fm
+fixed instant-crush-random-access-memories
+fixed something-about-us-discovery
+fixed digital-love-discovery
+fixed technologic-human-after-all
+fixed ocean-eyes-dont-smile-at-me
+fixed lovely-lovely
+fixed everything-i-wanted-everything-i-wanted
+fix: no match west-coast-ultraviolence
+fixed demons-night-visions
+fixed radioactive-night-visions
+fixed believer-evolve
+fixed sparks-parachutes
+fix: no match magic-ghost-stories
+fixed midnight-ghost-stories
+fixed dna-kendrick-lamar
+fixed swimming-pools-drank-kendrick-lamar
+fixed money-trees-kendrick-lamar
+fix: no match king-kunta-kendrick-lamar
+fix: no match poetic-justice-kendrick-lamar
+fixed all-the-stars-kendrick-lamar
+fixed passionfruit-drake
+fix: no match nice-for-what-drake
+fixed started-from-the-bottom-drake
+fixed in-my-feelings-drake
+fixed heartless-kanye-west
+fixed power-kanye-west
+fixed runaway-kanye-west
+fixed flashing-lights-kanye-west
+fixed jesus-walks-kanye-west
+fix: no match all-of-the-lights-kanye-west
+fixed good-life-kanye-west
+fixed no-role-modelz-j-cole
+fix: no match middle-child-j-cole
+fixed love-yourz-j-cole
+fixed without-me-eminem
+fixed mockingbird-eminem
+fixed not-afraid-eminem
+fixed till-i-collapse-eminem
+fixed dirt-off-your-shoulder-jay-z
+fixed run-this-town-jay-z
+fix: no match butterfly-effect-travis-scott
+fixed earfquake-tyler
+fixed rockstar-post-malone
+fix: no match white-iverson-post-malone
+fixed congratulations-post-malone
+fix: no match this-is-america-childish-gambino
+fix: no match redbone-childish-gambino
+fixed 3005-childish-gambino
+fixed ms-jackson-outkast
+fixed hey-ya-outkast
+fixed roses-outkast
+fixed the-way-you-move-outkast
+fixed n-y-state-of-mind-nas
+fixed if-i-ruled-the-world-nas
+fixed candy-shop-50-cent
+fixed 21-questions-50-cent
+fixed many-men-50-cent
+fixed montero-call-me-by-your-name-lil-nas-x
+fixed kiss-me-more-doja-cat
+fix: no match elephant-tame-impala
+fixed the-moment-tame-impala
+fix: no match solitude-is-bliss-tame-impala
+fixed natural-mystic-bob-marley
+fixed exodus-bob-marley
+fixed jamming-bob-marley
+fix: no match kaya-bob-marley
+fixed angel-massive-attack
+fixed unfinished-sympathy-massive-attack
+fixed safe-from-harm-massive-attack
+fixed sour-times-portishead
+fixed breathe-pink-floyd
+fixed us-and-them-pink-floyd
+fixed money-pink-floyd
+fixed echoes-pink-floyd
+fixed drop-it-like-it-s-hot-snoop-dogg
+fixed still-d-r-e-dr-dre
+fixed black-and-yellow-wiz-khalifa
+fix: no match work-hard-play-hard-wiz-khalifa
+fix: no match self-care-mac-miller
+fixed feather-nujabes
+fix: no match time-the-donut-of-the-heart-j-dilla
+fixed santeria-sublime
+fixed tomorrow-never-knows-the-beatles
+fix: no match breezeblocks-alt-j
+fix: no match kerala-bonobo
+fix: no match black-sands-bonobo
+fix: no match a-walk-tycho
+fix: no match awake-tycho
+fix: no match roygbiv-boards-of-canada
+fix: no match gooey-glass-animals
+fix: no match pork-soda-glass-animals
+fixed africa-english
+fixed dear-mama-dear-mama
+fixed changes-changes
+fixed in-da-club-in-da-club
+fixed we-belong-together-english
+fixed mood-24kgoldn
+fixed tu-hi-meri-shab-hai-gangster
+fix: no match awarapan-banjarapan-jism
+fixed piyu-bole-parineeta
+fixed tera-fitoor-genius
+fixed sadda-haq-rockstar
+fixed bekhayali-kabir-singh
+fixed gerua-pritam
+fixed nagada-sang-dhol-goliyon-ki-raasleela-ram-leela
+fix: no match laal-ishq-goliyon-ki-raasleela-ram-leela
+fixed teri-mitti-kesari
+fixed zaalima-raees
+fixed sandese-aate-hain-border
+fixed tadap-tadap-hum-dil-de-chuke-sanam
+fixed tere-naam-tere-naam
+fixed mere-khwabon-mein-dilwale-dulhania-le-jayenge
+fixed pardesi-pardesi-raja-hindustani
+fix: no match dhoom-machale-dhoom-2
+fixed maa-taare-zameen-par
+fixed alvida-life-in-a-metro
+fixed main-agar-kahoon-om-shanti-om
+fixed khuda-jaane-bachna-ae-haseeno
+fixed bakhuda-tumhi-ho-kismat-konnection
+fix: no match yeh-dooriyan-love-aaj-kal
+fixed dil-ibaadat-tum-mile
+fix: no match give-me-some-sunshine-3-idiots
+fix: no match zoobi-doobi-3-idiots
+fixed aaj-kal-zindagi-wake-up-sid
+fixed sajda-my-name-is-khan
+fixed phir-mohabbat-murder-2
+fixed teri-meri-bodyguard
+fixed ik-junoon-zindagi-na-milegi-dobara
+fix: no match khwabon-ke-parindey-zindagi-na-milegi-dobara
+fixed piya-aaye-na-aashiqui-2
+fixed dilliwaali-girlfriend-yeh-jawaani-hai-deewani
+fixed shubhaarambh-kai-po-che
+fixed hamdard-ek-villain
+fixed tu-chahiye-bajrangi-bhaijaan
+fixed ghar-more-pardesiya-kalank
+fixed tum-hi-aana-marjaavaan
+fixed besharam-rang-pathaan
+fixed ishq-jaisa-kuch-fighter
+fixed light-of-the-seven-game-of-thrones
+fixed the-rains-of-castamere-game-of-thrones
+fixed this-land-the-lion-king
+fixed megalovania-undertale
+fixed kalank-title-track-kalank
+fixed first-class-kalank
+fixed tabaah-ho-gaye-kalank
+fixed fikar-not-chhichhore
+fix: no match control-chhichhore
+fixed dil-bechara-dil-bechara
+fixed taare-ginn-dil-bechara
+fixed khulke-jeene-ka-dil-bechara
+fixed mera-naam-kizie-dil-bechara
+fixed main-tumhara-dil-bechara
+fix: no match friendzone-dil-bechara
+fixed what-jhumka-rocky-aur-rani-kii-prem-kahaani
+fixed dhindhora-baje-re-rocky-aur-rani-kii-prem-kahaan
+fixed kudmayi-rocky-aur-rani-kii-prem-kahaani
+fixed tere-pyaar-mein-tu-jhoothi-main-makkaar
+fixed show-me-the-thumka-tu-jhoothi-main-makkaar
+fixed tere-hawaale-laal-singh-chaddha
+fixed lutt-putt-gaya-dunki
+fixed nikle-the-kabhi-hum-ghar-se-dunki
+fixed banda-dunki
+fixed tere-ishk-mein-tere-ishk-mein
+fixed pyaar-varshangalkku-shesham
+fixed kanavil-premalu
+fix: no match guna-cave-manjummel-boys
+fix: no match kaanum-kannil-manjummel-boys
+fix: no match mazhaneer-thullikal-maheshinte-prathikaaram
+fix: no match ennum-ennum-maheshinte-prathikaaram
+fix: no match thaane-poovittu-kumbalangi-nights
+fixed chillane-kumbalangi-nights
+fixed vaathikkalu-vellaripravu-sufiyum-sujatayum
+fix: no match devanganagal-kayyozhinja-tharakam-njan-gandharva
+fix: no match pinneyum-pinneyum-krishnagudiyil-oru-pranayakala
+fix: no match vetri-kodi-kattu-padayappa
+fixed yaaro-chennai-600028
+fixed natpukulle-chennai-600028
+fix: no match annakili-kadhal-kottai
+fixed theertha-karai-thannile-thai-pongal
+fixed roja-theme-roja
+fix: no match go-big-or-go-extinct-pacific-rim
+fix: no match supermarine-dunkirk
+fix: no match paul-s-dream-dune
+fixed one-summer-s-day-spirited-away
+fixed merry-go-round-of-life-howl-s-moving-castle
+fixed path-of-the-wind-my-neighbor-totoro
+fix: no match princess-mononoke-theme-princess-mononoke
+fixed nenjae-ezhu-maryan
+fix: no match innum-konja-neram-maryan
+fix: no match yenga-pona-raasa-maryan
+fix: no match thaai-thindra-mannae-aayirathil-oruvan
+fix: no match pemmane-aayirathil-oruvan
+fix: no match ayyayo-nenju-alaiyudhey-aadukalam
+fixed moongil-thottam-kadal
+fixed adiye-kadal
+fixed adadaa-arrambame-arrambam
+fixed stylish-thamizhachi-arrambam
+fix: no match aadi-pona-aavani-attakathi
+fixed aasai-oru-pulveli-attakathi
+fixed aathi-kaththi
+fixed Barso Re
+fixed Oh Shanthi Shanthi
+fixed Sonapareeya
+fixed Nee Naan
+fixed Jailer Theme
+fixed Kanmani Nee
+fixed Uppu Karuvadu
+fixed Endrendrum Punnagai
+fixed Thee Pidikka
+fixed Mudhal Mazhai
+fixed Ranga Ranga
+fixed Honey Honey
+fixed Un Mela Aasaidhan
+fixed Nangaai
+fixed Paalam
+fixed Aathi
+fixed Open the Tasmac
+fixed Kaadhal Aasai
+fixed Oru Kan Jaadai
+fixed Don't You Mess With Me
+fixed Aathadi Aathadi
+fixed Idhayathai Yedho Ondru
+fixed Aaluma Doluma
+fixed Un Mela Oru Kannu
+fixed Kaalam En Kadhali
+fixed Saarattu Vandiyila
+fixed Nallai Allai
+fixed Senthoora
+fixed Maari's Aanandhi
+fixed Unakaaga
+fixed Thandalkaaran
+fixed Aagasam
+fixed Kaiyilae Aagasam
+fixed Polakattum Para Para
+fixed Master the Blaster
+fixed Soul of Doctor
+fixed Thattaan Thattaan
+fixed Kanja Poovu Kannala
+fixed Once Upon a Time
+fixed Anbenum
+fixed Jujubee
+fixed Yolo
+fixed Singari
+fixed Nallaru Po
+fixed Pathikichu
+fixed The One
+fixed Dekho Dekho Gabbar Singh
+fixed Hamsa Naava
+fixed Mooga Manasulu
+fixed Choosi Chudangane
+fixed Padara Padara
+fixed Bhoom Bhaddhal
+fixed Janani
+fixed Oh My Lilly
+fixed Ayudha Pooja
+fixed Uyirin Nadhi
+fixed Aaradhike
+fixed Uyire
+fixed Nagumo
+fixed Ole Melody
+fixed Sthuthi
+fixed Galatta
+fixed Periyone
+fixed Kanmani Poove
+fixed Meethi Boliyaan
+fixed Tu Hai
+fixed Love You Zindagi
+fixed Kar Gayi Chull
+fixed Zingaat
+fixed Sher Aaya Sher
+fixed Kaise Hua
+fixed Asli Hip Hop
+fixed Dance Ka Bhoot
+fixed Not Ramaiya Vastavaiya
+fixed Show Me The Thumka
+fixed Naseeb Se
+fixed Aaj Ke Baad
+fixed Sun Sajni
+fixed Dil Se Dil Tak
+fixed Sher Khul Gaye
+fixed Ishq Jaisa Kuch
+fixed Khoobsurat
+fix: no match Tala'a al-Badru 'Alayna
+fixed Tajdar-e-Haram
+fix: no match Al-Mu'allim
+fix: no match Insha Allah
+fix: no match Ya Nabi Salam Alayka
+fixed Boos El Wawa
+fixed Ghaltana
+fixed 3 Daqat
+fixed Bum Bum
+fixed Number One
+fixed Bel Bont El3areedh
+fixed Min Awel Dekika
+fixed Nights
+fixed Young and Beautiful
+fixed Born to Die
+fixed August 10
+fixed Cirrus
+fixed Dive
+fix: no match Dayvan Cowboy
+fixed The Sea
+fixed Say My Name
+fixed Take Five
+fix: no match Blue Rondo à la Turk
+fix: no match Blue in Green
+fix: no match My Favorite Things
+fix: no match Watermelon Man
+fix: no match Cantaloupe Island
+fixed Money
+fixed Billie Jean
+fixed Faith
+fixed Hits from the Bong
+fixed Make You Feel My Love
+fixed Chan Chan
+fix: no match Dos Gardenias
+fix: no match Roygbiv
+fixed Sandstorm
+fix: no match Corazon Espinado
+fixed In the End
+fixed Heartbeats
+fixed Hey Ya!
+fixed Seven Nation Army
+fixed Fix You
+fixed La Camisa Negra
+fix: no match Time: The Donut of the Heart
+fixed So What
+fixed Strobe
+fix: no match Intro
+fixed Danza Kuduro
+fixed Bloom
+fixed Ghostbusters
+fixed Someone Like You
+fixed Can't Hold Us
+fixed Little Talks
+fixed Lights
+fixed A Thousand Years
+fixed Wake Me Up
+fixed Holocene
+fixed Remember Me
+fixed Swimming Pools (Drank)
+fixed Pompeii
+fixed Instant Crush
+fix: no match Kerala
+fixed Drunk in Love
+fixed Bailando
+fixed Love Me Like You Do
+fixed Ginza
+fixed Congratulations
+fixed Space Song
+fixed Cheap Thrills
+fixed Get You
+fixed Ride
+fixed Mi Gente
+fixed Shape of You
+fixed The Night We Met
+fixed Girls Like You
+fixed Con Calma
+fixed 3005
+fixed Tadow
+fixed Telepatía
+fixed bad guy
+fixed Mood
+fixed Snowman
+fixed Fe!N
+fixed Strangers
+fixed Boys a liar Pt. 2
+fixed Seven
+fixed Red Right Hand
+fixed Afreen Afreen
+fixed G.O.A.T.
+fixed Hass Hass
+fixed Majhail
+fixed Hills
+fixed Fake
+fixed Players
+fixed Kal
+fixed Chaudhary
+fixed Madari
+fixed Tum Tak
+fixed Pardesi Pardesi
+fixed Dil To Pagal Hai
+fixed Dil Chahta Hai
+fixed Bole Chudiyan
+fixed Main Yahaan Hoon
+fixed Kajra Re
+fixed Mere Khwabon Mein
+fixed Where's the Party Tonight
+fixed Maa
+fixed Falak Tak
+fixed Aaj Kal Zindagi
+fixed Masakali
+fixed Tere Mast Mast Do Nain
+fixed Chammak Challo
+fixed Piya O Re Piya
+fixed Kabira
+fixed Nagada Sang Dhol
+fixed Lat Lag Gayee
+fixed Chokra Jawaan
+fixed Maahi Ve
+fixed London Thumakda
+fixed Janam Janam
+fixed Sun Saathiya
+fixed Deewani Mastani
+fixed Do You Know
+fixed Ude Dil Befikre
+fixed Kaun Tujhe
+fixed Chitta Ve
+fixed Dhaakad
+fixed Gilehriyaan
+fixed Tu Hai
+fixed Love You Zindagi
+fixed Lahore
+fixed Suit Suit
+fixed High Rated Gabru
+fixed Zaalima
+fixed Cheez Badi
+fixed Badri Ki Dulhania
+fixed Wafa Na Raas Aayee
+fixed Swag Se Swagat
+fixed Main Tera Boyfriend
+fixed Kasoor
+fixed Baarishein
+fixed Humnava Mere
+fixed Pal
+fixed Ghoomar
+fixed Oh Humsafar
+fixed Tareefan
+fixed Tera Yaar Hoon Main
+fixed Aankh Marey
+fixed Bom Diggy Diggy
+fixed Kaun Hai Tu
+fixed Toota Tara
+fixed Halka Halka
+fixed Sweetheart
+fixed Mere Sohneya
+fixed Sher Aaya Sher
+fixed First Class
+fixed Tabaah Ho Gaye
+fixed Poster Lagwa Do
+fixed Liggi
+fixed Jeet
+fixed Sage
+fixed Baarish Ban Jaana
+fixed Ve Maahi
+fixed Satya
+fixed DJ Wale Babu
+fixed Makhna
+fixed Born to Shine
+fixed Garmi
+fixed Taare Ginn
+fixed Mahiye Jinna Sohna
+fixed Mera Naam Kizie
+fixed Insane
+fixed Bijlee Bijlee
+fixed Raataan Lambiyan
+fixed Little Little
+fixed Dil Ko Karaar Aaya
+fixed Lut Gaye
+fixed Paani Paani
+fixed Lemonade
+fixed Summer High
+fixed Maan Meri Jaan
+fixed Apna Bana Le
+fixed Barsaat Ki Dhun
+fixed Khatta Flow
+fixed Teri Kami
+fixed Raat Ki Rani
+fixed Tadipaar
+fixed Wata
+fixed Bhaukaal
+fixed Kadam
+fixed Jo Tum Mere Ho
+fixed Bhool Bhulaiyaa 2 (Title Track)
+fixed Chaand Baaliyan
+fixed Deva Deva
+fixed 52 Bars
+fixed With You
+fixed Chaleya
+fixed Pehle Bhi Main
+fixed Heeriye
+fixed Husn
+fixed Saari Duniya Jalaa Denge
+fixed Jamal Kudu
+fixed Faraatta
+fixed What Jhumka?
+fixed Dhindhora Baje Re
+fixed Tere Vaaste
+fixed Gul
+fixed Ram Siya Ram
+fixed Aaj Ki Raat
+fixed Tauba Tauba
+fixed Winning Speech
+fixed Sher Khul Gaye
+fixed Saiyaara
+fixed Param Sundari
+fixed Aavan Jaavan
+fixed Kahani Suno 2.0
+fixed Test Drive
+fixed He's a Pirate
+fixed Oru Murai Vanthu
+fixed Harimuraleeravam
+fixed Aethu Kari Raavilum
+fixed Puthumazhayai
+fixed Akale
+fixed Thaai Manam
+fixed Oru Chirikandal
+fixed Olanjali Kuruvi
+fixed Onakka Munthiri
+fixed Cherathukal
+fixed Nee Mukilo
+fixed Omane
+fixed Aananda Nadanam
+fixed Manavalan Thug
+fixed Kuthanthram
+fixed Illuminati
+fixed Galatta
+fixed Ariro
+fixed Jaalakaari
+fixed Surya Ashtakam
+fixed Aadi Vanthen Aadi Vanthen
+fixed Thaalaattude Vaanam
+fixed Nethu Rathiri Yamma
+fixed Panivizhum Malarvanam
+fixed Azhagu Malar Aada
+fixed Poomalai Vaangi Vandhaan
+fixed Kavithai Kelungal
+fixed Sangathamizh Kaviye
+fixed Madura Marikkozhunthu
+fixed Kalyana Thaen Nila
+fixed Vaa Vaa Anbe Anbe
+fixed Thenpandi Thamizhe
+fixed Guruvayurappa
+fixed Aagaya Vennilave
+fixed Ding Dang Dang
+fixed Aararo Paada
+fixed Sivarathiri
+fixed Putham Pudhu Poo
+fixed Inji Idupazhagi
+fixed Kungumam Manjalukku
+fixed Rasathi
+fixed Ennavale Adi Ennavale
+fixed Ennai Thalatta Varuvala
+fixed Anbae Anbae
+fixed Kannodu Kaanbadhellam
+fixed Kandukondain Kandukondain
+fixed Ennai Konjum
+fixed Elangaathu Veesudhey
+fixed Ondra Renda
+fixed Boom Boom
+fixed Kokkorakko
+fixed Dole Dole
+fixed Nenjil Nenjil
+fixed Marudaani
+fixed Celebration of Life
+fixed Pia.. Pia..
+fixed Why This Kolaveri Di
+fixed Raa Raa
+fixed Pallikkattu Sabarimalaku
+fixed Bagavan Saranam
+fixed Moongil Thottam
+fixed Adiye
+fixed Unnai Kaanadhu Naan
+fixed Naan Nee
+fixed Open the Tasmac
+fixed Takkaru Takkaru
+fixed Oru Devathai
+fixed Visiri
+fixed Yaendi Yaendi
+fixed Lajjavathiye
+fixed Senjitaley
+fixed Chella Kutti
+fixed Vinmeen
+fixed Yaanji
+fixed Orasaadha
+fixed Anthaathi
+fixed Singappenney
+fixed Enjoy Enjaami
+fixed Kutti Story
+fixed Thala Kodhum
+fixed Meherezylaa
+fixed Private Party
+fixed Mallipoo
+fixed Vinayagar Agaval
+fixed Venmathi Venmathiye
+fixed Vaa Vaathi
+fixed Jujubee
+fixed Megam Karukuthu
+fix: no match Jailer Theme
+fixed Naa Ready
+fixed Paakaadhae Paakaadhae
+fixed Onnoda Nadandhaa
+fixed Katchi Sera
+fixed Vennilavu Saaral
+fixed Ullaallaa
+fixed Pattampoochi
+fixed Bum Baa Diga Diga
+fixed Hangova
+fixed Ee Hrudayam (Hosanna)
+fixed Ola Olaala Ala
+fixed Shiva Shiva Shankara
+fixed Seethakaalam
+fixed Arerey Manasa
+fixed Mallika Gandha
+fixed Priyatama Priyatama
+fixed Ammadu Let's Do Kummudu
+fixed Chitti
+fixed Janani
+fixed Komma Uyyala
+fixed Ma Ma Mahesha
+fixed Adavi Thalli Maata
+fixed Inthandham
+fixed Kaanunna Kalyanam
+fixed Yenno Yenno
+fixed Angaaron
+fixed Hanuman Chalisa
+fixed Godari Gattu Mida
+fixed Bujji Thalli
+fixed Peg Peg
+fixed So High
+fixed Dil Nu
+fixed Majhe Aale
+fixed Clash
+fixed Brown Munde
+fixed Excuses
+fixed Case
+fixed Jee Ni Lagda
+fixed We Rollin
+fixed Chitta Kurta
+fixed Bambiha Bole
+fixed Cheques
+fixed Softly
+fixed One Love
+fixed Don't Look
+fixed Elevated
+fixed Admirin' You
+fixed La Bicicleta
+fixed A Cruel Angel's Thesis
+fixed Dura
+fixed Despacito
+fixed Spring Day
+fixed Havana
+fixed Tutu
+fixed Safari
+fixed Idol
+fixed Hasta la Raíz
+fixed Me Rehúso
+fixed Butter
+fixed Mayores
+fixed Yo Perreo Sola
+fixed Despechá
+fixed Permission to Dance
+fixed Ginger
+fixed Safaera
+fixed Envolver
+fixed Monotonía
+fixed Girls Just Want to Have Fun
+fixed Self Control
+fixed Nothing Compares 2 U
+fixed I Love Rock 'n' Roll
+fixed Juicy
+fixed Dear Mama
+fixed Changes
+fixed In da Club
+fixed Many Men
+fixed Torn
+fixed Toxic
+fixed Rehab
+fixed Beautiful Girls
+fixed A Real Hero
+fixed Get You
+fixed Mood
+fixed Resonance
+fixed Wake Me Up
+fixed Blank Space
+fixed Love Story
+fixed Irreplaceable
+fixed Riders on the Storm
+fixed Tum Tak
+fixed Maula Mere Maula
+fixed Khuda Jaane
+fixed Tum Mile
+fixed Bahara
+fixed Teri Jhuki Nazar
+fixed Samjhawan
+fixed Gerua
+fixed Pal
+fixed Ghungroo
+fixed Doori
+fixed Muqabla
+fixed Jaan Ban Gaye
+fixed Satranga
+fixed Time
+fixed Idol
+fixed Kill This Love
+fixed Softly
+fixed Melliname
+fixed Neelothi
+fixed Minnalvala
+fixed Ya Tabtab Wa Dallaa
+fixed Ya Ghayeb Anni
+fixed Saharouni
+fixed Aa Bali Habibi
+fixed Inta Eih
+fixed Ma Tegi Hena
+fixed Sheikh El Shabab
+fixed Ayami Bik
+fixed Ahla Haga Fiki
+fixed Amarain
+fixed Ya Merayti
+fixed Al Alem Allah
+fixed Lessa Faker
+fixed Ali El Kofiyyeh
+fixed Ya Halali Ya Mali
+fixed Mal Hbibi Malou
+fixed Enty
+fixed Dorak Gai
+fixed El Bakht
+fixed Crush
+fixed Dreaming of You
+fixed Beautiful
+fixed Walking on Sunshine
+fixed Lady Marmalade
+fixed Instant Crush
+fixed Let Me Love You
+fixed rockstar
+fixed 1-800-273-8255
+fixed All the Stars
+fixed Industry Baby
+fixed Kiss Me More
+fixed Escapism
+fixed Stick Season
+fixed Tera Fitoor
+fixed Aadat
+fixed Chaudhary
+fixed Angreji Beat
+fixed Love Dose
+fixed Desi Kalakaar
+fixed Ram Siya Ram
+fixed Tumse Milke Dil Ka
+fixed Piyu Bole
+fixed Aashayein
+fixed Kya Mujhe Pyar Hai
+fixed Barso Re
+fixed Main Agar Kahoon
+fixed Bakhuda Tumhi Ho
+fixed Guzarish
+fixed Teri Meri
+fixed Nagada Sang Dhol
+fixed Piya Aaye Na
+fixed Dilliwaali Girlfriend
+fixed Tum Tak
+fixed Muskurane
+fixed Manwa Laage
+fixed Ishq Bulava
+fixed Moh Moh Ke Dhaage
+fixed Hasi Ban Gaye
+fixed The Breakup Song
+fixed Ik Kudi
+fixed Da Da Dasse
+fixed Love You Zindagi
+fixed Sau Aasmaan
+fixed Sanam Re
+fixed Bolna
+fixed Phir Kabhi
+fixed Tere Sang Yaara
+fixed Jag Ghoomeya
+fixed Nashe Si Chadh Gayi
+fixed Besabriyaan
+fixed Jab Tak
+fixed Galti Se Mistake
+fixed Cheez Badi
+fixed Badri Ki Dulhania
+fixed Phir Bhi Tumko Chaahunga
+fixed Swag Se Swagat
+fixed Raabta Title Track
+fixed Dilbaro
+fixed Ghoomar
+fixed Binte Dil
+fixed Ek Dil Ek Jaan
+fixed Kar Har Maidan Fateh
+fixed Issaqbaazi
+fixed Dhadak Title Track
+fixed Zingaat
+fixed Pehli Baar
+fixed Kamariya
+fixed Milegi Milegi
+fixed Qaafirana
+fixed Oh Humsafar
+fixed Naina Da Kya Kasoor
+fixed Tareefan
+fixed Tera Yaar Hoon Main
+fixed Aankh Marey
+fixed Bom Diggy Diggy
+fixed Sweetheart
+fixed Jaan Nisaar
+fixed Mere Sohneya
+fixed Pehla Pyaar
+fixed Woh Din
+fixed First Class
+fixed Ghar More Pardesiya
+fixed O Saki Saki
+fixed Jai Jai Shivshankar
+fixed Baarish Ban Jaana
+fixed Ve Maahi
+fixed Shayad
+fixed Jaan Ban Gaye
+fixed Lehra Do
+fixed Dil Ko Karaar Aaya
+fixed Ranjha
+fixed Besharam Rang
+fixed Rasiya
+fixed Tere Hawaale
+fixed Bhool Bhulaiyaa 2 (Title Track)
+fixed Deva Deva
+fixed Hua Main
+fixed What Jhumka?
+fixed Tere Pyaar Mein
+fixed Tere Vaaste
+fixed Sher Khul Gaye
+fixed Heer Aasmani
+fixed Param Sundari
+fixed Kannaadi Koodum Kootti
+fixed Kondoram
+fixed Jingunamani
+fixed Nenjame Nenjame
+fixed Irava Pagala
+fixed Megam Karukuthu
+fixed Kaathodu Kaathanen
+fixed Nangaai
+fixed Nee Naan
+fixed Jal Jal Jal Oosai
+fixed Manasellam Mazhaiye
+fixed Sonapareeya
+fixed Idhayathai Yedho Ondru
+fixed Eppo Nee
+fixed Saarattu Vandiyila
+fixed Nallai Allai
+fixed Unakaaga
+fixed Aagasam
+fixed Kaiyilae Aagasam
+fixed Once Upon a Time
+fixed Thaarame Thaarame
+fixed Yolo
+fixed Singari
+fixed Nallaru Po
+fixed Pathikichu
+fixed Ullaallaa
+fixed Suddha Brahma
+fixed Akhilanda Koti
+fixed Brahma Okate
+fixed Dekho Dekho Gabbar Singh
+fixed Bapu Gari Bomma
+fixed Telusa Telusa
+fixed Madhurame
+fixed Yenti Yenti
+fixed Ranga Ranga Rangasthalaana
+fixed Aa Gattununtava
+fixed Mooga Manasulu
+fixed Dhak Dhak
+fixed Inthandham
+fixed Kaanunna Kalyanam
+fixed Nuvvunte Naa Jathagaa
+fixed Gaajubomma
+fixed Odiyamma
+fixed Mehabooba
+fixed Chinni
+fixed Ta Takkara
+fixed Dum Masala
+fixed Oh My Baby
+fixed Ayudha Pooja
+fixed Afreen Afreen
+fixed G.O.A.T.
+fixed La Bicicleta
+fixed Neverita
+fixed Tutu
+fixed Downtown
+fixed Ginger
+fixed La Fama
+fixed Ella Baila Sola
+fixed Jingunamani
+fixed Time
+fixed Toxic
+fixed Tamally Maak
+fixed Lm3allem
+fixed 3 Daqat
+fixed Dorak Gai
+fixed One Love
+fixed My Funny Valentine
+fixed Fly Me to the Moon
+fixed What a Wonderful World
+fixed Feeling Good
+fixed Light My Fire
+fixed Time
+fixed Money
+fixed Wish You Were Here
+fixed Legalize It
+fixed Exodus
+fixed Jamming
+fixed Could You Be Loved
+fixed Buffalo Soldier
+fixed You Shook Me All Night Long
+fixed Sweet Dreams
+fixed Smells Like Teen Spirit
+fixed Enter Sandman
+fixed Gin and Juice
+fixed Juicy
+fixed N.Y. State of Mind
+fixed Wonderwall
+fixed All Star
+fixed The Next Episode
+fixed Still D.R.E.
+fixed One More Time
+fixed Harder, Better, Faster, Stronger
+fixed Yellow
+fixed Day 'n' Nite
+fixed Viva la Vida
+fixed Hips Don't Lie
+fixed Rehab
+fixed Jump
+fixed Born in the U.S.A.
+fixed Careless Whisper
+fixed I Will Always Love You
+fixed I Wanna Dance with Somebody (Who Loves Me)
+fixed Wannabe
+fixed ...Baby One More Time
+fixed Crazy in Love
+fixed Single Ladies (Put a Ring on It)
+fixed Billie Jean
+fixed Fix You
+fixed Someone Like You
+fixed Pour It Up
+fixed Cheap Thrills
+fixed A Bar Song (Tipsy)
+fixed Party Rock Anthem
+fixed Shape of You
+fixed Uptown Funk
+fixed Blinding Lights
+fixed bad guy
+fixed Drivers License
+fixed Strangers
+fixed Ocean Eyes
+fixed Resonance
+fixed Tadow
+fixed Mere Khwabon Mein
+fixed Pardesi Pardesi
+fixed Dil To Pagal Hai
+fixed Sandese Aate Hain
+fixed Dil Chahta Hai
+fixed Koi Kahe Kehta Rahe
+fixed Bole Chudiyan
+fixed Dola Re Dola
+fixed Bairi Piya
+fixed Yun Hi Chala
+fixed Kajra Re
+fixed Aadat
+fixed Aashayein
+fixed Kya Mujhe Pyar Hai
+fixed Tera Mera Rishta
+fixed Maa
+fixed Ajab Si
+fixed Maula Mere Maula
+fixed Khuda Jaane
+fixed Jai Ho
+fixed Sajda
+fixed Sham
+fixed Gal Mitthi Mitthi
+fixed Kun Faya Kun
+fixed Senorita
+fixed Phir Mohabbat
+fixed Ik Junoon
+fixed Ishq Sufiyana
+fixed Make Some Noise For The Desi Boyz
+fixed Piya O Re Piya
+fixed Ishq Wala Love
+fixed Kukkad
+fixed Chaiyya Chaiyya
+fixed Tujhe Dekha To
+fixed Chak De India
+fixed Tum Tak
+fixed Party On My Mind
+fixed Mann Mera
+fixed Shubhaarambh
+fixed Meethi Boliyaan
+fixed Kabhi Jo Baadal Barse
+fixed Hamdard
+fixed Muskurane
+fixed Abhi Toh Party Shuru Hui Hai
+fixed O Gujariya
+fixed Ishq Bulava
+fixed Tu Chahiye
+fixed Deewani Mastani
+fixed Sooraj Dooba Hain
+fixed Khamoshiyan
+fixed Bol Do Na Zara
+fixed Alizeh
+fixed The Breakup Song
+fixed Cutie Pie
+fixed Dhaakad
+fixed Haanikaarak Bapu
+fixed Ik Kudi
+fixed Tu Hai
+fixed Sarsariya
+fixed Love You Zindagi
+fixed Sau Aasmaan
+fixed Phir Kabhi
+fixed Jab Tak
+fixed Baby Ko Bass Pasand Hai
+fixed Hum Safar
+fixed Zaalima
+fixed Galti Se Mistake
+fixed Cheez Badi
+fixed Badri Ki Dulhania
+fixed Raabta Title Track
+fixed Kabhii Tumhhe
+fixed Namo Namo
+fixed Pal
+fixed Dilbar
+fixed Chogada
+fixed Dilbaro
+fixed Ghoomar
+fixed Binte Dil
+fixed Ek Dil Ek Jaan
+fixed Kar Har Maidan Fateh
+fixed Main Badhiya Tu Bhi Badhiya
+fixed Mere Naam Tu
+fixed Issaqbaazi
+fixed Dhadak Title Track
+fixed Zingaat
+fixed Pehli Baar
+fixed Kamariya
+fixed Milegi Milegi
+fixed Aaj Se Teri
+fixed Qaafirana
+fixed Naina Da Kya Kasoor
+fixed Tareefan
+fixed Tera Fitoor
+fixed Tera Yaar Hoon Main
+fixed Halka Halka
+fixed Bekhayali
+fixed Teri Mitti
+fixed Pal Pal Dil Ke Paas
+fixed Mere Sohneya
+fixed Pehla Pyaar
+fixed Doori
+fixed Sher Aaya Sher
+fixed Woh Din
+fixed Kholo Kholo
+fixed Kalank Title Track
+fixed First Class
+fixed Ghar More Pardesiya
+fixed Tabaah Ho Gaye
+fixed Fakira
+fixed Poster Lagwa Do
+fixed Duniya
+fixed O Saki Saki
+fixed Jai Jai Shivshankar
+fixed Garmi
+fixed Shayad
+fixed Haan Main Galat
+fixed Taare Ginn
+fixed Khulke Jeene Ka
+fixed Muqabla
+fixed Jaan Ban Gaye
+fixed Mann Bharryaa 2.0
+fixed Kabhi Tumhein
+fixed Lehra Do
+fixed Rihaayi De
+fixed Chaka Chak
+fixed Tere Rang
+fixed Little Little
+fixed Paani Paani
+fixed Besharam Rang
+fixed Rasiya
+fixed Dance Ka Bhoot
+fixed Tere Hawaale
+fixed Bhool Bhulaiyaa 2 (Title Track)
+fixed Deva Deva
+fixed Sajni
+fixed Hua Main
+fixed Saari Duniya Jalaa Denge
+fixed Not Ramaiya Vastavaiya
+fixed Faraatta
+fixed Nikle The Kabhi Hum Ghar Se
+fixed Banda
+fixed What Jhumka?
+fixed Dhindhora Baje Re
+fixed Kudmayi
+fixed Tere Pyaar Mein
+fixed Show Me The Thumka
+fixed Naseeb Se
+fixed Aaj Ke Baad
+fixed Sun Sajni
+fixed Tumhe Kitna Pyaar Karte
+fixed Dil Se Dil Tak
+fixed Bolo Na
+fixed Tere Vaaste
+fixed Ram Siya Ram
+fixed Ram Siya Ram
+fixed Sher Khul Gaye
+fixed Ishq Jaisa Kuch
+fixed Heer Aasmani
+fixed Tujhko
+fixed Khoobsurat
+fixed Tum Ho Toh
+fixed Tere Ishk Mein
+fixed Param Sundari
+fixed Uyi Amma
+fixed Apna Time Aayega
+fixed Kesariya
+fixed Jhoome Jo Pathaan
+fixed Kala Chashma
+fixed Bom Diggy Diggy
+fixed Malhari
+fixed Bulleya
+fixed Patakha Guddi
+fixed Nagada Sang Dhol
+fixed Sandstorm
+fixed Megalovania
+fixed Time
+fixed Dive
+fixed Cirrus
+fixed August 10
+fixed Mankatha Theme Music
+fixed Bhavani Theme (Background Score)
+fixed Rolex Theme (Background Score)
+fixed Harivarasanam
+fixed Oru Murai Vanthu
+fixed Harimuraleeravam
+fixed Moovandhi Thaazhvarayil
+fixed Kannaadi Koodum Kootti
+fixed Pistah
+fixed Olanjali Kuruvi
+fixed Malare
+fixed Chundari Penne
+fixed Entammede Jimikki Kammal
+fixed Lailakame
+fixed Kondoram
+fixed Manikya Malaraya Poovi
+fixed Kaattu Moolee
+fixed Pavizhamalli
+fixed Thaarame
+fixed Ee Kaattu
+fixed Puthiyoru Pathayil
+fixed Vaathikkalu Vellaripravu
+fixed Kalakkatha
+fixed Neelakasham
+fixed Kanne Kanne
+fixed Aalolam
+fixed Kaanathaay
+fixed Pottu Thotta Pournami
+fixed Thaara
+fixed Uyire
+fixed Theerame
+fixed Darshana
+fixed Manavalan Thug
+fixed Rathipushpam
+fixed Armadham
+fixed Sthuthi
+fixed Galatta
+fixed Illuminati
+fixed Periyone
+fixed Jaada
+fixed Kanmani Poove
+fixed Kinavu
+fixed Minnalvala
+fixed Jaalakaari
+fixed Shiva Tandava Stotram (Baahubali film version)
+fixed Kandha Sashti Kavacham
+fixed Maruthamalai Maamaniye
+fixed Villaali Veerane
+fixed Putham Pudhu Kaalai
+fixed Ilaiya Nila Pozhigirathe
+fixed Rasathi Unna
+fixed Kaathirundhu Kaathirundhu
+fixed Azhagu Malar Aada
+fixed Naan Paadum Mouna Ragam
+fixed Madura Marikkozhunthu
+fixed Maanguyile Poonguyile
+fixed Kalyana Maalai
+fixed Kalyana Thaen Nila
+fixed Rakkamma Kaiyaththattu
+fixed Kaattukuyile
+fixed Chinna Thayaval
+fixed Sundari Kannal Oru Sethi
+fixed Chinna Chinna Aasai
+fixed Potri Paadadi Penne
+fixed Urvasi Urvasi
+fixed Uppu Karuvadu
+fixed Sonnaa Puriyadhu
+fixed Venmathi Venmathiye
+fixed Kadhal Vanthathum
+fixed Melliname
+fixed Kannathil Muthamittal
+fixed Aasai Aasai
+fixed Manmatha Raasa
+fixed Appadi Podu
+fixed Onna Vida
+fixed Kombulae Poov Suthi
+fixed Karumathur Katukulae
+fixed Mayilirage
+fixed Unnaale Unnaale
+fixed June Ponal
+fixed Minnalgal Koothadum
+fixed Mudhal Mazhai
+fixed Ranga Ranga
+fixed Naaka Mukka
+fixed Nenjukkul Peidhidum
+fixed Kangal Irandal
+fixed Oru Devathai
+fixed Poga Poga
+fixed Kaathodu Kaathanen
+fixed Nangaai
+fixed Pookkal Pookkum
+fixed Kedakkari
+fixed Gambler
+fixed Nee Yaaro
+fixed Who Am I
+fixed No Money No Honey
+fixed Chillax
+fixed Kalasala Kalasala
+fixed Machi Open the Bottle
+fixed Vizhigalil Oru Vaanavil
+fixed Aasai Oru Pulveli
+fixed Ethir Neechal
+fixed Sonapareeya
+fixed Aanandha Yaazhai
+fixed Imaye Imaye
+fixed Naan Nee
+fixed Paalam
+fixed Open the Tasmac
+fixed Vinmeen
+fixed Don't You Mess With Me
+fixed Joru Joru
+fixed Aathadi Aathadi
+fixed Indru Netru Naalai
+fixed Kadhale Kadhale
+fixed Theemai Dhaan Vellum
+fixed Adhaaru Adhaaru
+fixed Maari Thara Local
+fixed Remo Nee Kadhalan
+fixed Takkaru Takkaru
+fixed Sirukki Vaasam
+fixed Aval
+fixed Mai Pottu
+fixed Veliche Poove
+fixed Elay Elay
+fixed Saarattu Vandiyila
+fixed Nallai Allai
+fixed Mersalaayitten
+fixed Idhayam Love
+fixed Enna Nadanthalum
+fixed Kannamma Kannamma
+fixed Enna Solla
+fixed Maari's Aanandhi
+fixed Nanaa Thaanaa
+fixed Ethuvarai
+fixed Neeyum Naanum Anbe
+fixed Po Urave
+fixed Rowdy Baby
+fixed Petta Paraak
+fixed Visiri
+fixed Unna Nenachu
+fixed Vaathi Coming
+fixed Polakattum Para Para
+fixed Master the Blaster
+fixed Soul of Doctor
+fixed Yaar Ivan
+fixed Kannadi Poove
+fixed Cheddi
+fixed Thattaan Thattaan
+fixed Chellamma
+fixed Beast Mode
+fixed Kanja Poovu Kannala
+fixed Pallikoodam Pogamale
+fixed Halamithi Habibo
+fixed Arabic Kuthu
+fixed Jalabulajangu
+fixed Anbenum
+fixed Leo Das Entry
+fixed Maamadura
+fixed Jimikki Ponnu
+fixed Kaavaalaa
+fixed Hukum
+fixed Ranjithame
+fixed Katchi Sera
+fixed Aasa Kooda
+fixed Come Back Indian
+fixed Yaaro Yaaro
+fixed Railin Oligal
+fixed Uyire
+fixed Matta
+fixed Singari
+fixed Nallaru Po
+fixed Kannukulla
+fixed Ullaallaa
+fixed Kanimaa
+fixed Monica
+fixed Sawadeeka
+fixed Ee Hrudayam (Hosanna)
+fixed Ola Olaala Ala
+fixed Ninnu Chudagaane
+fixed Idhedho Bagundhe
+fixed Manohari
+fixed Yenno Yenno
+fixed Nee Selavadigi
+fixed Telusa Telusa
+fixed Vellipomaake
+fixed Madhurame
+fixed Unnattundi Gundey
+fixed Yenti Yenti
+fixed Ranga Ranga Rangasthalaana
+fixed Aa Gattununtava
+fixed Choosi Chudangane
+fixed Nuvve Samastham
+fixed Padara Padara
+fixed Choti Choti Baatein
+fixed Whattey Beauty
+fixed Singles Anthem
+fixed Life of Ram
+fixed Manasu Maree
+fixed Dhak Dhak
+fixed Ay Pilla
+fixed Bhoom Bhaddhal
+fixed Saranga Dariya
+fixed Maguva Maguva
+fixed Janani
+fixed Penny
+fixed Adavi Thalli Maata
+fixed Nuvvunte Naa Jathagaa
+fixed Ori Vaari
+fixed Poonakaalu Loadingu
+fixed Mastaaru Mastaaru
+fixed Kushi
+fixed Mehabooba
+fixed Chinni
+fixed O Rendu Prema Meghaalila
+fixed Prema Ane
+fixed Deviyaa
+fixed Ooru Palletooru
+fixed Dhoom Dhaam Dhosthaan
+fixed Pushpa Pushpa
+fixed Ta Takkara
+fixed Dum Masala
+fixed Oh My Baby
+fixed Oh My Lilly
+fixed Ayudha Pooja
+fixed Bhairava Anthem
+fixed Rangamma Mangamma
+fixed Jigelu Rani
+fixed Daakko Daakko Meka
+fixed Yentha Sakkagunnave
+fixed Papaoutai
+fixed Despacito
+fixed Gasolina
+fixed Tajdar-e-Haram
+fixed Peg Peg
+fixed Thodi Si Daaru
+fixed Ticket Eh Konakunda
+fixed Hass Hass
+fixed Majhail
+fixed Hills
+fixed Fake
+fixed Players
+fixed Afreen Afreen
+fixed G.O.A.T.
+fixed Pasoori
+fixed Tusa
+fixed Dakiti
+fixed Pepas
+fixed Yonaguni
+fixed Me Porto Bonito
+fixed Ojitos Lindos
+fixed Bzrp Music Sessions, Vol. 52
+fixed Provenza
+fixed La Bachata
+fixed TQG
+fixed Gata Only
+fixed Manike Mage Hithe
+fixed Tutu
+fixed Idol
+fixed Spring Day
+fixed Haru Haru
+fixed Sorry, Sorry
+fixed Fantastic Baby
+fixed Fancy
+fixed Lovesick Girls
+fixed Life Goes On
+fixed Shut Down
+fixed Dynamite
+fixed Butter
+fixed Eleven
+fixed Permission to Dance
+fixed Hype Boy
+fixed Love Dive
+fixed Super Shy
+fixed Magnetic
+fixed Supernova
+fixed Boombayah
+fixed Yoru ni Kakeru
+fixed Zankyou Sanka
+fixed Cry Baby
+fixed Gurenge
+fixed Kick Back
+fixed Je veux
+fixed Andalouse
+fixed Djadja
+fixed Pookie
+fixed Santé
+fixed Auf uns
+fixed Occidentali's Karma
+fixed Zitti e buoni
+fixed Brividi

@@ -1,0 +1,32 @@
+Tamil|Mookkuthi Poo Mele Kaathu|Mouna Geethangal|nostalgia;romance|2|drive-solo;morning|3|3|male|||year=1981
+Tamil|Chithirame Un Vizhigal|Nenjile Thunivirunthal|romance;longing|2|drive-solo;gf-missing|2|3|male|||year=1981
+Tamil|Kalyana Swarangal|-|calm;nostalgia|2|morning;parents|2|3|male|||year=1980;film=Ninaivil Oru Malar;artist=K. J. Yesudas
+Tamil|Magizham Poove|-|romance;calm|2|rain;drive-solo|2|3|male|||year=1980;film=Puthiya Adimaigal;artist=K. J. Yesudas
+Tamil|Theertha Karai Thannile|-|nostalgia;calm|2|morning;drive-solo|2|3|male|||year=1980;film=Thai Pongal;artist=K. J. Yesudas
+Tamil|Kadaloram Kadaloram|Ananda Ragam|romance;happy|3|beach;drive-group|3|3|male|||year=1982
+Tamil|Kanne Kalaimaane|Moondram Pirai|romance;longing|2|rain;gf-missing|4|4|male|||year=1982
+Tamil|Poongatru Puthithanathu|Moondram Pirai|romance;calm|2|morning;drive-solo|4|4|male|||year=1982
+Tamil|Eeramaana Rojave|Ilamai Kaalangal|nostalgia;reflective|2|morning;drive-solo|3|4|male|||year=1983
+Tamil|Mouname Nenjil Naalum|Urangatha Ninaivugal|longing;heartbreak|2|rain;gf-missing|2|3|male|||year=1983
+Tamil|Kanmani Nee|Thendrale Ennai Thodu|romance;happy|3|drive-solo;morning|3|3|male|||year=1985
+Tamil|Oorai Therinchikkitta|Padikkadavan|nostalgia;happy|3|drive-group;parents|2|3|male|||year=1985
+Tamil|Mutham Katti Mutham|Dharma Pathini|romance;happy|3|drive-solo;rain|2|2|male|||year=1986
+Tamil|Manathil Uruthi Vendum|Manathil Urudhi Vendum|reflective;devotion|2|drive-solo;sleep|4|5|male|||year=1987
+Tamil|Sangathamizh Kaviye|Manathil Urudhi Vendum|reflective;devotion|2|morning;drive-solo|2|3|male|||year=1987
+Tamil|Vaa Vaa Anbe Anbe|Agni Natchathiram|romance;happy|3|drive-group;morning|3|3|male|||year=1988
+Tamil|Aagaya Vennilave|Arangetra Velai|romance;longing|2|gf-missing;rain|2|3|male|||year=1990
+Tamil|Kaattukuyile|Thalapathi|romance;nostalgia|2|morning;drive-solo|2|3|male|||year=1991
+Tamil|Thenpandi Thamizhe|Paasa Paravaigal|reflective;devotion|2|morning;temple|1|2|male|||year=1988
+Tamil|Kungumam Manjalukku|Enga Muthalali|romance;family|2|parents;morning|2|2|male|||year=1993
+Tamil|Pachai Kiligal Tholodu|Indian (1996 film)|romance;calm|2|rain;morning|3|3|male|||year=1996
+Tamil|Vaan Megame|-|calm;nostalgia|2|morning;parents|2|3|male|||year=1980;film=Kumari Pennin Ullathile;artist=K. J. Yesudas
+Tamil|Kangalal Naan|Mangala Nayagi|romance;longing|2|gf-missing;rain|2|3|male|||year=1980;artist=K. J. Yesudas
+Malayalam|Devanganagal Kayyozhinja tharakam|Njan Gandharvan|romance;reflective|2|rain;drive-solo|2|3|male|||year=1991
+Tamil|Vaanmele|-|romance;happy|3|drive-group;drive-solo|3|4|duet|||year=1987;film=En Paadal Unakkaaga;artist=Ilaiyaraaja
+Tamil|Madura Marikkozhunthu|Enga Ooru Pattukaran|romance;happy|4|drive-group;bike|3|4|duet|||year=1987
+Tamil|Naan Oru Sindhu|Sindhu Bhairavi|reflective;nostalgia|2|drive-solo;rain|2|3|female|||year=1985
+Tamil|Meenamma Meenamma|Rajadhi Raja|dance;happy|4|house-party;drinks-early|3|3|duet|||year=1989
+Tamil|Ding Dang Dang|Panakkaran|dance;happy|4|house-party;drive-group|3|3|duet|||year=1990
+Tamil|Aararo Paada|Pondatti Thevai|romance;nostalgia|2|sleep;rain|2|3|female|||year=1990
+Tamil|Karpoora Mullai|Karpoora Mullai|romance;calm|2|morning;rain|2|3|female|||year=1991
+Tamil|Thaalaattude Vaanam|Kadal Meengal|calm;nostalgia|1|sleep;morning|2|3|female|||year=1981

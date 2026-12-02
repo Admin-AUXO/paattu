@@ -1,0 +1,110 @@
+Tamil|Pesamale|-|romance,longing|3|drive-solo,gf-drive|3|2|male|||year=2025;film=Pesamale;md=Siri Xander;artist=Arra Aria Khayal
+Tamil|Pookkal Pookkum|-|romance,longing|3|drive-solo,gf-drive|3|3|duet|||year=2010;film=Madharasapattinam;md=G. V. Prakash Kumar;artist=Roop Kumar Rathod, Harini
+Tamil|Othaiyadi Pathayila|Kanaa (film)|dance,happy|4|drive-group,house-party|4|3|male|Sivakarthikeyan|Aishwarya Rajesh|year=2018;film=Kanaa;md=Dhibu Ninan Thomas;artist=Anirudh Ravichander, Arunraja Kamaraj
+Tamil|Alaakaa Loova|-|dance,happy|4|drive-group|3|2|male|||year=2025;film=O.M: Operation Mole;md=Sai Abhyankkar;artist=Rokesh
+Tamil|Veezha Veera|-|mass,dance|5|drive-group,house-party|4|2|male|||year=2025;film=O.M: Operation Mole;md=Sai Abhyankkar;artist=Tippu, Arun Srinivasan
+Tamil|Ayyayo|Aadukalam|dance,happy|4|drive-group,house-party|4|4|male|Dhanush|Taapsee Pannu|year=2011;film=Aadukalam;md=G. V. Prakash Kumar;artist=S. P. Balasubrahmanyam, S. P. Charan
+Tamil|Mundhinam|Vaaranam Aayiram|romance|3|gf-drive,drive-solo|3|4|male|Suriya|Sameera Reddy|year=2008;film=Vaaranam Aayiram;md=Harris Jayaraj;artist=Naresh Iyer, Prashanthini
+Tamil|Raavana Mavandaa|-|mass|5|drive-group|4|3|male|Vijay||year=2026;film=Jana Nayagan;md=Anirudh Ravichander;artist=Vivek
+Tamil|Neeyum Naanum Anbe|Imaikkaa Nodigal|romance,friends|3|drive-group,bonfire|3|3|male|Atharvaa||year=2018;film=Imaikkaa Nodigal;md=Hiphop Tamizha;artist=Raghu Dixit, Sathyaprakash D.
+Tamil|Innum Konjam Neram|Maryan|romance,longing|2|gf-drive,rain|3|4|duet|Dhanush|Parvathy Thiruvothu|year=2013;film=Maryan;md=A. R. Rahman;artist=Vijay Prakash, Shweta Mohan
+Tamil|One Name|-|mass|5|drive-group|3|3|male|Rajinikanth||year=2026;film=Jailer 2;md=Anirudh Ravichander;artist=Super Subu
+Tamil|Engeyo Paartha|Yaaradi Nee Mohini|romance|3|gf-drive,drive-solo|3|3|male|Dhanush|Nayanthara|year=2008;film=Yaaradi Nee Mohini;md=Yuvan Shankar Raja;artist=Udit Narayan
+Tamil|Putaapu Gang|-|mass,friends|5|drive-group,house-party|4|3|male|||year=2026;film=Jailer 2;md=Anirudh Ravichander;artist=Thamizh Aadhavan
+Tamil|Raathu Raasan|-|mass|4|drive-group|3|2|male|||year=2025;film=Karuppu;md=Sai Abhyankkar;artist=V. M. Mahalingam, Paal Dabba
+Tamil|Ava Enna|Vaaranam Aayiram|romance|3|gf-drive|3|3|male|Suriya|Sameera Reddy|year=2008;film=Vaaranam Aayiram;md=Harris Jayaraj;artist=Karthik, VV Prassanna
+Tamil|Karuppa Kooda Va|-|mass|4|drive-group|3|2|male|||year=2025;film=Karuppu;md=Sai Abhyankkar;artist=Pa. Vijay, V. M. Mahalingam
+Tamil|Thalapathy Kacheri|Jana Nayagan|mass|5|drive-group,house-party|4|4|male|Vijay||year=2026;film=Jana Nayagan;md=Anirudh Ravichander;artist=Thalapathy Vijay, Arivu
+Tamil|Oru Naalaikkul|Yaaradi Nee Mohini|romance|2|gf-drive,rain|3|3|duet|Dhanush|Nayanthara|year=2008;film=Yaaradi Nee Mohini;md=Yuvan Shankar Raja;artist=Karthik, Rita Thyagarajan
+Tamil|Suttum Vizhi|Ghajini (2005 film)|longing,heartbreak|3|rain,gf-missing|3|4|duet|Suriya|Asin|year=2005;film=Ghajini;md=Harris Jayaraj;artist=Sriram Parthasarathy, Bombay Jayashri
+Tamil|Pattampoochi|-|happy,romance|3|drive-solo|3|2|female|||year=2025;film=Vishwanath & Sons;md=G. V. Prakash Kumar;artist=Sublahshini, Arunraja Kamaraj
+Tamil|Neelothi|-|romance|2|rain,drive-solo|2|2|duet|||year=2023;film=Sirai;md=Sooraj Santhosh;artist=Chinmayi, Justin Prabhakaran
+Tamil|Chillax|Velayudham|happy,friends|4|drive-group|3|3|duet|||year=2011;film=Velayudham;md=Vijay Antony;artist=Karthik, Charulatha Mani
+Tamil|Bum Baa Diga Diga|-|mass,dance|4|drive-group,house-party|3|2|male|||year=2025;film=DC;md=Anirudh Ravichander;artist=Vedan, Heisenberg
+Tamil|Naanga Naalu Peru|-|mass,friends|4|drive-group,bike|3|2|male|||year=2025;film=Karuppu;md=Sai Abhyankkar;artist=Silambarasan TR, Asal Kolaar
+Tamil|Marudaani|-|dance,happy|4|house-party,drive-group|3|3|duet|||year=2010;film=Sakkarakatti;md=A. R. Rahman;artist=Madhushree, Hentry Kuruvila
+Tamil|Anbae Anbae|Jeans (film)|romance,longing|2|gf-drive,morning|3|4|male|Prashanth|Aishwarya Rai Bachchan|year=1998;film=Jeans;md=A. R. Rahman;artist=Hariharan, Anuradha Sriram
+Tamil|Hangova|-|mass,dance|4|drive-group,bike|3|2|male|||year=2025;film=DC;md=Anirudh Ravichander;artist=Heisenberg
+Tamil|Aura 10/10|-|happy,friends|4|house-party,drive-group|3|2|male|||year=2019;film=Meesaya Murukku 2;md=Hiphop Tamizha;artist=Thamizh Aadhavan
+Tamil|Dheema|-|romance,happy|3|drive-solo,gf-drive|3|2|male|||year=2025;film=Love Insurance Kompany;md=Anirudh Ravichander;artist=Vignesh Shivan
+Tamil|Mudhal Nee Mudivum Nee|-|romance,calm|2|gf-drive,rain|3|2|male|||year=2025;film=Mudhal Nee Mudivum Nee;md=Darbuka Siva;artist=Sid Sriram
+Tamil|Kadhal Vanthathum|Poovellam Unn Vaasam|romance,nostalgia|2|rain,gf-missing|3|3|duet|||year=2001;film=Poovellam Unn Vaasam;md=Vidyasagar;artist=Sadhana Sargam, K. J. Yesudas
+Tamil|Kalasala Kalasala|Osthe|dance,happy|5|house-party,drive-group|4|4|male|Silambarasan TR||year=2011;film=Osthe;md=Thaman S;artist=L. R. Eswari, T. Rajendar
+Tamil|Vinmeen|-|romance,calm|2|rain,gf-drive|2|2|duet|||year=2017;film=Thegidi;md=Nivas K. Prasanna;artist=Abhay Jodhpurkar, Saindhavi
+Tamil|Annul Maelae|Vaaranam Aayiram|romance|2|rain,gf-drive|3|3|female|Suriya|Sameera Reddy|year=2008;film=Vaaranam Aayiram;md=Harris Jayaraj;artist=Sudha Ragunathan
+Tamil|Roja Kadale|Anegan|romance,happy|3|beach,gf-drive|3|3|duet|Dhanush|Amyra Dastur|year=2015;film=Anegan;md=Harris Jayaraj;artist=Shankar Mahadevan, Sunidhi Chauhan
+Tamil|Ei Suzhali|Kodi (film)|mass|4|drive-group|3|2|male|Dhanush|Trisha|year=2016;film=Kodi;md=Santhosh Narayanan;artist=Vijaynarain, Vivek
+Tamil|En Aasai Mythiliye|Manmadhan (2004 film)|romance|3|gf-drive,morning|3|4|duet|Silambarasan TR|Jyothika|year=2004;film=Manmadhan;md=Yuvan Shankar Raja;artist=Silambarasan TR, Suchitra
+Tamil|Muthumani|-|nostalgia,longing|2|rain,morning|3|2|female|||year=2025;film=Dorothy;md=Ilaiyaraaja;artist=Shweta Mohan
+Tamil|Kannae Kanmaniye|Tere Ishk Mein|romance|3|gf-drive,rain|3|2|male|||year=2025;film=Tere Ishk Mein;md=A. R. Rahman;artist=Mashook Rahman
+Tamil|Vizhi Moodi|Ayan (film)|romance,longing|3|gf-drive,morning|3|3|male|Suriya|Tamannaah|year=2009;film=Ayan;md=Harris Jayaraj;artist=Karthik, Prashanthini
+Tamil|Yaayum|Sagaa|calm,romance|2|rain,drive-solo|3|2|duet|||year=2017;film=Sagaa;md=Shabir Sulthan;artist=Naresh Iyer, Rita Thyagarajan
+Tamil|God Mode|-|mass|5|gym,drive-group|3|2|male|||year=2025;film=Karuppu;md=Sai Abhyankkar;artist=Gana Muthu, Vishnu Edavan
+Tamil|Rangola|Ghajini (2005 film)|romance|3|gf-drive|4|4|duet|Suriya|Asin|year=2005;film=Ghajini;md=Harris Jayaraj;artist=Shankar Mahadevan, Sujatha
+Tamil|Sirukki Vaasam|Kodi (film)|romance|2|gf-drive,rain|3|2|duet|||year=2016;film=Kodi;md=Santhosh Narayanan;artist=Anand Aravindakshan, Shweta Mohan
+Tamil|Oxygen|-|mass,happy|4|gym,drive-group|3|2|male|||year=2017;film=Kavan;md=Hiphop Tamizha;artist=Kabilan Vairamuthu, Sudharshan Ashok
+Tamil|Indru Netru Naalai|-|happy,dance|4|drive-group|4|3|male|||year=2015;film=Indru Netru Naalai;md=Hiphop Tamizha;artist=Shankar Mahadevan, Aalaap Raju
+Tamil|Kadhale Kadhale|-|romance|3|gf-drive,drive-solo|3|2|duet|||year=2015;film=Indru Netru Naalai;md=Hiphop Tamizha;artist=Shankar Mahadevan, Padmalatha
+Tamil|Kadhal Oru Aagayam|-|romance,happy|3|gf-drive,beach|3|2|male|||year=2018;film=Imaikkaa Nodigal;md=Hiphop Tamizha;artist=Teejay, Al Rufian
+Tamil|Eppo Nee|-|romance,longing|2|rain,gf-missing|3|2|duet|||year=2016;film=Kaalai;md=G. V. Prakash Kumar;artist=Madhusree, Snehan
+Tamil|Oru Devathai|Vaamanan|romance,longing|3|gf-drive|3|2|male|||year=2014;film=Vaamanan;md=Yuvan Shankar Raja;artist=Roop Kumar Rathod
+Tamil|Oru Pere Varalaaru|-|mass,calm|4|drive-group|3|2|male|||year=2026;film=Jana Nayagan;md=Anirudh Ravichander;artist=Vishal Mishra, Vivek
+Tamil|Yaar Azhaippadhu|Maara (film)|longing,heartbreak|2|rain,gf-missing|3|2|male|Madhavan|Shraddha Srinath|year=2021;film=Maara;md=Ghibran;artist=Sid Sriram
+Tamil|Takkunu Takkunu|-|dance,happy|5|drive-group,house-party|4|3|male|Sivakarthikeyan|Nayanthara|year=2019;film=Mr. Local;md=Hiphop Tamizha;artist=Anirudh Ravichander
+Tamil|Kalyana Virundhu|-|family,happy|3|parents,drive-group|3|2|male|||year=2025;film=Dorothy;md=Ilaiyaraaja;artist=Anthony Daasan, Yugendran Vasudevan
+Tamil|Yaen Ennai Pirindhaai|Adithya Varma|romance,longing|2|gf-missing,rain|3|2|male|Dhruv Vikram|Banita Sandhu|year=2019;film=Adithya Varma;md=Radhan;artist=Sid Sriram
+Tamil|Olli Kuchi|Red (film)|dance,happy|3|drive-group,house-party|3|2|male|||year=2002;film=Red;md=Deva;artist=KK, Anuradha Sriram
+Tamil|Aasai Aasai|Dhool|romance,happy|3|gf-drive,drive-solo|4|4|duet|||year=2003;film=Dhool;md=Vidyasagar;artist=Shankar Mahadevan, Sujatha
+Tamil|Visiri|-|romance,longing|2|gf-drive,rain|3|2|male|||year=2014;film=Enai Noki Paayum Thota;md=Darbuka Siva;artist=Sid Sriram
+Tamil|Aval Varuvala|-|romance,happy|3|gf-drive|3|2|male|||year=2005;film=Naerukku Ner;md=Deva;artist=Hariharan, Shahul Mameed
+Tamil|Ennai Konjum|Kaakha Kaakha|romance,longing|3|gf-drive,rain|3|3|male|Suriya|Jyothika|year=2003;film=Kaakha Kaakha;md=Harris Jayaraj;artist=Tippu, Pop Shalini
+Tamil|Yaendi Yaendi|Puli (film)|mass,dance|5|drive-group,house-party|4|4|duet|Vijay|Shruti Haasan|year=2015;film=Puli;md=Devi Sri Prasad;artist=Vijay, Shruti Haasan
+Tamil|Ooru Sanam Thoongidichu|Mella Thirandhadhu Kadhavu|nostalgia,calm|2|rain,morning|3|3|duet|||year=1986;film=Mella Thirandhadhu Kadhavu;md=Ilaiyaraaja;artist=S. P. Balasubrahmanyam, S. Janaki
+Tamil|Panivizhum Iravu|Mouna Ragam|romance,nostalgia|2|rain,sleep|3|4|duet|Mohan|Revathi|year=1986;film=Mouna Ragam;md=Ilaiyaraaja;artist=S. P. Balasubrahmanyam, S. Janaki
+Tamil|Thendral Vandhu Theendumbothu|-|romance,nostalgia|2|rain,morning|2|2|female|||year=1985;film=Avatharam;md=Ilaiyaraaja;artist=S. Janaki
+Tamil|Sempoove Poove|Siraichalai|romance,calm|2|rain,morning|3|2|duet|||year=1982;film=Siraichalai;md=Ilaiyaraaja;artist=S. P. Balasubrahmanyam, K. S. Chithra
+Tamil|Pia.. Pia..|Ninaithale Inikkum|happy,romance|3|drive-solo,gf-drive|3|3|male|||year=2011;film=Ninaithale Inikkum;md=Vijay Antony;artist=Annamalai
+Tamil|Uchimandai|Vettaikaaran|mass,happy|4|drive-group,house-party|4|3|male|Vijay|Anushka Shetty|year=2009;film=Vettaikaaran;md=Vijay Antony;artist=Krishna Iyer, Shoba Chandrasekhar
+Tamil|En Peru Meenakumari|Kanthaswamy|dance,happy|4|drive-group,house-party|3|3|duet|Vikram|Shriya Saran|year=2009;film=Kanthaswamy;md=Devi Sri Prasad;artist=Malathi, Viveka
+Tamil|Kanaa Kaangiren|Anandha Thaandavam|romance,calm|2|rain,gf-missing|2|2|duet|||year=2009;film=Anandha Thaandavam;md=G. V. Prakash Kumar;artist=Shubha Mudgal, Nithyasree Mahadevan
+Tamil|Oru Manam|Dhruva Natchathiram|romance,calm|2|gf-drive,rain|3|3|duet|Vikram|Ritu Varma|year=2016;film=Dhruva Natchathiram;md=Harris Jayaraj;artist=Karthik, Shashaa Tirupati
+Tamil|Jal Jal Jal Oosai|-|romance,happy|3|rain,drive-group|3|2|duet|||year=2011;film=Manam Kothi Paravai;md=D. Imman;artist=Aalaap Raju, Surmukhi Raman
+Tamil|Kalyana Thaen Nila|Mounam Sammadham|romance,nostalgia|2|rain,morning|3|3|duet|||year=1987;film=Mounam Sammadham;md=Ilaiyaraaja;artist=K. J. Yesudas, K. S. Chithra
+Tamil|Aval|Manithan|calm,romance|2|rain,gf-missing|3|2|duet|||year=2016;film=Manithan;md=Santhosh Narayanan;artist=Pradeep Kumar, Priya Hemesh
+Tamil|Melliname|Shajahaan|romance|2|gf-drive,morning|3|3|male|||year=2005;film=Shajahaan;md=Vidyasagar;artist=Harish Raghavendra
+Tamil|Paartha Mudhal|Vettaiyaadu Vilaiyaadu|romance|3|gf-drive,morning|3|3|duet|Kamal Haasan|Jyothika|year=2006;film=Vettaiyaadu Vilaiyaadu;md=Harris Jayaraj;artist=Unni Menon, Bombay Jayashri
+Tamil|Agayam Theepiditha|Madras (film)|romance|3|gf-drive,rain|3|3|male|Karthi|Catherine Tresa|year=2014;film=Madras;md=Santhosh Narayanan;artist=Pradeep Kumar
+Tamil|Engeyum Kaadhal|-|romance|2|rain,gf-missing|3|2|male|||year=2004;film=Engeyum Kadhal;md=Harris Jayaraj;artist=Aalaap Raju
+Tamil|Paakaadhae Paakaadhae|-|romance,happy|3|gf-drive,drinks-early|3|2|duet|||year=2023;film=Varuthapadatha Vaalibar Sangam;md=D. Imman;artist=Vijay Yesudas, Pooja AV
+Tamil|Lajjavathiye|-|dance,happy|4|house-party,drive-group|4|3|male|||year=2015;film=4 Students;md=Jassie Gift;artist=Palani Bharathi
+Tamil|Po Urave|Kaatrin Mozhi|romance,calm|2|gf-drive,rain|3|2|male|||year=2018;film=Kaatrin Mozhi;md=Ah Kaashif;artist=Sid Sriram
+Tamil|Unnaale Unnaale|Unnale Unnale|romance,happy|3|gf-drive,morning|3|3|male|Tarun||year=2007;film=Unnale Unnale;md=Harris Jayaraj;artist=Karthik, Harini
+Tamil|June Ponal|Unnale Unnale|romance,happy|3|gf-drive,bike|3|2|male|||year=2007;film=Unnale Unnale;md=Harris Jayaraj;artist=Krishh, Arun
+Tamil|Yen Chellaperu Apple|Pokkiri|dance,happy|4|drive-group,house-party|3|3|male|Vijay|Asin|year=2007;film=Pokkiri;md=Mani Sharma;artist=Suchitra, A. V. Ramanan
+Tamil|Kokkorakko|Ghilli|dance,happy|4|drive-group,bike|4|4|male|Vijay|Trisha|year=2004;film=Ghilli;md=Vidyasagar;artist=Udit Narayan, Sujatha
+Tamil|Udhungada Sangu|Velai Illa Pattadhaari|mass,happy|4|drive-group,house-party|4|3|male|Dhanush|Amala Paul|year=2014;film=Velai Illa Pattadhaari;md=Anirudh Ravichander;artist=Dhanush
+Tamil|Unakke Nizhalaanen|-|romance,calm|2|gf-drive,drive-solo|3|2|duet|||year=2018;film=Scene;md=Sushin Shyam;artist=Vijaynarain, Sublahshini
+Tamil|Sambavakaari|-|mass,dance|4|drive-group,house-party|3|2|duet|||year=2025;film=Gatta Kusthi 2;md=Sean Roldan;artist=Saindhavi, Mohan Rajan
+Tamil|Marandhu Poche|-|romance,happy|3|gf-drive,morning|3|2|male|||year=2024;film=With Love;md=Sean Roldan;artist=Adithya RK, Madhan
+Tamil|Kannukulla|-|romance|3|gf-drive,drive-solo|3|2|duet|||year=2025;film=Dude;md=Sai Abhyankkar;artist=Jonita Gandhi, Adesh Krishna
+Tamil|Railin Oligal|Blue Star (film)|calm,longing|2|train,rain|2|2|duet|Ashok Selvan||year=2024;film=Blue Star;md=Govind Vasantha;artist=Pradeep Kumar, Shakthisree Gopalan
+Tamil|Azhagiya Asura|-|dance,happy|3|drive-group,house-party|3|3|female|||year=2019;film=Whistle;md=D. Imman;artist=Anitha Chandrasekar
+Tamil|Minnalgal Koothadum|Polladhavan|romance,happy|3|gf-drive,rain|3|3|male|Dhanush|Tamannaah|year=2007;film=Polladhavan;md=G. V. Prakash Kumar;artist=Karthik
+Tamil|Azhagu Azhagu Nee Nadanthal|Baasha|romance|3|gf-drive,morning|3|4|duet|Rajinikanth|Nagma|year=1995;film=Baasha;md=Deva;artist=S. P. Balasubrahmanyam, K. S. Chithra
+Tamil|Manasay|-|romance|2|rain,gf-missing|2|2|duet|||year=2004;film=Nenjinilae;md=Deva;artist=Unnikrishnan, K. S. Chithra
+Tamil|Kadhal Valarthen|Manmadhan (2004 film)|romance,happy|3|gf-drive|3|3|male|Silambarasan TR|Jyothika|year=2004;film=Manmadhan;md=Yuvan Shankar Raja;artist=KK
+Tamil|High on Love|Pyaar Prema Kaadhal|romance,happy|3|gf-drive,drinks-early|3|2|male|Harish Kalyan|Raiza Wilson|year=2018;film=Pyaar Prema Kaadhal;md=Yuvan Shankar Raja;artist=Sid Sriram
+Tamil|Danga Maari Oodhari|Anegan|dance,mass|4|drive-group,house-party|4|4|male|Dhanush|Amyra Dastur|year=2015;film=Anegan;md=Harris Jayaraj;artist=Dhanush, Marana Gana Viji
+Tamil|Mayilirage|Anbe Aaruyire|romance,happy|3|gf-drive,morning|3|3|duet|||year=2005;film=Anbe Aaruyire;md=A. R. Rahman;artist=Madhushree, Naresh Iyer
+Tamil|Vazhithunaiye|Dragon (2025 film)|romance,happy|3|gf-drive,morning|3|2|duet|Pradeep Ranganathan|Anupama Parameswaran|year=2025;film=Dragon;md=Leon James;artist=Sid Sriram, Sanjana Kalmanje
+Tamil|Thodu Vaanam|Anegan|romance,calm|2|rain,gf-drive|3|3|male|Dhanush|Amyra Dastur|year=2015;film=Anegan;md=Harris Jayaraj;artist=Hariharan, Shakthisree Gopalan
+Tamil|Chinnamani Kuyile|Amman Kovil Kizhakale|nostalgia,calm|2|temple,morning|3|3|male|||year=1986;film=Amman Kovil Kizhakale;md=Ilaiyaraaja;artist=S. P. Balasubrahmanyam
+Tamil|Guruvayurappa|Pudhu Pudhu Arthangal|devotion|2|temple,morning|3|3|male|||year=1989;film=Pudhu Pudhu Arthangal;md=Ilaiyaraaja;artist=S. P. Balasubrahmanyam
+Tamil|Pottala Muttaye|Thalaivan Thalaivii|romance,happy|3|gf-drive,morning|3|2|duet|Vijay Sethupathi|Nithya Menen|year=2025;film=Thalaivan Thalaivii;md=Santhosh Narayanan;artist=Sublahshini, Vivek
+Tamil|Manasellam Mazhaiye|Saguni (film)|romance,happy|3|rain,gf-drive|3|2|duet|Karthi|Pranitha|year=2012;film=Saguni;md=Yuvan Shankar Raja;artist=Sonu Nigam, Saindhavi
+Tamil|Yedho Ondru Ennai|Paiya|romance|3|gf-drive,drive-solo|3|3|male|Karthi|Tamannaah|year=2010;film=Paiya;md=Yuvan Shankar Raja;artist=Karthik
+Tamil|Idhayam Love|Meyaadha Maan|romance,happy|3|gf-drive,drinks-early|3|2|male|||year=2017;film=Meyaadha Maan;md=Santhosh Narayanan;artist=Pradeep Kumar
+Tamil|Thala Kodhum|Jai Bhim|mass,calm|3|drive-group|3|2|male|Suriya|Lijomol Jose|year=2021;film=Jai Bhim;md=Sean Roldan;artist=Pradeep Kumar
+Tamil|En Iniya Thanimaye|Teddy (film)|romance,longing|2|gf-missing,rain|3|2|duet|Arya|Sayyeshaa|year=2021;film=Teddy;md=D. Imman;artist=Sid Sriram
+Tamil|Enna Nadanthalum|Meesaya Murukku|romance,happy|3|gf-drive,house-party|3|2|male|||year=2017;film=Meesaya Murukku;md=Hiphop Tamizha;artist=Kaushik Krish
+Tamil|Ey Sandakaara|Irudhi Suttru|mass,calm|3|drive-group|3|2|male|Madhavan|Ritika Singh|year=2016;film=Irudhi Suttru;md=Santhosh Narayanan;artist=Dhee, Vivek

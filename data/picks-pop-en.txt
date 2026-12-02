@@ -1,0 +1,120 @@
+English|I Love Rock 'n' Roll|I Love Rock 'n' Roll|happy,dance|5|drive-group,house-party|4|5|female|||year=1981;artist=Joan Jett & the Blackhearts
+English|Kickstart My Heart|Kickstart My Heart|mass,happy|5|drive-group,house-party|3|4|male|||year=1989;artist=Mötley Crüe
+English|We Didn't Start the Fire|We Didn't Start the Fire|nostalgia,happy|4|drive-group|4|4|male|||year=1989;artist=Billy Joel
+English|Nothing's Gonna Stop Us Now|Nothing's Gonna Stop Us Now|romance,happy|3|drive-group,gf-drive|4|4|male|||year=1987;artist=Starship
+English|Nothing's Gonna Change My Love for You|Nothing's Gonna Change My Love for You|romance,calm|2|gf-intimate,morning|3|3|male|||year=1985;artist=George Benson
+English|Right Here Waiting|Right Here Waiting|romance,longing|2|gf-missing,drive-solo|4|4|male|||year=1989;artist=Richard Marx
+English|Sacrifice|Sacrifice (Elton John song)|longing,heartbreak|2|gf-missing,rain|3|3|male|||year=1989;artist=Elton John
+English|La Isla Bonita|La Isla Bonita|dance,happy|3|drive-group,beach|3|4|female|||year=1987;artist=Madonna
+English|I Just Called to Say I Love You|I Just Called to Say I Love You|romance,happy|2|morning,gf-drive|4|5|male|||year=1984;artist=Stevie Wonder
+English|Every Rose Has Its Thorn|Every Rose Has Its Thorn|heartbreak,longing|3|gf-missing,drive-solo|4|5|male|||year=1988;artist=Poison
+English|Walk This Way|Walk This Way (Run-DMC song)|dance,happy|5|drive-group,house-party|4|4|group|||year=1986;artist=Run-DMC;tags=rap
+English|Faith|Faith (George Michael song)|romance,longing|3|gf-drive,drive-solo|3|4|male|||year=1987;artist=George Michael
+English|Don't You (Forget About Me)|Don't You (Forget About Me)|nostalgia,happy|3|drive-group,drinks-early|4|4|male|||year=1985;artist=Simple Minds
+English|Like a Virgin|Like a Virgin|dance,happy|4|house-party,drinks-peak|3|4|female|||year=1984;artist=Madonna
+English|Girls Just Want to Have Fun|Girls Just Want to Have Fun|happy,dance|4|drive-group,house-party|4|4|female|||year=1983;artist=Cyndi Lauper
+English|Total Eclipse of the Heart|Total Eclipse of the Heart|heartbreak,romance|3|drive-solo,rain|4|5|female|||year=1983;artist=Bonnie Tyler
+English|Hungry Like the Wolf|Hungry Like the Wolf|dance,happy|4|drive-group,house-party|4|4|male|||year=1982;artist=Duran Duran
+English|Never Gonna Give You Up|Never Gonna Give You Up|romance,happy|4|drive-group,morning|4|5|male|||year=1987;artist=Rick Astley
+English|Missing You|Missing You (John Waite song)|longing,heartbreak|3|gf-missing,drive-solo|3|3|male|||year=1984;artist=John Waite
+English|I Wanna Dance with Somebody (Who Loves Me)|I Wanna Dance with Somebody (Who Loves Me)|dance,happy|4|house-party,drinks-peak|4|5|female|||year=1987;artist=Whitney Houston
+English|Thunderstruck|Thunderstruck|mass,happy|5|drive-group,drinks-peak|4|5|male|||year=1990;artist=AC/DC
+English|It Must Have Been Love|It Must Have Been Love|romance,longing|3|gf-drive,drive-solo|4|5|female|||year=1990;artist=Roxette
+English|Everlong|Everlong|reflective,mass|4|drive-solo,drive-group|4|4|male|||year=1997;artist=Foo Fighters
+English|Jeremy|Jeremy (song)|reflective,longing|3|drive-solo|2|3|male|||year=1991;artist=Pearl Jam
+English|Zombie|Zombie (The Cranberries song)|reflective,mass|4|drive-solo,drive-group|3|4|female|||year=1994;artist=The Cranberries
+English|Ready or Not|Ready or Not (The Fugees song)|dance,happy|4|house-party,drive-group|3|4|female|||year=1996;artist=The Fugees;tags=rap
+English|Justify My Love|Justify My Love|romance,dance|3|gf-intimate,house-party|2|3|female|||year=1990;artist=Madonna
+English|Killing in the Name|Killing in the Name|mass|5|drive-group,gym|4|4|male|||year=1992;artist=Rage Against the Machine
+English|Nuthin' but a 'G' Thang|Nuthin' but a 'G' Thang|dance,happy|4|drinks-peak,house-party|3|4|male|||year=1992;artist=Dr. Dre;tags=rap
+English|Cannonball|Cannonball (The Breeders song)|happy,dance|4|drive-group,beach|3|3|female|||year=1993;artist=The Breeders
+English|Losing My Religion|Losing My Religion|reflective,longing|3|drive-solo,rain|3|4|male|||year=1991;artist=R.E.M.
+English|Dreams|Dreams (The Cranberries song)|romance,longing|3|gf-drive,drive-solo|4|4|female|||year=1993;artist=The Cranberries
+English|Torn|Torn (Natalie Imbruglia song)|heartbreak,longing|3|gf-missing,drive-solo|3|4|female|||year=1997;artist=Natalie Imbruglia
+English|...Baby One More Time|...Baby One More Time (song)|dance,happy|4|house-party,drive-group|3|5|female|||year=1998;artist=Britney Spears
+English|No Scrubs|No Scrubs|dance,happy|3|drive-group,house-party|3|4|group|||year=1999;artist=TLC
+English|Waterfalls|Waterfalls (TLC song)|reflective,calm|3|drive-solo,morning|3|5|group|||year=1995;artist=TLC
+English|Tearin' Up My Heart|Tearin' Up My Heart|romance,happy|4|gf-drive,drive-group|3|4|group|||year=1997;artist=*NSYNC
+English|I Want It That Way|I Want It That Way|romance,longing|3|gf-drive,drive-group|4|5|group|||year=1999;artist=Backstreet Boys
+English|Ironic|Ironic (Alanis Morissette song)|happy,reflective|4|drive-group,morning|3|4|female|||year=1995;artist=Alanis Morissette
+English|You Oughta Know|You Oughta Know|heartbreak|4|drive-solo,drinks-late|2|3|female|||year=1995;artist=Alanis Morissette
+English|Kiss from a Rose|Kiss from a Rose|romance,longing|2|gf-intimate,rain|3|4|male|||year=1994;artist=Seal
+English|Bitter Sweet Symphony|Bitter Sweet Symphony|reflective,heartbreak|4|drive-solo,morning|2|4|male|||year=1997;artist=The Verve
+English|Common People|Common People (song)|happy,reflective|4|drive-group,drinks-early|3|3|male|||year=1995;artist=Pulp
+English|Champagne Supernova|Champagne Supernova|reflective,nostalgia|3|bonfire,drive-group|4|4|male|||year=1995;artist=Oasis
+English|Black Hole Sun|Black Hole Sun|reflective|3|drive-solo,rain|2|4|male|||year=1994;artist=Soundgarden
+English|Nothing Compares 2 U|Nothing Compares 2 U|heartbreak,longing|2|gf-missing,rain|3|4|female|||year=1990;artist=Sinéad O'Connor
+English|Man! I Feel Like a Woman!|Man! I Feel Like a Woman!|dance,happy|4|drive-group,house-party|4|4|female|||year=1999;artist=Shania Twain
+English|Tubthumping|Tubthumping|mass,happy|5|drinks-peak,house-party|5|4|group|||year=1997;artist=Chumbawamba
+English|Semi-Charmed Life|Semi-Charmed Life|nostalgia,happy|4|drive-group,morning|4|4|male|||year=1997;artist=Third Eye Blind
+English|Hand in My Pocket|Hand in My Pocket|reflective,happy|4|drive-group,morning|3|3|female|||year=1995;artist=Alanis Morissette
+English|Lonely|Lonely (Akon song)|heartbreak,longing|3|gf-missing,drive-solo|3|4|male|||year=2007;artist=Akon
+English|'03 Bonnie & Clyde|'03 Bonnie & Clyde|romance,happy|3|gf-drive,drive-group|3|4|duet|||year=2002;artist=Jay-Z;tags=rap
+English|Replay|Replay (Iyaz song)|dance,happy|4|house-party,drive-group|4|4|male|||year=2009;artist=Iyaz
+English|Beautiful Girls|Beautiful Girls (Sean Kingston song)|dance,happy|4|drive-group,beach|4|4|male|||year=2007;artist=Sean Kingston
+English|Oops!...I Did It Again|Oops!... I Did It Again|dance,happy|4|house-party,drive-group|4|5|female|||year=2000;artist=Britney Spears;track=Oops!... I Did It Again
+English|Temperature|Temperature (Sean Paul song)|dance,happy|4|beach,house-party|4|4|male|||year=2006;artist=Sean Paul
+English|Psychosocial|Psychosocial|mass|5|drive-group,gym|2|4|male|||year=2008;artist=Slipknot
+English|Get Busy|Get Busy (Sean Paul song)|dance,happy|5|house-party,beach|4|4|male|||year=2002;artist=Sean Paul
+English|Smack That|Smack That (Akon song)|dance|4|house-party,drinks-peak|3|3|male|||year=2006;artist=Akon;tags=rap
+English|Right Round|Right Round|dance,happy|5|house-party,drinks-peak|4|4|duet|||year=2009;artist=Flo Rida
+English|Cry Me a River|Cry Me a River (Justin Timberlake song)|heartbreak,reflective|3|gf-missing,drive-solo|4|4|male|||year=2002;artist=Justin Timberlake
+English|Boulevard of Broken Dreams|Boulevard of Broken Dreams|reflective,heartbreak|4|drive-solo,drive-group|5|5|male|||year=2004;artist=Green Day
+English|Hung Up|Hung Up (Madonna song)|dance,happy|4|house-party,drive-group|3|4|female|||year=2005;artist=Madonna
+English|Rehab|Rehab (song)|reflective,dance|3|drive-solo,drinks-early|3|4|female|||year=2006;artist=Amy Winehouse
+English|Umbrella|Umbrella (song)|dance,romance|3|drive-group,rain|3|5|female|||year=2007;artist=Rihanna
+English|Crazy|Crazy (Gnarls Barkley song)|happy,reflective|3|drive-group,drive-solo|4|4|male|||year=2006;artist=Gnarls Barkley
+English|Gimme More|Gimme More|dance,happy|4|house-party,drinks-peak|3|4|female|||year=2007;artist=Britney Spears
+English|Since U Been Gone|Since U Been Gone|heartbreak,happy|4|drive-solo,drive-group|4|4|female|||year=2004;artist=Kelly Clarkson
+English|Hollaback Girl|Hollaback Girl|dance,happy|4|house-party,drinks-peak|4|4|female|||year=2004;artist=Gwen Stefani
+English|Bleeding Love|Bleeding Love|romance,longing|3|gf-missing,drive-solo|4|4|female|||year=2007;artist=Leona Lewis
+English|Poker Face|Poker Face (Lady Gaga song)|dance,happy|4|house-party,drinks-peak|3|5|female|||year=2008;artist=Lady Gaga
+English|Holiday|Holiday (Green Day song)|happy,dance|5|drive-group,beach|5|4|male|||year=2004;artist=Green Day
+English|Teenage Dirtbag|Teenage Dirtbag|happy,nostalgia|4|drive-group,drive-solo|5|4|male|||year=2000;artist=Wheatus
+English|Bye Bye Bye|Bye Bye Bye|dance,happy|4|house-party,drive-group|4|4|group|||year=2000;artist=NSYNC
+English|Complicated|Complicated (Avril Lavigne song)|happy,reflective|4|drive-solo,drive-group|4|4|female|||year=2002;artist=Avril Lavigne
+English|Dilemma|Dilemma (Nelly song)|romance,dance|3|gf-drive,drinks-early|3|4|duet|||year=2002;artist=Nelly;tags=rap
+English|Party in the U.S.A.|Party in the U.S.A.|dance,happy|4|drive-group,house-party|5|4|female|||year=2009;artist=Miley Cyrus
+English|Dani California|Dani California|happy|4|drive-group,beach|3|3|male|||year=2006;artist=Red Hot Chili Peppers
+English|Pon de Replay|Pon de Replay|dance,happy|4|house-party,drinks-peak|3|4|female|||year=2005;artist=Rihanna
+English|Take Me Out|Take Me Out (Franz Ferdinand song)|dance,happy|5|drive-group,house-party|3|4|male|||year=2004;artist=Franz Ferdinand
+English|Fell in Love with a Girl|Fell in Love with a Girl|dance,happy|5|drive-group,house-party|4|4|male|||year=2001;artist=The White Stripes
+English|Lady Marmalade|Lady Marmalade (Christina Aguilera, Lil' Kim, Mya & Pink song)|dance,happy|4|house-party,drinks-peak|3|4|group|||year=2001;artist=Christina Aguilera
+English|Big Pimpin'|Big Pimpin' (song)|dance|4|drinks-peak,house-party|3|4|male|||year=2000;artist=Jay-Z;tags=rap
+English|I Kissed a Girl|I Kissed a Girl|dance,happy|4|house-party,drinks-peak|4|4|female|||year=2008;artist=Katy Perry
+English|Hot n Cold|Hot n Cold|dance,happy|4|house-party,drive-group|4|4|female|||year=2008;artist=Katy Perry
+English|Give Me Everything|Give Me Everything (Pitbull song)|dance,happy|4|house-party,drive-group|4|4|male|||year=2011;artist=Pitbull;tags=edm
+English|Let Me Love You|Let Me Love You (DJ Snake and Justin Bieber song)|romance,longing|3|gf-intimate,drive-solo|4|4|male|||year=2016;artist=DJ Snake;tags=edm
+English|Let Me Down Slowly|Let Me Down Slowly (Alec Benjamin song)|heartbreak,longing|3|gf-missing,drive-solo|4|4|male|||year=2018;artist=Alec Benjamin
+English|Outside|Outside (Calvin Harris song)|dance,happy|4|drive-group,house-party|3|4|female|||year=2014;artist=Calvin Harris;tags=edm
+English|Timber|Timber (Pitbull song)|dance,happy|5|drive-group,beach|4|4|duet|||year=2013;artist=Pitbull;tags=edm
+English|That's What I Like|That's What I Like|dance,happy|4|drive-group,house-party|4|5|male|||year=2016;artist=Bruno Mars
+English|Stereo Hearts|Stereo Hearts|happy,dance|4|drive-group,house-party|4|4|male|||year=2011;artist=Gym Class Heroes
+English|Young Dumb & Broke|Young Dumb & Broke|nostalgia,happy|3|drive-solo,drive-group|4|4|male|||year=2017;artist=Khalid
+English|There's Nothing Holdin' Me Back|There's Nothing Holdin' Me Back|happy,dance|4|drive-group,beach|4|4|male|||year=2017;artist=Shawn Mendes
+English|Night Changes|Night Changes|romance,happy|3|drive-group,gf-drive|4|4|group|||year=2014;artist=One Direction
+English|bad guy|Bad Guy (Billie Eilish song)|reflective,dance|3|drive-solo,house-party|3|4|female|||year=2019;artist=Billie Eilish
+English|Scream & Shout|Scream & Shout|dance,happy|5|house-party,drinks-peak|4|4|duet|||year=2012;artist=will.i.am
+English|Good Feeling|Good Feeling (Flo Rida song)|happy,dance|4|drive-group,beach|4|4|male|||year=2011;artist=Flo Rida
+English|Clarity|Clarity (Zedd song)|romance,longing|3|gf-drive,rain|4|4|female|||year=2012;artist=Zedd;tags=edm
+English|Airplanes|Airplanes (B.o.B song)|happy,longing|3|drive-group,drive-solo|4|4|duet|||year=2010;artist=B.o.B
+English|Goodbyes|Goodbyes (Post Malone song)|heartbreak|3|drive-solo,drinks-late|3|4|male|||year=2019;artist=Post Malone;tags=rap
+English|1-800-273-8255|1-800-273-8255|reflective,friends|3|drive-solo,gf-missing|3|3|duet|||year=2017;artist=Logic
+English|The Box|The Box (song)|dance,happy|4|house-party,drive-group|4|4|male|||year=2019;artist=Roddy Ricch;tags=rap
+English|We Are Young|We Are Young|happy,friends|5|house-party,drive-group|5|5|duet|||year=2011;artist=fun.
+English|Love Me Like You Do|Love Me like You Do|romance,longing|4|gf-intimate,drive-solo|4|5|female|||year=2014;artist=Ellie Goulding
+English|Girls Like You|Girls Like You|happy,dance|4|drive-group,house-party|4|4|male|||year=2017;artist=Maroon 5
+English|Beautiful People|Beautiful People (Ed Sheeran song)|happy,friends|4|drive-group,beach|3|4|duet|||year=2019;artist=Ed Sheeran
+English|I Won't Give Up|I Won't Give Up|romance,longing|2|gf-drive,morning|4|4|male|||year=2012;artist=Jason Mraz
+English|Attention|Attention (Charlie Puth song)|dance,romance|4|gf-drive,drive-group|4|4|male|||year=2017;artist=Charlie Puth
+English|Baby|Baby (Justin Bieber song)|romance,happy|4|gf-drive,house-party|5|5|duet|||year=2010;artist=Justin Bieber
+English|I'm Good (Blue)|I'm Good (Blue)|dance,happy|5|house-party,drinks-peak|4|4|female|||year=2022;artist=David Guetta
+English|Gnarly|Gnarly (KATSEYE song)|dance,happy|4|drive-group,house-party|4|3|group|||year=2024;artist=KATSEYE
+English|death bed (coffee for your head)|Death Bed (Coffee for Your Head)|romance,longing|2|gf-missing,rain|3|4|duet|||year=2020;artist=Powfu
+English|Easy On Me|Easy on Me|heartbreak,reflective|2|drive-solo,rain|4|5|female|||year=2021;artist=Adele
+English|Leave the Door Open|Leave the Door Open|romance,happy|3|gf-drive,drive-solo|4|5|duet|||year=2021;artist=Silk Sonic
+English|Sprinter|Sprinter (song)|dance,happy|4|drive-group,drinks-peak|4|3|duet|||year=2023;artist=Dave;tags=rap
+English|Fe!N|Fe!N|dance,happy|4|house-party,drinks-peak|3|3|male|||year=2021;artist=Travis Scott;tags=rap
+English|Nobody Gets Me|Nobody Gets Me (SZA song)|heartbreak,reflective|2|gf-missing,rain|3|3|female|||year=2022;artist=SZA
+English|Stick Season|Stick Season|nostalgia,reflective|3|drive-solo,morning|5|4|male|||year=2022;artist=Noah Kahan
+English|Strangers|Strangers (Kenya Grace song)|romance,dance|4|drive-group,house-party|3|3|female|||year=2021;artist=Kenya Grace

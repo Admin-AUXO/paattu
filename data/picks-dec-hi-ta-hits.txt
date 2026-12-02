@@ -1,0 +1,10 @@
+Hindi|Tujh Mein Rab Dikhta Hai|Rab Ne Bana Di Jodi|romance;devotion|2|gf-drive|4|5|male|Shah Rukh Khan|Anushka Sharma|year=2008
+Hindi|Ude Dil Befikre|Befikre|dance;happy|5|house-party;drinks-peak|4|3|male|Ranveer Singh|Vaani Kapoor|year=2016
+Hindi|Chammak Challo|Ra.One|dance;happy|5|house-party;drinks-peak|5|5|male|Shah Rukh Khan|Kareena Kapoor|year=2011
+Hindi|Dheere Dheere Se|Aashiqui|romance;longing|2|gf-drive;gf-intimate|3|3|male|Rahul Roy|Anu Agarwal|year=1990
+Hindi|Yeh Dooriyan|Love Aaj Kal (2009 film)|longing;romance|2|drive-solo;gf-missing|3|3|male|Saif Ali Khan|Deepika Padukone|year=2009
+Hindi|Sun Saathiya|ABCD 2|romance;happy|3|gf-drive;house-party|4|4|duet|Varun Dhawan|Shraddha Kapoor|year=2015
+Hindi|Kajra Re|Bunty Aur Babli|dance;happy|4|house-party;drinks-early|4|4|duet|Abhishek Bachchan;Aishwarya Rai Bachchan|Aishwarya Rai Bachchan|year=2005
+Tamil|Senjitaley|Remo (film)|dance;mass|4|drive-group;house-party|4|3|male|Sivakarthikeyan|Keerthy Suresh|year=2016
+Tamil|Kaala Karikaalan|Kaala|mass;dance|5|drive-group;house-party|4|3|male|Rajinikanth|Huma Qureshi|year=2018
+Tamil|Kutti Story|Master (2021 film)|mass;dance|5|drive-group;house-party|4|4|male|Vijay|Malavika Mohanan|year=2021

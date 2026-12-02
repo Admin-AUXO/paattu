@@ -91,7 +91,7 @@ for (const f of fs.readdirSync(R).filter(f => /^songs-.*.json$/.test(f) && !['so
 }
 
 const ext = load('tamil-extract.json');
-for (const line of fs.readFileSync('tamil-tags.txt', 'utf8').split('\n').filter(Boolean)) {
+for (const line of fs.readFileSync('tamil-tags.txt', 'utf8').split(/\r?\n/).filter(Boolean)) {
   const [i, moods, energy, scenes, sing, fam, vocal, hero, heroine, ov] = line.split('|');
   const e = ext[+i];
   const o = Object.fromEntries((ov || '').split(';').filter(Boolean).map(x => { const k = x.indexOf('='); return [x.slice(0, k), x.slice(k + 1)]; }));
@@ -151,7 +151,7 @@ for (const r of out) {
 }
 const curLog = [];
 {
-  const hit = (r, m) => key(r.title) === key(m.title) && (!m.lang || r.lang === m.lang);
+  const hit = (r, m) => m.id ? r.id === m.id : key(r.title) === key(m.title) && (!m.lang || r.lang === m.lang);
   for (const m of CUR.remove) { const i = out.findIndex(r => hit(r, m)); if (i < 0) { curLog.push(`remove: no match ${m.title}`); continue; } while (out.findIndex(r => hit(r, m)) >= 0) out.splice(out.findIndex(r => hit(r, m)), 1); curLog.push(`removed ${m.title} (${m.why})`); }
   for (const m of CUR.fix) { const rs = out.filter(r => hit(r, m)); if (!rs.length) { curLog.push(`fix: no match ${m.title}`); continue; } for (const r of rs) Object.assign(r, m.set); curLog.push(`fixed ${m.title}`); }
 }
@@ -228,7 +228,7 @@ for (const r of out) {
   if (r.kind !== 'devotional' && ['peaceful', 'romantic', 'nostalgic', 'reflective', 'longing'].includes(r.mood) && ((r.energy ?? 3) <= 2 && ['melody', 'chill', 'jazz', 'indie', 'instrumental', 'classical', 'sufi', 'trippy', 'reggae', 'pop', 'folk'].includes(r.vibe) || (r.energy ?? 3) === 3 && ['chill', 'reggae', 'jazz', 'trippy'].includes(r.vibe))) r.scenes.push('river');
 }
 const CAP = { singers: 4, md: 2, lyricists: 3 };
-const JUNK = /^(except|all tracks|various|n\/a)|\bexcept\b|\ball tracks\b|, \d+ songs?|^\W|^\d/i;
+const JUNK = /^(except|all tracks|various|n\/a)|\bexcept\b|\ball tracks\b|, \d+ songs?|^\W|^\d+$/i;
 const NAMEFIX = { 'M. M. Keeravani.': 'M. M. Keeravani', 'Hema chandra': 'Hemachandra', 'SIMHA': 'Simha', 'DIVINE': 'Divine', 'the Wailers': 'The Wailers', 'Shankar Ehsaan Loy': 'Shankar-Ehsaan-Loy', 'Roop Kumar Rathod': 'Roopkumar Rathod', 'Vijaynarain': 'Vijay Narain', 'Sam C S': 'Sam C. S.', 'OfRo': 'ofRO' };
 const tidyName = n => {
   const c = n.replace(/([a-z])([A-Z][a-z]+ [A-Z])/g, '$1|$2').split('|')[0].replace(/\s*\([^)]*\)\s*$/, '').replace(/[\u2013\u2014]/g, '-').replace(/[\u2018\u2019"]/g, "'").replace(/\b([A-Z])\.\s*(?=[A-Z])/g, '$1. ').replace(/\s+/g, ' ').trim();

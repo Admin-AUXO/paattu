@@ -101,6 +101,10 @@ How the gestures behave:
 
 All on-screen text is English.
 
+## Library mix
+
+The library is kept near 25% Tamil, 25% English, 20% Hindi (2000 on), 10% Telugu and Malayalam (2010 on), 10% international hits, 5% devotional and calm, and 5% scores, themes and game music. `rebalance.mjs` in the `paattu-songs` skill trims each group by Spotify playlist popularity and protects Ilaiyaraaja and Yesudas.
+
 ## How songs are kept apart
 
 The aim: a song appears only where it genuinely belongs.
@@ -155,10 +159,10 @@ The aim: a song appears only where it genuinely belongs.
 Rebuild after any change:
 
 ```powershell
-cd "A:\Trip Plan\Song-Chooser\data"; node merge.mjs; node ..\app\build.mjs
+cd "A:\AUXO\Github\paattu\data"; node merge.mjs; node ..\app\build.mjs
 ```
 
-Preview locally with `node app/serve.mjs`, then open http://localhost:5178.
+Preview locally with `node app/serve.mjs` (port 5178, or set `PORT`), then open http://localhost:5178.
 
 ## Not done yet
 
@@ -181,7 +185,7 @@ Add a file by choosing the next number. Data files in `data/` are never read by 
 
 ## Covers, people and packs
 
-- **Song covers** come from three sources, tried in this order by `data/art.mjs`, `data/art-wiki.mjs` and `data/art-yt.mjs`: Apple Music artwork, Wikipedia film and album images, and the thumbnail of the best matching YouTube result. `art.json` stores them as a plain Apple path, `w:` plus a Wikipedia path, or `y:` plus a video id. `art-yt.mjs` takes `--workers=N` (3 is safe; 6 gets throttled), retries each song twice and remembers songs with no match in `art-yt-miss.json`.
+- **Song covers** come from Spotify first (`s:` plus the image id; 64 px and 300 px sizes from `i.scdn.co`), then Apple Music artwork (a plain path), Wikipedia images (`w:`) and YouTube thumbnails (`y:`). Spotify covers come from the signed-in web player and the keyless oEmbed endpoint; the method is in `.claude/skills/paattu-songs/SKILL.md`. The older scripts `data/art.mjs`, `data/art-wiki.mjs` and `data/art-yt.mjs` still fill the rest. `art-yt.mjs` takes `--workers=N` (3 is safe; 6 gets throttled), retries each song twice and remembers songs with no match in `art-yt-miss.json`.
 - **Artist photos** come from `data/people-art.mjs` (Wikipedia page images, one batch of 40 names per call, role checked from the page description). They are stored in `people.json` and merged into the same art file under `@Name`.
 - **Unchecked songs** are kept. When `picks.mjs` cannot match a pick on Wikipedia or Apple Music it keeps the row with the pick list's own artist and marks it `unverified`. Setting `NOITUNES=1` skips the Apple lookup so a list converts in seconds. Settings can hide unchecked songs.
 - **Packs** on the home screen are defined in `app/src/js/01-data.js` (`PACKS`): each has a name, hue and a test over song fields. A pack shows only with 12 or more songs.

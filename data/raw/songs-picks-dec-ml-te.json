@@ -1,0 +1,513 @@
+[
+ {
+  "title": "Armadham",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": null,
+  "year": 2024,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Fahadh Faasil"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 5,
+  "scenes": [
+   "drinks-peak",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "viral"
+  ],
+  "why": "In JioSaavn Malayalam top 50 and a YouTube all-time most-viewed Malayalam list (search results)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Olluleru",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Ajagajantharam",
+  "year": 2021,
+  "apple": null,
+  "ms": null,
+  "singers": "Praseetha Chalakudy",
+  "md": "Justin Varghese",
+  "lyricist": "Traditional",
+  "hero": [
+   "Antony Varghese",
+   "Arjun Ashokan"
+  ],
+  "heroine": null,
+  "director": "Tinu Pappachan",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "house-party"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [
+   "viral"
+  ],
+  "why": "Top tier on YouTube all-time Malayalam list (search results)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ajagajantharam",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Pottu Thotta Pournami",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": null,
+  "year": 2022,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "gf-drive"
+  ],
+  "sing": 2,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": "Side B track 1 of Hridayam soundtrack per Wikipedia",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Everest Anchuna",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Maharishi",
+  "year": 2019,
+  "apple": null,
+  "ms": null,
+  "singers": "Vedala Hemachandra, Vishnupriya Ravi",
+  "md": null,
+  "lyricist": "Sri Mani",
+  "hero": [
+   "Mahesh Babu"
+  ],
+  "heroine": [
+   "Pooja Hegde"
+  ],
+  "director": null,
+  "moods": [
+   "happy",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "bike"
+  ],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": "Devi Sri Prasad track from Maharshi per search results",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Maharshi_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Maharishi",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Dekho Dekho Gabbar Singh",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": null,
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Pawan Kalyan"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass",
+   "dance"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": "Track 1 of Gabbar Singh soundtrack per Wikipedia",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Ninnu Chudagaane",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Attarintiki Daredi",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Devi Sri Prasad",
+  "md": "Devi Sri Prasad",
+  "lyricist": "Devi Sri Prasad",
+  "hero": null,
+  "heroine": null,
+  "director": "Trivikram Srinivas",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "gf-drive"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": "Devi Sri Prasad track listed on an Amazon Music playlist (search results)",
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Attarintiki_Daredi_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Attarintiki_Daredi",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Pramadavanam Veendum",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "His Highness Abdullah",
+  "year": 1990,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": ", Raveendran",
+  "lyricist": null,
+  "hero": [
+   "Mohanlal"
+  ],
+  "heroine": null,
+  "director": "Sibi Malayil",
+  "moods": [
+   "calm",
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "morning",
+   "parents",
+   "drive-solo"
+  ],
+  "sing": 2,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/His_Highness_Abdullah",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Pinneyum Pinneyum",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Krishnagudiyil Oru Pranayakalathu",
+  "year": 1997,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": "Vidyasagar",
+  "lyricist": null,
+  "hero": [
+   "Jayaram"
+  ],
+  "heroine": [
+   "Manju Warrier"
+  ],
+  "director": "Kamal",
+  "moods": [
+   "longing",
+   "romance"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "gf-missing",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Krishnagudiyil_Oru_Pranayakalathu",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Aluva Puzha",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": null,
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Nivin Pauly"
+  ],
+  "heroine": [
+   "Sai Pallavi"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "nostalgia"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "rain",
+   "drive-solo"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Nee Himamazhayayi",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": "Edakkad Battalion 06",
+  "year": 2019,
+  "apple": null,
+  "ms": null,
+  "singers": "Nithya Mammen Singer, K. S. Harisankar",
+  "md": "Kailas Menon",
+  "lyricist": null,
+  "hero": [
+   "Tovino Thomas"
+  ],
+  "heroine": [
+   "Samyuktha Menon"
+  ],
+  "director": "Swapnesh K. Nair",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-intimate",
+   "gf-drive",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Edakkad_Battalion_06",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kizhakku Pookkum",
+  "title_native": null,
+  "lang": "Malayalam",
+  "group": null,
+  "film": null,
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": [],
+  "md": null,
+  "lyricist": null,
+  "hero": [
+   "Prithviraj Sukumaran"
+  ],
+  "heroine": [
+   "Mamta Mohandas"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "gf-missing",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Manasa Manasa",
+  "title_native": null,
+  "lang": "Telugu",
+  "group": null,
+  "film": "Most Eligible Bachelor",
+  "year": 2021,
+  "apple": null,
+  "ms": null,
+  "singers": "Sid Sriram",
+  "md": "Gopi Sundar",
+  "lyricist": "Surendra Krishna",
+  "hero": [
+   "Akhil Akkineni"
+  ],
+  "heroine": [
+   "Pooja Hegde"
+  ],
+  "director": "Bhaskar",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "drive-solo",
+   "drinks-late"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Most_Eligible_Bachelor_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Most_Eligible_Bachelor",
+  "check": "verified",
+  "notes": null
+ }
+]

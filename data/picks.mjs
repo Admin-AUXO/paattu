@@ -14,9 +14,9 @@ const items = lines.map(l => {
   return { lang, title, page, moods, energy, scenes, sing, fam, vocal, hero, heroine, o: ovr(ov) };
 });
 await fetchPages(items.map(i => i.page).filter(p => p && p !== '-'));
-const disamb = t => /may refer to|disambiguation/i.test((t || '').slice(0, 4000));
+const disamb = t => /may refer to|\{\{\s*(disambiguation|disambig|dab|song disambiguation|hndis)\b/i.test((t || '').slice(0, 4000));
 const cands = [];
-for (const i of items) { const b = i.page && i.page !== '-' ? get(i.page) : null; if (b && !b.missing && disamb(b.text)) { const c = [...b.text.matchAll(/\[\[([^\]|#]+\((?:[^)]*\b(?:song|single)\b[^)]*)\))/g)].map(m => m[1]).slice(0, 8); i._c = c; cands.push(...c); } }
+for (const i of items) { const b = i.page && i.page !== '-' ? get(i.page) : null; if (b && !b.missing && disamb(b.text)) { const c = [...b.text.matchAll(/\[\[([^\]|#]+\((?:[^)]*\b(?:song|single)\b[^)]*)\))/g)].map(m => m[1]).filter(c => key(c.replace(/ \([^)]*\)$/, '')) === key(i.o.track || i.title)).slice(0, 8); i._c = c; cands.push(...c); } }
 await fetchPages(cands);
 for (const i of items) if (i._c) { const best = i._c.map(c => get(c)).filter(x => x && !x.missing).sort((a, b) => b.text.length - a.text.length)[0]; i.page = best ? best.title : (/film/i.test(i.page) ? '-' : i.page); if (!best) i.page = '-'; }
 await fetchPages(items.filter(i => i.page && i.page !== '-' && !(get(i.page)?.text && match(tracks(get(i.page).text), i.o.track || i.title))).map(i => stPage(get(i.page)?.title || i.page)));

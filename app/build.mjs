@@ -62,7 +62,7 @@ if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWor
 put('index.html', shell);
 const ver = h(coreF + appF + detF + artF + shell);
 put('sw.js', `const C='paattu-${ver}',IMG='paattu-img',PRE=['./','index.html',${js(appF)},${js(coreF)},${js(detF)},${js(artF)},'manifest.webmanifest','icon.svg','icon-192.png','icon-512.png'];
-const IMGHOST=['i.ytimg.com','upload.wikimedia.org','thumb.wikimedia.org','fonts.gstatic.com','fonts.googleapis.com'];
+const IMGHOST=['i.scdn.co','i.ytimg.com','upload.wikimedia.org','thumb.wikimedia.org','fonts.gstatic.com','fonts.googleapis.com'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(PRE)))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C&&x!==IMG).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 const trim=async(n,max)=>{const c=await caches.open(n),k=await c.keys();for(let i=0;i<k.length-max;i++)await c.delete(k[i])};

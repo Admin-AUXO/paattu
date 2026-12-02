@@ -1,0 +1,38 @@
+English|Single Ladies (Put a Ring on It)|Single Ladies (Put a Ring on It)|dance,happy|5|house-party,drinks-peak|5|5|female|||
+English|Crazy in Love|Crazy in Love|dance,romance|5|house-party,drinks-peak|4|5|duet|||
+English|Titanium|Titanium (David Guetta song)|dance|4|house-party,drinks-peak|4|4|duet|||
+English|Can't Hold Us|Can't Hold Us|dance,happy|4|house-party,drinks-peak|5|4|duet|||
+English|Milkshake|Milkshake (song)|dance,happy|5|house-party,drinks-peak|3|3|female|||
+English|Wannabe|Wannabe|happy,dance|5|house-party,drinks-peak|5|5|group|||
+English|Bad Romance|Bad Romance|dance|5|house-party,drinks-peak|3|4|female|||
+English|Pump It|Pump It|dance|5|house-party|4|3|group|||
+English|Hot in Herre|Hot in Herre|dance|5|house-party,drinks-peak|4|3|male|||
+English|Don't Stop the Music|Don't Stop the Music|dance|5|house-party,drinks-peak|3|3|female|||
+English|Feel This Moment|Feel This Moment|dance,happy|5|house-party,drinks-peak|4|4|duet|||
+English|Don't Look Back in Anger|Don't Look Back in Anger|nostalgia,friends|3|bonfire,drinks-late|5|5|male|||
+English|Chasing Cars|Chasing Cars|romance,reflective|2|bonfire,drinks-late|4|4|male|||
+English|Wagon Wheel|-|friends,nostalgia|3|bonfire,beach,drinks-late|5|4|male|||artist=Old Crow Medicine Show
+English|Ho Hey|Ho Hey|friends,happy|3|bonfire,drinks-late|5|4|group|||
+English|Budapest|Budapest (song)|happy,romance|3|bonfire,beach|4|3|male|||
+English|Hey There Delilah|Hey There Delilah|longing,romance|3|bonfire,drinks-late|4|4|male|||
+English|Dog Days Are Over|Dog Days Are Over|happy,friends|4|bonfire,beach,drinks-peak|4|4|female|||
+English|Little Talks|Little Talks|reflective,friends|3|bonfire,drinks-late|4|3|group|||
+English|Use Somebody|Use Somebody|longing,friends|3|bonfire,drinks-late|4|4|male|||
+English|Seven Nation Army|Seven Nation Army|friends,happy|4|bonfire,drinks-peak|5|5|male|||
+English|Good Riddance (Time of Your Life)|Good Riddance (Time of Your Life)|nostalgia,friends|2|bonfire,drinks-late|5|5|male|||
+English|Sweet Disposition|Sweet Disposition|happy,romance|3|beach,bonfire|3|3|male|||
+English|Live Forever|Live Forever|reflective,friends|3|bonfire,drinks-late|4|4|male|||
+English|Mr. Jones|Mr. Jones|friends,nostalgia|3|bonfire,drinks-late|4|3|male|||
+English|Feel Good Inc.|Feel Good Inc.|happy|3|bonfire,beach|3|4|male|||
+English|Good as Hell|Good as Hell|happy,dance|4|drive-group,drinks-early|5|4|female|||
+English|Island in the Sun|Island in the Sun|happy,calm|3|drive-group,beach|4|4|male|||
+English|Ocean Avenue|Ocean Avenue|happy,nostalgia|3|drive-group,beach|4|4|male|||
+English|Life Is a Highway|Life Is a Highway|happy,nostalgia|4|drive-group,drive-solo|4|4|male|||
+English|Fast Car|Fast Car|reflective,nostalgia|3|drive-solo,drive-group|4|4|female|||
+English|Under the Bridge|Under the Bridge|reflective,nostalgia|3|drive-solo,drive-group|4|4|male|||
+English|Bad Day|Bad Day (Daniel Powter song)|reflective,happy|3|drive-solo,drive-group|4|4|male|||
+English|Lights|Lights (Ellie Goulding song)|dance,happy|4|drive-group,beach|4|4|female|||
+English|Shut Up and Dance|Shut Up and Dance|dance,happy|5|drive-group,drinks-early|4|3|male|||
+English|Ride|Ride (Twenty One Pilots song)|reflective,happy|3|drive-solo,drive-group|3|3|male|||
+English|Galway Girl|Galway Girl|happy,dance|4|drive-group,beach|4|4|male|||
+English|Ocean Drive|Ocean Drive|happy,calm|3|beach,drive-group|3|3|male|||

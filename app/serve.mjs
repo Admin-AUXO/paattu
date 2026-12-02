@@ -10,4 +10,4 @@ http.createServer((req, res) => {
   if (!file.startsWith(root) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); return res.end('not found'); }
   res.writeHead(200, { 'Content-Type': types[path.extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-store' });
   res.end(fs.readFileSync(file));
-}).listen(5178, () => console.log('Paattu on http://localhost:5178 (hosted build at /dist/)'));
+}).listen(+process.env.PORT || 5178, () => console.log('Paattu on http://localhost:' + (+process.env.PORT || 5178) + ' (hosted build at /dist/)'));

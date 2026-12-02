@@ -1,0 +1,2970 @@
+[
+ {
+  "title": "Bin Tere",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "I Hate Luv Storys",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Vishal Dadlani",
+  "md": "Vishal-Shekhar",
+  "lyricist": null,
+  "hero": [
+   "Imran Khan"
+  ],
+  "heroine": [
+   "Sonam Kapoor"
+  ],
+  "director": "Punit Malhotra",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/I_Hate_Luv_Storys",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Bahara",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "I Hate Luv Storys",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Kumaar",
+  "md": "Vishal-Shekhar",
+  "lyricist": null,
+  "hero": [
+   "Imran Khan"
+  ],
+  "heroine": [
+   "Sonam Kapoor"
+  ],
+  "director": "Punit Malhotra",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "female",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/I_Hate_Luv_Storys",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ye Tune Kya Kiya",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Once Upon Ay Time in Mumbai Dobaara",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Javed Bashir"
+  ],
+  "md": "Pritam",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 2,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Ajab Si",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Om Shanti Om",
+  "year": 2007,
+  "apple": null,
+  "ms": null,
+  "singers": "KK",
+  "md": "Vishal-Shekhar",
+  "lyricist": "Vishal Dadlani",
+  "hero": null,
+  "heroine": null,
+  "director": "Farah Khan",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Om_Shanti_Om_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Om_Shanti_Om",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Raanjhanaa",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Raanjhanaa",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Shiraz Uppal, Jaswinder Singh",
+  "md": "A.R. Rahman",
+  "lyricist": "Irshad Kamil",
+  "hero": [
+   "Dhanush"
+  ],
+  "heroine": [
+   "Sonam Kapoor"
+  ],
+  "director": "Aanand L. Rai",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Raanjhanaa_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Raanjhanaa",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Mauja Hi Mauja",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Jab We Met",
+  "year": 2007,
+  "apple": null,
+  "ms": null,
+  "singers": "Mika Singh",
+  "md": "Pritam",
+  "lyricist": "Irshad Kamil",
+  "hero": [
+   "Shahid Kapoor"
+  ],
+  "heroine": [
+   "Kareena Kapoor"
+  ],
+  "director": "Imtiaz Ali",
+  "moods": [
+   "happy",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "drinks-early"
+  ],
+  "sing": 5,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Jab_We_Met",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "O Rangrez",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Bhaag Milkha Bhaag",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Shreya Ghoshal, Javed Bashir",
+  "md": "Shankar-Ehsaan-Loy",
+  "lyricist": "Prasoon Joshi",
+  "hero": [
+   "Farhan Akhtar"
+  ],
+  "heroine": [
+   "Sonam Kapoor"
+  ],
+  "director": "Rakeysh Omprakash Mehra",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bhaag_Milkha_Bhaag_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Bhaag_Milkha_Bhaag",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Teri Ore",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Singh Is Kinng",
+  "year": 2008,
+  "apple": null,
+  "ms": null,
+  "singers": "Shreya Ghoshal, Rahat Fateh Ali Khan",
+  "md": "Pritam",
+  "lyricist": null,
+  "hero": [
+   "Akshay Kumar"
+  ],
+  "heroine": [
+   "Katrina Kaif"
+  ],
+  "director": "Anees Bazmee",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Singh_Is_Kinng",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Maula Mere Maula",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Anwar",
+  "year": 2007,
+  "apple": null,
+  "ms": null,
+  "singers": "Roop Kumar Rathod, Sudesh Bhosle, Mithoon, Kshitij Tarey",
+  "md": "A.R. Rahman",
+  "lyricist": "Sayeed Quadri",
+  "hero": null,
+  "heroine": null,
+  "director": "Manish Jha",
+  "moods": [
+   "devotion",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "temple"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Anwar_(2007_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ishq Sufiyana",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "The Dirty Picture",
+  "year": 2011,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Kamal Khan"
+  ],
+  "md": "Vishal-Shekhar",
+  "lyricist": null,
+  "hero": null,
+  "heroine": [
+   "Vidya Balan"
+  ],
+  "director": "Milan Luthria",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/The_Dirty_Picture",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Sooraj Dooba Hain",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Roy",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Aditi Singh Sharma, Arijit Singh",
+  "md": "Amaal Mallik",
+  "lyricist": "Kumaar",
+  "hero": [
+   "Ranbir Kapoor"
+  ],
+  "heroine": null,
+  "director": "Vikramjit Singh",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Roy_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Roy_(2015_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Where's the Party Tonight",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kabhi Alvida Naa Kehna",
+  "year": 2006,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Shaan",
+   "Vasundhara Das"
+  ],
+  "md": "Shankar-Ehsaan-Loy",
+  "lyricist": null,
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Rani Mukerji"
+  ],
+  "director": "Karan Johar",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kabhi_Alvida_Naa_Kehna",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Bole Chudiyan",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kabhi Khushi Kabhie Gham...",
+  "year": 2001,
+  "apple": null,
+  "ms": null,
+  "singers": "Kavita Krishnamurthy, Alka Yagnik, Sonu Nigam, Udit Narayan, Amit Kumar",
+  "md": "Jatin-Lalit",
+  "lyricist": "Sameer",
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Kajol"
+  ],
+  "director": "Karan Johar",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "house-party",
+   "parents"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kabhi_Khushi_Kabhie_Gham_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Kabhi_Khushi_Kabhie_Gham",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Haan Tu Hain",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Jannat",
+  "year": 2008,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "KK"
+  ],
+  "md": "Pritam",
+  "lyricist": null,
+  "hero": [
+   "Emraan Hashmi"
+  ],
+  "heroine": [
+   "Sonal Chauhan"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Lat Lag Gayee",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Race 2",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Benny Dayal, Shalmali Kholgade",
+  "md": "Pritam",
+  "lyricist": "Mayur Puri",
+  "hero": [
+   "Saif Ali Khan"
+  ],
+  "heroine": [
+   "Jacqueline Fernandez"
+  ],
+  "director": "Abbas–Mustan",
+  "moods": [
+   "romance",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gf-drive",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Race_2",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Tu Hi Haqeeqat",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Tum Mile",
+  "year": 2009,
+  "apple": null,
+  "ms": null,
+  "singers": "Kumaar, Sayeed Quadri",
+  "md": "Pritam",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": "Kunal Deshmukh",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Tum_Mile",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Make Some Noise For The Desi Boyz",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Desi Boyz",
+  "year": 2011,
+  "apple": null,
+  "ms": null,
+  "singers": "KK, Bob",
+  "md": "Pritam",
+  "lyricist": "Kumaar",
+  "hero": [
+   "John Abraham"
+  ],
+  "heroine": [
+   "Deepika Padukone"
+  ],
+  "director": "Rohit Dhawan",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 5,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Desi_Boyz",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Yeh Fitoor Mera",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Fitoor",
+  "year": 2016,
+  "apple": null,
+  "ms": null,
+  "singers": "Arijit Singh",
+  "md": "Amit Trivedi",
+  "lyricist": "Swanand Kirkire",
+  "hero": [
+   "Aditya Roy Kapur"
+  ],
+  "heroine": [
+   "Katrina Kaif"
+  ],
+  "director": "Abhishek Kapoor",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Fitoor",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ishq Wala Love",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Student of the Year",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Shekhar Ravjiani, Salim Merchant, Neeti Mohan",
+  "md": "Vishal-Shekhar",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": "Karan Johar",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Student_of_the_Year_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Student_of_the_Year",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Darkhaast",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Shivaay",
+  "year": 2016,
+  "apple": null,
+  "ms": null,
+  "singers": "Arijit Singh, Sunidhi Chauhan, Mithoon, Adityaa Kumar",
+  "md": "Mithoon",
+  "lyricist": "Sayeed Quadri",
+  "hero": [
+   "Ajay Devgn"
+  ],
+  "heroine": [
+   "Erika Kaar"
+  ],
+  "director": "Ajay Devgn",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Shivaay",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Haule Haule",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Rab Ne Bana Di Jodi",
+  "year": 2008,
+  "apple": null,
+  "ms": null,
+  "singers": "Sukhwinder Singh",
+  "md": "Salim-Sulaiman",
+  "lyricist": null,
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Anushka Sharma"
+  ],
+  "director": "Aditya Chopra",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Rab_Ne_Bana_Di_Jodi_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Rab_Ne_Bana_Di_Jodi",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Sham",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Aisha",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Nikhil D'Souza, Amit Trivedi, Neuman Pinto",
+  "md": "Amit Trivedi",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": "Rajshree Ojha",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Aisha_(2010_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Tujhe Bhula Diya",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Anjaana Anjaani",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Mohit Chauhan, Shekhar Ravjiani, Shruti Pathak",
+  "md": "Vishal-Shekhar",
+  "lyricist": "Kumaar, Vishal Dadlani",
+  "hero": [
+   "Ranbir Kapoor"
+  ],
+  "heroine": [
+   "Priyanka Chopra"
+  ],
+  "director": "Siddharth Anand",
+  "moods": [
+   "romance",
+   "heartbreak"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Anjaana_Anjaani_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Anjaana_Anjaani",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Khamoshiyan",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Khamoshiyan",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Arijit Singh",
+  "md": "Jeet Gannguli",
+  "lyricist": "Rashmi Singh",
+  "hero": null,
+  "heroine": null,
+  "director": "Karan Darra",
+  "moods": [
+   "heartbreak",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Khamoshiyan",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Jhalla Wallah",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Ishaqzaade",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Shreya Ghoshal",
+  "md": "Amit Trivedi",
+  "lyricist": "Kausar Munir",
+  "hero": [
+   "Arjun Kapoor"
+  ],
+  "heroine": [
+   "Parineeti Chopra"
+  ],
+  "director": "Habib Faisal",
+  "moods": [
+   "romance",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-group",
+   "gf-drive"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ishaqzaade_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Ishaqzaade",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "It's the Time to Disco",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kal Ho Naa Ho",
+  "year": 2003,
+  "apple": null,
+  "ms": null,
+  "singers": "KK, Loy Mendonsa, Shaan, Vasundhara Das",
+  "md": "Shankar-Ehsaan-Loy",
+  "lyricist": null,
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Preity Zinta"
+  ],
+  "director": "Nikhil Advani",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 5,
+  "familiar": 5,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kal_Ho_Naa_Ho_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Kal_Ho_Naa_Ho",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Zindagi Do Pal Ki",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kites",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "KK"
+  ],
+  "md": "Rajesh Roshan",
+  "lyricist": null,
+  "hero": [
+   "Hrithik Roshan"
+  ],
+  "heroine": [
+   "Barbara Mori"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "morning"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kite",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Main Yahaan Hoon",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Veer-Zaara",
+  "year": 2004,
+  "apple": null,
+  "ms": null,
+  "singers": "Udit Narayan",
+  "md": "Madan Mohan",
+  "lyricist": null,
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Preity Zinta"
+  ],
+  "director": "Yash Chopra",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "morning"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Veer-Zaara_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Veer-Zaara",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Tujhko",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Cocktail 2",
+  "year": 2024,
+  "apple": null,
+  "ms": null,
+  "singers": "Arijit Singh, Sunidhi Chauhan",
+  "md": "Pritam",
+  "lyricist": "Amitabh Bhattacharya, except where noted",
+  "hero": null,
+  "heroine": null,
+  "director": "Homi Adajania",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Cocktail_2_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Cocktail_2",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Shararat",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Dhurandhar",
+  "year": 2025,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Madhubanti Bagchi",
+   "Jasmine Sandlas"
+  ],
+  "md": "Shashwat Sachdev",
+  "lyricist": null,
+  "hero": [
+   "Ranveer Singh"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drinks-peak",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Labon Ko",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Bhool Bhulaiyaa",
+  "year": 2007,
+  "apple": null,
+  "ms": null,
+  "singers": "K.K.",
+  "md": "Pritam",
+  "lyricist": "Sayeed Quadri",
+  "hero": [
+   "Akshay Kumar"
+  ],
+  "heroine": [
+   "Vidya Balan"
+  ],
+  "director": "Priyadarshan",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Bhool_Bhulaiyaa",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Banjaara",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Ek Villain",
+  "year": 2014,
+  "apple": null,
+  "ms": null,
+  "singers": "Mithoon, Mohd. Irfan",
+  "md": "Mithoon",
+  "lyricist": "Mithoon",
+  "hero": [
+   "Siddharth Malhotra"
+  ],
+  "heroine": [
+   "Shraddha Kapoor"
+  ],
+  "director": "Mohit Suri",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ek_Villain_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Ek_Villain",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Locha-E-Ulfat",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "2 States",
+  "year": 2014,
+  "apple": null,
+  "ms": null,
+  "singers": "Benny Dayal",
+  "md": "Shankar-Ehsaan-Loy",
+  "lyricist": null,
+  "hero": [
+   "Arjun Kapoor"
+  ],
+  "heroine": [
+   "Alia Bhatt"
+  ],
+  "director": "Abhishek Varman",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/2_States_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/2_States_(2014_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Teri Jhuki Nazar",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Murder 3",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Pritam",
+  "md": "Pritam",
+  "lyricist": null,
+  "hero": [
+   "Randeep Hooda"
+  ],
+  "heroine": [
+   "Aditi Rao Hydari"
+  ],
+  "director": "Vishesh Bhatt",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Murder_3",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Kukkad",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Student of the Year",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Shahid Mallya, Nisha Mascarenhas, Marianne D'Cruz",
+  "md": "Vishal-Shekhar",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": "Karan Johar",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Student_of_the_Year_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Student_of_the_Year",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Bol Na Halke Halke",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Jhoom Barabar Jhoom",
+  "year": 2007,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Rahat Fateh Ali Khan",
+   "Mahalakshmi Iyer"
+  ],
+  "md": "Shankar-Ehsaan-Loy",
+  "lyricist": null,
+  "hero": [
+   "Abhishek Bachchan"
+  ],
+  "heroine": [
+   "Preity Zinta"
+  ],
+  "director": "Shaad Ali",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Jhoom_Barabar_Jhoom",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Tera Chehra",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Sanam Teri Kasam",
+  "year": 2016,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": "Himesh Reshammiya",
+  "lyricist": null,
+  "hero": [
+   "Harshvardhan Rane"
+  ],
+  "heroine": [
+   "Mawra Hocane"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Tu Hi Mera",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Jannat 2",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Shafqat Amanat Ali",
+  "md": "Pritam",
+  "lyricist": "Sayeed Quadri",
+  "hero": [
+   "Emraan Hashmi"
+  ],
+  "heroine": [
+   "Esha Gupta"
+  ],
+  "director": "Kunal Deshmukh",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Jannat_2",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Subhanallah",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Yeh Jawaani Hai Deewani",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Sreerama Chandra, Shilpa Rao",
+  "md": "Pritam",
+  "lyricist": null,
+  "hero": [
+   "Ranbir Kapoor"
+  ],
+  "heroine": [
+   "Deepika Padukone"
+  ],
+  "director": "Ayan Mukerji",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "gf-drive"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Yeh_Jawaani_Hai_Deewani_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Yeh_Jawaani_Hai_Deewani",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Koi Kahe Kehta Rahe",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Dil Chahta Hai",
+  "year": 2001,
+  "apple": null,
+  "ms": null,
+  "singers": "Shankar Mahadevan, Shaan, KK",
+  "md": "Shankar-Ehsaan-Loy",
+  "lyricist": "Javed Akhtar",
+  "hero": null,
+  "heroine": null,
+  "director": "Farhan Akhtar",
+  "moods": [
+   "friends",
+   "nostalgia"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "drinks-early"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Dil_Chahta_Hai_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Dil_Chahta_Hai",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "O Gujariya",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Queen",
+  "year": 2014,
+  "apple": null,
+  "ms": null,
+  "singers": "Shefali Alvares, Nikhil D'Souza",
+  "md": "Amit Trivedi",
+  "lyricist": "Anvita Dutt except where noted",
+  "hero": null,
+  "heroine": null,
+  "director": "Vikas Bahl",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "gf-drive"
+  ],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Queen_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Queen_(2013_film)",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Masakali",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Delhi-6",
+  "year": 2009,
+  "apple": null,
+  "ms": null,
+  "singers": "Mohit Chauhan",
+  "md": "A.R. Rahman",
+  "lyricist": null,
+  "hero": [
+   "Abhishek Bachchan"
+  ],
+  "heroine": [
+   "Sonam Kapoor"
+  ],
+  "director": "Rakesh Omprakash Mehra",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "morning"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Delhi-6",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Dil Kyun Yeh Mera",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kites",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "KK"
+  ],
+  "md": "Rajesh Roshan",
+  "lyricist": null,
+  "hero": [
+   "Hrithik Roshan"
+  ],
+  "heroine": [
+   "Barbara Mori"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "heartbreak"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kite",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Gal Mitthi Mitthi",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Aisha",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Tochi Raina",
+  "md": "Amit Trivedi",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": "Rajshree Ojha",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-group"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Aisha_(2010_film)",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Tumhi Dekho Naa",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kabhi Alvida Naa Kehna",
+  "year": 2006,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sonu Nigam",
+   "Alka Yagnik"
+  ],
+  "md": "Shankar-Ehsaan-Loy",
+  "lyricist": null,
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Rani Mukerji"
+  ],
+  "director": "Karan Johar",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kabhi_Alvida_Naa_Kehna",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Shukran Allah",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kurbaan",
+  "year": 2009,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Sonu Nigam",
+   "Shreya Ghoshal"
+  ],
+  "md": "Salim-Sulaiman",
+  "lyricist": null,
+  "hero": [
+   "Saif Ali Khan"
+  ],
+  "heroine": [
+   "Kareena Kapoor"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Jeena Jeena",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Badlapur",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": "Atif Aslam",
+  "md": "Sachin-Jigar",
+  "lyricist": "Priya Saraiya and Dinesh Vijan",
+  "hero": [
+   "Varun Dhawan"
+  ],
+  "heroine": [
+   "Yami Gautam"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Badlapur_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Badlapur",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Tera Rastaa Chhodoon Na",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Chennai Express",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Anusha Mani, Amitabh Bhattacharya",
+  "md": "Vishal-Shekhar",
+  "lyricist": "Amitabh Bhattacharya; Yo Yo Honey Singh for \"Lungi Dance\" and additional Tamil Lyrics for \"1 2 3 4 Get On The Dance Floor\" and \"Titli\" by Niranjan Iyengar",
+  "hero": [
+   "Shah Rukh Khan"
+  ],
+  "heroine": [
+   "Deepika Padukone"
+  ],
+  "director": "Rohit Shetty",
+  "moods": [
+   "romance",
+   "dance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gf-drive",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Chennai_Express_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Chennai_Express",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Falak Tak",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Tashan",
+  "year": 2008,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Udit Narayan",
+   "Mahalakshmi Iyer"
+  ],
+  "md": "Vishal-Shekhar",
+  "lyricist": null,
+  "hero": [
+   "Akshay Kumar"
+  ],
+  "heroine": [
+   "Kareena Kapoor"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gf-drive",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Aawaara Angaara",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Tere Ishk Mein",
+  "year": 2025,
+  "apple": null,
+  "ms": null,
+  "singers": "Faheem Abdullah",
+  "md": "A.R. Rahman",
+  "lyricist": null,
+  "hero": [
+   "Dhanush"
+  ],
+  "heroine": [
+   "Kriti Sanon"
+  ],
+  "director": "Aanand L. Rai",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Tere_Ishk_Mein_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Tere_Ishk_Mein",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "O Re Piya",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Aaja Nachle",
+  "year": 2007,
+  "apple": null,
+  "ms": null,
+  "singers": "Rahat Fateh Ali Khan, Sadhana Sargam",
+  "md": "Salim-Sulaiman",
+  "lyricist": "Jaideep Sahni",
+  "hero": null,
+  "heroine": [
+   "Madhuri Dixit"
+  ],
+  "director": "Anil Mehta",
+  "moods": [
+   "dance",
+   "romance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "gf-drive"
+  ],
+  "sing": 4,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Aaja_Nachle",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Pani Da Rang",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Vicky Donor",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Ayushmann Khurrana",
+  "md": "Rochak Kohli",
+  "lyricist": "Ayushmann Khurrana, Rochak Kohli",
+  "hero": [
+   "Ayushmann Khurrana"
+  ],
+  "heroine": [
+   "Yami Gautam"
+  ],
+  "director": "Shoojit Sircar",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "morning"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Vicky_Donor_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Vicky_Donor",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Dus Bahane",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Dus",
+  "year": 2005,
+  "apple": null,
+  "ms": null,
+  "singers": "KK, Shaan",
+  "md": "Vishal-Shekhar",
+  "lyricist": "Panchhi Jalonvi",
+  "hero": null,
+  "heroine": null,
+  "director": "Anubhav Sinha",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drive-group"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "group",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Dus",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Aavan Jaavan",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "War 2",
+  "year": 2025,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh",
+   "Nikhita Gandhi"
+  ],
+  "md": "Pritam",
+  "lyricist": null,
+  "hero": [
+   "Hrithik Roshan"
+  ],
+  "heroine": [
+   "Kiara Advani"
+  ],
+  "director": null,
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 5,
+  "scenes": [
+   "drinks-peak",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Party On My Mind",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Race 2",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "KK, Shefali Alvares, Yo Yo Honey Singh",
+  "md": "Pritam",
+  "lyricist": "Prashant Ingole , Yo Yo Honey Singh",
+  "hero": null,
+  "heroine": null,
+  "director": "Abbas–Mustan",
+  "moods": [
+   "dance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "drinks-peak"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Race_2",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Uff Teri Adaa",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Karthik Calling Karthik",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": "Shankar Mahadevan, Alyssa Mendonsa",
+  "md": "Pritam",
+  "lyricist": null,
+  "hero": [
+   "Farhan Akhtar"
+  ],
+  "heroine": [
+   "Deepika Padukone"
+  ],
+  "director": "Vijay Lalwani",
+  "moods": [
+   "dance",
+   "romance"
+  ],
+  "energy": 4,
+  "scenes": [
+   "house-party",
+   "gf-drive"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Karthik_Calling_Karthik",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Guzarish",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Guzaarish",
+  "year": 2010,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Satinder Sartaaj"
+  ],
+  "md": "Sanjay Leela Bhansali",
+  "lyricist": null,
+  "hero": [
+   "Hrithik Roshan"
+  ],
+  "heroine": [
+   "Aishwarya Rai Bachchan"
+  ],
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Uyi Amma",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Azaad",
+  "year": 2026,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Amit Trivedi",
+   "Madhubanti Bagchi"
+  ],
+  "md": "Amit Trivedi",
+  "lyricist": null,
+  "hero": [
+   "Ajay Devgn"
+  ],
+  "heroine": [
+   "Rasha Thadani"
+  ],
+  "director": null,
+  "moods": [
+   "family",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-group",
+   "parents"
+  ],
+  "sing": 3,
+  "familiar": 2,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Halka Halka",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Fanney Khan",
+  "year": 2018,
+  "apple": null,
+  "ms": null,
+  "singers": "Sunidhi Chauhan, Divya Kumar",
+  "md": "Amit Trivedi",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": "Atul Manjrekar",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Fanney_Khan_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Fanney_Khan",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Sitaare",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Ikkis",
+  "year": 2026,
+  "apple": null,
+  "ms": null,
+  "singers": "Arijit Singh",
+  "md": "Sachin-Jigar",
+  "lyricist": null,
+  "hero": [
+   "Agastya Nanda"
+  ],
+  "heroine": null,
+  "director": "Sriram Raghavan",
+  "moods": [
+   "reflective",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "morning"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Ikkis_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Ikkis",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Achchi Lagti Ho",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Kuch Naa Kaho",
+  "year": 2003,
+  "apple": null,
+  "ms": null,
+  "singers": "Kavita Krishnamurthy, Udit Narayan",
+  "md": "Anu Malik",
+  "lyricist": "Javed Akhtar",
+  "hero": [
+   "Abhishek Bachchan"
+  ],
+  "heroine": [
+   "Aishwarya Rai Bachchan"
+  ],
+  "director": "Rohan Sippy",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Kuch_Naa_Kaho",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Phir Se",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Dhurandhar The Revenge",
+  "year": 2026,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh",
+   "Shashwat Sachdev"
+  ],
+  "md": "Shashwat Sachdev",
+  "lyricist": null,
+  "hero": [
+   "Ranveer Singh"
+  ],
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "mass",
+   "reflective"
+  ],
+  "energy": 4,
+  "scenes": [
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Jaiye Sajana",
+  "title_native": null,
+  "lang": "Urdu/Punjabi",
+  "group": null,
+  "film": "Dhurandhar The Revenge",
+  "year": 2026,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Jasmine Sandlas",
+   "Satinder Sartaaj"
+  ],
+  "md": "Shashwat Sachdev",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": null,
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "drive-solo",
+   "gf-missing"
+  ],
+  "sing": 3,
+  "familiar": 2,
+  "vocal": "duet",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": null,
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Mann Mera",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Table No. 21",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Gajendra Verma"
+  ],
+  "md": "Gajendra Verma",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": "Aditya Datt",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 3,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Table_No._21",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Hasi Ban Gaye",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Hamari Adhuri Kahani",
+  "year": 2015,
+  "apple": null,
+  "ms": null,
+  "singers": [
+   "Arijit Singh"
+  ],
+  "md": "Mithoon",
+  "lyricist": null,
+  "hero": [
+   "Emraan Hashmi"
+  ],
+  "heroine": [
+   "Vidya Balan"
+  ],
+  "director": "Mohit Suri",
+  "moods": [
+   "romance",
+   "heartbreak"
+  ],
+  "energy": 2,
+  "scenes": [
+   "drive-solo",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Hamari_Adhuri_Kahani",
+  "src2": null,
+  "check": "unverified",
+  "notes": "Not matched on Wikipedia or Apple Music; credits come from the pick list."
+ },
+ {
+  "title": "Phir Le Aaya Dil",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Barfi!",
+  "year": 2012,
+  "apple": null,
+  "ms": null,
+  "singers": "Rekha Bhardwaj",
+  "md": "Pritam",
+  "lyricist": "Sayeed Quadri",
+  "hero": [
+   "Ranbir Kapoor"
+  ],
+  "heroine": null,
+  "director": "Anurag Basu",
+  "moods": [
+   "romance",
+   "calm"
+  ],
+  "energy": 2,
+  "scenes": [
+   "gf-drive",
+   "rain"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Barfi!_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Barfi!",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Chahun Main Ya Naa",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Aashiqui 2",
+  "year": 2013,
+  "apple": null,
+  "ms": null,
+  "singers": "Arijit Singh, Palak Muchhal",
+  "md": "Ankit Tiwari",
+  "lyricist": "Irshad Kamil",
+  "hero": [
+   "Aditya Roy Kapur"
+  ],
+  "heroine": [
+   "Shraddha Kapoor"
+  ],
+  "director": "Mohit Suri",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Aashiqui_2_(soundtrack)",
+  "src2": "https://en.wikipedia.org/wiki/Aashiqui_2",
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Aashiq Banaya Aapne",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Aashiq Banaya Aapne",
+  "year": 2005,
+  "apple": null,
+  "ms": null,
+  "singers": "Himesh Reshammiya and Shreya Ghoshal",
+  "md": "Himesh Reshammiya",
+  "lyricist": "Sameer Anjaan",
+  "hero": [
+   "Emraan Hashmi"
+  ],
+  "heroine": [
+   "Tanushree Dutta"
+  ],
+  "director": "Aditya Datt",
+  "moods": [
+   "romance",
+   "happy"
+  ],
+  "energy": 4,
+  "scenes": [
+   "gf-drive",
+   "house-party"
+  ],
+  "sing": 4,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Aashiq_Banaya_Aapne",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Tera Surroor",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Teraa Surroor",
+  "year": 2007,
+  "apple": null,
+  "ms": null,
+  "singers": "Himesh Reshammiya",
+  "md": "Himesh Reshammiya",
+  "lyricist": null,
+  "hero": null,
+  "heroine": null,
+  "director": "Shawn Arranha",
+  "moods": [
+   "romance",
+   "longing"
+  ],
+  "energy": 3,
+  "scenes": [
+   "gf-drive",
+   "drive-solo"
+  ],
+  "sing": 3,
+  "familiar": 4,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Teraa_Surroor",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ },
+ {
+  "title": "Ram Siya Ram",
+  "title_native": null,
+  "lang": "Hindi",
+  "group": null,
+  "film": "Adipurush",
+  "year": 2023,
+  "apple": null,
+  "ms": null,
+  "singers": "Sachet–Parampara",
+  "md": "Sachet-Parampara",
+  "lyricist": "Manoj Muntashir",
+  "hero": null,
+  "heroine": null,
+  "director": "Om Raut",
+  "moods": [
+   "devotion",
+   "reflective"
+  ],
+  "energy": 3,
+  "scenes": [
+   "temple",
+   "meditation"
+  ],
+  "sing": 3,
+  "familiar": 5,
+  "vocal": "male",
+  "oneoff_type": null,
+  "oneoff_reason": null,
+  "tags": [],
+  "why": null,
+  "genre": null,
+  "deity": null,
+  "work_id": null,
+  "src": "https://en.wikipedia.org/wiki/Adipurush",
+  "src2": null,
+  "check": "verified",
+  "notes": null
+ }
+]

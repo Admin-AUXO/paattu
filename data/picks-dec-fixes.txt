@@ -1,0 +1,12 @@
+English|Thriller|Thriller (song)|dance|4|house-party,drinks-peak|4|5|male|||tags=artist-best;why=Michael Jackson Thriller best-selling album, song Hot 100 top 10 (Wikipedia);year=1983;artist=Michael Jackson
+English|Empire State of Mind|Empire State of Mind|reflective|4|drive-group,morning|5|5|duet|||tags=rap,chart;why=Jay-Z and Alicia Keys, Billboard number one 2009 (Wikipedia);year=2009;artist=Jay-Z
+English|Vivir Mi Vida|Vivir Mi Vida|happy|4|drinks-peak,house-party|4|4|male|||tags=latin;artist=Marc Anthony
+English|Treasure|Treasure (Bruno Mars song)|happy,party|4|gf-drive,house-party|5|5|male|||artist=Bruno Mars
+English|HUMBLE.|-|mass,dance|5|gym,drive-group|4|5|male|||artist=Kendrick Lamar;genre=rap;tags=rap
+English|Anti-Hero|Anti-Hero (song)|reflective|3|drive-solo,house-party|5|5|female|||tags=viral,chart;why=Taylor Swift Billboard number one 2022 (Wikipedia);year=2022;artist=Taylor Swift
+English|Vogue|Vogue (song)|dance|4|house-party,drinks-peak|3|4|female|||artist=Madonna
+English|Toxic|Toxic (song)|dance|4|house-party,drinks-peak|3|4|female|||artist=Britney Spears
+English|Scar Tissue|Scar Tissue|reflective|3|drive-solo,drive-group|3|4|male|||artist=Red Hot Chili Peppers
+English|Learn to Fly|Learn to Fly|happy,friends|4|drive-group|4|3|male|||artist=Foo Fighters
+English|I Gotta Feeling|I Gotta Feeling|dance,happy|5|house-party,drinks-peak|5|5|group|||artist=The Black Eyed Peas
+English|Pompeii|Pompeii (song)|happy,dance|4|drive-group,beach|5|4|male|||artist=Bastille
