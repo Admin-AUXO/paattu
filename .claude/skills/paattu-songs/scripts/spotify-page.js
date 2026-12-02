@@ -3,13 +3,14 @@ window.PT = (() => {
   const ld = k => { try { return JSON.parse(localStorage.getItem(k) || 'null') } catch { return null } };
   const sv = (k, v) => localStorage.setItem(k, JSON.stringify(v));
   const go = p => { history.pushState({}, '', p); dispatchEvent(new PopStateEvent('popstate', { state: {} })); };
+  const H = a => a.getAttribute('href') || '';
   const rows = () => [...document.querySelectorAll('[data-testid="tracklist-row"]')];
   const rowData = r => {
     const as = [...r.querySelectorAll('a')];
-    const t = as.find(a => a.getAttribute('href').startsWith('/track/'));
+    const t = as.find(a => H(a).startsWith('/track/'));
     if (!t) return null;
     const img = r.querySelector('img[src*="i.scdn.co/image/"]');
-    return { id: t.getAttribute('href').slice(7), t: t.textContent.trim(), a: as.filter(a => a.getAttribute('href').startsWith('/artist/')).map(a => a.textContent.trim()), al: (as.find(a => a.getAttribute('href').startsWith('/album/')) || {}).textContent || '', img: img ? img.src.split('/image/')[1] : '' };
+    return { id: H(t).slice(7), t: t.textContent.trim(), a: as.filter(a => H(a).startsWith('/artist/')).map(a => a.textContent.trim()), al: (as.find(a => H(a).startsWith('/album/')) || {}).textContent || '', img: img ? img.src.split('/image/')[1] : '' };
   };
   async function playlistsFor(q) {
     const prev = [...document.querySelectorAll('a[href^="/playlist/"]')].slice(0, 3).map(a => a.getAttribute('href')).join();
