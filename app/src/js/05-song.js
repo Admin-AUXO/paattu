@@ -44,7 +44,7 @@ function songSheet(id){
       <p class="sc-film">${esc(film||s.singers[0]||'')}</p>
       <div class="sc-meta">${s.year?`<span>${s.year}</span><i></i>`:''}<span>${esc(s.lang)}${D.langNote?` · ${esc(D.langNote)}`:''}</span></div>
       <div class="sc-fp"><dl class="sc-facts">
-        <div><dt>Mood</dt><dd>${MOODS[s.mood]?`<span style="color:hsl(${MOODS[s.mood][1]} 90% 72%)">${MOODS[s.mood][0]}</span>`:''}${s.mood2&&MOODS[s.mood2]?`<small>+ ${MOODS[s.mood2][0]}</small>`:''}</dd></div>
+        <div><dt>Mood</dt><dd>${MOODS[s.mood]?`<span style="color:hsl(${MOODS[s.mood][1]} 85% var(--tintL))">${MOODS[s.mood][0]}</span>`:''}${s.mood2&&MOODS[s.mood2]?`<small>+ ${MOODS[s.mood2][0]}</small>`:''}</dd></div>
         <div><dt>Sound</dt><dd>${VIBES[s.vibe]||'—'}</dd></div>
         <div><dt>Energy</dt><dd>${ebar(s.energy)}<small>${EN}</small></dd></div>
       </dl>

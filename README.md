@@ -6,7 +6,7 @@ Open `app/Paattu.html` on a phone or in a browser. It works offline; search impr
 
 ## The flow
 
-1. **Who's with you?** Pick Just me, With her, Friends or Family. Home then shows only the settings for that company, with your recent settings above.
+1. **Who's with you?** Pick Just me, Partner, Friends or Family. Home then shows only the settings for that company.
 2. **Pick a setting.** Each tile shows the energy curve and how many songs fit.
 3. **Read the queue.** "Up next" is a ready queue of five songs:
    - It follows the setting's energy curve.
@@ -112,11 +112,11 @@ The aim: a song appears only where it genuinely belongs.
 - **One main mood**, at most one genuine second mood. The moods are Romantic, Longing, Heartbreak, Happy, Party, Pumped, Peaceful, Nostalgic, Reflective and Devotional. A mood filter matches either one.
 - **One sound:** melody, dance, mass anthem, folk, gaana, rap and hip hop, Sufi and qawwali, pop and rock, chants and bhajans, classical, or instrumental.
 - **Theme** (family, friendship) and **collections** (chart, award, hero-best, artist-best, cult, stoner, rap, viral, one-off) are separate labels, not moods.
-- **Setting-fit rules** in `data/merge.mjs` remove settings that don't suit a song's energy and mood, and each song keeps at most three. For example:
+- **Setting-fit rules** in `data/merge.mjs` remove settings that don't suit a song's energy and mood, and each song keeps the three best-fitting settings (the getaway setting counts toward the three). For example:
   - Gym needs energy 4 or more and a party, pumped or happy mood.
   - Candle-lit needs energy 2 or less and a romantic, peaceful or longing mood.
   - Focus is instrumental only, and temple is devotional only.
-  - Heartbreak never goes to a drive with her.
+  - Heartbreak never goes to a long drive with a partner.
 
   This pass dropped about 300 weak setting tags. Songs now average about 2.5 settings.
 - **No close fits.** The picker shows only songs tagged for the setting.

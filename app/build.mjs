@@ -58,22 +58,26 @@ const shell = head
   + `<link rel="preload" href="${coreF}" as="fetch" crossorigin><link rel="preload" href="${appF}" as="script">
 <script>${expand}window.__SB=${js(sb)};window.__DETAILS_URL=${js(detF)};window.__ART_URL=${js(artF)};
 fetch(${js(coreF)}).then(r=>r.json()).then(d=>{window.__SONGS=__ex(d);const s=document.createElement('script');s.src=${js(appF)};document.body.appendChild(s)}).catch(()=>{document.getElementById('app').textContent='Could not load the song list. Check your connection and reload.'});
-if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js'));</script>\n`;
+addEventListener('load',()=>{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}});</script>\n`;
 put('index.html', shell);
 const ver = h(coreF + appF + detF + artF + shell);
-put('sw.js', `const C='paattu-${ver}',IMG='paattu-img',PRE=['./','index.html',${js(appF)},${js(coreF)},${js(detF)},${js(artF)},'manifest.webmanifest','icon.svg','icon-192.png','icon-512.png'];
-const IMGHOST=['i.scdn.co','i.ytimg.com','upload.wikimedia.org','thumb.wikimedia.org','fonts.gstatic.com','fonts.googleapis.com'];
-self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(PRE)))});
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C&&x!==IMG).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+put('sw.js', `const C='paattu-${ver}',IMG='paattu-img',FONT='paattu-font',LIB='paattu-lib',PRE=['./','index.html',${js(appF)},${js(coreF)},${js(detF)},${js(artF)},'manifest.webmanifest','icon.svg','icon-192.png','icon-512.png'];
+const IMGHOST=['i.scdn.co','i.ytimg.com','upload.wikimedia.org','thumb.wikimedia.org'],FONTHOST=['fonts.gstatic.com','fonts.googleapis.com'],FUSE='https://cdnjs.cloudflare.com/ajax/libs/fuse.js/7.0.0/fuse.min.js',KEEP=[C,IMG,FONT,LIB],CAP=900;
+let puts=0;
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(Promise.all([caches.open(C).then(c=>c.addAll(PRE)),caches.open(LIB).then(c=>c.match(FUSE).then(m=>m||fetch(FUSE,{mode:'cors'}).then(x=>x.ok&&c.put(FUSE,x)))).catch(()=>{})]))});
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>!KEEP.includes(x)).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 const trim=async(n,max)=>{const c=await caches.open(n),k=await c.keys();for(let i=0;i<k.length-max;i++)await c.delete(k[i])};
+const swr=(e,name,req,cap)=>e.respondWith(caches.open(name).then(c=>c.match(req).then(m=>{const n=fetch(req).then(x=>{if(x.ok){e.waitUntil(c.put(req,x.clone()).then(()=>cap&&++puts%25===0?trim(name,cap):0).catch(()=>{}))}return x}).catch(()=>m||Response.error());return m||n})));
 self.addEventListener('fetch',e=>{
 const r=e.request,u=new URL(r.url);
 if(r.method!=='GET')return;
 if(u.origin!==location.origin){
-if(IMGHOST.includes(u.hostname)||u.hostname.endsWith('.mzstatic.com'))e.respondWith(caches.open(IMG).then(c=>c.match(r).then(m=>{const n=fetch(r).then(x=>{if(x.ok||x.type==='opaque'){c.put(r,x.clone());if(Math.random()<.04)trim(IMG,900)}return x}).catch(()=>m);return m||n})));
+if(r.url===FUSE){e.respondWith(caches.open(LIB).then(c=>c.match(FUSE).then(m=>m||fetch(FUSE,{mode:'cors'}).then(x=>{if(x.ok)e.waitUntil(c.put(FUSE,x.clone()));return x}))));return}
+if(FONTHOST.includes(u.hostname))swr(e,FONT,r,0);
+else if(IMGHOST.includes(u.hostname)||u.hostname.endsWith('.mzstatic.com'))swr(e,IMG,r,CAP);
 return}
-if(r.mode==='navigate'){e.respondWith(caches.match('index.html').then(m=>{const n=fetch(r).then(x=>{const c=x.clone();caches.open(C).then(y=>y.put('index.html',c));return x}).catch(()=>m);return m||n}));return}
-e.respondWith(caches.match(r).then(m=>m||fetch(r).then(x=>{if(x.ok){const c=x.clone();caches.open(C).then(y=>y.put(r,c))}return x})))});`);
+if(r.mode==='navigate'){e.respondWith(caches.match('index.html').then(m=>{const n=fetch(r).then(x=>{if(x.ok)e.waitUntil(caches.open(C).then(y=>y.put('index.html',x.clone())).catch(()=>{}));return x}).catch(()=>m);return m||n}));return}
+e.respondWith(caches.match(r).then(m=>m||fetch(r).then(x=>{if(x.ok)e.waitUntil(caches.open(C).then(y=>y.put(r,x.clone())).catch(()=>{}));return x})))});`);
 put('.nojekyll', '');
 
 const gz = f => (zlib.gzipSync(fs.readFileSync(new URL(f, dist))).length / 1024).toFixed(0) + 'KB';

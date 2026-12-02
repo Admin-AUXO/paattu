@@ -27,44 +27,44 @@ const PAT = {
   chill:'radial-gradient(#fff 1px,transparent 1.2px) 0 0/9px 9px'
 };
 const TAGHUE = {chart:36,hit:36,award:48,cult:300,viral:330,stoner:140,rap:0,'hero-best':20,'artist-best':200,'one-off':170,fifa12:120,indie:260,score:215,tv:215,game:190,anime:340,drinking:25,remix:285,edm:195,trippy:275,reggae:100,jazz:35,afro:60,singalong:150,deep:250,duet:340,throwback:30,fresh:160};
-const TAGS = {singalong:'Singalong',deep:'Deep cuts',duet:'Duets',throwback:'Throwbacks',fresh:'Fresh (2024 on)',remix:'Remixes and mashups',drinking:'Drinking songs',score:'Film, TV & game scores',tv:'TV themes',game:'Game music',anime:'Anime',fifa12:'FIFA 12',chart:'Chart toppers',hit:'Big hits',award:'Award winners','hero-best':"Heroes' best",'artist-best':"Artists' best",cult:'Cult hits',stoner:'Stoner',rap:'Rap',viral:'Viral','one-off':'One-off hits',indie:'Indie',edm:'EDM',trippy:'Trippy',reggae:'Reggae',jazz:'Jazz',afro:'Afrobeats'};
+const TAGS = {singalong:'Singalong',deep:'Deep cuts',duet:'Duets',throwback:'Throwbacks',fresh:'New since 2024',remix:'Remixes and mashups',drinking:'Drinking songs',score:'Film, TV & game scores',tv:'TV themes',game:'Game music',anime:'Anime',fifa12:'FIFA 12',chart:'Chart toppers',hit:'Big hits',award:'Award winners','hero-best':"Heroes' best",'artist-best':"Artists' best",cult:'Cult hits',stoner:'Hazy',rap:'Rap',viral:'Viral','one-off':'One-off hits',indie:'Indie',edm:'EDM',trippy:'Trippy',reggae:'Reggae',jazz:'Jazz',afro:'Afrobeats'};
 const ROLES = {singers:'Singer',md:'Music director',lyricists:'Lyricist',heroes:'Hero',heroines:'Heroine',director:'Director'};
-const WHO = {me:'Just me',her:'With her',friends:'Friends',family:'Family'};
+const WHO = {me:'Just me',her:'Partner',friends:'Friends',family:'Family'};
 const WHOHUE = {me:212,her:345,friends:32,family:150};
 const NOW=new Date().getFullYear();
 const PACKS = {
-  stoner:{n:'Stoner and trippy',sub:'Hazy grooves, good beats',h:140,test:s=>s.tags.includes('stoner')||s.tags.includes('trippy')||s.vibe==='trippy'},
-  rap:{n:'Rap, good music',sub:'Beats with real melody',h:8,test:s=>s.vibe==='rap'||s.tags.includes('rap')},
-  throwback:{n:'Throwback singalongs',sub:'Everyone knows the words',h:30,test:s=>s.tags.includes('singalong')&&s.tags.includes('throwback')},
-  heartbreak:{n:'Heartbreak hours',sub:'Familiar and sad',h:215,test:s=>(s.mood==='heartbreak'||s.mood2==='heartbreak')&&(s.familiar||0)>=3},
-  workout:{n:'Gym and run',sub:'High energy, driving beats',h:8,test:s=>s.scenes.includes('gym')||(s.energy>=5&&['dance','anthem','edm','rap'].includes(s.vibe))},
-  couple:{n:'Duets for two',sub:'Romantic, sung together',h:345,test:s=>s.vocal==='duet'&&(s.mood==='romantic'||s.mood2==='romantic')},
-  chill:{n:'Slow and chill',sub:'Calm, nothing to prove',h:190,test:s=>s.energy<=2&&['chill','jazz','instrumental','classical','indie'].includes(s.vibe)},
-  fresh:{n:'Fresh this year',sub:'2024 and later',h:160,test:s=>s.tags.includes('fresh')},
-  reels:{n:'Reels and TikTok',sub:'Viral, last five years',h:330,test:s=>(s.tags.includes('viral')||s.tags.includes('reels'))&&s.year>=NOW-5}
+  stoner:{n:'Haze',sub:'Trippy grooves and slow burners',h:140,test:s=>s.tags.includes('stoner')||s.tags.includes('trippy')||s.vibe==='trippy'},
+  rap:{n:'Bars and hooks',sub:'Rap with real melody',h:8,test:s=>s.vibe==='rap'||s.tags.includes('rap')},
+  throwback:{n:'Singalong classics',sub:'Everyone knows the words',h:30,test:s=>s.tags.includes('singalong')&&s.tags.includes('throwback')},
+  heartbreak:{n:'Heartbreak hours',sub:'Sad songs you already know',h:215,test:s=>(s.mood==='heartbreak'||s.mood2==='heartbreak')&&(s.familiar||0)>=3},
+  workout:{n:'High gear',sub:'Fast, loud, nonstop',h:8,test:s=>s.scenes.includes('gym')&&s.energy>=4&&['pumped','party','happy'].includes(s.mood)},
+  couple:{n:'Together',sub:'Romantic songs sung as duets',h:345,test:s=>s.vocal==='duet'&&(s.mood==='romantic'||s.mood2==='romantic')},
+  chill:{n:'Low key',sub:'Calm, nothing to prove',h:190,test:s=>s.energy<=2&&['chill','jazz','instrumental','classical','indie'].includes(s.vibe)},
+  fresh:{n:'New releases',sub:'2024 and later',h:160,test:s=>s.tags.includes('fresh')},
+  reels:{n:'Viral hits',sub:'Clips that took off, last five years',h:330,test:s=>(s.tags.includes('viral')||s.tags.includes('reels'))&&s.year>=NOW-5}
 };
 const OCC = [
-  {who:['me'],id:'night-drive',n:'Solo night drive',sc:['drive-solo'],e:[2,3],arc:[2,3,3,2]},
-  {who:['friends'],id:'highway',n:'Highway with friends',sc:['drive-group'],e:[3,5],arc:[3,4,4,3],sing:4,fam:4},
+  {who:['me'],id:'night-drive',n:'Night drive',sc:['drive-solo'],e:[2,3],arc:[2,3,3,2]},
+  {who:['friends'],id:'highway',n:'Road trip',sc:['drive-group'],e:[3,5],arc:[3,4,4,3],sing:4,fam:4},
   {who:['me'],id:'bike',n:'Bike ride',sc:['bike'],e:[3,5],arc:[3,4,5]},
-  {who:['me'],id:'train',n:'Train or bus window',sc:['train'],e:[1,3],arc:[2,2,2]},
-  {who:['her'],id:'gf-drive',n:'Drive together',sc:['gf-drive'],e:[2,4],arc:[2,3,3],fam:3},
-  {who:['her'],id:'gf-intimate',n:'Candle-lit and close',sc:['gf-intimate'],e:[1,2],arc:[1,2,1]},
-  {who:['me','her'],id:'gf-missing',n:'Missing her',sc:['gf-missing'],e:[1,3],arc:[2,2,2]},
-  {who:['friends'],id:'drinks-early',n:'Drinks: first round',sc:['drinks-early'],e:[2,4],arc:[2,3,3],sing:3,fam:4},
-  {who:['friends'],id:'drinks-peak',n:'Drinks: peak',sc:['drinks-peak'],e:[4,5],arc:[4,5,5,4],sing:4,fam:4},
-  {who:['friends'],id:'drinks-late',n:'Drinks: late night',sc:['drinks-late'],e:[1,3],arc:[3,2,2],sing:4,fam:4},
-  {who:['friends'],id:'bonfire',n:'Bonfire singalong',sc:['bonfire'],e:[2,4],arc:[2,3,3,2],sing:4,fam:4},
+  {who:['me'],id:'train',n:'Window seat',sc:['train'],e:[1,3],arc:[2,2,2]},
+  {who:['her'],id:'gf-drive',n:'Long drive',sc:['gf-drive'],e:[2,4],arc:[2,3,3],fam:3},
+  {who:['her'],id:'gf-intimate',n:'Low light',sc:['gf-intimate'],e:[1,2],arc:[1,2,1]},
+  {who:['me','her'],id:'gf-missing',n:'Missing you',sc:['gf-missing'],e:[1,3],arc:[2,2,2]},
+  {who:['friends'],id:'drinks-early',n:'First round',sc:['drinks-early'],e:[2,4],arc:[2,3,3],sing:3,fam:4},
+  {who:['friends'],id:'drinks-peak',n:'Full swing',sc:['drinks-peak'],e:[4,5],arc:[4,5,5,4],sing:4,fam:4},
+  {who:['friends'],id:'drinks-late',n:'Last call',sc:['drinks-late'],e:[1,3],arc:[3,2,2],sing:4,fam:4},
+  {who:['friends'],id:'bonfire',n:'Round the fire',sc:['bonfire'],e:[2,4],arc:[2,3,3,2],sing:4,fam:4},
   {who:['friends','family'],id:'party',n:'House party',sc:['house-party'],e:[3,5],arc:[3,4,5,4],fam:4},
-  {who:['family'],id:'parents',n:'Parents in the car',sc:['parents'],e:[1,4],arc:[2,3,3],fam:4},
+  {who:['family'],id:'parents',n:'Family drive',sc:['parents'],e:[1,4],arc:[2,3,3],fam:4},
   {who:['me','her','family'],id:'rain',n:'Rain and tea',sc:['rain'],e:[1,3],arc:[2,2,2]},
   {who:['me','family'],id:'morning',n:'Sunday morning',sc:['morning'],e:[2,4],arc:[2,3,3]},
-  {who:['me','family'],id:'temple',n:'Temple and prayer',sc:['temple'],e:[1,5],arc:[2,3,3]},
+  {who:['me','family'],id:'temple',n:'Prayer',sc:['temple'],e:[1,5],arc:[2,3,3]},
   {who:['me'],id:'gym',n:'Gym',sc:['gym'],e:[4,5],arc:[4,5,5,4]},
   {who:['me'],id:'focus',n:'Focus',sc:['focus'],e:[1,4],arc:[2,2,2]},
   {who:['me','her'],id:'sleep',n:'Sleep',sc:['sleep','meditation'],e:[1,2],arc:[2,1,1]},
   {who:['her'],id:'beach',n:'Beach',sc:['beach'],e:[2,4],arc:[2,3,3]},
-  {who:['me','her'],id:'river',n:'Riverside resort',sc:['river'],e:[1,3],arc:[2,2,3,2]}
+  {who:['me','her'],id:'river',n:'Getaway',sc:['river'],e:[1,3],arc:[2,2,3,2]}
 ];
 const SACRED = ['river','drinks-early','drinks-peak','drinks-late','party','bonfire','gf-intimate','gym','beach'];
 const PLAYERS = {

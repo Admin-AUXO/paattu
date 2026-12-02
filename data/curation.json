@@ -22226,6 +22226,940 @@
    },
    "src": "tags",
    "why": "tag add"
+  },
+  {
+   "id": "venmathi-venmathiye-minnale",
+   "title": "venmathi-venmathiye-minnale",
+   "set": {
+    "md": [
+     "Harris Jayaraj"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "oh-shanthi-shanthi-vaaranam-aayiram",
+   "title": "oh-shanthi-shanthi-vaaranam-aayiram",
+   "set": {
+    "md": [
+     "Harris Jayaraj"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "iragai-pole-naan-mahaan-alla",
+   "title": "iragai-pole-naan-mahaan-alla",
+   "set": {
+    "md": [
+     "Yuvan Shankar Raja"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "ethir-neechal-ethir-neechal",
+   "title": "ethir-neechal-ethir-neechal",
+   "set": {
+    "md": [
+     "Anirudh Ravichander"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "mazhai-vara-pogudhae-yennai-arindhaal",
+   "title": "mazhai-vara-pogudhae-yennai-arindhaal",
+   "set": {
+    "md": [
+     "Harris Jayaraj"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "takkaru-takkaru-kaththi-sandai",
+   "title": "takkaru-takkaru-kaththi-sandai",
+   "set": {
+    "md": [
+     "Hiphop Tamizha"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "mersalaayitten-mersal",
+   "title": "mersalaayitten-mersal",
+   "set": {
+    "singers": [
+     "Arjun Kanungo",
+     "Shashaa Tirupati"
+    ]
+   },
+   "src": "gap",
+   "why": "Mersal soundtrack credits"
+  },
+  {
+   "id": "vaaney-vaaney-viswasam",
+   "title": "vaaney-vaaney-viswasam",
+   "set": {
+    "md": [
+     "D. Imman"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "mazhai-kuruvi-chekka-chivantha-vaanam",
+   "title": "mazhai-kuruvi-chekka-chivantha-vaanam",
+   "set": {
+    "md": [
+     "A. R. Rahman"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "maara-theme-soorarai-pottru",
+   "title": "maara-theme-soorarai-pottru",
+   "set": {
+    "md": [
+     "G. V. Prakash Kumar"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "naanga-vera-maari-valimai",
+   "title": "naanga-vera-maari-valimai",
+   "set": {
+    "md": [
+     "Yuvan Shankar Raja"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "yaar-ivan-sulthan",
+   "title": "yaar-ivan-sulthan",
+   "set": {
+    "md": [
+     "Vivek-Mervin"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "jolly-o-gymkhana-beast",
+   "title": "jolly-o-gymkhana-beast",
+   "set": {
+    "md": [
+     "Anirudh Ravichander"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "halamithi-habibo-beast",
+   "title": "halamithi-habibo-beast",
+   "set": {
+    "md": [
+     "Anirudh Ravichander"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "og-sambavam-good-bad-ugly",
+   "title": "og-sambavam-good-bad-ugly",
+   "set": {
+    "md": [
+     "G. V. Prakash Kumar"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "rangamma-mangamma-rangasthalam",
+   "title": "rangamma-mangamma-rangasthalam",
+   "set": {
+    "md": [
+     "Devi Sri Prasad"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "jigelu-rani-rangasthalam",
+   "title": "jigelu-rani-rangasthalam",
+   "set": {
+    "md": [
+     "Devi Sri Prasad"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "everest-anchuna-maharishi",
+   "title": "everest-anchuna-maharishi",
+   "set": {
+    "md": [
+     "Devi Sri Prasad"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "daakko-daakko-meka-pushpa-the-rise",
+   "title": "daakko-daakko-meka-pushpa-the-rise",
+   "set": {
+    "md": [
+     "Devi Sri Prasad"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "eyy-bidda-idhi-naa-adda-pushpa-the-rise",
+   "title": "eyy-bidda-idhi-naa-adda-pushpa-the-rise",
+   "set": {
+    "md": [
+     "Devi Sri Prasad"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "adavi-thalli-maata-bheemla-nayak",
+   "title": "adavi-thalli-maata-bheemla-nayak",
+   "set": {
+    "md": [
+     "Thaman S"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "oh-my-lilly-tillu-square",
+   "title": "oh-my-lilly-tillu-square",
+   "set": {
+    "md": [
+     "Ram Miriyala",
+     "Achu Rajamani"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "poomuthole-joseph",
+   "title": "poomuthole-joseph",
+   "set": {
+    "md": [
+     "Ranjin Raj"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "pularikalo-ee-ma-yau",
+   "title": "pularikalo-ee-ma-yau",
+   "set": {
+    "md": [
+     "Prashant Pillai"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "uyire-minnal-murali",
+   "title": "uyire-minnal-murali",
+   "set": {
+    "md": [
+     "Sushin Shyam",
+     "Shaan Rahman"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "madari-coke-studio-at-mtv-season-2",
+   "title": "madari-coke-studio-at-mtv-season-2",
+   "set": {
+    "year": 2012
+   },
+   "src": "gap",
+   "why": "Coke Studio @ MTV Season 2 aired 2012"
+  },
+  {
+   "id": "paagal-badshah",
+   "title": "paagal-badshah",
+   "set": {
+    "year": 2019
+   },
+   "src": "gap",
+   "why": "Paagal single, 2019"
+  },
+  {
+   "id": "blue-eyes-yo-yo-honey-singh",
+   "title": "blue-eyes-yo-yo-honey-singh",
+   "set": {
+    "year": 2013
+   },
+   "src": "gap",
+   "why": "Blue Eyes single, 2013"
+  },
+  {
+   "id": "tera-mera-rishta-awarapan",
+   "title": "tera-mera-rishta-awarapan",
+   "set": {
+    "md": [
+     "Pritam"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "zara-sa-jannat-disambiguation",
+   "title": "zara-sa-jannat-disambiguation",
+   "set": {
+    "md": [
+     "Pritam"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "manjha-kai-po-che",
+   "title": "manjha-kai-po-che",
+   "set": {
+    "md": [
+     "Amit Trivedi"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "meethi-boliyaan-kai-po-che",
+   "title": "meethi-boliyaan-kai-po-che",
+   "set": {
+    "md": [
+     "Amit Trivedi"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "zehnaseeb-hasee-toh-phasee",
+   "title": "zehnaseeb-hasee-toh-phasee",
+   "set": {
+    "md": [
+     "Vishal-Shekhar"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "janam-janam-pritam",
+   "title": "janam-janam-pritam",
+   "set": {
+    "md": [
+     "Pritam"
+    ]
+   },
+   "src": "gap",
+   "why": "Janam Janam is from Dilwale (2015)"
+  },
+  {
+   "id": "bol-do-na-zara-azhar",
+   "title": "bol-do-na-zara-azhar",
+   "set": {
+    "md": [
+     "Amaal Mallik"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "kar-gayi-chull-kapoor-sons",
+   "title": "kar-gayi-chull-kapoor-sons",
+   "set": {
+    "md": [
+     "Badshah",
+     "Amaal Mallik"
+    ]
+   },
+   "src": "gap",
+   "why": "Kapoor & Sons credits"
+  },
+  {
+   "id": "mein-hoon-dhoni-m-s-dhoni-the-untold-story",
+   "title": "mein-hoon-dhoni-m-s-dhoni-the-untold-story",
+   "set": {
+    "md": [
+     "Amaal Mallik"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "hawayein-jab-harry-met-sejal",
+   "title": "hawayein-jab-harry-met-sejal",
+   "set": {
+    "md": [
+     "Pritam"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "hum-safar-badrinath-ki-dulhania",
+   "title": "hum-safar-badrinath-ki-dulhania",
+   "set": {
+    "md": [
+     "Akhil Sachdeva"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "cheez-badi-machine",
+   "title": "cheez-badi-machine",
+   "set": {
+    "md": [
+     "Tanishk Bagchi"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "kabhii-tumhhe-shaadi-mein-zaroor-aana",
+   "title": "kabhii-tumhhe-shaadi-mein-zaroor-aana",
+   "set": {
+    "md": [
+     "Javed-Mohsin"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "main-tera-boyfriend-raabta",
+   "title": "main-tera-boyfriend-raabta",
+   "set": {
+    "md": [
+     "Pritam"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "pal-jalebi",
+   "title": "pal-jalebi",
+   "set": {
+    "md": [
+     "Javed-Mohsin"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "ae-watan-raazi",
+   "title": "ae-watan-raazi",
+   "set": {
+    "md": [
+     "Shankar-Ehsaan-Loy"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "dilbar-satyameva-jayate",
+   "title": "dilbar-satyameva-jayate",
+   "set": {
+    "md": [
+     "Tanishk Bagchi"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "chogada-loveyatri",
+   "title": "chogada-loveyatri",
+   "set": {
+    "md": [
+     "Tanishk Bagchi"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "kar-har-maidan-fateh-sanju",
+   "title": "kar-har-maidan-fateh-sanju",
+   "set": {
+    "md": [
+     "A. R. Rahman"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "ruby-ruby-sanju",
+   "title": "ruby-ruby-sanju",
+   "set": {
+    "md": [
+     "A. R. Rahman"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "tareefan-veere-di-wedding",
+   "title": "tareefan-veere-di-wedding",
+   "set": {
+    "md": [
+     "QARAN"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "bom-diggy-diggy-sonu-ke-titu-ki-sweety",
+   "title": "bom-diggy-diggy-sonu-ke-titu-ki-sweety",
+   "set": {
+    "md": [
+     "Zack Knight"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "kholo-kholo-chhichhore",
+   "title": "kholo-kholo-chhichhore",
+   "set": {
+    "md": [
+     "Pritam"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "fakira-student-of-the-year-2",
+   "title": "fakira-student-of-the-year-2",
+   "set": {
+    "md": [
+     "Vishal-Shekhar"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "kaise-hua-kabir-singh",
+   "title": "kaise-hua-kabir-singh",
+   "set": {
+    "md": [
+     "Vishal Mishra"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "makhna-drive",
+   "title": "makhna-drive",
+   "set": {
+    "md": [
+     "Tanishk Bagchi"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "garmi-street-dancer-3d",
+   "title": "garmi-street-dancer-3d",
+   "set": {
+    "md": [
+     "Badshah"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "muqabla-street-dancer-3d",
+   "title": "muqabla-street-dancer-3d",
+   "set": {
+    "md": [
+     "Tanishk Bagchi"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "haan-main-galat-love-aaj-kal",
+   "title": "haan-main-galat-love-aaj-kal",
+   "set": {
+    "md": [
+     "Pritam"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "aaj-din-chadheya-love-aaj-kal",
+   "title": "aaj-din-chadheya-love-aaj-kal",
+   "set": {
+    "md": [
+     "Pritam"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "jaan-ban-gaye-ritviz",
+   "title": "jaan-ban-gaye-ritviz",
+   "set": {
+    "md": [
+     "Vishal Mishra"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "mann-bharryaa-2-0-shershaah",
+   "title": "mann-bharryaa-2-0-shershaah",
+   "set": {
+    "md": [
+     "B Praak"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "kabhi-tumhein-shershaah",
+   "title": "kabhi-tumhein-shershaah",
+   "set": {
+    "md": [
+     "Javed-Mohsin"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "ranjha-shershaah",
+   "title": "ranjha-shershaah",
+   "set": {
+    "md": [
+     "Jasleen Royal"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "phir-aur-kya-chahiye-zara-hatke-zara-bachke",
+   "title": "phir-aur-kya-chahiye-zara-hatke-zara-bachke",
+   "set": {
+    "md": [
+     "Sachin-Jigar"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "aaj-ke-baad-satyaprem-ki-katha",
+   "title": "aaj-ke-baad-satyaprem-ki-katha",
+   "set": {
+    "md": [
+     "Manan Bhardwaj"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "sun-sajni-satyaprem-ki-katha",
+   "title": "sun-sajni-satyaprem-ki-katha",
+   "set": {
+    "md": [
+     "Meet Bros"
+    ]
+   },
+   "src": "gap",
+   "why": "composer of the film"
+  },
+  {
+   "id": "tum-ho-toh-rockstar",
+   "title": "tum-ho-toh-rockstar",
+   "set": {
+    "md": [
+     "Vishal Mishra"
+    ]
+   },
+   "src": "gap",
+   "why": "Saiyaara (2025) song"
+  },
+  {
+   "id": "el-mismo-sol-el-mismo-sol",
+   "title": "el-mismo-sol-el-mismo-sol",
+   "set": {
+    "singers": [
+     "Álvaro Soler"
+    ]
+   },
+   "src": "gap",
+   "why": "Álvaro Soler 2015 single"
+  },
+  {
+   "id": "this-land-the-lion-king",
+   "title": "this-land-the-lion-king",
+   "set": {
+    "md": [
+     "Hans Zimmer"
+    ]
+   },
+   "src": "gap",
+   "why": "Lion King score"
+  },
+  {
+   "id": "rise-the-dark-knight-rises",
+   "title": "rise-the-dark-knight-rises",
+   "set": {
+    "md": [
+     "Hans Zimmer"
+    ],
+    "year": 2012
+   },
+   "src": "gap",
+   "why": "TDKR score, 2012"
+  },
+  {
+   "id": "experience-in-a-time-lapse",
+   "title": "experience-in-a-time-lapse",
+   "set": {
+    "md": [
+     "Ludovico Einaudi"
+    ],
+    "year": 2013
+   },
+   "src": "gap",
+   "why": "Einaudi, In a Time Lapse 2013"
+  },
+  {
+   "id": "una-mattina-intouchables",
+   "title": "una-mattina-intouchables",
+   "set": {
+    "md": [
+     "Ludovico Einaudi"
+    ]
+   },
+   "src": "gap",
+   "why": "Einaudi"
+  },
+  {
+   "id": "one-summer-s-day-spirited-away",
+   "title": "one-summer-s-day-spirited-away",
+   "set": {
+    "year": 2001
+   },
+   "src": "gap",
+   "why": "film year"
+  },
+  {
+   "id": "merry-go-round-of-life-howl-s-moving-castle",
+   "title": "merry-go-round-of-life-howl-s-moving-castle",
+   "set": {
+    "year": 2004
+   },
+   "src": "gap",
+   "why": "film year"
+  },
+  {
+   "id": "path-of-the-wind-my-neighbor-totoro",
+   "title": "path-of-the-wind-my-neighbor-totoro",
+   "set": {
+    "year": 1988
+   },
+   "src": "gap",
+   "why": "film year"
+  },
+  {
+   "id": "super-mario-bros-theme-super-mario-bros",
+   "title": "super-mario-bros-theme-super-mario-bros",
+   "set": {
+    "md": [
+     "Koji Kondo"
+    ],
+    "year": 1985
+   },
+   "src": "gap",
+   "why": "game 1985"
+  },
+  {
+   "id": "aerith-s-theme-final-fantasy-vii",
+   "title": "aerith-s-theme-final-fantasy-vii",
+   "set": {
+    "md": [
+     "Nobuo Uematsu"
+    ],
+    "year": 1997
+   },
+   "src": "gap",
+   "why": "FFVII 1997"
+  },
+  {
+   "id": "megalovania-undertale",
+   "title": "megalovania-undertale",
+   "set": {
+    "md": [
+     "Toby Fox"
+    ],
+    "year": 2015
+   },
+   "src": "gap",
+   "why": "Undertale 2015"
+  },
+  {
+   "id": "the-mandalorian-the-mandalorian",
+   "title": "the-mandalorian-the-mandalorian",
+   "set": {
+    "md": [
+     "Ludwig Göransson"
+    ],
+    "year": 2019
+   },
+   "src": "gap",
+   "why": "series 2019"
+  },
+  {
+   "id": "roja-theme-roja",
+   "title": "roja-theme-roja",
+   "set": {
+    "year": 1992
+   },
+   "src": "gap",
+   "why": "Roja 1992"
+  },
+  {
+   "id": "oltremare-instrumental",
+   "title": "oltremare-instrumental",
+   "set": {
+    "md": [
+     "Ludovico Einaudi"
+    ],
+    "year": 2006
+   },
+   "src": "gap",
+   "why": "on Divenire 2006"
+  },
+  {
+   "id": "divenire-instrumental",
+   "title": "divenire-instrumental",
+   "set": {
+    "md": [
+     "Ludovico Einaudi"
+    ],
+    "year": 2006
+   },
+   "src": "gap",
+   "why": "Divenire album 2006"
+  },
+  {
+   "id": "jailer-theme-instrumental-jailer",
+   "title": "jailer-theme-instrumental-jailer",
+   "set": {
+    "md": [
+     "Anirudh Ravichander"
+    ],
+    "year": 2023
+   },
+   "src": "gap",
+   "why": "Jailer 2023"
+  },
+  {
+   "id": "vaazhvin-ragasiyam-super-deluxe",
+   "title": "vaazhvin-ragasiyam-super-deluxe",
+   "set": {
+    "year": 2019
+   },
+   "src": "gap",
+   "why": "Super Deluxe 2019"
+  },
+  {
+   "id": "tum-ho-toh-rockstar",
+   "title": "Tum Ho Toh",
+   "set": {
+    "film": "Saiyaara",
+    "year": 2025,
+    "md": [
+     "Vishal Mishra"
+    ]
+   },
+   "src": "gap",
+   "why": "song is from Saiyaara"
+  },
+  {
+   "id": "janam-janam-pritam",
+   "title": "Janam Janam",
+   "set": {
+    "film": "Dilwale",
+    "year": 2015,
+    "kind": "film"
+   },
+   "src": "gap",
+   "why": "from Dilwale"
   }
  ],
  "bands": [

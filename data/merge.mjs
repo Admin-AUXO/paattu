@@ -209,6 +209,21 @@ const VIBE = r => {
   if (['English', 'World'].includes(r.lang)) return r.energy >= 4 ? 'dance' : 'pop';
   return 'melody';
 };
+const SHAPE = {
+  'gym': [5, ['pumped', 'party', 'happy']], 'bike': [4, []], 'drinks-peak': [5, ['party', 'pumped', 'happy']], 'house-party': [4, ['party', 'pumped', 'happy']],
+  'drinks-early': [3, []], 'drinks-late': [2, ['longing', 'heartbreak', 'nostalgic', 'reflective', 'romantic']], 'bonfire': [3, []],
+  'gf-intimate': [1.5, ['romantic', 'peaceful', 'longing']], 'gf-drive': [3, ['romantic', 'happy', 'peaceful']], 'gf-missing': [2, ['longing', 'heartbreak', 'romantic']],
+  'drive-solo': [3, []], 'drive-group': [4, []], 'train': [2, []], 'beach': [3, []], 'rain': [2, ['romantic', 'longing', 'peaceful', 'nostalgic', 'happy']],
+  'morning': [3, ['happy', 'peaceful', 'devotional', 'nostalgic', 'romantic']], 'parents': [3, []], 'temple': [3, ['devotional']], 'meditation': [1, []],
+  'focus': [3, []], 'sleep': [1, ['peaceful', 'romantic', 'longing', 'devotional']], 'river': [2, ['peaceful', 'romantic', 'nostalgic', 'reflective', 'longing']]
+};
+const sceneFit = (r, x, picked) => {
+  const [ideal, ms] = SHAPE[x] || [3, []];
+  const ef = 1 - Math.min(2, Math.abs((r.energy ?? 3) - ideal)) / 2;
+  const i = ms.indexOf(r.mood), j = ms.indexOf(r.mood2);
+  const mf = !ms.length ? .5 : i >= 0 ? 1 - i / ms.length : j >= 0 ? .5 * (1 - j / ms.length) : 0;
+  return (picked ? 1 : 0) + ef + mf;
+};
 const shapeLog = { scenesDropped: 0, scenesBefore: 0 };
 for (const r of out) {
   const raw = r.moods.slice();
@@ -222,10 +237,13 @@ for (const r of out) {
   r.energy = r.energy ?? 3;
   r.vibe = VIBE(r);
   shapeLog.scenesBefore += r.scenes.length;
-  const kept = r.scenes.filter(x => !r.avoid.includes(x) && (FIT[x] ? FIT[x](r) : true)).slice(0, 3);
-  shapeLog.scenesDropped += r.scenes.length - kept.length;
-  r.scenes = kept.length ? kept : ['drinks-late', 'drive-solo', 'gf-missing', 'sleep', 'parents', 'rain', 'morning', 'temple', 'focus', 'drive-group', 'house-party'].filter(x => !r.avoid.includes(x) && FIT[x](r)).slice(0, 1);
-  if (r.kind !== 'devotional' && ['peaceful', 'romantic', 'nostalgic', 'reflective', 'longing'].includes(r.mood) && ((r.energy ?? 3) <= 2 && ['melody', 'chill', 'jazz', 'indie', 'instrumental', 'classical', 'sufi', 'trippy', 'reggae', 'pop', 'folk'].includes(r.vibe) || (r.energy ?? 3) === 3 && ['chill', 'reggae', 'jazz', 'trippy'].includes(r.vibe))) r.scenes.push('river');
+  const ok = r.scenes.filter(x => !r.avoid.includes(x) && (FIT[x] ? FIT[x](r) : true));
+  const fb = ['drinks-late', 'drive-solo', 'gf-missing', 'sleep', 'parents', 'rain', 'morning', 'temple', 'focus', 'drive-group', 'house-party'].filter(x => !r.avoid.includes(x) && FIT[x](r)).slice(0, 1);
+  const cand = new Set(ok.length ? ok : fb);
+  if (r.kind !== 'devotional' && ['peaceful', 'romantic', 'nostalgic', 'reflective', 'longing'].includes(r.mood) && ((r.energy ?? 3) <= 2 && ['melody', 'chill', 'jazz', 'indie', 'instrumental', 'classical', 'sufi', 'trippy', 'reggae', 'pop', 'folk'].includes(r.vibe) || (r.energy ?? 3) === 3 && ['chill', 'reggae', 'jazz', 'trippy'].includes(r.vibe))) cand.add('river');
+  const kept = [...cand].map((x, i) => [x, sceneFit(r, x, ok.includes(x)), i]).sort((p, q) => q[1] - p[1] || p[2] - q[2]).slice(0, 3).map(x => x[0]);
+  shapeLog.scenesDropped += r.scenes.length - kept.filter(x => r.scenes.includes(x)).length;
+  r.scenes = kept;
 }
 const CAP = { singers: 4, md: 2, lyricists: 3 };
 const JUNK = /^(except|all tracks|various|n\/a)|\bexcept\b|\ball tracks\b|, \d+ songs?|^\W|^\d+$/i;

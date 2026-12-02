@@ -1,8 +1,9 @@
+let nowQ=null;
 function homeView(){
   const vis=visible().length;
   const occs=OCC.filter(o=>o.who.includes(st.who));
   const rec=st.recent.map(id=>OCC.find(o=>o.id===id)).filter(Boolean).slice(0,3);
-  const sg=suggest(),so=sg&&OCC.find(o=>o.id===sg.id),top=so?buildQueue(so).slice(0,4):[];
+  const sg=suggest(),so=sg&&OCC.find(o=>o.id===sg.id),nq=so?buildQueue(so,[],{},rng(hash(so.id+'|'+DAY+'|'+st.who))):[],top=nq.slice(0,4);nowQ=so?{id:so.id,q:nq}:null;
   return `<div class="bar"><div class="brand"><h1>Paattu</h1><span class="mini-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><span style="display:flex;gap:8px;align-items:center"><button class="ib press" data-gosearch aria-label="Search songs">${ic('i-search')}</button><span class="pill num"><b>${vis}</b> songs</span></span></div>${hiddenNote()}
   <div class="seg" role="group" aria-label="Who's with you" style="margin-top:8px">${Object.entries(WHO).map(([k,v])=>`<button class="press" aria-pressed="${st.who===k}" data-who="${k}">${v}</button>`).join('')}</div>
   ${so&&top.length?`<section class="now" style="--h:${hueOf(top[0])}">
@@ -10,7 +11,7 @@ function homeView(){
     <div class="nowtxt"><span class="eyebrowless">${esc(sg.why)}</span><b>${so.n}</b><span class="muted num" style="font-size:12px">${base(so).length} songs · energy ${so.e[0]}–${so.e[1]}</span></div>
     <div class="nowacts"><button class="btn main press" data-occ="${so.id}">Start</button><a class="ib go press" href="${openUrl(top[0])}" target="_blank" rel="noopener" data-open="${top[0].id}" aria-label="Play ${esc(top[0].title)} now">${ic('i-play')}</a></div>
   </section>`:''}
-  ${(()=>{const ids=[...played].slice(-8).reverse().map(id=>SONGS.find(s=>s.id===id)).filter(s=>s&&!hideReason(s));return ids.length?`<div class="lbl">Played recently</div><div class="shelf rec">${ids.map(s=>`<button class="coll press" data-quick="${s.id}" aria-label="Play ${esc(s.title)} again">${cover(s,'cv big')}<b>${esc(s.title)}</b><span class="muted">${esc(s.singers[0]||'')}</span></button>`).join('')}</div>`:''})()}
+  ${(()=>{const ids=[...played].sort((a,b)=>b[1]-a[1]).slice(0,40).map(([id])=>SONG_BY_ID.get(id)).filter(s=>s&&!hideReason(s)).slice(0,8);return ids.length?`<div class="lbl">Played recently</div><div class="shelf rec">${ids.map(s=>`<button class="coll press" data-quick="${s.id}" aria-label="Play ${esc(s.title)} again">${cover(s,'cv big')}<b>${esc(s.title)}</b><span class="muted">${esc(s.singers[0]||'')}</span></button>`).join('')}</div>`:''})()}
   ${packsRow()}
   <div class="lbl">Pick a setting</div>
   <div class="grid">${occs.map(o=>{const n=base(o).length;return `<button class="tile press${n?'':' dim'}" data-occ="${o.id}" style="--h:${WHOHUE[st.who]}"><span class="ic">${ic('s-'+o.id)}</span><b>${o.n}</b><span class="meta">${arcSvg(o.arc)}<span class="num">${n}</span></span></button>`}).join('')}</div>
@@ -20,7 +21,9 @@ function homeView(){
   <div class="lbl">Collections</div>
   <div class="shelf">${memo('coll',()=>{const used=new Set();return count(visible(),s=>s.tags).filter(([t])=>TAGS[t]).map(([t,n])=>{const four=pick4(visible().filter(s=>s.tags.includes(t)),used);return `<button class="coll press" data-facet="tag" data-fv="${t}"><span class="mosaic sm" aria-hidden="true">${four.map(s=>cover(s)).join('')}</span><b>${TAGS[t]}</b><span class="muted num">${n} songs</span></button>`}).join('')})}</div>`;
 }
-function pick4(list,used){const rank=s=>(ART[s.id]?0:1e6)+jit(s.id);const fresh=list.filter(s=>!used.has(s.id)).sort((a,b)=>rank(a)-rank(b)).slice(0,4);if(fresh.length<4)for(const s of list.filter(s=>!fresh.includes(s)).sort((a,b)=>rank(a)-rank(b))){if(fresh.length>=4)break;fresh.push(s)}fresh.forEach(s=>used.add(s.id));return fresh}
+const rank4=s=>(ART[s.id]?0:1e6)+jit(s.id);
+function top4(list,skip){const b=[];for(const s of list){if(skip(s))continue;const r=rank4(s);let i=b.length;while(i>0&&b[i-1][0]>r)i--;if(i<4){b.splice(i,0,[r,s]);if(b.length>4)b.pop()}}return b.map(x=>x[1])}
+function pick4(list,used){const fresh=top4(list,s=>used.has(s.id));if(fresh.length<4){const f=new Set(fresh);fresh.push(...top4(list,s=>f.has(s)).slice(0,4-fresh.length))}fresh.forEach(s=>used.add(s.id));return fresh}
 function suggest(){
   const d=new Date(),h=d.getHours(),wk=d.getDay()===0||d.getDay()===6,day=d.toLocaleDateString('en-GB',{weekday:'long'});
   const part=h<5?'Late night':h<11?'Morning':h<16?'Afternoon':h<20?'Evening':'Night';
@@ -53,7 +56,7 @@ function wave(o,fl){
 function occView(){
   const o=OCC.find(x=>x.id===st.occ);
   const b=base(o), fl=filtered(o);
-  if(!st.queue.length||st.queue.some(s=>!fl.includes(s)))st.queue=buildQueue(o,st.queue.filter(s=>fl.includes(s)));
+  if(!st.queue.length||st.queue.some(s=>!fl.includes(s))){let keep=st.queue.filter(s=>fl.includes(s));if(!st.queue.length){st.skip=new Set();if(nowQ&&nowQ.id===o.id)keep=nowQ.q.filter(s=>fl.includes(s));nowQ=null}st.queue=buildQueue(o,keep)}
   const act=activeList();
   const blk=!fl.length&&act.length?blocking(o):null;
   const langs=count(fl,s=>s.lang).slice(0,3).map(([l])=>LSHORT[l]).join(' · ');
@@ -66,7 +69,7 @@ function occView(){
   ${st.queue.length?`<section class="queue" aria-label="Up next"><div class="qhead"><h3><span class="mini-eq" aria-hidden="true"><i></i><i></i><i></i></span>Up next</h3><button class="chip press" data-requeue>${ic('i-swap')}New five</button></div>
   ${store.get('hinted',false)?'':`<div class="qtip">${ic('i-swipe')}Swipe right to play, left to swap, hold for details<button data-hinted aria-label="Dismiss tip">${ic('i-x')}</button></div>`}
   ${st.queue.map((s,i)=>`<div class="sw" data-r="Play" data-l="Swap"><div class="qi${i===0?' first':''}${st.fresh===i?' fresh':''}" data-qi="${i}" style="--h:${hueOf(s)}"><span class="n">${i+1}</span>${cover(s)}<button class="body" data-song="${s.id}"><span class="t">${esc(s.title)}</span><span class="s">${subHtml(s)}</span></button><span class="acts"><button class="ib press" data-swap="${i}" aria-label="Swap ${esc(s.title)}">${ic('i-swap')}</button><a class="ib go press" href="${openUrl(s)}" target="_blank" rel="noopener" data-open="${s.id}" aria-label="Play ${esc(s.title)} on ${PLAYERS[S.player].n}">${ic('i-play')}</a></span></div></div>`).join('')}</section>`
-  :`<div class="empty">No song fits all of these.${blk?`<button class="btn press" data-rm="${blk[0]}" data-fv="${esc(blk[1])}">Remove ${esc(fval(blk[0],blk[1]))} to get ${blk[2]} songs</button>`:''}</div>`}
+  :`<div class="empty">No song fits all of these filters.${blk?`<button class="btn press" data-rm="${blk[0]}" data-fv="${esc(blk[1])}">Remove ${esc(fval(blk[0],blk[1]))} to see ${blk[2]} songs</button>`:''}</div>`}
   <div class="listhead"><h3>All that fit</h3><span class="muted num" style="font-size:12.5px">${fl.length} songs, best first</span></div>
   <div class="list">${ranked(o).slice(0,120).map((x,i)=>songRow(x.s,i)).join('')}</div>`;
 }
@@ -79,7 +82,7 @@ function dockView(){
 function tuneSheet(){
   const o=OCC.find(x=>x.id===st.occ);const b0=base(o);
   const sec=(label,k,all,f,lab,multi,open)=>{if(!all.length)return '';const cur=st.f[k];const sel=[].concat(cur||[]).filter(Boolean);
-    return `<details class="sec"${open||sel.length?' open':''}><summary>${label}<span class="v">${sel.length?esc(sel.map(v=>fval(k,v)).join(', ')):'Any'}${sel.length?`<button class="rs press" data-fclear="${k}" aria-label="Clear ${label}">Clear</button>`:''}${ic('i-chev')}</span></summary><div class="in"><div class="chips wrap">${chips(o,k,all,f,lab,multi)}</div></div></details>`};
+    return `<div class="secw${sel.length?' mod':''}"><details class="sec"${open||sel.length?' open':''}><summary>${label}<span class="v">${sel.length?esc(sel.map(v=>fval(k,v)).join(', ')):'Any'}${ic('i-chev')}</span></summary><div class="in"><div class="chips wrap">${chips(o,k,all,f,lab,multi)}</div></div></details>${sel.length?`<button class="rs press" data-fclear="${k}" aria-label="Clear ${label}">Clear</button>`:''}</div>`};
   const top=(k,f,max=14)=>{const c=[...countsFor(o,k,f)].slice(0,max).map(x=>x[0]);const cur=st.f[k];if(cur&&!c.includes(cur))c.unshift(cur);return c};
   const n=filtered(o).length;
   return `<div class="grab"></div><div class="bar"><h2>Filters</h2><span class="pill num"><b>${n}</b> songs</span></div>

@@ -8,7 +8,7 @@ ctx.Math.random=rnd;
 vm.createContext(ctx);
 const src=fs.readFileSync(R+'app/src/js/01-data.js','utf8')+'\n'+fs.readFileSync(R+'app/src/js/02-state.js','utf8');
 const probe=`
-globalThis.api={OCC,WHO,base,filtered,ranked,buildQueue,swap,score,loved,st,S,get played(){return played},set played(v){played=v},visible,sanitize,hideReason,SONGS};
+globalThis.api={Played,OCC,WHO,base,filtered,ranked,buildQueue,swap,score,loved,st,S,get played(){return played},set played(v){played=v},visible,sanitize,hideReason,SONGS};
 `;
 vm.runInContext(src+probe,ctx);
 const A=ctx.api;const {OCC,WHO,base,ranked,buildQueue,st}=A;
@@ -41,7 +41,7 @@ for(const o of OCC){
 P('');P('=== Queue always-play-through: play all 5 each time, count queues until pool used, short queues, and repeats (no reset in between) ===');
 for(const o of OCC){
   const pool=base(o);if(!pool.length)continue;
-  A.played=new Set();st.f={};const seen=new Set();let n=0,short=[],rep=0,resetAt=null;
+  A.played=new A.Played();st.f={};const seen=new Set();let n=0,short=[],rep=0,resetAt=null;
   for(let i=0;i<Math.ceil(pool.length/5)+4&&i<80;i++){
     const q=buildQueue(o,[]);n++;
     if(q.length<5)short.push(q.length);
@@ -50,7 +50,7 @@ for(const o of OCC){
   }
   P(o.id,'pool',pool.length,'queues',n,'short queues',JSON.stringify(short),'first repeat at queue',resetAt,'unique heard',seen.size);
 }
-A.played=new Set();
+A.played=new A.Played();
 P('');P('=== Energy window extremes: filtered counts per shift ===');
 for(const o of OCC){
   const c=[];for(const sh of [undefined,'calmer','livelier']){st.f={energy:sh};c.push(sh||'set',A.filtered(o).length)}
@@ -68,10 +68,10 @@ P('(jitter amplitude .14 vs loved .12, eFit .25 => top set changes slowly; see r
 P('');P('=== Era sanitize bug ===');
 P('sanitize({eras:["1990s","Before 1950"]}).eras =',JSON.stringify(A.sanitize({eras:['1990s','Before 1950']}).eras));
 P('');P('=== Swap after pool exhausted ===');
-{const o=OCC.find(x=>x.id==='gym');const pool=base(o);A.played=new Set(pool.map(s=>s.id));st.occ='gym';st.f={};st.queue=buildQueue(o,[]);const before=st.queue.map(s=>s.id).join();A.swap(0);P('gym pool',pool.length,'all played; queue built',st.queue.length,'; swap changed queue:',before!==st.queue.map(s=>s.id).join());}
-{const o=OCC.find(x=>x.id==='gym');const pool=base(o);A.played=new Set(pool.slice(0,pool.length-3).map(s=>s.id));st.f={};const q=buildQueue(o,[]);P('gym with only 3 unplayed -> queue length',q.length,'(pool',pool.length,')')}
-{const o=OCC.find(x=>x.id==='gym');A.played=new Set();st.occ='gym';st.f={};st.queue=buildQueue(o,[]);const seenSw=new Set();let back=0;const orig=st.queue[0].id;for(let i=0;i<40;i++){A.swap(0);if(st.queue[0].id===orig)back++}P('swap slot0 40 times: original song returned',back,'times; slot energy after swaps varies (swap ignores arc)')}
-{const o=OCC.find(x=>x.id==='gym');A.played=new Set();st.f={};const t=new Set();let first=null,same=0;for(let i=0;i<50;i++){const q=buildQueue(o,[]);const id=q.map(s=>s.id).sort().join();if(id===first)same++;first??=id;}P('gym: identical 5-set as the first build across 50 builds:',same)}
+{const o=OCC.find(x=>x.id==='gym');const pool=base(o);A.played=new A.Played(pool.map(s=>[s.id,Date.now()]));st.occ='gym';st.f={};st.queue=buildQueue(o,[]);const before=st.queue.map(s=>s.id).join();A.swap(0);P('gym pool',pool.length,'all played; queue built',st.queue.length,'; swap changed queue:',before!==st.queue.map(s=>s.id).join());}
+{const o=OCC.find(x=>x.id==='gym');const pool=base(o);A.played=new A.Played(pool.slice(0,pool.length-3).map(s=>[s.id,Date.now()]));st.f={};const q=buildQueue(o,[]);P('gym with only 3 unplayed -> queue length',q.length,'(pool',pool.length,')')}
+{const o=OCC.find(x=>x.id==='gym');A.played=new A.Played();st.occ='gym';st.f={};st.queue=buildQueue(o,[]);const seenSw=new Set();let back=0;const orig=st.queue[0].id;for(let i=0;i<40;i++){A.swap(0);if(st.queue[0].id===orig)back++}P('swap slot0 40 times: original song returned',back,'times; slot energy after swaps varies (swap ignores arc)')}
+{const o=OCC.find(x=>x.id==='gym');A.played=new A.Played();st.f={};const t=new Set();let first=null,same=0;for(let i=0;i<50;i++){const q=buildQueue(o,[]);const id=q.map(s=>s.id).sort().join();if(id===first)same++;first??=id;}P('gym: identical 5-set as the first build across 50 builds:',same)}
 
 function loadAt(day,loves){
   const RealDate=Date;
